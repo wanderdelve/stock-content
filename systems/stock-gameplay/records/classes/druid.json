@@ -1,0 +1,4871 @@
+{
+  "id": "druid",
+  "name": "Druid",
+  "description": "A shapeshifter of the wild. Fang fights as a wolf, building points with its claws and spending them on bites and bleeds. Life heals with bark shields, growth and mending.",
+  "colors": {
+    "major": "#3f7d4a",
+    "minor": "#c8e0a0"
+  },
+  "primaryStats": ["agility", "intellect"],
+  "resources": [
+    {
+      "key": "mana",
+      "name": "Mana",
+      "kind": "mana",
+      "color": "#5a7fd8"
+    },
+    {
+      "key": "energy",
+      "name": "Energy",
+      "kind": "energy",
+      "color": "#e0d040",
+      "specializations": ["fang"]
+    },
+    {
+      "key": "points",
+      "name": "Points",
+      "kind": "points",
+      "color": "#e04040",
+      "max": 5,
+      "specializations": ["fang"]
+    }
+  ],
+  "armor": [
+    {
+      "type": "leather",
+      "level": 1
+    }
+  ],
+  "weapons": ["staff", "mace", "dagger", "polearm"],
+  "offhands": ["orb"],
+  "startingGear": {
+    "weapon": "staff",
+    "offhand": "none"
+  },
+  "levelCurve": [
+    [10, 0.7],
+    [60, 0.7]
+  ],
+  "autoAttackCurve": [
+    [10, 0.8142857142857143],
+    [60, 0.8142857142857143]
+  ],
+  "units": [
+    {
+      "id": "uwolfdru",
+      "name": "Wolf",
+      "description": "Your wolf shape.",
+      "creatureType": "beast",
+      "look": {
+        "body": "wolf",
+        "coloration": "brown"
+      },
+      "notes": "Only a look for Wolf Form. The plan's humanoid wolf has no body yet."
+    },
+    {
+      "id": "ustagdru",
+      "name": "Stag",
+      "description": "Your stag shape.",
+      "creatureType": "beast",
+      "look": {
+        "body": "stag"
+      },
+      "notes": "Only a look for Stag Form."
+    },
+    {
+      "id": "uturtdru",
+      "name": "Turtle",
+      "description": "Your turtle shape.",
+      "creatureType": "beast",
+      "look": {
+        "body": "turtle"
+      },
+      "notes": "Only a look for Turtle Form."
+    }
+  ],
+  "specializations": [
+    {
+      "id": "fang",
+      "name": "Fang",
+      "role": "damage",
+      "status": "sfangxdr",
+      "description": "A wolf-shaped melee fighter: build points with claws, spend them on bites and bleeds.",
+      "abilities": ["scratdru", "tearxdru", "bitexdru", "lungedru", "bleeddru", "spinxdru", "frenzdru", "drinkdru", "scentdru", "packxdru", "redmndru", "wolffdru", "packrdru", "sprindru", "shakedru"]
+    },
+    {
+      "id": "life",
+      "name": "Life",
+      "role": "healer",
+      "status": "slifexdr",
+      "description": "A healer of shields, heals over time and big slow mends, who fights alone with a few nature spells.",
+      "abilities": ["brambldr", "dmenddru", "barksdru", "revivdru", "ggrowdru", "harvsdru", "landwdru", "quickdru", "srainddr", "fleafdru", "galexdru", "hoakxdru", "ogrowdru", "egreedru"]
+    }
+  ],
+  "talents": {
+    "15": [
+      {
+        "id": "tdscradr",
+        "name": "Double Scratch",
+        "grants": [
+          {
+            "status": "tdscradr",
+            "spec": "fang"
+          }
+        ],
+        "specializations": {
+          "fang": "Scratch hits twice and builds two points, for a little more damage and energy."
+        }
+      },
+      {
+        "id": "tfreshdr",
+        "name": "Fresh Wound",
+        "grants": [
+          {
+            "status": "tfreshdr",
+            "spec": "fang"
+          }
+        ],
+        "specializations": {
+          "fang": "Tear builds two extra points on an enemy that isn't bleeding yet."
+        }
+      },
+      {
+        "id": "trelydru",
+        "name": "Reliability",
+        "grants": [
+          {
+            "status": "trelydru",
+            "spec": "fang"
+          }
+        ],
+        "specializations": {
+          "fang": "Scratch renews Tear on the target."
+        }
+      },
+      {
+        "id": "trsapsdr",
+        "name": "Rising Sap",
+        "grants": [
+          {
+            "status": "trsapsdr",
+            "spec": "life"
+          }
+        ],
+        "specializations": {
+          "life": "Each Mend has a 25% chance to make your next Deep Mend cost 40% less."
+        }
+      },
+      {
+        "id": "tfbarkdr",
+        "name": "Full Bark",
+        "grants": [
+          {
+            "status": "tfbarkdr",
+            "spec": "life"
+          }
+        ],
+        "specializations": {
+          "life": "What Deep Mend heals past full health goes into a Bark Shield."
+        }
+      },
+      {
+        "id": "tsapwddr",
+        "name": "Sapwood",
+        "grants": [
+          {
+            "status": "tsapwddr",
+            "spec": "life"
+          }
+        ],
+        "specializations": {
+          "life": "Mend also leaves a small shield."
+        }
+      }
+    ],
+    "25": [
+      {
+        "id": "tfedxxdr",
+        "name": "Fed",
+        "grants": [
+          {
+            "status": "tfedxxdr",
+            "spec": "fang"
+          }
+        ],
+        "specializations": {
+          "fang": "Bite heals you 2% of your health for each point."
+        }
+      },
+      {
+        "id": "tshelldr",
+        "name": "Deep Shell",
+        "grants": [
+          {
+            "status": "tshelldr",
+            "spec": "fang"
+          }
+        ],
+        "specializations": {
+          "fang": "Turtle Form also heals you 4% of your health a second."
+        }
+      },
+      {
+        "id": "tbmealdr",
+        "name": "Blood Meal",
+        "grants": [
+          {
+            "status": "tbmealdr",
+            "spec": "fang"
+          }
+        ],
+        "specializations": {
+          "fang": "You heal a little whenever your bleeds hurt something."
+        }
+      },
+      {
+        "id": "tcpourdr",
+        "name": "Clean Pour",
+        "grants": [
+          {
+            "status": "tcpourdr",
+            "spec": "life"
+          }
+        ],
+        "specializations": {
+          "life": "Deep Mend costs 10% less, and healing past full gives back some of its mana."
+        }
+      },
+      {
+        "id": "tttithdr",
+        "name": "Thorn Tithe",
+        "grants": [
+          {
+            "status": "tttithdr",
+            "spec": "life"
+          }
+        ],
+        "specializations": {
+          "life": "Briar Bolt gives back 3% of your mana."
+        }
+      },
+      {
+        "id": "tdwelldr",
+        "name": "Deep Well",
+        "grants": [
+          {
+            "status": "tdwelldr",
+            "spec": "life"
+          }
+        ],
+        "specializations": {
+          "life": "You get back a little of your mana every few seconds."
+        }
+      }
+    ],
+    "35": [
+      {
+        "id": "teagerdr",
+        "name": "Eager Hunter",
+        "grants": [
+          {
+            "status": "teagerdr",
+            "spec": "fang"
+          }
+        ],
+        "specializations": {
+          "fang": "Each crit takes 1 s off Lunge's cooldown."
+        }
+      },
+      {
+        "id": "tbtraidr",
+        "name": "Blood Trail",
+        "grants": [
+          {
+            "status": "tbtraidr",
+            "spec": "fang"
+          }
+        ],
+        "specializations": {
+          "fang": "Each point a finisher spends takes 2 s off Sprint's cooldown."
+        }
+      },
+      {
+        "id": "tsleekdr",
+        "name": "Sleek Pelt",
+        "grants": [
+          {
+            "status": "tsleekdr",
+            "spec": "fang"
+          }
+        ],
+        "specializations": {
+          "fang": "Lunge and Sprint free you from roots and slows."
+        }
+      },
+      {
+        "id": "tstrdddr",
+        "name": "Stride",
+        "grants": [
+          {
+            "status": "tstrdddr",
+            "spec": "life"
+          }
+        ],
+        "specializations": {
+          "life": "Mend lets you cast a Deep Mend while moving, within 10 s."
+        }
+      },
+      {
+        "id": "tfwinddr",
+        "name": "Fair Wind",
+        "grants": [
+          {
+            "status": "tfwinddr",
+            "spec": "life"
+          }
+        ],
+        "specializations": {
+          "life": "You move 10% faster for each ally with your Green Growth, up to 30%."
+        }
+      },
+      {
+        "id": "tsheardr",
+        "name": "Stag's Heart",
+        "grants": [
+          {
+            "status": "tsheardr",
+            "spec": "life"
+          }
+        ],
+        "specializations": {
+          "life": "Stag Form can be used in a fight."
+        }
+      }
+    ],
+    "45": [
+      {
+        "id": "twidewdr",
+        "name": "Wide Wounds",
+        "grants": [
+          {
+            "status": "twidewdr",
+            "spec": "fang"
+          }
+        ],
+        "specializations": {
+          "fang": "Tear also bleeds one more enemy beside the target."
+        }
+      },
+      {
+        "id": "tripwddr",
+        "name": "Rip Wide",
+        "grants": [
+          {
+            "status": "tripwddr",
+            "spec": "fang"
+          }
+        ],
+        "specializations": {
+          "fang": "Bite makes Bleed Out on the target last longer, more for each point."
+        }
+      },
+      {
+        "id": "townwddr",
+        "name": "One Wound",
+        "grants": [
+          {
+            "status": "townwddr",
+            "spec": "fang"
+          }
+        ],
+        "specializations": {
+          "fang": "Bite leaves a weaker Bleed Out by itself."
+        }
+      },
+      {
+        "id": "tlharvdr",
+        "name": "Late Harvest",
+        "grants": [
+          {
+            "status": "tlharvdr",
+            "spec": "life"
+          }
+        ],
+        "specializations": {
+          "life": "Harvest heals more."
+        }
+      },
+      {
+        "id": "tseedfdr",
+        "name": "Seedfall",
+        "grants": [
+          {
+            "status": "tseedfdr",
+            "spec": "life"
+          }
+        ],
+        "specializations": {
+          "life": "Harvest also heals the two most hurt allies near the one you use it on."
+        }
+      },
+      {
+        "id": "twfalldr",
+        "name": "Windfall",
+        "grants": [
+          {
+            "status": "twfalldr",
+            "spec": "life"
+          }
+        ],
+        "specializations": {
+          "life": "Green Growth harvests itself, at half, when the ally falls under 50%."
+        }
+      }
+    ],
+    "55": [
+      {
+        "id": "tleadwdr",
+        "name": "Lead Wolf",
+        "grants": [
+          {
+            "status": "tleadwdr",
+            "spec": "fang"
+          }
+        ],
+        "specializations": {
+          "fang": "A finisher while the pack hunts your target makes the wolves bite at once."
+        }
+      },
+      {
+        "id": "tendfrdr",
+        "name": "Endless Frenzy",
+        "grants": [
+          {
+            "status": "tendfrdr",
+            "spec": "fang"
+          }
+        ],
+        "specializations": {
+          "fang": "Each crit from an ability on its target makes Frenzy last 15 s longer, at most once every 1.5 s, up to a limit. Auto-attacks and bleeds don't count."
+        }
+      },
+      {
+        "id": "thuntodr",
+        "name": "Hunt as One",
+        "grants": [
+          {
+            "status": "thuntodr",
+            "spec": "fang"
+          }
+        ],
+        "specializations": {
+          "fang": "Call the Pack also starts Frenzy for 40 s, and your bleeds hurt the pack's prey more."
+        }
+      },
+      {
+        "id": "tsteaddr",
+        "name": "Steady Hands",
+        "grants": [
+          {
+            "status": "tsteaddr",
+            "spec": "life"
+          }
+        ],
+        "specializations": {
+          "life": "Each Deep Mend in a row casts 0.3 s faster, up to 1.2 s."
+        }
+      },
+      {
+        "id": "tqseasdr",
+        "name": "Quick Season",
+        "grants": [
+          {
+            "status": "tqseasdr",
+            "spec": "life"
+          }
+        ],
+        "specializations": {
+          "life": "Each Harvest takes 5 s off Quicken's cooldown."
+        }
+      },
+      {
+        "id": "tdpourdr",
+        "name": "Downpour",
+        "grants": [
+          {
+            "status": "tdpourdr",
+            "spec": "life"
+          }
+        ],
+        "specializations": {
+          "life": "Spring Rain also heals the party a little right away, and a little less over time."
+        }
+      }
+    ]
+  },
+  "passives": [
+    {
+      "status": "sscrardr",
+      "level": 20
+    },
+    {
+      "status": "scritpdr",
+      "level": 18
+    },
+    {
+      "status": "spool1dr",
+      "level": 40
+    },
+    {
+      "status": "spool2dr",
+      "level": 60
+    },
+    {
+      "status": "sbarkhdr",
+      "level": 18
+    }
+  ],
+  "mastery": {
+    "name": "Wild Heart",
+    "description": "Fang's bleeds do more damage. Life's heals are stronger on an ally for each of your Bark Shield and Green Growth on them.",
+    "status": "smastxdr"
+  },
+  "abilities": [
+    {
+      "id": "scratdru",
+      "name": "Scratch",
+      "level": 10,
+      "target": "enemy",
+      "effects": [
+        {
+          "type": "damage",
+          "affects": "target",
+          "amount": {
+            "attackPower": 0.35
+          }
+        },
+        {
+          "type": "resource",
+          "affects": "self",
+          "resource": "points",
+          "amount": 1
+        }
+      ],
+      "tags": ["strike"],
+      "range": "melee",
+      "school": "physical",
+      "cost": [
+        {
+          "resource": "energy",
+          "amount": 50
+        }
+      ],
+      "levelCurve": [
+        [10, 2.003],
+        [20, 0.8577],
+        [30, 0.6832],
+        [40, 0.5018999999999999],
+        [50, 0.35945000000000005],
+        [60, 0.267]
+      ],
+      "icon": "claw-slashes",
+      "description": "A quick rake of claws. Builds a point.",
+      "animation": "attack",
+      "clipSpeed": 1.2,
+      "visuals": [
+        {
+          "effect": "slash",
+          "when": "impact",
+          "colors": ["#9a2e22", "#e8c090"],
+          "scale": 0.6
+        },
+        {
+          "effect": "shards",
+          "when": "impact",
+          "colors": ["#9a2e22", "#e8c090"],
+          "scale": 0.4,
+          "count": 6
+        }
+      ],
+      "sounds": [
+        {
+          "sound": "stock-audio:thornmau-release",
+          "when": "cast",
+          "volume": 0.05,
+          "pitchVariation": 0.03
+        },
+        {
+          "sound": "stock-audio:thornmau-impact",
+          "when": "impact",
+          "volume": 0.06,
+          "pitchVariation": 0.05
+        }
+      ],
+      "replaces": "briarxdr"
+    },
+    {
+      "id": "tearxdru",
+      "name": "Tear",
+      "level": 20,
+      "target": "enemy",
+      "effects": [
+        {
+          "type": "resource",
+          "affects": "self",
+          "resource": "points",
+          "amount": 1,
+          "when": [
+            {
+              "status": "tfreshdr",
+              "on": "self"
+            },
+            {
+              "not": {
+                "status": "steardru",
+                "on": "target"
+              }
+            },
+            {
+              "not": {
+                "status": "sbleedru",
+                "on": "target"
+              }
+            }
+          ]
+        },
+        {
+          "type": "damage",
+          "affects": "target",
+          "amount": {
+            "attackPower": 0.15
+          }
+        },
+        {
+          "type": "status",
+          "affects": "target",
+          "status": "steardru"
+        },
+        {
+          "type": "status",
+          "affects": "self",
+          "status": "stjustdr"
+        },
+        {
+          "type": "resource",
+          "affects": "self",
+          "resource": "points",
+          "amount": 1
+        }
+      ],
+      "tags": ["strike"],
+      "range": "melee",
+      "school": "physical",
+      "cost": [
+        {
+          "resource": "energy",
+          "amount": 35
+        }
+      ],
+      "levelCurve": [
+        [10, 2.003],
+        [20, 0.953],
+        [30, 0.854],
+        [40, 0.717],
+        [50, 0.553],
+        [60, 0.445]
+      ],
+      "icon": "open-wound",
+      "description": "Tears a wound that bleeds over 9 s and slows the enemy. Builds a point.",
+      "animation": "attack",
+      "visuals": [
+        {
+          "effect": "slash",
+          "when": "impact",
+          "colors": ["#9a2e22", "#e8c090"],
+          "scale": 0.7
+        },
+        {
+          "effect": "motes",
+          "when": "impact",
+          "colors": ["#9a2e22", "#e8c090"],
+          "on": "target",
+          "duration": 0.5,
+          "rate": 12,
+          "radius": 0.8,
+          "gravity": 2,
+          "lifetime": 1,
+          "texture": "dot"
+        }
+      ],
+      "sounds": [
+        {
+          "sound": "stock-audio:sic00000-release",
+          "when": "cast",
+          "volume": 0.05,
+          "pitchVariation": 0.03
+        },
+        {
+          "sound": "stock-audio:sic00000-impact",
+          "when": "impact",
+          "volume": 0.06,
+          "pitchVariation": 0.05
+        }
+      ],
+      "replaces": "nettlxdr"
+    },
+    {
+      "id": "bitexdru",
+      "name": "Bite",
+      "level": 10,
+      "target": "enemy",
+      "effects": [
+        {
+          "type": "damage",
+          "affects": "target",
+          "amount": {
+            "perSpent": {
+              "attackPower": 0.12
+            }
+          }
+        },
+        {
+          "type": "damage",
+          "affects": "target",
+          "amount": {
+            "perSpent": {
+              "attackPower": 0.3
+            }
+          },
+          "when": [
+            {
+              "anyOf": [
+                {
+                  "status": "sbleedru",
+                  "on": "target"
+                },
+                {
+                  "status": "sowndrux",
+                  "on": "target"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tags": ["strike", "finisher"],
+      "range": "melee",
+      "school": "physical",
+      "cost": [
+        {
+          "resource": "points",
+          "amount": 1,
+          "all": true
+        },
+        {
+          "resource": "energy",
+          "amount": 35
+        }
+      ],
+      "levelCurve": [
+        [10, 4.006],
+        [20, 0.953],
+        [30, 0.854],
+        [40, 0.717],
+        [50, 0.553],
+        [60, 0.445]
+      ],
+      "icon": "sharp-smile",
+      "description": "Finisher: a bite that hits harder for each point, and harder still on a bleeding enemy.",
+      "animation": "bigAttack",
+      "pause": 0.08,
+      "shake": 0.3,
+      "visuals": [
+        {
+          "effect": "burst",
+          "when": "impact",
+          "colors": ["#9a2e22", "#e8c090"],
+          "scale": 0.6
+        },
+        {
+          "effect": "shards",
+          "when": "impact",
+          "colors": ["#9a2e22", "#e8c090"],
+          "scale": 0.9,
+          "count": 14
+        }
+      ],
+      "sounds": [
+        {
+          "sound": "stock-audio:savagebl-release",
+          "when": "cast",
+          "volume": 0.05,
+          "pitchVariation": 0.03
+        },
+        {
+          "sound": "stock-audio:savagebl-impact",
+          "when": "impact",
+          "volume": 0.06,
+          "pitchVariation": 0.05
+        }
+      ]
+    },
+    {
+      "id": "lungedru",
+      "name": "Lunge",
+      "level": 12,
+      "target": "enemy",
+      "effects": [
+        {
+          "type": "move",
+          "affects": "self",
+          "kind": "charge"
+        },
+        {
+          "type": "resource",
+          "affects": "self",
+          "resource": "points",
+          "amount": 3,
+          "when": [
+            {
+              "stealthed": true
+            }
+          ]
+        },
+        {
+          "type": "damage",
+          "affects": "target",
+          "amount": {
+            "attackPower": 2.0
+          },
+          "when": [
+            {
+              "stealthed": true
+            }
+          ]
+        }
+      ],
+      "tags": ["movement"],
+      "range": 75,
+      "school": "physical",
+      "cooldown": 15,
+      "levelCurve": [
+        [10, 0.971455],
+        [20, 0.633745],
+        [30, 0.8967],
+        [40, 0.0717],
+        [50, 0.7189000000000001],
+        [60, 0.8321500000000001]
+      ],
+      "icon": "leapfrog",
+      "description": "Leap at an enemy. From stealth it builds 3 points and hits hard.",
+      "animation": "none",
+      "visuals": [
+        {
+          "effect": "ribbon",
+          "when": "cast",
+          "colors": ["#9a2e22", "#e8c090"],
+          "on": "caster",
+          "length": 0.4,
+          "width": 0.6
+        },
+        {
+          "effect": "slash",
+          "when": "impact",
+          "colors": ["#9a2e22", "#e8c090"],
+          "scale": 0.5
+        }
+      ],
+      "sounds": [
+        {
+          "sound": "stock-audio:vineleap-release",
+          "when": "cast",
+          "volume": 0.05,
+          "pitchVariation": 0.03
+        },
+        {
+          "sound": "stock-audio:vineleap-impact",
+          "when": "impact",
+          "volume": 0.06,
+          "pitchVariation": 0.05
+        }
+      ],
+      "notes": "Its level curve carries the sims' quest-pace tuning, which is why it jumps between levels."
+    },
+    {
+      "id": "bleeddru",
+      "name": "Bleed Out",
+      "level": 16,
+      "target": "enemy",
+      "effects": [
+        {
+          "type": "status",
+          "affects": "target",
+          "status": "sbleedru",
+          "durationPerSpent": 6
+        },
+        {
+          "type": "status",
+          "affects": "enemies",
+          "around": "target",
+          "exceptTarget": true,
+          "radius": 8,
+          "max": 2,
+          "status": "sbleedru",
+          "durationPerSpent": 6
+        }
+      ],
+      "tags": ["strike", "finisher"],
+      "range": "melee",
+      "school": "physical",
+      "cost": [
+        {
+          "resource": "points",
+          "amount": 1,
+          "all": true
+        },
+        {
+          "resource": "energy",
+          "amount": 30
+        }
+      ],
+      "levelCurve": [
+        [10, 2.003],
+        [20, 0.953],
+        [30, 0.854],
+        [40, 0.717],
+        [50, 0.553],
+        [60, 0.445]
+      ],
+      "icon": "dripping-blade",
+      "description": "Finisher: a deep bleed on the enemy and up to 2 beside it, lasting 6 s for each point.",
+      "animation": "bigAttack",
+      "pause": 0.08,
+      "shake": 0.3,
+      "visuals": [
+        {
+          "effect": "slash",
+          "when": "impact",
+          "colors": ["#9a2e22", "#e8c090"],
+          "scale": 0.9
+        },
+        {
+          "effect": "motes",
+          "when": "impact",
+          "colors": ["#9a2e22", "#e8c090"],
+          "on": "target",
+          "duration": 0.8,
+          "rate": 24,
+          "radius": 1.2,
+          "gravity": 3,
+          "lifetime": 1,
+          "texture": "dot"
+        }
+      ],
+      "sounds": [
+        {
+          "sound": "stock-audio:thornmau-release",
+          "when": "cast",
+          "volume": 0.05,
+          "pitchVariation": 0.03
+        },
+        {
+          "sound": "stock-audio:tiedown0-impact",
+          "when": "impact",
+          "volume": 0.06,
+          "pitchVariation": 0.05
+        }
+      ]
+    },
+    {
+      "id": "spinxdru",
+      "name": "Ripping Spin",
+      "level": 10,
+      "target": "enemy",
+      "effects": [
+        {
+          "type": "damage",
+          "affects": "enemies",
+          "radius": 10,
+          "amount": {
+            "attackPower": 0.7
+          },
+          "softCap": 6
+        },
+        {
+          "type": "resource",
+          "affects": "self",
+          "resource": "points",
+          "amount": 1
+        }
+      ],
+      "tags": ["strike"],
+      "range": "melee",
+      "school": "physical",
+      "cost": [
+        {
+          "resource": "energy",
+          "amount": 85
+        }
+      ],
+      "levelCurve": [
+        [10, 1.1016500000000002],
+        [20, 0.953],
+        [30, 1.0675],
+        [40, 0.8603999999999999],
+        [50, 0.7742],
+        [60, 1.068]
+      ],
+      "icon": "whirlwind",
+      "description": "Rakes every enemy within 10 ft of you. Builds a point.",
+      "animation": "spinningAttack",
+      "visuals": [
+        {
+          "effect": "ring",
+          "when": "cast",
+          "colors": ["#9a2e22", "#e8c090"],
+          "on": "caster",
+          "scale": 1.0,
+          "opacity": 0.5
+        },
+        {
+          "effect": "slash",
+          "when": "impact",
+          "colors": ["#9a2e22", "#e8c090"],
+          "scale": 0.5
+        }
+      ],
+      "sounds": [
+        {
+          "sound": "stock-audio:slash",
+          "when": "cast",
+          "volume": 0.05,
+          "pitchVariation": 0.03
+        },
+        {
+          "sound": "stock-audio:thornmau-impact",
+          "when": "impact",
+          "volume": 0.06,
+          "pitchVariation": 0.05
+        }
+      ],
+      "notes": "Area damage: softCap 6 stands in for the rule that area hits past 5 shrink by the square root of 5 over the count (format gap 2); tuning ran packs of up to 4, so the tuned numbers hold."
+    },
+    {
+      "id": "frenzdru",
+      "name": "Frenzy",
+      "level": 24,
+      "target": "self",
+      "effects": [
+        {
+          "type": "status",
+          "affects": "self",
+          "status": "sfrenzdr"
+        }
+      ],
+      "tags": ["cooldown"],
+      "cooldown": 120,
+      "gcd": 0,
+      "icon": "screaming",
+      "description": "For 30 s your energy comes back much faster and Scratch hits much harder.",
+      "animation": "shout",
+      "visuals": [
+        {
+          "effect": "glow",
+          "when": "cast",
+          "colors": ["#9a2e22", "#e8c090"],
+          "on": "caster",
+          "scale": 0.8,
+          "opacity": 0.4
+        },
+        {
+          "effect": "ring",
+          "when": "cast",
+          "colors": ["#9a2e22", "#e8c090"],
+          "on": "caster",
+          "scale": 0.8,
+          "opacity": 0.5
+        }
+      ],
+      "sounds": [
+        {
+          "sound": "stock-audio:growl",
+          "when": "cast",
+          "volume": 0.05,
+          "pitchVariation": 0.03
+        },
+        {
+          "sound": "stock-audio:bramblef-impact",
+          "when": "impact",
+          "volume": 0.06,
+          "pitchVariation": 0.05
+        }
+      ],
+      "notes": "Frenzy's multiplier reaches Scratch only, as tuned."
+    },
+    {
+      "id": "drinkdru",
+      "name": "Drink Deep",
+      "level": 26,
+      "target": "self",
+      "effects": [
+        {
+          "type": "resource",
+          "affects": "self",
+          "resource": "energy",
+          "amount": 15
+        }
+      ],
+      "tags": ["cooldown"],
+      "cooldown": 120,
+      "gcd": 0,
+      "icon": "vampire-dracula",
+      "description": "Restores 15 energy at once.",
+      "animation": "drink",
+      "visuals": [
+        {
+          "effect": "motes",
+          "when": "cast",
+          "colors": ["#9a2e22", "#e8c090"],
+          "on": "caster",
+          "duration": 0.7,
+          "rate": 20,
+          "radius": 1.0,
+          "gravity": -2,
+          "lifetime": 1,
+          "texture": "dot"
+        },
+        {
+          "effect": "glow",
+          "when": "cast",
+          "colors": ["#e8b850", "#fff2c0"],
+          "on": "caster",
+          "scale": 0.5,
+          "opacity": 0.3
+        }
+      ],
+      "sounds": [
+        {
+          "sound": "stock-audio:sapdrain-impact",
+          "when": "impact",
+          "volume": 0.06,
+          "pitchVariation": 0.05
+        }
+      ],
+      "notes": "The plan has it restore mana too; the sims tuned energy only."
+    },
+    {
+      "id": "scentdru",
+      "name": "Blood Scent",
+      "level": 40,
+      "target": "enemy",
+      "effects": [
+        {
+          "type": "status",
+          "affects": "target",
+          "status": "sscentdr"
+        }
+      ],
+      "tags": ["strike"],
+      "range": "melee",
+      "school": "physical",
+      "cost": [
+        {
+          "resource": "energy",
+          "amount": 20
+        }
+      ],
+      "cooldown": 30,
+      "icon": "bleeding-eye",
+      "description": "For 10 s your bleeds on the enemy hurt three times as much.",
+      "animation": "shout",
+      "visuals": [
+        {
+          "effect": "flare",
+          "when": "impact",
+          "colors": ["#9a2e22", "#e8c090"],
+          "scale": 0.6
+        },
+        {
+          "effect": "motes",
+          "when": "impact",
+          "colors": ["#9a2e22", "#e8c090"],
+          "on": "target",
+          "duration": 1.0,
+          "rate": 10,
+          "radius": 1.0,
+          "gravity": 1,
+          "lifetime": 1,
+          "texture": "dot"
+        }
+      ],
+      "sounds": [
+        {
+          "sound": "stock-audio:growl",
+          "when": "cast",
+          "volume": 0.05,
+          "pitchVariation": 0.03
+        },
+        {
+          "sound": "stock-audio:sic00000-impact",
+          "when": "impact",
+          "volume": 0.06,
+          "pitchVariation": 0.05
+        }
+      ],
+      "notes": "Stand-in: bleeds do three times the damage on the enemy rather than ticking faster (format approximations, Blood Scent)."
+    },
+    {
+      "id": "packxdru",
+      "name": "Call the Pack",
+      "level": 50,
+      "target": "enemy",
+      "effects": [
+        {
+          "type": "status",
+          "affects": "target",
+          "status": "spackxdr"
+        }
+      ],
+      "tags": ["cooldown"],
+      "range": "melee",
+      "school": "physical",
+      "cooldown": 120,
+      "gcd": 0,
+      "icon": "shadow-follower",
+      "description": "Two spirit wolves savage your target for 40 s.",
+      "animation": "shout",
+      "pause": 0.1,
+      "shake": 0.3,
+      "visuals": [
+        {
+          "effect": "shockwave",
+          "when": "cast",
+          "colors": ["#9a2e22", "#e8c090"],
+          "on": "caster",
+          "scale": 0.8
+        },
+        {
+          "effect": "smoke",
+          "when": "impact",
+          "colors": ["#5a5a68", "#d8d8e8"],
+          "scale": 1.0
+        },
+        {
+          "effect": "motes",
+          "when": "impact",
+          "colors": ["#8890a8", "#e8ecff"],
+          "on": "target",
+          "duration": 1.0,
+          "rate": 24,
+          "radius": 2.0,
+          "gravity": -1.5,
+          "lifetime": 1,
+          "texture": "star"
+        }
+      ],
+      "sounds": [
+        {
+          "sound": "stock-audio:growl",
+          "when": "cast",
+          "volume": 0.05,
+          "pitchVariation": 0.03
+        },
+        {
+          "sound": "stock-audio:callthor-impact",
+          "when": "impact",
+          "volume": 0.06,
+          "pitchVariation": 0.05
+        }
+      ],
+      "notes": "Stand-in: a damage-over-time status on the target in place of two spirit wolf summons, as the sims tuned it. Lead Wolf and Hunt as One read this status."
+    },
+    {
+      "id": "redmndru",
+      "name": "Red Moon",
+      "level": 60,
+      "target": "self",
+      "effects": [
+        {
+          "type": "status",
+          "affects": "self",
+          "status": "sredmndr"
+        }
+      ],
+      "tags": ["cooldown"],
+      "cooldown": 120,
+      "gcd": 0,
+      "icon": "sun-radiations",
+      "description": "For 15 s your finishers hit three times as hard, Bite also hits enemies near your target, and Bleed Out spreads to more of them.",
+      "animation": "castOverhead",
+      "pause": 0.15,
+      "shake": 0.4,
+      "visuals": [
+        {
+          "effect": "glow",
+          "when": "cast",
+          "colors": ["#c03028", "#ffd0b0"],
+          "on": "caster",
+          "scale": 1.2,
+          "opacity": 0.45,
+          "duration": 1
+        },
+        {
+          "effect": "ring",
+          "when": "cast",
+          "colors": ["#c03028", "#ffd0b0"],
+          "on": "caster",
+          "scale": 1.4,
+          "opacity": 0.5
+        },
+        {
+          "effect": "motes",
+          "when": "cast",
+          "colors": ["#c03028", "#ffd0b0"],
+          "on": "caster",
+          "duration": 1.2,
+          "rate": 30,
+          "radius": 2.0,
+          "gravity": -1.5,
+          "lifetime": 1,
+          "texture": "star"
+        }
+      ],
+      "sounds": [
+        {
+          "sound": "stock-audio:growl",
+          "when": "cast",
+          "volume": 0.05,
+          "pitchVariation": 0.03
+        },
+        {
+          "sound": "stock-audio:savagebl-impact",
+          "when": "impact",
+          "volume": 0.07,
+          "pitchVariation": 0.05
+        }
+      ],
+      "notes": "Bite spills to 4 more near the target, and Bleed Out spreads to 4 more, as tuned. Wants softCap past 5 (format gap 2)."
+    },
+    {
+      "id": "briarxdr",
+      "name": "Briar Bolt",
+      "level": 1,
+      "target": "enemy",
+      "effects": [
+        {
+          "type": "damage",
+          "affects": "target",
+          "amount": {
+            "attackPower": 0.5
+          },
+          "school": "nature"
+        }
+      ],
+      "tags": ["spell"],
+      "range": 120,
+      "school": "nature",
+      "cost": [
+        {
+          "resource": "mana",
+          "percent": 4
+        }
+      ],
+      "levelCurve": [
+        [10, 0.51],
+        [20, 0.529],
+        [30, 0.603],
+        [40, 0.609],
+        [50, 0.613],
+        [60, 0.584]
+      ],
+      "castTime": 2.0,
+      "icon": "thorny-vine",
+      "description": "A bolt of thorns at an enemy.",
+      "animation": "cast",
+      "visuals": [
+        {
+          "effect": "glow",
+          "when": "cast",
+          "colors": ["#7a5a2e", "#a8c858"],
+          "on": "caster",
+          "scale": 0.4,
+          "opacity": 0.35,
+          "duration": "cast"
+        },
+        {
+          "effect": "bolt",
+          "when": "flight",
+          "colors": ["#7a5a2e", "#a8c858"],
+          "scale": 0.5
+        },
+        {
+          "effect": "shards",
+          "when": "impact",
+          "colors": ["#7a5a2e", "#a8c858"],
+          "scale": 0.5,
+          "count": 8
+        }
+      ],
+      "sounds": [
+        {
+          "sound": "stock-audio:naturebo-windup",
+          "when": "cast",
+          "volume": 0.035,
+          "pitchVariation": 0.03
+        },
+        {
+          "sound": "stock-audio:naturebo-release",
+          "when": "launch",
+          "volume": 0.05,
+          "pitchVariation": 0.03
+        },
+        {
+          "sound": "stock-audio:naturebo-impact",
+          "when": "impact",
+          "volume": 0.06,
+          "pitchVariation": 0.05
+        }
+      ],
+      "notes": "Life's damage spells use attack power, as the sims tuned them; the class has agility and intellect both as primary stats."
+    },
+    {
+      "id": "nettlxdr",
+      "name": "Nettle",
+      "level": 2,
+      "target": "enemy",
+      "effects": [
+        {
+          "type": "status",
+          "affects": "target",
+          "status": "snettldr"
+        }
+      ],
+      "tags": ["spell"],
+      "range": 120,
+      "school": "nature",
+      "cost": [
+        {
+          "resource": "mana",
+          "percent": 4
+        }
+      ],
+      "levelCurve": [
+        [10, 0.51],
+        [20, 0.529],
+        [30, 0.603],
+        [40, 0.609],
+        [50, 0.613],
+        [60, 0.584]
+      ],
+      "icon": "curled-leaf",
+      "description": "Stinging nettles hurt an enemy over 12 s.",
+      "animation": "cast",
+      "visuals": [
+        {
+          "effect": "swirl",
+          "when": "cast",
+          "colors": ["#5fae4e", "#e4f6c8"],
+          "on": "caster",
+          "scale": 0.4
+        },
+        {
+          "effect": "motes",
+          "when": "impact",
+          "colors": ["#5fae4e", "#e4f6c8"],
+          "on": "target",
+          "duration": 0.6,
+          "rate": 12,
+          "radius": 0.9,
+          "gravity": 0.5,
+          "lifetime": 1,
+          "texture": "dot"
+        }
+      ],
+      "sounds": [
+        {
+          "sound": "stock-audio:nettle00-release",
+          "when": "cast",
+          "volume": 0.05,
+          "pitchVariation": 0.03
+        },
+        {
+          "sound": "stock-audio:nettle00-impact",
+          "when": "impact",
+          "volume": 0.06,
+          "pitchVariation": 0.05
+        }
+      ]
+    },
+    {
+      "id": "brambldr",
+      "name": "Bramble Patch",
+      "level": 10,
+      "target": "enemy",
+      "effects": [
+        {
+          "type": "status",
+          "affects": "enemies",
+          "around": "target",
+          "radius": 8,
+          "max": 5,
+          "status": "sbrambdr",
+          "softCap": 6
+        }
+      ],
+      "tags": ["spell"],
+      "range": 120,
+      "school": "nature",
+      "cost": [
+        {
+          "resource": "mana",
+          "percent": 6
+        }
+      ],
+      "cooldown": 15,
+      "levelCurve": [
+        [10, 0.51],
+        [20, 0.529],
+        [30, 0.603],
+        [40, 0.609],
+        [50, 0.613],
+        [60, 0.584]
+      ],
+      "icon": "high-grass",
+      "description": "Brambles burst up around your target, slowing and hurting it and up to 4 near it for 8 s.",
+      "animation": "castGround",
+      "visuals": [
+        {
+          "effect": "decal",
+          "when": "impact",
+          "colors": ["#7a5a2e", "#a8c858"],
+          "on": "target",
+          "radius": 8,
+          "duration": 8,
+          "spin": 0.1,
+          "opacity": 0.4
+        },
+        {
+          "effect": "shards",
+          "when": "impact",
+          "colors": ["#7a5a2e", "#a8c858"],
+          "scale": 1.0,
+          "count": 18,
+          "direction": "up"
+        }
+      ],
+      "sounds": [
+        {
+          "sound": "stock-audio:snarefie-impact",
+          "when": "cast",
+          "volume": 0.05,
+          "pitchVariation": 0.03
+        },
+        {
+          "sound": "stock-audio:overgrow-impact",
+          "when": "impact",
+          "volume": 0.06,
+          "pitchVariation": 0.05
+        }
+      ],
+      "notes": "Stand-in for a patch of ground: a status on up to 5 enemies around the target, as the sims tuned it. softCap 6 stands in for the rule that area hits past 5 shrink by the square root of 5 over the count (format gap 2); tuning ran packs of up to 4, so the tuned numbers hold. With its 5-enemy limit the cap doesn't bite yet. Replaces Nettle for Life from 10 (pitch, to keep Life at 7 buttons).",
+      "replaces": "nettlxdr"
+    },
+    {
+      "id": "menddrux",
+      "name": "Mend",
+      "level": 1,
+      "target": "ally",
+      "effects": [
+        {
+          "type": "heal",
+          "affects": "target",
+          "amount": {
+            "spellPower": 0.882
+          }
+        }
+      ],
+      "range": 120,
+      "school": "nature",
+      "cost": [
+        {
+          "resource": "mana",
+          "percent": 11
+        }
+      ],
+      "cooldown": 6,
+      "levelCurve": [
+        [1, 1.518],
+        [3, 1.521],
+        [5, 2.278],
+        [8, 2.62],
+        [10, 2.712],
+        [15, 3.394],
+        [20, 3.805],
+        [25, 3.878],
+        [30, 3.924],
+        [35, 4.338],
+        [40, 4.367],
+        [45, 5.108],
+        [50, 5.544],
+        [55, 6.6],
+        [60, 7.652]
+      ],
+      "tags": ["spell", "heal", "directHeal"],
+      "icon": "healing",
+      "animation": "castOnAlly",
+      "visuals": [
+        {
+          "effect": "glow",
+          "when": "cast",
+          "colors": ["#5fae4e", "#e4f6c8"],
+          "on": "caster",
+          "scale": 0.4,
+          "opacity": 0.35,
+          "duration": 0.5
+        },
+        {
+          "effect": "motes",
+          "when": "impact",
+          "colors": ["#5fae4e", "#e4f6c8"],
+          "on": "target",
+          "duration": 0.7,
+          "rate": 18,
+          "radius": 1.2,
+          "gravity": -1.5,
+          "lifetime": 1,
+          "texture": "star"
+        }
+      ],
+      "sounds": [
+        {
+          "sound": "stock-audio:mend0000-release",
+          "when": "cast",
+          "volume": 0.05,
+          "pitchVariation": 0.03
+        },
+        {
+          "sound": "stock-audio:mend0000-impact",
+          "when": "impact",
+          "volume": 0.06,
+          "pitchVariation": 0.05
+        }
+      ],
+      "description": "A quick heal on you or an ally.",
+      "notes": "Sized in the engine on this record (dru_hsize.py): Mend heals 20% of a same-level tank, Deep Mend 40% (30% before 20), as the heal model has them; heals over time and shields share the curve."
+    },
+    {
+      "id": "rootsdru",
+      "name": "Roots",
+      "level": 4,
+      "target": "enemy",
+      "effects": [
+        {
+          "type": "status",
+          "affects": "target",
+          "status": "srootsdr"
+        }
+      ],
+      "range": 90,
+      "school": "nature",
+      "castTime": 1.5,
+      "cost": [
+        {
+          "resource": "mana",
+          "percent": 6
+        }
+      ],
+      "tags": ["spell", "control"],
+      "icon": "plant-roots",
+      "animation": "castGround",
+      "visuals": [
+        {
+          "effect": "glow",
+          "when": "cast",
+          "colors": ["#7a5a2e", "#a8c858"],
+          "on": "caster",
+          "scale": 0.4,
+          "opacity": 0.35,
+          "duration": "cast"
+        },
+        {
+          "effect": "shards",
+          "when": "impact",
+          "colors": ["#7a5a2e", "#a8c858"],
+          "scale": 0.6,
+          "count": 9,
+          "direction": "up"
+        }
+      ],
+      "sounds": [
+        {
+          "sound": "stock-audio:root0000-windup",
+          "when": "cast",
+          "volume": 0.035,
+          "pitchVariation": 0.03
+        },
+        {
+          "sound": "stock-audio:root0000-impact",
+          "when": "impact",
+          "volume": 0.06,
+          "pitchVariation": 0.05
+        }
+      ],
+      "description": "Roots hold an enemy in place for 20 s. Damage frees it."
+    },
+    {
+      "id": "natbldru",
+      "name": "Nature's Blessing",
+      "level": 4,
+      "target": "self",
+      "effects": [
+        {
+          "type": "status",
+          "affects": "allies",
+          "status": "snatbldr",
+          "radius": 120
+        }
+      ],
+      "cost": [
+        {
+          "resource": "mana",
+          "percent": 5
+        }
+      ],
+      "requires": [
+        {
+          "inCombat": false
+        }
+      ],
+      "tags": ["spell", "buff"],
+      "icon": "clover",
+      "animation": "pray",
+      "visuals": [
+        {
+          "effect": "ring",
+          "when": "cast",
+          "colors": ["#5fae4e", "#e4f6c8"],
+          "on": "caster",
+          "scale": 1.2,
+          "opacity": 0.4
+        },
+        {
+          "effect": "motes",
+          "when": "impact",
+          "colors": ["#e8b850", "#fff2c0"],
+          "on": "target",
+          "duration": 0.8,
+          "rate": 14,
+          "radius": 1.0,
+          "gravity": -1.5,
+          "lifetime": 1,
+          "texture": "star"
+        }
+      ],
+      "sounds": [
+        {
+          "sound": "stock-audio:grovewar-impact",
+          "when": "impact",
+          "volume": 0.06,
+          "pitchVariation": 0.05
+        }
+      ],
+      "description": "You and allies within 120 ft deal 2% more damage and take 2% less for an hour.",
+      "school": "nature"
+    },
+    {
+      "id": "stagfdru",
+      "name": "Stag Form",
+      "level": 6,
+      "target": "self",
+      "effects": [
+        {
+          "type": "status",
+          "affects": "self",
+          "status": "sstagfdr"
+        }
+      ],
+      "requires": [
+        {
+          "inCombat": false
+        }
+      ],
+      "tags": ["form"],
+      "icon": "wingfoot",
+      "animation": "transform",
+      "visuals": [
+        {
+          "effect": "smoke",
+          "when": "cast",
+          "colors": ["#5fae4e", "#e4f6c8"],
+          "on": "caster",
+          "scale": 0.9
+        },
+        {
+          "effect": "motes",
+          "when": "cast",
+          "colors": ["#e8b850", "#fff2c0"],
+          "on": "caster",
+          "duration": 0.7,
+          "rate": 16,
+          "radius": 1.2,
+          "gravity": -1.5,
+          "lifetime": 1,
+          "texture": "star"
+        }
+      ],
+      "sounds": [
+        {
+          "sound": "stock-audio:thickets-impact",
+          "when": "impact",
+          "volume": 0.06,
+          "pitchVariation": 0.05
+        }
+      ],
+      "description": "You take the shape of a stag and run 40% faster. Out of combat only, and damage ends it.",
+      "notes": "Out of combat only: requires not in combat, and damage or acting ends it rather than combat starting (format approximations, Stag Form)."
+    },
+    {
+      "id": "turtldru",
+      "name": "Turtle Form",
+      "level": 8,
+      "target": "self",
+      "effects": [
+        {
+          "type": "status",
+          "affects": "self",
+          "status": "sturtldr"
+        }
+      ],
+      "cooldown": 90,
+      "gcd": 0,
+      "tags": ["form", "defensive"],
+      "icon": "rosa-shield",
+      "animation": "transform",
+      "visuals": [
+        {
+          "effect": "shield",
+          "when": "cast",
+          "colors": ["#7a5a2e", "#a8c858"],
+          "on": "caster",
+          "opacity": 0.45,
+          "duration": 0.8
+        },
+        {
+          "effect": "smoke",
+          "when": "cast",
+          "colors": ["#7a5a2e", "#a8c858"],
+          "on": "caster",
+          "scale": 0.8
+        }
+      ],
+      "sounds": [
+        {
+          "sound": "stock-audio:barkskin-impact",
+          "when": "impact",
+          "volume": 0.06,
+          "pitchVariation": 0.05
+        }
+      ],
+      "description": "You take the shape of a turtle and take 60% less damage for 6 s.",
+      "notes": "Numbers are a draft, untuned."
+    },
+    {
+      "id": "clnsedru",
+      "name": "Cleanse",
+      "level": 12,
+      "target": "ally",
+      "effects": [
+        {
+          "type": "dispel",
+          "affects": "target",
+          "dispels": ["poison", "disease"],
+          "count": 2
+        }
+      ],
+      "range": 120,
+      "school": "nature",
+      "cost": [
+        {
+          "resource": "mana",
+          "percent": 6
+        }
+      ],
+      "cooldown": 8,
+      "tags": ["spell"],
+      "icon": "medicines",
+      "animation": "castOnAlly",
+      "visuals": [
+        {
+          "effect": "motes",
+          "when": "impact",
+          "colors": ["#5fae4e", "#e4f6c8"],
+          "on": "target",
+          "duration": 0.6,
+          "rate": 16,
+          "radius": 1.0,
+          "gravity": -2,
+          "lifetime": 1,
+          "texture": "dot"
+        },
+        {
+          "effect": "ring",
+          "when": "impact",
+          "colors": ["#5fae4e", "#e4f6c8"],
+          "on": "target",
+          "scale": 0.5,
+          "opacity": 0.4
+        }
+      ],
+      "sounds": [
+        {
+          "sound": "stock-audio:cleanse0-impact",
+          "when": "impact",
+          "volume": 0.06,
+          "pitchVariation": 0.05
+        }
+      ],
+      "description": "Removes a poison and a disease from you or an ally."
+    },
+    {
+      "id": "startdru",
+      "name": "Startle",
+      "level": 14,
+      "target": "enemy",
+      "effects": [
+        {
+          "type": "interrupt",
+          "affects": "target",
+          "lockout": 3
+        }
+      ],
+      "range": 30,
+      "school": "nature",
+      "cooldown": 15,
+      "gcd": 0,
+      "tags": ["interrupt"],
+      "icon": "silenced",
+      "animation": "shout",
+      "visuals": [
+        {
+          "effect": "flare",
+          "when": "impact",
+          "colors": ["#5fae4e", "#e4f6c8"],
+          "scale": 0.5
+        },
+        {
+          "effect": "shards",
+          "when": "impact",
+          "colors": ["#7a5a2e", "#a8c858"],
+          "scale": 0.4,
+          "count": 6
+        }
+      ],
+      "sounds": [
+        {
+          "sound": "stock-audio:snapvine-release",
+          "when": "cast",
+          "volume": 0.05,
+          "pitchVariation": 0.03
+        },
+        {
+          "sound": "stock-audio:snapvine-impact",
+          "when": "impact",
+          "volume": 0.06,
+          "pitchVariation": 0.05
+        }
+      ],
+      "description": "Startles an enemy out of its spell, locking that school for 3 s."
+    },
+    {
+      "id": "pacifdru",
+      "name": "Pacify",
+      "level": 18,
+      "target": "enemy",
+      "effects": [
+        {
+          "type": "status",
+          "affects": "target",
+          "status": "spacifdr"
+        }
+      ],
+      "range": 90,
+      "school": "nature",
+      "castTime": 1.5,
+      "cost": [
+        {
+          "resource": "mana",
+          "percent": 6
+        }
+      ],
+      "creatureTypes": ["beast", "humanoid", "elemental", "giant"],
+      "requires": [
+        {
+          "inCombat": false
+        }
+      ],
+      "tags": ["spell", "control"],
+      "icon": "sleepy",
+      "animation": "cast",
+      "visuals": [
+        {
+          "effect": "glow",
+          "when": "cast",
+          "colors": ["#5fae4e", "#e4f6c8"],
+          "on": "caster",
+          "scale": 0.4,
+          "opacity": 0.35,
+          "duration": "cast"
+        },
+        {
+          "effect": "motes",
+          "when": "impact",
+          "colors": ["#5fae4e", "#e4f6c8"],
+          "on": "target",
+          "duration": 1.0,
+          "rate": 10,
+          "radius": 1.0,
+          "gravity": -1.5,
+          "lifetime": 1,
+          "texture": "star"
+        }
+      ],
+      "sounds": [
+        {
+          "sound": "stock-audio:charm000-windup",
+          "when": "cast",
+          "volume": 0.035,
+          "pitchVariation": 0.03
+        },
+        {
+          "sound": "stock-audio:charm000-impact",
+          "when": "impact",
+          "volume": 0.06,
+          "pitchVariation": 0.05
+        }
+      ],
+      "description": "Lulls a beast, humanoid, elemental or giant for 40 s. Damage wakes it. Only out of combat."
+    },
+    {
+      "id": "otterdru",
+      "name": "Otter Form",
+      "level": 46,
+      "target": "self",
+      "effects": [
+        {
+          "type": "status",
+          "affects": "self",
+          "status": "sotterdr"
+        }
+      ],
+      "tags": ["form"],
+      "icon": "wave-crest",
+      "animation": "transform",
+      "visuals": [
+        {
+          "effect": "ring",
+          "when": "cast",
+          "colors": ["#3fb0c0", "#e2fbff"],
+          "on": "caster",
+          "scale": 0.8,
+          "opacity": 0.4,
+          "texture": "ripple"
+        },
+        {
+          "effect": "motes",
+          "when": "cast",
+          "colors": ["#3fb0c0", "#e2fbff"],
+          "on": "caster",
+          "duration": 0.7,
+          "rate": 16,
+          "radius": 1.0,
+          "gravity": -1.5,
+          "lifetime": 1,
+          "texture": "dot"
+        }
+      ],
+      "sounds": [
+        {
+          "sound": "stock-audio:ripple00-impact",
+          "when": "impact",
+          "volume": 0.06,
+          "pitchVariation": 0.05
+        }
+      ],
+      "description": "You take the shape of an otter: you swim 50% faster and breathe under water.",
+      "notes": "No otter body yet, so the form doesn't change your look."
+    },
+    {
+      "id": "wolffdru",
+      "name": "Wolf Form",
+      "level": 10,
+      "target": "self",
+      "effects": [
+        {
+          "type": "status",
+          "affects": "self",
+          "status": "swolffdr"
+        }
+      ],
+      "tags": ["form"],
+      "icon": "wolverine-claws",
+      "animation": "transform",
+      "visuals": [
+        {
+          "effect": "smoke",
+          "when": "cast",
+          "colors": ["#5a4a3a", "#d8c8a8"],
+          "on": "caster",
+          "scale": 1.0
+        },
+        {
+          "effect": "motes",
+          "when": "cast",
+          "colors": ["#9a2e22", "#e8c090"],
+          "on": "caster",
+          "duration": 0.7,
+          "rate": 20,
+          "radius": 1.2,
+          "gravity": -1.5,
+          "lifetime": 1,
+          "texture": "star"
+        }
+      ],
+      "sounds": [
+        {
+          "sound": "stock-audio:growl",
+          "when": "cast",
+          "volume": 0.05,
+          "pitchVariation": 0.03
+        },
+        {
+          "sound": "stock-audio:callthor-impact",
+          "when": "impact",
+          "volume": 0.06,
+          "pitchVariation": 0.05
+        }
+      ],
+      "description": "You take the shape of a wolf. Scratch and Tear take the places of Briar Bolt and Nettle.",
+      "notes": "Wolf Form shows a wolf body; the plan's humanoid wolf has no body yet. Scratch and Tear take the caster spells' places with replaces, so Fang loses Briar Bolt and Nettle on its bar even out of the form, and Fang's strikes don't require the form yet, so bots and the sims work without shifting."
+    },
+    {
+      "id": "packrdru",
+      "name": "Pack Run",
+      "level": 20,
+      "target": "self",
+      "effects": [
+        {
+          "type": "status",
+          "affects": "allies",
+          "status": "spackrdr",
+          "radius": 90
+        }
+      ],
+      "cooldown": 120,
+      "gcd": 0,
+      "tags": ["cooldown", "group"],
+      "icon": "run",
+      "animation": "shout",
+      "visuals": [
+        {
+          "effect": "shockwave",
+          "when": "cast",
+          "colors": ["#9a2e22", "#e8c090"],
+          "on": "caster",
+          "scale": 0.9
+        },
+        {
+          "effect": "ring",
+          "when": "impact",
+          "colors": ["#e8b850", "#fff2c0"],
+          "on": "target",
+          "scale": 0.6,
+          "opacity": 0.4
+        }
+      ],
+      "sounds": [
+        {
+          "sound": "stock-audio:tailwind-release",
+          "when": "cast",
+          "volume": 0.05,
+          "pitchVariation": 0.03
+        },
+        {
+          "sound": "stock-audio:tailwind-impact",
+          "when": "impact",
+          "volume": 0.06,
+          "pitchVariation": 0.05
+        }
+      ],
+      "description": "You and allies within 90 ft run 60% faster and take 20% less magic damage for 8 s.",
+      "notes": "Magic resistance as less damage taken from the non-physical schools (format approximations, Pack Run). Numbers are a draft, untuned."
+    },
+    {
+      "id": "sprindru",
+      "name": "Sprint",
+      "level": 22,
+      "target": "self",
+      "effects": [
+        {
+          "type": "status",
+          "affects": "self",
+          "status": "ssprindr"
+        }
+      ],
+      "cooldown": 60,
+      "gcd": 0,
+      "tags": ["movement"],
+      "icon": "sprint",
+      "animation": "none",
+      "visuals": [
+        {
+          "effect": "ribbon",
+          "when": "cast",
+          "colors": ["#9a2e22", "#e8c090"],
+          "on": "caster",
+          "length": 0.6,
+          "width": 0.5
+        },
+        {
+          "effect": "motes",
+          "when": "cast",
+          "colors": ["#e8b850", "#fff2c0"],
+          "on": "caster",
+          "duration": 0.5,
+          "rate": 10,
+          "radius": 0.8,
+          "gravity": 0,
+          "lifetime": 1,
+          "texture": "dot"
+        }
+      ],
+      "sounds": [
+        {
+          "sound": "stock-audio:thickets-release",
+          "when": "cast",
+          "volume": 0.05,
+          "pitchVariation": 0.03
+        }
+      ],
+      "description": "Run 60% faster for 8 s.",
+      "notes": "Numbers are a draft, untuned."
+    },
+    {
+      "id": "shakedru",
+      "name": "Shake",
+      "level": 30,
+      "target": "enemy",
+      "effects": [
+        {
+          "type": "status",
+          "affects": "target",
+          "status": "sshakedr",
+          "durationPerSpent": 1
+        }
+      ],
+      "range": "melee",
+      "school": "physical",
+      "cost": [
+        {
+          "resource": "points",
+          "amount": 1,
+          "all": true
+        },
+        {
+          "resource": "energy",
+          "amount": 25
+        }
+      ],
+      "cooldown": 20,
+      "tags": ["strike", "finisher", "control"],
+      "icon": "knockout",
+      "animation": "bigAttack",
+      "pause": 0.12,
+      "shake": 0.5,
+      "visuals": [
+        {
+          "effect": "shockwave",
+          "when": "impact",
+          "colors": ["#9a2e22", "#e8c090"],
+          "scale": 0.6
+        },
+        {
+          "effect": "shards",
+          "when": "impact",
+          "colors": ["#9a2e22", "#e8c090"],
+          "scale": 1.0,
+          "count": 16
+        },
+        {
+          "effect": "sparks",
+          "when": "impact",
+          "colors": ["#e8b850", "#fff2c0"],
+          "scale": 0.8,
+          "count": 12
+        }
+      ],
+      "sounds": [
+        {
+          "sound": "stock-audio:thornmau-release",
+          "when": "cast",
+          "volume": 0.05,
+          "pitchVariation": 0.03
+        },
+        {
+          "sound": "stock-audio:tiedown0-impact",
+          "when": "impact",
+          "volume": 0.06,
+          "pitchVariation": 0.05
+        }
+      ],
+      "description": "Finisher: shakes the enemy, stunning it 1 s for each point.",
+      "notes": "Numbers are a draft, untuned."
+    },
+    {
+      "id": "dmenddru",
+      "name": "Deep Mend",
+      "level": 10,
+      "target": "ally",
+      "effects": [
+        {
+          "type": "heal",
+          "affects": "target",
+          "amount": {
+            "spellPower": 1.764
+          }
+        }
+      ],
+      "range": 120,
+      "school": "nature",
+      "castTime": 3,
+      "cost": [
+        {
+          "resource": "mana",
+          "percent": 17
+        }
+      ],
+      "levelCurve": [
+        [1, 1.139],
+        [3, 1.141],
+        [5, 1.708],
+        [8, 1.964],
+        [10, 2.17],
+        [15, 2.773],
+        [20, 4.078],
+        [25, 4.165],
+        [30, 4.235],
+        [35, 4.702],
+        [40, 4.72],
+        [45, 5.461],
+        [50, 5.961],
+        [55, 7.135],
+        [60, 8.26]
+      ],
+      "tags": ["spell", "heal", "directHeal"],
+      "icon": "heart-plus",
+      "animation": "castBig",
+      "visuals": [
+        {
+          "effect": "glow",
+          "when": "cast",
+          "colors": ["#5fae4e", "#e4f6c8"],
+          "on": "caster",
+          "scale": 0.6,
+          "opacity": 0.35,
+          "duration": "cast"
+        },
+        {
+          "effect": "ring",
+          "when": "impact",
+          "colors": ["#5fae4e", "#e4f6c8"],
+          "on": "target",
+          "scale": 0.8,
+          "opacity": 0.5,
+          "texture": "ripple"
+        },
+        {
+          "effect": "motes",
+          "when": "impact",
+          "colors": ["#5fae4e", "#e4f6c8"],
+          "on": "target",
+          "duration": 0.9,
+          "rate": 24,
+          "radius": 1.4,
+          "gravity": -1.5,
+          "lifetime": 1,
+          "texture": "star"
+        }
+      ],
+      "sounds": [
+        {
+          "sound": "stock-audio:swell000-windup",
+          "when": "cast",
+          "volume": 0.035,
+          "pitchVariation": 0.03
+        },
+        {
+          "sound": "stock-audio:swell000-release",
+          "when": "launch",
+          "volume": 0.05,
+          "pitchVariation": 0.03
+        },
+        {
+          "sound": "stock-audio:swell000-impact",
+          "when": "impact",
+          "volume": 0.06,
+          "pitchVariation": 0.05
+        }
+      ],
+      "description": "Your main heal: big and slow.",
+      "notes": "Sized in the engine on this record (dru_hsize.py): Mend heals 20% of a same-level tank, Deep Mend 40% (30% before 20), as the heal model has them; heals over time and shields share the curve. 30% of a tank before 20, by its level curve."
+    },
+    {
+      "id": "barksdru",
+      "name": "Bark Shield",
+      "level": 10,
+      "target": "ally",
+      "effects": [
+        {
+          "type": "status",
+          "affects": "target",
+          "status": "sbarksdr"
+        }
+      ],
+      "range": 120,
+      "school": "nature",
+      "cost": [
+        {
+          "resource": "mana",
+          "percent": 9
+        }
+      ],
+      "cooldown": 6,
+      "levelCurve": [
+        [1, 1.518],
+        [3, 1.521],
+        [5, 2.278],
+        [8, 2.62],
+        [10, 2.712],
+        [15, 3.394],
+        [20, 3.805],
+        [25, 3.878],
+        [30, 3.924],
+        [35, 4.338],
+        [40, 4.367],
+        [45, 5.108],
+        [50, 5.544],
+        [55, 6.6],
+        [60, 7.652]
+      ],
+      "tags": ["spell", "heal"],
+      "icon": "healing-shield",
+      "animation": "castOnAlly",
+      "visuals": [
+        {
+          "effect": "shield",
+          "when": "impact",
+          "colors": ["#7a5a2e", "#a8c858"],
+          "on": "target",
+          "opacity": 0.4,
+          "duration": 0.8
+        },
+        {
+          "effect": "shards",
+          "when": "impact",
+          "colors": ["#7a5a2e", "#a8c858"],
+          "scale": 0.4,
+          "count": 6
+        }
+      ],
+      "sounds": [
+        {
+          "sound": "stock-audio:stillwat-impact",
+          "when": "impact",
+          "volume": 0.06,
+          "pitchVariation": 0.05
+        }
+      ],
+      "description": "Bark wraps an ally, soaking up damage for 15 s.",
+      "notes": "Sized in the engine on this record (dru_hsize.py): Mend heals 20% of a same-level tank, Deep Mend 40% (30% before 20), as the heal model has them; heals over time and shields share the curve."
+    },
+    {
+      "id": "revivdru",
+      "name": "Revive",
+      "level": 10,
+      "target": "ally",
+      "effects": [
+        {
+          "type": "resurrect",
+          "affects": "target",
+          "health": 35
+        }
+      ],
+      "range": 120,
+      "school": "nature",
+      "castTime": 8,
+      "cost": [
+        {
+          "resource": "mana",
+          "percent": 20
+        }
+      ],
+      "requires": [
+        {
+          "inCombat": false
+        }
+      ],
+      "tags": ["spell"],
+      "icon": "spiral-bloom",
+      "animation": "pray",
+      "visuals": [
+        {
+          "effect": "glow",
+          "when": "cast",
+          "colors": ["#e8b850", "#fff2c0"],
+          "on": "caster",
+          "scale": 0.6,
+          "opacity": 0.35,
+          "duration": "cast"
+        },
+        {
+          "effect": "motes",
+          "when": "impact",
+          "colors": ["#e8b850", "#fff2c0"],
+          "on": "target",
+          "duration": 1.2,
+          "rate": 24,
+          "radius": 1.4,
+          "gravity": -1.5,
+          "lifetime": 1,
+          "texture": "star"
+        }
+      ],
+      "sounds": [
+        {
+          "sound": "stock-audio:waken000-windup",
+          "when": "cast",
+          "volume": 0.035,
+          "pitchVariation": 0.03
+        },
+        {
+          "sound": "stock-audio:waken000-release",
+          "when": "launch",
+          "volume": 0.05,
+          "pitchVariation": 0.03
+        },
+        {
+          "sound": "stock-audio:waken000-impact",
+          "when": "impact",
+          "volume": 0.06,
+          "pitchVariation": 0.05
+        }
+      ],
+      "description": "Brings a fallen ally back with 35% of their health. Only out of combat."
+    },
+    {
+      "id": "ggrowdru",
+      "name": "Green Growth",
+      "level": 16,
+      "target": "ally",
+      "effects": [
+        {
+          "type": "status",
+          "affects": "target",
+          "status": "sggrowdr"
+        }
+      ],
+      "range": 120,
+      "school": "nature",
+      "cost": [
+        {
+          "resource": "mana",
+          "percent": 6
+        }
+      ],
+      "levelCurve": [
+        [1, 1.518],
+        [3, 1.521],
+        [5, 2.278],
+        [8, 2.62],
+        [10, 2.712],
+        [15, 3.394],
+        [20, 3.805],
+        [25, 3.878],
+        [30, 3.924],
+        [35, 4.338],
+        [40, 4.367],
+        [45, 5.108],
+        [50, 5.544],
+        [55, 6.6],
+        [60, 7.652]
+      ],
+      "tags": ["spell", "heal", "hot"],
+      "icon": "regeneration",
+      "animation": "castOnAlly",
+      "visuals": [
+        {
+          "effect": "swirl",
+          "when": "cast",
+          "colors": ["#5fae4e", "#e4f6c8"],
+          "on": "caster",
+          "scale": 0.4
+        },
+        {
+          "effect": "motes",
+          "when": "impact",
+          "colors": ["#5fae4e", "#e4f6c8"],
+          "on": "target",
+          "duration": 0.8,
+          "rate": 12,
+          "radius": 1.0,
+          "gravity": -1.5,
+          "lifetime": 1,
+          "texture": "star"
+        }
+      ],
+      "sounds": [
+        {
+          "sound": "stock-audio:dewfall0-release",
+          "when": "cast",
+          "volume": 0.05,
+          "pitchVariation": 0.03
+        },
+        {
+          "sound": "stock-audio:dewfall0-impact",
+          "when": "impact",
+          "volume": 0.06,
+          "pitchVariation": 0.05
+        }
+      ],
+      "description": "Heals an ally over 15 s: slowly while they're near full health, and up to three times as fast when they're badly hurt.",
+      "notes": "Stand-in (format gap 1): three periodic heals banded by the holder's health, a fifth above 75%, normal from 35 to 75%, three times under 35%. It doesn't hold a fixed pool, so it can heal more in all than written. Sized in the engine on this record (dru_hsize.py): Mend heals 20% of a same-level tank, Deep Mend 40% (30% before 20), as the heal model has them; heals over time and shields share the curve."
+    },
+    {
+      "id": "harvsdru",
+      "name": "Harvest",
+      "level": 20,
+      "target": "ally",
+      "effects": [
+        {
+          "type": "heal",
+          "affects": "target",
+          "amount": {
+            "spellPower": 0.6615
+          }
+        },
+        {
+          "type": "consume",
+          "affects": "target",
+          "status": "sggrowdr"
+        }
+      ],
+      "range": 120,
+      "school": "nature",
+      "cost": [
+        {
+          "resource": "mana",
+          "percent": 5
+        }
+      ],
+      "cooldown": 10,
+      "requires": [
+        {
+          "status": "sggrowdr",
+          "on": "target"
+        }
+      ],
+      "levelCurve": [
+        [1, 1.518],
+        [3, 1.521],
+        [5, 2.278],
+        [8, 2.62],
+        [10, 2.712],
+        [15, 3.394],
+        [20, 3.805],
+        [25, 3.878],
+        [30, 3.924],
+        [35, 4.338],
+        [40, 4.367],
+        [45, 5.108],
+        [50, 5.544],
+        [55, 6.6],
+        [60, 7.652]
+      ],
+      "tags": ["spell", "heal", "directHeal"],
+      "icon": "wheat",
+      "animation": "castOnAlly",
+      "visuals": [
+        {
+          "effect": "burst",
+          "when": "impact",
+          "colors": ["#e8b850", "#fff2c0"],
+          "scale": 0.6
+        },
+        {
+          "effect": "motes",
+          "when": "impact",
+          "colors": ["#e8b850", "#fff2c0"],
+          "on": "target",
+          "duration": 0.6,
+          "rate": 24,
+          "radius": 1.2,
+          "gravity": -1.5,
+          "lifetime": 1,
+          "texture": "star"
+        }
+      ],
+      "sounds": [
+        {
+          "sound": "stock-audio:surge000-release",
+          "when": "cast",
+          "volume": 0.05,
+          "pitchVariation": 0.03
+        },
+        {
+          "sound": "stock-audio:surge000-impact",
+          "when": "impact",
+          "volume": 0.06,
+          "pitchVariation": 0.05
+        }
+      ],
+      "description": "Uses up your Green Growth on an ally to heal them at once.",
+      "notes": "Stand-in: a fixed heal of 15% of a tank, about half a fresh Green Growth, then Green Growth ends. Paying out what Green Growth had left needs a consume with dealsLeft, which today skips the level curves and Green Growth's health bands, so it heals far too little past 20 and pays all three bands at once. Sized in the engine on this record (dru_hsize.py): Mend heals 20% of a same-level tank, Deep Mend 40% (30% before 20), as the heal model has them; heals over time and shields share the curve."
+    },
+    {
+      "id": "landwdru",
+      "name": "Land's Wrath",
+      "level": 20,
+      "target": "self",
+      "effects": [
+        {
+          "type": "status",
+          "affects": "allies",
+          "status": "slandwdr",
+          "radius": 90
+        },
+        {
+          "type": "heal",
+          "affects": "allies",
+          "amount": {
+            "maxHealth": 0.3
+          },
+          "radius": 90
+        },
+        {
+          "type": "status",
+          "affects": "allies",
+          "status": "sggrowdr",
+          "radius": 90
+        }
+      ],
+      "cooldown": 180,
+      "gcd": 0,
+      "levelCurve": [
+        [1, 1.518],
+        [3, 1.521],
+        [5, 2.278],
+        [8, 2.62],
+        [10, 2.712],
+        [15, 3.394],
+        [20, 3.805],
+        [25, 3.878],
+        [30, 3.924],
+        [35, 4.338],
+        [40, 4.367],
+        [45, 5.108],
+        [50, 5.544],
+        [55, 6.6],
+        [60, 7.652]
+      ],
+      "tags": ["cooldown", "group", "heal"],
+      "icon": "oak",
+      "animation": "castOverhead",
+      "pause": 0.1,
+      "shake": 0.3,
+      "visuals": [
+        {
+          "effect": "shockwave",
+          "when": "cast",
+          "colors": ["#7a5a2e", "#a8c858"],
+          "on": "caster",
+          "scale": 1.0
+        },
+        {
+          "effect": "ring",
+          "when": "impact",
+          "colors": ["#5fae4e", "#e4f6c8"],
+          "on": "target",
+          "scale": 0.8,
+          "opacity": 0.5
+        },
+        {
+          "effect": "motes",
+          "when": "impact",
+          "colors": ["#e8b850", "#fff2c0"],
+          "on": "target",
+          "duration": 1.0,
+          "rate": 20,
+          "radius": 1.4,
+          "gravity": -1.5,
+          "lifetime": 1,
+          "texture": "star"
+        }
+      ],
+      "sounds": [
+        {
+          "sound": "stock-audio:cloudbu1-release",
+          "when": "cast",
+          "volume": 0.05,
+          "pitchVariation": 0.03
+        },
+        {
+          "sound": "stock-audio:cloudbu1-impact",
+          "when": "impact",
+          "volume": 0.06,
+          "pitchVariation": 0.05
+        }
+      ],
+      "description": "For 15 s you and allies within 90 ft have 30% more health and take 10% less damage, and each gets Green Growth.",
+      "notes": "+30% max health plus a heal of 30%, so current health rises too (format approximations, Land's Wrath)."
+    },
+    {
+      "id": "quickdru",
+      "name": "Quicken",
+      "level": 24,
+      "target": "self",
+      "effects": [
+        {
+          "type": "status",
+          "affects": "self",
+          "status": "squickdr"
+        }
+      ],
+      "cooldown": 30,
+      "gcd": 0,
+      "tags": ["cooldown"],
+      "icon": "hourglass",
+      "animation": "castSelf",
+      "visuals": [
+        {
+          "effect": "swirl",
+          "when": "cast",
+          "colors": ["#e8b850", "#fff2c0"],
+          "on": "caster",
+          "scale": 0.6
+        },
+        {
+          "effect": "glow",
+          "when": "cast",
+          "colors": ["#5fae4e", "#e4f6c8"],
+          "on": "caster",
+          "scale": 0.5,
+          "opacity": 0.3
+        }
+      ],
+      "sounds": [
+        {
+          "sound": "stock-audio:ripple00-impact",
+          "when": "impact",
+          "volume": 0.06,
+          "pitchVariation": 0.05
+        }
+      ],
+      "description": "Your next heal within 15 s is instant."
+    },
+    {
+      "id": "srainddr",
+      "name": "Spring Rain",
+      "level": 26,
+      "target": "self",
+      "effects": [
+        {
+          "type": "status",
+          "affects": "allies",
+          "status": "ssraindr",
+          "radius": 90
+        }
+      ],
+      "school": "nature",
+      "cost": [
+        {
+          "resource": "mana",
+          "percent": 10
+        }
+      ],
+      "cooldown": 30,
+      "levelCurve": [
+        [1, 1.518],
+        [3, 1.521],
+        [5, 2.278],
+        [8, 2.62],
+        [10, 2.712],
+        [15, 3.394],
+        [20, 3.805],
+        [25, 3.878],
+        [30, 3.924],
+        [35, 4.338],
+        [40, 4.367],
+        [45, 5.108],
+        [50, 5.544],
+        [55, 6.6],
+        [60, 7.652]
+      ],
+      "tags": ["spell", "heal", "hot"],
+      "icon": "holy-water",
+      "animation": "castOverhead",
+      "visuals": [
+        {
+          "effect": "motes",
+          "when": "cast",
+          "colors": ["#3fb0c0", "#e2fbff"],
+          "on": "caster",
+          "duration": 1.2,
+          "rate": 40,
+          "radius": 3.0,
+          "gravity": 2,
+          "lifetime": 1,
+          "texture": "dot"
+        },
+        {
+          "effect": "ring",
+          "when": "impact",
+          "colors": ["#5fae4e", "#e4f6c8"],
+          "on": "target",
+          "scale": 0.6,
+          "opacity": 0.4
+        }
+      ],
+      "sounds": [
+        {
+          "sound": "stock-audio:monsoon0-release",
+          "when": "cast",
+          "volume": 0.05,
+          "pitchVariation": 0.03
+        },
+        {
+          "sound": "stock-audio:monsoon0-impact",
+          "when": "impact",
+          "volume": 0.06,
+          "pitchVariation": 0.05
+        }
+      ],
+      "description": "Rain heals you and allies within 90 ft over 10 s.",
+      "notes": "Sized in the engine on this record (dru_hsize.py): Mend heals 20% of a same-level tank, Deep Mend 40% (30% before 20), as the heal model has them; heals over time and shields share the curve."
+    },
+    {
+      "id": "fleafdru",
+      "name": "Falling Leaves",
+      "level": 30,
+      "target": "ally",
+      "effects": [
+        {
+          "type": "heal",
+          "affects": "allies",
+          "amount": {
+            "spellPower": 0.882
+          },
+          "around": "target",
+          "radius": 40,
+          "max": 3,
+          "prefers": "lowestHealth"
+        }
+      ],
+      "range": 120,
+      "school": "nature",
+      "castTime": 2,
+      "cost": [
+        {
+          "resource": "mana",
+          "percent": 20
+        }
+      ],
+      "levelCurve": [
+        [1, 1.518],
+        [3, 1.521],
+        [5, 2.278],
+        [8, 2.62],
+        [10, 2.712],
+        [15, 3.394],
+        [20, 3.805],
+        [25, 3.878],
+        [30, 3.924],
+        [35, 4.338],
+        [40, 4.367],
+        [45, 5.108],
+        [50, 5.544],
+        [55, 6.6],
+        [60, 7.652]
+      ],
+      "tags": ["spell", "heal", "directHeal"],
+      "icon": "falling-leaf",
+      "animation": "castBig",
+      "visuals": [
+        {
+          "effect": "glow",
+          "when": "cast",
+          "colors": ["#5fae4e", "#e4f6c8"],
+          "on": "caster",
+          "scale": 0.5,
+          "opacity": 0.35,
+          "duration": "cast"
+        },
+        {
+          "effect": "motes",
+          "when": "impact",
+          "colors": ["#e8b850", "#fff2c0"],
+          "on": "target",
+          "duration": 1.0,
+          "rate": 20,
+          "radius": 1.4,
+          "gravity": 1,
+          "lifetime": 1,
+          "texture": "star"
+        },
+        {
+          "effect": "ring",
+          "when": "impact",
+          "colors": ["#5fae4e", "#e4f6c8"],
+          "on": "target",
+          "scale": 0.5,
+          "opacity": 0.4
+        }
+      ],
+      "sounds": [
+        {
+          "sound": "stock-audio:deluge00-release",
+          "when": "cast",
+          "volume": 0.05,
+          "pitchVariation": 0.03
+        },
+        {
+          "sound": "stock-audio:deluge00-impact",
+          "when": "impact",
+          "volume": 0.06,
+          "pitchVariation": 0.05
+        }
+      ],
+      "description": "Leaves fall on the three most hurt allies near your target, healing each.",
+      "notes": "Sized in the engine on this record (dru_hsize.py): Mend heals 20% of a same-level tank, Deep Mend 40% (30% before 20), as the heal model has them; heals over time and shields share the curve."
+    },
+    {
+      "id": "galexdru",
+      "name": "Gale",
+      "level": 36,
+      "target": "self",
+      "effects": [
+        {
+          "type": "move",
+          "affects": "enemies",
+          "radius": 30,
+          "cone": 90,
+          "kind": "knockback",
+          "distance": 25,
+          "height": 5
+        }
+      ],
+      "school": "nature",
+      "cost": [
+        {
+          "resource": "mana",
+          "percent": 4
+        }
+      ],
+      "cooldown": 30,
+      "tags": ["spell", "control"],
+      "icon": "wind-slap",
+      "animation": "shout",
+      "visuals": [
+        {
+          "effect": "shockwave",
+          "when": "cast",
+          "colors": ["#5fae4e", "#e4f6c8"],
+          "on": "caster",
+          "scale": 0.8
+        },
+        {
+          "effect": "swirl",
+          "when": "cast",
+          "colors": ["#5fae4e", "#e4f6c8"],
+          "on": "caster",
+          "scale": 0.6
+        }
+      ],
+      "sounds": [
+        {
+          "sound": "stock-audio:gust0000-release",
+          "when": "cast",
+          "volume": 0.05,
+          "pitchVariation": 0.03
+        },
+        {
+          "sound": "stock-audio:gust0000-impact",
+          "when": "impact",
+          "volume": 0.06,
+          "pitchVariation": 0.05
+        }
+      ],
+      "description": "A gale knocks back every enemy in front of you."
+    },
+    {
+      "id": "hoakxdru",
+      "name": "Heart of Oak",
+      "level": 40,
+      "target": "ally",
+      "effects": [
+        {
+          "type": "status",
+          "affects": "target",
+          "status": "shoakxdr"
+        }
+      ],
+      "range": 120,
+      "cooldown": 120,
+      "gcd": 0,
+      "tags": ["cooldown", "defensive"],
+      "icon": "oak-leaf",
+      "animation": "castOnAlly",
+      "visuals": [
+        {
+          "effect": "shield",
+          "when": "impact",
+          "colors": ["#7a5a2e", "#a8c858"],
+          "on": "target",
+          "opacity": 0.5,
+          "duration": 1.0
+        },
+        {
+          "effect": "glow",
+          "when": "impact",
+          "colors": ["#e8b850", "#fff2c0"],
+          "on": "target",
+          "scale": 0.6,
+          "opacity": 0.3
+        }
+      ],
+      "sounds": [
+        {
+          "sound": "stock-audio:heartwoo-impact",
+          "when": "impact",
+          "volume": 0.06,
+          "pitchVariation": 0.05
+        }
+      ],
+      "description": "An ally takes a third less damage for 8 s.",
+      "school": "physical"
+    },
+    {
+      "id": "ogrowdru",
+      "name": "Old Growth",
+      "level": 50,
+      "target": "ally",
+      "effects": [
+        {
+          "type": "effectArea",
+          "affects": "allies",
+          "around": "target",
+          "radius": 30,
+          "lasts": 15,
+          "every": 1,
+          "effect": {
+            "type": "heal",
+            "affects": "self",
+            "amount": {
+              "spellPower": 0.1764
+            }
+          }
+        }
+      ],
+      "range": 120,
+      "school": "nature",
+      "cost": [
+        {
+          "resource": "mana",
+          "percent": 10
+        }
+      ],
+      "cooldown": 120,
+      "levelCurve": [
+        [1, 1.518],
+        [3, 1.521],
+        [5, 2.278],
+        [8, 2.62],
+        [10, 2.712],
+        [15, 3.394],
+        [20, 3.805],
+        [25, 3.878],
+        [30, 3.924],
+        [35, 4.338],
+        [40, 4.367],
+        [45, 5.108],
+        [50, 5.544],
+        [55, 6.6],
+        [60, 7.652]
+      ],
+      "tags": ["spell", "heal", "cooldown"],
+      "icon": "flowers",
+      "animation": "castGround",
+      "pause": 0.1,
+      "visuals": [
+        {
+          "effect": "decal",
+          "when": "impact",
+          "colors": ["#5fae4e", "#e4f6c8"],
+          "on": "ground",
+          "radius": 30,
+          "duration": 15,
+          "spin": 0.05,
+          "opacity": 0.35
+        },
+        {
+          "effect": "shards",
+          "when": "impact",
+          "colors": ["#7a5a2e", "#a8c858"],
+          "scale": 1.4,
+          "count": 20,
+          "direction": "up"
+        },
+        {
+          "effect": "motes",
+          "when": "impact",
+          "colors": ["#e8b850", "#fff2c0"],
+          "on": "ground",
+          "duration": 1.5,
+          "rate": 30,
+          "radius": 3.0,
+          "gravity": -1.5,
+          "lifetime": 1,
+          "texture": "star"
+        }
+      ],
+      "sounds": [
+        {
+          "sound": "stock-audio:grove000-impact",
+          "when": "impact",
+          "volume": 0.06,
+          "pitchVariation": 0.05
+        }
+      ],
+      "description": "A tree grows on a spot for 15 s, healing allies near it each second.",
+      "notes": "Stand-in: a healing area on the ground rather than a summoned tree."
+    },
+    {
+      "id": "egreedru",
+      "name": "Evergreen",
+      "level": 60,
+      "target": "self",
+      "effects": [
+        {
+          "type": "status",
+          "affects": "self",
+          "status": "severgdr"
+        }
+      ],
+      "cooldown": 180,
+      "gcd": 0,
+      "tags": ["cooldown"],
+      "icon": "leaf-swirl",
+      "animation": "castSelf",
+      "visuals": [
+        {
+          "effect": "glow",
+          "when": "cast",
+          "colors": ["#5fae4e", "#e4f6c8"],
+          "on": "caster",
+          "scale": 1.0,
+          "opacity": 0.4,
+          "duration": 1
+        },
+        {
+          "effect": "swirl",
+          "when": "cast",
+          "colors": ["#7a5a2e", "#a8c858"],
+          "on": "caster",
+          "scale": 0.9
+        }
+      ],
+      "sounds": [
+        {
+          "sound": "stock-audio:mistrisi-impact",
+          "when": "impact",
+          "volume": 0.06,
+          "pitchVariation": 0.05
+        }
+      ],
+      "description": "For 20 s your direct heals also leave a shield of 40% of what they heal."
+    }
+  ],
+  "statuses": [
+    {
+      "id": "sfangxdr",
+      "name": "Fang",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "none"
+        }
+      ],
+      "description": "Fang."
+    },
+    {
+      "id": "scritpdr",
+      "name": "Crits build a point",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "trigger",
+          "on": "crit",
+          "abilities": ["scratdru", "tearxdru", "spinxdru"],
+          "effect": {
+            "type": "resource",
+            "affects": "self",
+            "resource": "points",
+            "amount": 1
+          }
+        }
+      ],
+      "description": "Crits with Scratch, Tear and Ripping Spin build an extra point."
+    },
+    {
+      "id": "smastxdr",
+      "name": "Wild Heart",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "stat",
+          "stat": "damageDone",
+          "categories": ["bleed"],
+          "mastery": 3.5,
+          "when": [
+            {
+              "status": "sfangxdr",
+              "on": "self"
+            }
+          ]
+        },
+        {
+          "type": "stat",
+          "stat": "healingDone",
+          "mastery": 1.5,
+          "when": [
+            {
+              "status": "slifexdr",
+              "on": "self"
+            },
+            {
+              "status": "sbarksdr",
+              "on": "target"
+            }
+          ]
+        },
+        {
+          "type": "stat",
+          "stat": "healingDone",
+          "mastery": 1.5,
+          "when": [
+            {
+              "status": "slifexdr",
+              "on": "self"
+            },
+            {
+              "status": "sggrowdr",
+              "on": "target"
+            }
+          ]
+        }
+      ],
+      "description": "Wild Heart.",
+      "notes": "Fang: bleeds do more damage, by mastery. Life: heals are stronger on an ally for each of Bark Shield and Green Growth on them, by mastery. One class-wide status, each part gated on its spec's status. The name is the user's (2026-12-19)."
+    },
+    {
+      "id": "steardru",
+      "name": "Tear",
+      "kind": "debuff",
+      "effects": [
+        {
+          "type": "periodic",
+          "every": 2,
+          "does": "damage",
+          "category": "bleed",
+          "school": "physical",
+          "amount": {
+            "attackPower": 0.2
+          }
+        },
+        {
+          "type": "stat",
+          "stat": "movementSpeed",
+          "multiply": 0.7
+        }
+      ],
+      "duration": 9,
+      "icon": "open-wound",
+      "description": "Bleeding and slowed."
+    },
+    {
+      "id": "sbleedru",
+      "name": "Bleed Out",
+      "kind": "debuff",
+      "effects": [
+        {
+          "type": "periodic",
+          "every": 2,
+          "does": "damage",
+          "category": "bleed",
+          "school": "physical",
+          "amount": {
+            "attackPower": 0.12
+          }
+        }
+      ],
+      "icon": "dripping-blade",
+      "description": "Bleeding."
+    },
+    {
+      "id": "sfrenzdr",
+      "name": "Frenzy",
+      "kind": "buff",
+      "effects": [
+        {
+          "type": "stat",
+          "stat": "resourceRegen",
+          "resource": "energy",
+          "add": 5
+        },
+        {
+          "type": "modify",
+          "abilities": ["scratdru"],
+          "change": "damage",
+          "multiply": 2.25
+        }
+      ],
+      "duration": 30,
+      "icon": "screaming",
+      "description": "Energy comes back much faster and Scratch hits much harder."
+    },
+    {
+      "id": "sscentdr",
+      "name": "Blood Scent",
+      "kind": "debuff",
+      "effects": [
+        {
+          "type": "stat",
+          "stat": "damageTaken",
+          "multiply": 3,
+          "categories": ["bleed"]
+        }
+      ],
+      "duration": 10,
+      "icon": "bleeding-eye",
+      "description": "Bleeds hurt it three times as much."
+    },
+    {
+      "id": "spackxdr",
+      "name": "Call the Pack",
+      "kind": "debuff",
+      "effects": [
+        {
+          "type": "periodic",
+          "every": 1,
+          "does": "damage",
+          "school": "physical",
+          "amount": {
+            "attackPower": 0.17
+          }
+        }
+      ],
+      "duration": 40,
+      "icon": "shadow-follower",
+      "description": "Hunted by spirit wolves."
+    },
+    {
+      "id": "spool1dr",
+      "name": "Deeper Lungs",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "stat",
+          "stat": "resourceMax",
+          "resource": "energy",
+          "add": 25
+        }
+      ],
+      "description": "25 more energy."
+    },
+    {
+      "id": "spool2dr",
+      "name": "Deepest Lungs",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "stat",
+          "stat": "resourceMax",
+          "resource": "energy",
+          "add": 25
+        }
+      ],
+      "description": "25 more energy."
+    },
+    {
+      "id": "stjustdr",
+      "name": "Just used Tear",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "none"
+        }
+      ],
+      "duration": 2,
+      "description": "Just used Tear."
+    },
+    {
+      "id": "sowndrux",
+      "name": "One Wound",
+      "kind": "debuff",
+      "effects": [
+        {
+          "type": "periodic",
+          "every": 2,
+          "does": "damage",
+          "category": "bleed",
+          "school": "physical",
+          "amount": {
+            "attackPower": 0.072
+          }
+        }
+      ],
+      "icon": "dripping-blade",
+      "description": "Bleeding."
+    },
+    {
+      "id": "shuntbdr",
+      "name": "Hunt as One",
+      "kind": "debuff",
+      "effects": [
+        {
+          "type": "stat",
+          "stat": "damageTaken",
+          "multiply": 1.6,
+          "categories": ["bleed"]
+        }
+      ],
+      "duration": 40,
+      "icon": "shadow-follower",
+      "description": "Bleeds hurt it more."
+    },
+    {
+      "id": "snettldr",
+      "name": "Nettle",
+      "kind": "debuff",
+      "effects": [
+        {
+          "type": "periodic",
+          "every": 2,
+          "does": "damage",
+          "school": "nature",
+          "amount": {
+            "attackPower": 0.1
+          }
+        }
+      ],
+      "duration": 12,
+      "icon": "curled-leaf",
+      "description": "Stung by nettles."
+    },
+    {
+      "id": "sbrambdr",
+      "name": "Bramble Patch",
+      "kind": "debuff",
+      "effects": [
+        {
+          "type": "periodic",
+          "every": 1,
+          "does": "damage",
+          "school": "nature",
+          "amount": {
+            "attackPower": 0.06
+          },
+          "softCap": 6
+        },
+        {
+          "type": "stat",
+          "stat": "movementSpeed",
+          "multiply": 0.6
+        }
+      ],
+      "duration": 8,
+      "icon": "high-grass",
+      "description": "Caught in brambles: slowed and hurt.",
+      "notes": "See Bramble Patch's notes."
+    },
+    {
+      "id": "sscrardr",
+      "name": "Scratch, later ranks",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "modify",
+          "abilities": ["scratdru"],
+          "change": "cost",
+          "resource": "energy",
+          "multiply": 0.8
+        }
+      ],
+      "description": "Scratch costs 40 energy, down from 50."
+    },
+    {
+      "id": "slifexdr",
+      "name": "Life",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "none"
+        }
+      ],
+      "description": "Life."
+    },
+    {
+      "id": "sredmndr",
+      "name": "Red Moon",
+      "kind": "buff",
+      "effects": [
+        {
+          "type": "modify",
+          "tag": "finisher",
+          "change": "damage",
+          "multiply": 3
+        },
+        {
+          "type": "modify",
+          "abilities": ["bitexdru"],
+          "overrides": {
+            "extraTargets": {
+              "max": 9,
+              "radius": 8,
+              "share": 1.0,
+              "softCap": 5
+            }
+          }
+        },
+        {
+          "type": "modify",
+          "abilities": ["bleeddru"],
+          "addEffects": [
+            {
+              "type": "status",
+              "affects": "enemies",
+              "radius": 8,
+              "max": 4,
+              "status": "sbleedru",
+              "durationPerSpent": 6
+            }
+          ]
+        }
+      ],
+      "duration": 15,
+      "icon": "sun-radiations",
+      "description": "Finishers hit harder and reach more enemies.",
+      "notes": "Bite spills to up to 9 more near the target, softCap 5 on the spill so 6 in all share it, and Bleed Out spreads to 4 more, a bleed on each. softCap 6 stands in for the rule that area hits past 5 shrink by the square root of 5 over the count (format gap 2); tuning ran packs of up to 4, so the tuned numbers hold."
+    },
+    {
+      "id": "tdscradr",
+      "name": "Double Scratch",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "modify",
+          "abilities": ["scratdru"],
+          "addEffects": [
+            {
+              "type": "damage",
+              "affects": "target",
+              "amount": {
+                "attackPower": 0.35
+              }
+            },
+            {
+              "type": "resource",
+              "affects": "self",
+              "resource": "points",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "type": "modify",
+          "abilities": ["scratdru"],
+          "change": "damage",
+          "multiply": 0.82
+        },
+        {
+          "type": "modify",
+          "abilities": ["scratdru"],
+          "change": "cost",
+          "resource": "energy",
+          "multiply": 1.35
+        }
+      ],
+      "description": "Scratch hits twice and builds two points, for a little more damage and energy."
+    },
+    {
+      "id": "tfreshdr",
+      "name": "Fresh Wound",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "none"
+        }
+      ],
+      "description": "Tear builds two extra points on an enemy that isn't bleeding yet."
+    },
+    {
+      "id": "trelydru",
+      "name": "Reliability",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "modify",
+          "abilities": ["scratdru"],
+          "addEffects": [
+            {
+              "type": "extend",
+              "affects": "target",
+              "status": "steardru",
+              "refresh": true
+            }
+          ]
+        },
+        {
+          "type": "modify",
+          "abilities": ["scratdru"],
+          "change": "damage",
+          "multiply": 1.0
+        }
+      ],
+      "description": "Scratch renews Tear on the target."
+    },
+    {
+      "id": "tfedxxdr",
+      "name": "Fed",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "modify",
+          "abilities": ["bitexdru"],
+          "addEffects": [
+            {
+              "type": "heal",
+              "affects": "self",
+              "amount": {
+                "perSpent": {
+                  "maxHealth": 0.02
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "description": "Bite heals you 2% of your health for each point."
+    },
+    {
+      "id": "tshelldr",
+      "name": "Deep Shell",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "modify",
+          "statuses": ["sturtldr"],
+          "statusEffects": [
+            {
+              "type": "periodic",
+              "every": 1,
+              "does": "heal",
+              "amount": {
+                "maxHealth": 0.04
+              }
+            }
+          ]
+        }
+      ],
+      "description": "Turtle Form also heals you 4% of your health a second."
+    },
+    {
+      "id": "tbmealdr",
+      "name": "Blood Meal",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "trigger",
+          "on": "dealDamage",
+          "effect": {
+            "type": "heal",
+            "affects": "self",
+            "amount": {
+              "shareOfTrigger": 0.15
+            }
+          },
+          "categories": ["bleed"]
+        }
+      ],
+      "description": "You heal a little whenever your bleeds hurt something."
+    },
+    {
+      "id": "twidewdr",
+      "name": "Wide Wounds",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "modify",
+          "abilities": ["tearxdru"],
+          "addEffects": [
+            {
+              "type": "status",
+              "affects": "enemies",
+              "around": "target",
+              "exceptTarget": true,
+              "radius": 8,
+              "max": 1,
+              "status": "steardru"
+            }
+          ]
+        }
+      ],
+      "description": "Tear also bleeds one more enemy beside the target."
+    },
+    {
+      "id": "tripwddr",
+      "name": "Rip Wide",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "modify",
+          "abilities": ["bitexdru"],
+          "addEffects": [
+            {
+              "type": "extend",
+              "affects": "target",
+              "status": "sbleedru",
+              "perSpent": 2
+            }
+          ]
+        }
+      ],
+      "description": "Bite makes Bleed Out on the target last longer, more for each point."
+    },
+    {
+      "id": "townwddr",
+      "name": "One Wound",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "modify",
+          "abilities": ["bitexdru"],
+          "addEffects": [
+            {
+              "type": "status",
+              "affects": "target",
+              "status": "sowndrux",
+              "durationPerSpent": 4
+            }
+          ]
+        }
+      ],
+      "description": "Bite leaves a weaker Bleed Out by itself.",
+      "notes": "The plan takes the Bleed Out button away; a talent can't yet (format gap 4), so the button stays."
+    },
+    {
+      "id": "tleadwdr",
+      "name": "Lead Wolf",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "trigger",
+          "on": "cast",
+          "effect": {
+            "type": "damage",
+            "affects": "target",
+            "amount": {
+              "attackPower": 1.0
+            },
+            "when": [
+              {
+                "status": "spackxdr",
+                "on": "target"
+              }
+            ]
+          },
+          "abilities": ["bitexdru", "bleeddru"]
+        }
+      ],
+      "description": "A finisher while the pack hunts your target makes the wolves bite at once.",
+      "notes": "Stand-in: a hit on the target while Call the Pack's status is on it, since the wolves aren't summons yet."
+    },
+    {
+      "id": "tendfrdr",
+      "name": "Endless Frenzy",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "trigger",
+          "on": "crit",
+          "effect": {
+            "type": "extend",
+            "affects": "self",
+            "status": "sfrenzdr",
+            "seconds": 15,
+            "maxShare": 6
+          },
+          "cooldown": 1.5,
+          "hit": "main"
+        }
+      ],
+      "description": "Each crit from an ability on its target makes Frenzy last 15 s longer, at most once every 1.5 s, up to a limit. Auto-attacks and bleeds don't count."
+    },
+    {
+      "id": "thuntodr",
+      "name": "Hunt as One",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "modify",
+          "abilities": ["packxdru"],
+          "addEffects": [
+            {
+              "type": "status",
+              "affects": "self",
+              "status": "sfrenzdr",
+              "duration": 40
+            },
+            {
+              "type": "status",
+              "affects": "enemies",
+              "around": "target",
+              "radius": 8,
+              "max": 3,
+              "status": "shuntbdr",
+              "duration": 40
+            }
+          ]
+        }
+      ],
+      "description": "Call the Pack also starts Frenzy for 40 s, and your bleeds hurt the pack's prey more.",
+      "notes": "The plan takes the Frenzy button away; a talent can't yet (format gap 4), so the button stays. The bleed bonus is Claude's pitch, sized in the sims to land within 3 of its tier."
+    },
+    {
+      "id": "srootsdr",
+      "name": "Rooted",
+      "kind": "debuff",
+      "effects": [
+        {
+          "type": "control",
+          "control": "root"
+        }
+      ],
+      "duration": 20,
+      "dispel": "magic",
+      "breaksOn": ["damage"],
+      "icon": "plant-roots",
+      "description": "Held in place by roots. Damage frees it.",
+      "aura": {
+        "effect": "decal",
+        "colors": ["#7a5a2e", "#a8c858"],
+        "radius": 3,
+        "opacity": 0.5,
+        "duration": "status"
+      }
+    },
+    {
+      "id": "snatbldr",
+      "name": "Nature's Blessing",
+      "kind": "buff",
+      "effects": [
+        {
+          "type": "stat",
+          "stat": "damageDone",
+          "multiply": 1.02
+        },
+        {
+          "type": "stat",
+          "stat": "damageTaken",
+          "multiply": 0.98
+        }
+      ],
+      "duration": 3600,
+      "icon": "clover",
+      "description": "2% more damage done, 2% less taken."
+    },
+    {
+      "id": "sstagfdr",
+      "name": "Stag Form",
+      "kind": "buff",
+      "effects": [
+        {
+          "type": "transform",
+          "into": "ustagdru"
+        },
+        {
+          "type": "stat",
+          "stat": "movementSpeed",
+          "multiply": 1.4
+        }
+      ],
+      "group": "form",
+      "breaksOn": ["damage", "action"],
+      "icon": "wingfoot",
+      "description": "Running 40% faster as a stag."
+    },
+    {
+      "id": "sturtldr",
+      "name": "Turtle Form",
+      "kind": "buff",
+      "effects": [
+        {
+          "type": "transform",
+          "into": "uturtdru"
+        },
+        {
+          "type": "stat",
+          "stat": "damageTaken",
+          "multiply": 0.4
+        }
+      ],
+      "duration": 6,
+      "icon": "rosa-shield",
+      "description": "Taking 60% less damage.",
+      "aura": {
+        "effect": "shield",
+        "colors": ["#7a5a2e", "#a8c858"],
+        "opacity": 0.25,
+        "duration": "status"
+      }
+    },
+    {
+      "id": "spacifdr",
+      "name": "Pacified",
+      "kind": "debuff",
+      "effects": [
+        {
+          "type": "control",
+          "control": "incapacitate"
+        }
+      ],
+      "duration": 40,
+      "dispel": "magic",
+      "limit": 1,
+      "breaksOn": ["damage"],
+      "icon": "sleepy",
+      "description": "Lulled: doing nothing. Damage wakes it.",
+      "aura": {
+        "effect": "motes",
+        "colors": ["#5fae4e", "#e4f6c8"],
+        "rate": 3,
+        "radius": 1,
+        "duration": "status",
+        "opacity": 0.4
+      }
+    },
+    {
+      "id": "sotterdr",
+      "name": "Otter Form",
+      "kind": "buff",
+      "effects": [
+        {
+          "type": "stat",
+          "stat": "swimSpeed",
+          "multiply": 1.5
+        },
+        {
+          "type": "waterBreathing"
+        }
+      ],
+      "group": "form",
+      "icon": "wave-crest",
+      "description": "Swimming 50% faster, breathing under water."
+    },
+    {
+      "id": "swolffdr",
+      "name": "Wolf Form",
+      "kind": "buff",
+      "effects": [
+        {
+          "type": "transform",
+          "into": "uwolfdru"
+        }
+      ],
+      "group": "form",
+      "icon": "wolverine-claws",
+      "description": "In the shape of a wolf."
+    },
+    {
+      "id": "spackrdr",
+      "name": "Pack Run",
+      "kind": "buff",
+      "effects": [
+        {
+          "type": "stat",
+          "stat": "movementSpeed",
+          "multiply": 1.6
+        },
+        {
+          "type": "stat",
+          "stat": "damageTaken",
+          "multiply": 0.8,
+          "schools": ["holy", "fire", "nature", "frost", "shadow", "arcane"]
+        }
+      ],
+      "duration": 8,
+      "icon": "run",
+      "description": "Running 60% faster and taking 20% less magic damage."
+    },
+    {
+      "id": "ssprindr",
+      "name": "Sprint",
+      "kind": "buff",
+      "effects": [
+        {
+          "type": "stat",
+          "stat": "movementSpeed",
+          "multiply": 1.6
+        }
+      ],
+      "duration": 8,
+      "icon": "sprint",
+      "description": "Running 60% faster."
+    },
+    {
+      "id": "sshakedr",
+      "name": "Shaken",
+      "kind": "debuff",
+      "effects": [
+        {
+          "type": "control",
+          "control": "stun"
+        }
+      ],
+      "icon": "knockout",
+      "description": "Stunned."
+    },
+    {
+      "id": "sbarksdr",
+      "name": "Bark Shield",
+      "kind": "buff",
+      "effects": [
+        {
+          "type": "absorb",
+          "amount": {
+            "spellPower": 1.1025
+          }
+        }
+      ],
+      "duration": 15,
+      "icon": "healing-shield",
+      "description": "Soaking up damage.",
+      "aura": {
+        "effect": "shield",
+        "colors": ["#7a5a2e", "#a8c858"],
+        "opacity": 0.25,
+        "duration": "status"
+      }
+    },
+    {
+      "id": "sggrowdr",
+      "name": "Green Growth",
+      "kind": "buff",
+      "effects": [
+        {
+          "type": "periodic",
+          "every": 3,
+          "does": "heal",
+          "amount": {
+            "spellPower": 0.0529
+          },
+          "when": [
+            {
+              "health": "self",
+              "above": 75
+            }
+          ]
+        },
+        {
+          "type": "periodic",
+          "every": 3,
+          "does": "heal",
+          "amount": {
+            "spellPower": 0.2646
+          },
+          "when": [
+            {
+              "health": "self",
+              "above": 35
+            },
+            {
+              "health": "self",
+              "below": 75
+            }
+          ]
+        },
+        {
+          "type": "periodic",
+          "every": 3,
+          "does": "heal",
+          "amount": {
+            "spellPower": 0.7938
+          },
+          "when": [
+            {
+              "health": "self",
+              "below": 35
+            }
+          ]
+        }
+      ],
+      "duration": 15,
+      "stacking": "refresh",
+      "dispel": "magic",
+      "icon": "regeneration",
+      "description": "Healing over time, faster the more hurt you are.",
+      "aura": {
+        "effect": "motes",
+        "colors": ["#5fae4e", "#e4f6c8"],
+        "rate": 4,
+        "radius": 0.8,
+        "gravity": -0.5,
+        "duration": "status",
+        "opacity": 0.4
+      },
+      "notes": "Format gap 1 stand-in: see Green Growth's notes."
+    },
+    {
+      "id": "slandwdr",
+      "name": "Land's Wrath",
+      "kind": "buff",
+      "effects": [
+        {
+          "type": "stat",
+          "stat": "maxHealth",
+          "multiply": 1.3
+        },
+        {
+          "type": "stat",
+          "stat": "damageTaken",
+          "multiply": 0.9
+        }
+      ],
+      "duration": 15,
+      "icon": "oak",
+      "description": "30% more health and 10% less damage taken.",
+      "aura": {
+        "effect": "glow",
+        "colors": ["#7a5a2e", "#a8c858"],
+        "opacity": 0.25,
+        "duration": "status"
+      }
+    },
+    {
+      "id": "squickdr",
+      "name": "Quicken",
+      "kind": "buff",
+      "effects": [
+        {
+          "type": "modify",
+          "abilities": ["menddrux", "dmenddru", "harvsdru", "fleafdru"],
+          "change": "castTime",
+          "set": 0
+        }
+      ],
+      "duration": 15,
+      "icon": "hourglass",
+      "consumedBy": {
+        "abilities": ["menddrux", "dmenddru", "harvsdru", "fleafdru"]
+      },
+      "description": "Your next heal is instant."
+    },
+    {
+      "id": "ssraindr",
+      "name": "Spring Rain",
+      "kind": "buff",
+      "effects": [
+        {
+          "type": "periodic",
+          "every": 2,
+          "does": "heal",
+          "amount": {
+            "spellPower": 0.3528
+          }
+        }
+      ],
+      "duration": 10,
+      "icon": "holy-water",
+      "description": "Healing over time.",
+      "aura": {
+        "effect": "motes",
+        "colors": ["#3fb0c0", "#e2fbff"],
+        "rate": 5,
+        "radius": 1.0,
+        "gravity": 2,
+        "duration": "status",
+        "opacity": 0.4
+      }
+    },
+    {
+      "id": "shoakxdr",
+      "name": "Heart of Oak",
+      "kind": "buff",
+      "effects": [
+        {
+          "type": "stat",
+          "stat": "damageTaken",
+          "multiply": 0.65
+        }
+      ],
+      "duration": 8,
+      "icon": "oak-leaf",
+      "description": "Taking a third less damage.",
+      "aura": {
+        "effect": "shield",
+        "colors": ["#7a5a2e", "#a8c858"],
+        "opacity": 0.3,
+        "duration": "status"
+      }
+    },
+    {
+      "id": "severgdr",
+      "name": "Evergreen",
+      "kind": "buff",
+      "effects": [
+        {
+          "type": "trigger",
+          "on": "heal",
+          "effect": {
+            "type": "status",
+            "affects": "hit",
+            "status": "seversdr",
+            "amount": {
+              "shareOfTrigger": 0.4
+            }
+          },
+          "abilities": ["menddrux", "dmenddru", "harvsdru", "fleafdru"]
+        }
+      ],
+      "duration": 20,
+      "icon": "leaf-swirl",
+      "description": "Your direct heals also leave a shield."
+    },
+    {
+      "id": "seversdr",
+      "name": "Evergreen Shield",
+      "kind": "buff",
+      "effects": [
+        {
+          "type": "absorb",
+          "amount": {
+            "shareOfTrigger": 1
+          }
+        }
+      ],
+      "duration": 10,
+      "icon": "leaf-swirl",
+      "description": "Soaking up damage.",
+      "notes": "Its size is set by the heal that applied it, 80% of what Evergreen's heal did."
+    },
+    {
+      "id": "sbarkhdr",
+      "name": "Bark Heals",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "modify",
+          "abilities": ["menddrux", "dmenddru", "harvsdru", "fleafdru"],
+          "change": "healing",
+          "multiply": 1.2,
+          "when": [
+            {
+              "status": "sbarksdr",
+              "on": "target"
+            }
+          ]
+        }
+      ],
+      "description": "Your direct heals are 20% bigger on anyone with your Bark Shield."
+    },
+    {
+      "id": "teagerdr",
+      "name": "Eager Hunter",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "trigger",
+          "on": "crit",
+          "effect": {
+            "type": "cooldown",
+            "affects": "self",
+            "abilities": ["lungedru"],
+            "by": 1
+          }
+        }
+      ],
+      "description": "Eager Hunter."
+    },
+    {
+      "id": "tbtraidr",
+      "name": "Blood Trail",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "trigger",
+          "on": "spend",
+          "effect": {
+            "type": "cooldown",
+            "affects": "self",
+            "abilities": ["sprindru"],
+            "by": 2
+          },
+          "resource": "points",
+          "every": 1
+        }
+      ],
+      "description": "Blood Trail."
+    },
+    {
+      "id": "tsleekdr",
+      "name": "Sleek Pelt",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "modify",
+          "abilities": ["lungedru", "sprindru"],
+          "addEffects": [
+            {
+              "type": "dispel",
+              "affects": "self",
+              "dispels": ["root", "slow"],
+              "count": 2
+            }
+          ]
+        }
+      ],
+      "description": "Sleek Pelt."
+    },
+    {
+      "id": "trsapsdr",
+      "name": "Rising Sap",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "trigger",
+          "on": "cast",
+          "effect": {
+            "type": "status",
+            "affects": "self",
+            "status": "srsapsdr"
+          },
+          "abilities": ["menddrux"],
+          "chance": 0.25
+        }
+      ],
+      "description": "Rising Sap."
+    },
+    {
+      "id": "srsapsdr",
+      "name": "Rising Sap",
+      "kind": "buff",
+      "effects": [
+        {
+          "type": "modify",
+          "abilities": ["dmenddru"],
+          "change": "cost",
+          "resource": "mana",
+          "multiply": 0.6
+        }
+      ],
+      "duration": 15,
+      "icon": "vine-flower",
+      "consumedBy": {
+        "abilities": ["dmenddru"]
+      },
+      "description": "Your next Deep Mend costs 40% less."
+    },
+    {
+      "id": "tfbarkdr",
+      "name": "Full Bark",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "trigger",
+          "on": "overheal",
+          "effect": {
+            "type": "status",
+            "affects": "hit",
+            "status": "sbarksdr"
+          },
+          "abilities": ["dmenddru"]
+        }
+      ],
+      "notes": "Stand-in: any overheal from Deep Mend gives a full Bark Shield rather than one the size of the overheal.",
+      "description": "Full Bark."
+    },
+    {
+      "id": "tsapwddr",
+      "name": "Sapwood",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "modify",
+          "abilities": ["menddrux"],
+          "addEffects": [
+            {
+              "type": "status",
+              "affects": "target",
+              "status": "ssapwddr"
+            }
+          ]
+        }
+      ],
+      "notes": "The plan takes the Bark Shield button away; a talent can't yet (format gap 4), so the button stays.",
+      "description": "Sapwood."
+    },
+    {
+      "id": "ssapwddr",
+      "name": "Sapwood",
+      "kind": "buff",
+      "effects": [
+        {
+          "type": "absorb",
+          "amount": {
+            "spellPower": 0.0882
+          }
+        }
+      ],
+      "duration": 15,
+      "icon": "healing-shield",
+      "description": "Soaking up a little damage."
+    },
+    {
+      "id": "tcpourdr",
+      "name": "Clean Pour",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "modify",
+          "abilities": ["dmenddru"],
+          "change": "cost",
+          "resource": "mana",
+          "multiply": 0.9
+        },
+        {
+          "type": "trigger",
+          "on": "overheal",
+          "effect": {
+            "type": "resource",
+            "affects": "self",
+            "resource": "mana",
+            "amount": {
+              "shareOf": {
+                "of": "maxResource",
+                "resource": "mana",
+                "share": 0.04
+              }
+            }
+          },
+          "abilities": ["dmenddru"],
+          "cooldown": 1
+        }
+      ],
+      "notes": "Stand-in: an overheal gives back a flat 4% of your mana, about half of Deep Mend's cost, not mana by what it healed past full. Full Bark's shield should not count as past full.",
+      "description": "Clean Pour."
+    },
+    {
+      "id": "tttithdr",
+      "name": "Thorn Tithe",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "modify",
+          "abilities": ["briarxdr"],
+          "addEffects": [
+            {
+              "type": "resource",
+              "affects": "self",
+              "resource": "mana",
+              "amount": {
+                "shareOf": {
+                  "of": "maxResource",
+                  "resource": "mana",
+                  "share": 0.03
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "description": "Thorn Tithe."
+    },
+    {
+      "id": "tdwelldr",
+      "name": "Deep Well",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "periodic",
+          "every": 5,
+          "does": "resource",
+          "resource": "mana",
+          "amount": {
+            "shareOf": {
+              "of": "maxResource",
+              "resource": "mana",
+              "share": 0.004
+            }
+          }
+        }
+      ],
+      "description": "Deep Well."
+    },
+    {
+      "id": "tstrdddr",
+      "name": "Stride",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "trigger",
+          "on": "cast",
+          "effect": {
+            "type": "status",
+            "affects": "self",
+            "status": "sstrdddr"
+          },
+          "abilities": ["menddrux"]
+        }
+      ],
+      "description": "Stride."
+    },
+    {
+      "id": "sstrdddr",
+      "name": "Stride",
+      "kind": "buff",
+      "effects": [
+        {
+          "type": "modify",
+          "abilities": ["dmenddru"],
+          "overrides": {
+            "castWhileMoving": true
+          }
+        }
+      ],
+      "duration": 10,
+      "icon": "footprint",
+      "consumedBy": {
+        "abilities": ["dmenddru"]
+      },
+      "description": "You can cast Deep Mend while moving."
+    },
+    {
+      "id": "tfwinddr",
+      "name": "Fair Wind",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "stat",
+          "stat": "movementSpeed",
+          "add": 10,
+          "perCount": {
+            "holders": "sggrowdr",
+            "max": 3
+          }
+        }
+      ],
+      "notes": "Counts allies with your Green Growth only, not Spring Rain.",
+      "description": "Fair Wind."
+    },
+    {
+      "id": "tsheardr",
+      "name": "Stag's Heart",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "modify",
+          "abilities": ["stagfdru"],
+          "ignores": ["requires"]
+        },
+        {
+          "type": "modify",
+          "statuses": ["sstagfdr"],
+          "overrides": {
+            "breaksOn": ["action"]
+          }
+        }
+      ],
+      "description": "Stag's Heart."
+    },
+    {
+      "id": "tlharvdr",
+      "name": "Late Harvest",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "modify",
+          "abilities": ["harvsdru"],
+          "change": "healing",
+          "multiply": 1.5
+        }
+      ],
+      "notes": "Stand-in: a flat 50% more, not 8% more for each second Green Growth has been on, up to double.",
+      "description": "Late Harvest."
+    },
+    {
+      "id": "tseedfdr",
+      "name": "Seedfall",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "modify",
+          "abilities": ["harvsdru"],
+          "addEffects": [
+            {
+              "type": "heal",
+              "affects": "allies",
+              "amount": {
+                "spellPower": 0.6615
+              },
+              "around": "target",
+              "radius": 40,
+              "max": 2,
+              "prefers": "lowestHealth",
+              "exceptTarget": true
+            }
+          ]
+        }
+      ],
+      "notes": "Stand-in: heals the two most hurt others a fixed 15% of a tank, not as much again as the Harvest.",
+      "description": "Seedfall."
+    },
+    {
+      "id": "twfalldr",
+      "name": "Windfall",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "modify",
+          "statuses": ["sggrowdr"],
+          "statusEffects": [
+            {
+              "type": "trigger",
+              "on": "healthBelow",
+              "effect": {
+                "type": "heal",
+                "affects": "holder",
+                "amount": {
+                  "spellPower": 0.3307
+                }
+              },
+              "threshold": 50
+            },
+            {
+              "type": "trigger",
+              "on": "healthBelow",
+              "effect": {
+                "type": "consume",
+                "affects": "holder",
+                "status": "sggrowdr"
+              },
+              "threshold": 50
+            }
+          ]
+        }
+      ],
+      "notes": "Stand-in: a fixed heal of 7.5% of a tank, half of Harvest's, then Green Growth ends (see Harvest's notes). The plan takes the Harvest button away; a talent can't yet (format gap 4), so the button stays.",
+      "description": "Windfall."
+    },
+    {
+      "id": "tsteaddr",
+      "name": "Steady Hands",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "trigger",
+          "on": "cast",
+          "effect": {
+            "type": "status",
+            "affects": "self",
+            "status": "ssteaddr"
+          },
+          "abilities": ["dmenddru"]
+        }
+      ],
+      "description": "Steady Hands."
+    },
+    {
+      "id": "ssteaddr",
+      "name": "Steady Hands",
+      "kind": "buff",
+      "effects": [
+        {
+          "type": "modify",
+          "abilities": ["dmenddru"],
+          "change": "castTime",
+          "add": -0.3,
+          "perCount": {
+            "statusStacks": "ssteaddr",
+            "max": 4
+          }
+        }
+      ],
+      "duration": 10,
+      "icon": "meditation",
+      "stacking": "stack",
+      "maxStacks": 4,
+      "breaksOn": ["action"],
+      "keptBy": {
+        "abilities": ["dmenddru"]
+      },
+      "description": "Deep Mend casts faster."
+    },
+    {
+      "id": "tqseasdr",
+      "name": "Quick Season",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "trigger",
+          "on": "cast",
+          "effect": {
+            "type": "cooldown",
+            "affects": "self",
+            "abilities": ["quickdru"],
+            "by": 5
+          },
+          "abilities": ["harvsdru"]
+        }
+      ],
+      "notes": "Only Harvests by hand count; Windfall's don't yet.",
+      "description": "Quick Season."
+    },
+    {
+      "id": "tdpourdr",
+      "name": "Downpour",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "modify",
+          "abilities": ["srainddr"],
+          "addEffects": [
+            {
+              "type": "heal",
+              "affects": "allies",
+              "amount": {
+                "spellPower": 0.2646
+              },
+              "radius": 90
+            }
+          ]
+        },
+        {
+          "type": "modify",
+          "statuses": ["ssraindr"],
+          "change": "healing",
+          "multiply": 0.85
+        }
+      ],
+      "description": "Downpour."
+    }
+  ],
+  "notes": "Draft Druid from plans/classes-simple-four-druid.md, 2026-12-19. Fang's and Life's damage numbers come from the sims (druid_final10, full run 2026-12-20, masteries 2026-12-20); Life's heals are measured in the engine (dru_hsize.py); Pack Run, Sprint, Shake, Turtle Form and the shared utility are untuned drafts. Stand-ins carry notes, keyed to plans/classes-simple-four-format-gaps.md. Names haven't been through check-ip."
+}
