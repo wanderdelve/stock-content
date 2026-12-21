@@ -1,0 +1,111 @@
+{
+  "palette": [
+    {
+      "color": "#8a929c",
+      "param": true,
+      "name": "stone"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cone",
+      "size": [6, 22, 6],
+      "at": [0, 11, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tile": {
+        "image": "birock00",
+        "every": 3,
+        "jitter": 0.2
+      }
+    },
+    {
+      "type": "cone",
+      "size": [4, 14, 4],
+      "at": [3.6, 7, 1.6],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tile": {
+        "image": "birock00",
+        "every": 3,
+        "jitter": 0.2
+      }
+    },
+    {
+      "type": "cone",
+      "size": [3.4, 10, 3.4],
+      "at": [-3.2, 5, 1.8],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tile": {
+        "image": "birock00",
+        "every": 3,
+        "jitter": 0.2
+      }
+    },
+    {
+      "type": "cone",
+      "size": [3, 8, 3],
+      "at": [0.6, 4, -3.4],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tile": {
+        "image": "birock00",
+        "every": 3,
+        "jitter": 0.2
+      }
+    },
+    {
+      "type": "sphere",
+      "size": [9, 2, 8],
+      "at": [0, 0.3, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tile": {
+        "image": "birock00",
+        "every": 3,
+        "jitter": 0.2
+      }
+    }
+  ],
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [11.2, 9.8]
+  },
+  "height": 22,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cone",
+        "size": [6, 22, 6],
+        "at": [0, 11, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cone",
+        "size": [4, 14, 4],
+        "at": [3.6, 7, 1.6],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cone",
+        "size": [3.4, 10, 3.4],
+        "at": [-3.2, 5, 1.8],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cone",
+        "size": [3, 8, 3],
+        "at": [0.6, 4, -3.4],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [9, 2, 8],
+        "at": [0, 0.3, 0],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

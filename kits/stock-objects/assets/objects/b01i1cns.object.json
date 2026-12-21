@@ -1,0 +1,46 @@
+{
+  "palette": [
+    {
+      "color": "#7a2a2a",
+      "param": true,
+      "name": "shield"
+    },
+    {
+      "color": "#a8acb0",
+      "param": true,
+      "name": "steel"
+    },
+    {
+      "color": "#2a4a7a",
+      "param": true,
+      "name": "shield"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [2.991, 0.15, 2.991],
+      "at": [-0.648, 0.125, -0.418],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.5, 0.3, 0.5],
+      "at": [-0.648, 0.2, -0.418],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 2.87
+  },
+  "height": 0.35,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

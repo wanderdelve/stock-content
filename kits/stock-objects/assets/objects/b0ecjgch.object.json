@@ -1,0 +1,93 @@
+{
+  "palette": [
+    {
+      "color": "#8c949c",
+      "param": true,
+      "name": "stone"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "dodecahedron",
+      "size": [8.173, 6.165, 7.383],
+      "at": [0, 2.796, 0],
+      "turn": [199.859, -5.352, -13.412],
+      "color": 0,
+      "tile": {
+        "image": "birock00",
+        "every": 3,
+        "jitter": 0.2
+      }
+    },
+    {
+      "type": "dodecahedron",
+      "size": [6.53, 4.013, 5.819],
+      "at": [1.984, 2.223, 1.309],
+      "turn": [243.923, 26.287, 12.088],
+      "color": 0,
+      "tile": {
+        "image": "birock00",
+        "every": 3,
+        "jitter": 0.2
+      }
+    },
+    {
+      "type": "dodecahedron",
+      "size": [6.919, 4.516, 6.165],
+      "at": [1.784, 2.196, 0.574],
+      "turn": [232.554, 20.444, 31.972],
+      "color": 0,
+      "tile": {
+        "image": "birock00",
+        "every": 3,
+        "jitter": 0.2
+      }
+    },
+    {
+      "type": "dodecahedron",
+      "size": [5.403, 3.765, 4.814],
+      "at": [1.032, 1.963, 0.098],
+      "turn": [328.09, -7.526, 30.548],
+      "color": 0,
+      "tile": {
+        "image": "birock00",
+        "every": 3,
+        "jitter": 0.2
+      }
+    }
+  ],
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "circle": 6.78
+  },
+  "height": 7.07,
+  "solid": {
+    "pieces": [
+      {
+        "type": "dodecahedron",
+        "size": [8.173, 6.165, 7.383],
+        "at": [0, 2.796, 0],
+        "turn": [199.859, -5.352, -13.412]
+      },
+      {
+        "type": "dodecahedron",
+        "size": [6.53, 4.013, 5.819],
+        "at": [1.984, 2.223, 1.309],
+        "turn": [243.923, 26.287, 12.088]
+      },
+      {
+        "type": "dodecahedron",
+        "size": [6.919, 4.516, 6.165],
+        "at": [1.784, 2.196, 0.574],
+        "turn": [232.554, 20.444, 31.972]
+      },
+      {
+        "type": "dodecahedron",
+        "size": [5.403, 3.765, 4.814],
+        "at": [1.032, 1.963, 0.098],
+        "turn": [328.09, -7.526, 30.548]
+      }
+    ]
+  }
+}

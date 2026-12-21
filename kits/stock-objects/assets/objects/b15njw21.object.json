@@ -1,0 +1,81 @@
+{
+  "palette": [
+    {
+      "color": "#d8ccbc",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#fff4d8",
+      "param": true,
+      "name": "leaves"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [6.14, 47.34, 4.4],
+      "at": [0.9, 22.2, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAf3cTgADcf3cigADcf4dLgACNf6dzf_CHf8ecf_CCf-fFf-B8gBftf9B3gDgWf8BxgHg-f7BsgKhnf6BmgNiQf5BggRi4f4BbgUjhf3Be", "ABgUjhf3BogVjsf3At"],
+      "bark": "palm"
+    },
+    {
+      "type": "cards",
+      "size": [29.57, 19.73, 31.36],
+      "at": [2.7, 48.7, -1.6],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "sheet": "palm",
+      "kinds": [
+        {
+          "cell": 0,
+          "size": [6, 6],
+          "pivot": "middle"
+        },
+        {
+          "cell": 1,
+          "size": [6, 6],
+          "pivot": "middle"
+        },
+        {
+          "cell": 2,
+          "size": [6, 6],
+          "pivot": "middle"
+        },
+        {
+          "cell": 3,
+          "size": [6, 6],
+          "pivot": "top"
+        }
+      ],
+      "crown": [0.2, -6.3, 0.7],
+      "cards": ["D8X4wnUtsVrD8X4wnkeHirL2XyRT_-53rL2XyRT0--LrD3n6QcMd8eyD3n6QcctvoyLrHxw55O96yLrHxw5ufKLyD234QDF9wfuD234QDXdvjuLpnvP9yu56uLpnvP9nvGMuD636vxCuARpD636vxQuTopLxX5PMwOdspLxX5PMjeOOpD_n3vc49gexD_n3vcLdzcxL-HtugoO9zxL-HtugdO2IxEDH7vr2eQRpEDH7vrDuXtpMG35u-jutxpMG35u-XumLpEHX3P1seAglEHX3P189rplMTH2PWet9klMTH2PWO92YlEJn5QPkuAetEJn5QP09vqtMXHywaVe5xtMXHywaKOqIt", "EIH2QqdNglxEIH2QqxtjbxMT3txfOOZuxMT3txfBOWRxEC33wpZN8hpEC33wpp9nopMGHvxVHfF5pMGHvxV8vKKpT8YIPmAecL_T8YIPmMuvv_T7YGQONfAK2T7YGQOYO_32b-3pwJyfsAAcBXpwOEvAAV"]
+    }
+  ],
+  "lowBlocking": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [4.4, 4.4]
+  },
+  "height": 58.57,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [0.9, 22.2, 0],
+        "turn": [0, 0, 0],
+        "tubes": ["AAf3cTgADcf3cigADcf4dLgACNf6dzf_CHf8ecf_CCf-fFf-B8gBftf9B3gDgWf8BxgHg-f7BsgKhnf6BmgNiQf5BggRi4f4BbgUjhf3Be", "ABgUjhf3BogVjsf3At"]
+      },
+      {
+        "type": "cards",
+        "size": [29.57, 19.73, 31.36],
+        "at": [2.7, 48.7, -1.6],
+        "turn": [0, 0, 0]
+      }
+    ],
+    "lowBlocking": true
+  }
+}

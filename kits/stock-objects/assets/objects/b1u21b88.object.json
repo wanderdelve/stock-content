@@ -1,0 +1,116 @@
+{
+  "palette": [
+    {
+      "color": "#8a6a44",
+      "param": true,
+      "name": "wood"
+    },
+    {
+      "color": "#8a8c90",
+      "param": true,
+      "name": "steel"
+    },
+    {
+      "color": "#5c4630",
+      "param": true,
+      "name": "wood"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [4.4, 0.3, 0.3],
+      "at": [0, 7.55, -0.105],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [4.4, 0.3, 0.6],
+      "at": [0, 2.75, -0.105],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.16, 5.6, 0.16],
+      "at": [-1.5, 5, 0.245],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cone",
+      "size": [0.32, 0.9, 0.32],
+      "at": [-1.5, 8.25, 0.245],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.16, 5.6, 0.16],
+      "at": [-0.5, 5, 0.245],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cone",
+      "size": [0.32, 0.9, 0.32],
+      "at": [-0.5, 8.25, 0.245],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [0.16, 0.9, 0.16],
+      "at": [0.5, 3.35, 0.245],
+      "turn": [0, 0, 0],
+      "color": 2
+    },
+    {
+      "type": "box",
+      "size": [1.1, 0.16, 0.2],
+      "at": [0.5, 3.88, 0.245],
+      "turn": [0, 0, 0],
+      "color": 2
+    },
+    {
+      "type": "box",
+      "size": [0.3, 2.6, 0.1],
+      "at": [0.5, 5.26, 0.245],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.24, 0.24, 0.2],
+      "at": [0.5, 2.85, 0.245],
+      "turn": [0, 0, 0],
+      "color": 2
+    },
+    {
+      "type": "box",
+      "size": [0.2, 4, 0.2],
+      "at": [1.5, 4.9, 0.245],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [1.2, 0.9, 0.12],
+      "at": [1, 6.25, 0.245],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 2.24
+  },
+  "height": 8.7,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

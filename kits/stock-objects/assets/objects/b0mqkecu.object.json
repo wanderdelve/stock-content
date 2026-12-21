@@ -1,0 +1,163 @@
+{
+  "palette": [
+    {
+      "color": "#7a5a42",
+      "param": true,
+      "name": "hide"
+    },
+    {
+      "color": "#a85a4a",
+      "param": true,
+      "name": "meat"
+    },
+    {
+      "color": "#e0d8c0",
+      "param": true,
+      "name": "bone"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [6, 2.4, 3],
+      "at": [0, 1, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [2, 1.4, 1.6],
+      "at": [3.8, 0.7, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.2, 1.6, 0.2],
+      "at": [-2, 2, 0.8],
+      "turn": [0, -25, 0],
+      "color": 2
+    },
+    {
+      "type": "box",
+      "size": [0.2, 1.6, 0.2],
+      "at": [-1, 2, 0.8],
+      "turn": [0, -25, 0],
+      "color": 2
+    },
+    {
+      "type": "box",
+      "size": [0.2, 1.6, 0.2],
+      "at": [0, 2, 0.8],
+      "turn": [0, -25, 0],
+      "color": 2
+    },
+    {
+      "type": "box",
+      "size": [0.2, 1.6, 0.2],
+      "at": [1, 2, 0.8],
+      "turn": [0, -25, 0],
+      "color": 2
+    },
+    {
+      "type": "box",
+      "size": [0.2, 1.6, 0.2],
+      "at": [2, 2, 0.8],
+      "turn": [0, -25, 0],
+      "color": 2
+    },
+    {
+      "type": "sphere",
+      "size": [2.6, 0.5, 1],
+      "at": [0, 1.4, 1],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.4, 3, 0.4],
+      "at": [-1.6, 0.3, -2],
+      "turn": [30, 0, 90],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.4, 3, 0.4],
+      "at": [1.6, 0.3, -2],
+      "turn": [-30, 0, 90],
+      "color": 0
+    }
+  ],
+  "blocksSight": false,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [9.6, 5.85]
+  },
+  "height": 2.77,
+  "solid": {
+    "pieces": [
+      {
+        "type": "sphere",
+        "size": [6, 2.4, 3],
+        "at": [0, 1, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [2, 1.4, 1.6],
+        "at": [3.8, 0.7, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [0.2, 1.6, 0.2],
+        "at": [-2, 2, 0.8],
+        "turn": [0, -25, 0]
+      },
+      {
+        "type": "box",
+        "size": [0.2, 1.6, 0.2],
+        "at": [-1, 2, 0.8],
+        "turn": [0, -25, 0]
+      },
+      {
+        "type": "box",
+        "size": [0.2, 1.6, 0.2],
+        "at": [0, 2, 0.8],
+        "turn": [0, -25, 0]
+      },
+      {
+        "type": "box",
+        "size": [0.2, 1.6, 0.2],
+        "at": [1, 2, 0.8],
+        "turn": [0, -25, 0]
+      },
+      {
+        "type": "box",
+        "size": [0.2, 1.6, 0.2],
+        "at": [2, 2, 0.8],
+        "turn": [0, -25, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [2.6, 0.5, 1],
+        "at": [0, 1.4, 1],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.4, 3, 0.4],
+        "at": [-1.6, 0.3, -2],
+        "turn": [30, 0, 90]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.4, 3, 0.4],
+        "at": [1.6, 0.3, -2],
+        "turn": [-30, 0, 90]
+      }
+    ],
+    "blocksSight": false
+  }
+}

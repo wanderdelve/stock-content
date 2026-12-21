@@ -1,0 +1,94 @@
+{
+  "palette": [
+    {
+      "color": "#c8dcb0",
+      "param": true,
+      "name": "leaves"
+    },
+    {
+      "color": "#e6e2dc",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#4e6e30",
+      "param": true,
+      "name": "shade"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cards",
+      "size": [9.66, 5.37, 8.96],
+      "at": [0.3, 1.9, -0.1],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "sheet": "broadleaf",
+      "kinds": [
+        {
+          "cell": 0,
+          "size": [2.5453169447835533, 2.5453169447835533],
+          "pivot": "middle"
+        },
+        {
+          "cell": 1,
+          "size": [2.5453169447835533, 2.5453169447835533],
+          "pivot": "middle"
+        },
+        {
+          "cell": 2,
+          "size": [2.5453169447835533, 2.5453169447835533],
+          "pivot": "middle"
+        },
+        {
+          "cell": 3,
+          "size": [2.5453169447835533, 2.5453169447835533],
+          "pivot": "middle"
+        }
+      ],
+      "crown": [-0.3, -0.2, 0.1],
+      "cards": ["UAYAvzru0Akb_ICQJIADvlcA4CwMrwjxiT9IAwJW_P4hb-4CP3s-j6aUA3-P9ERP8mcAH9v3QQr9aL839QNKewMdT-X8wRAhgHlL8n-wNaf3zdUCIBQLNf71jT93-wOwQHwjb_H_Py-wv_hT-3-vzbffylb-4DP17A_xjD-YCQSafD7bcCX9wApgoHiEDH9QBluf-icAH-wKseoOjD73_QAOvoFlL7n-QQbxYKkD9IDQKXA7weL-YAwNpQEPhD84DQJMwIPbT-oCQF3QnwbT7H9wW-_4QiL7IAQQqe32ZT84CQQSQn0bT5H_QFqxIRlL-X9wGyhcQhT9H_wAEBgEZT6YAP9J_v7g", "L8YCwQnBP2dD-YBv90-r4bD9IBv2XPMOgT7IAvwC-sNcUAH-Pr3-oEhb_X9vpUOoNbL6n_PvTPwHmb_3-vx4AT5dT8H-vzHurxmb9oCvmdwwCcEAoAPn_-gLlD7H-vxxvXujcAn-PzoAUFhECIBwGVenxhME4BwAQxLwaMBYDv3YhHykEHYCP7IfQChcAYBP9kukDmMEoBwFfA8GcECX-wMYvwHmUF4AP3sgb2ZUHIAQA4PcFmMDYAv1YRgDfEG4AP_Ou_2dUEn8wJCPP_kUEIDvz7AsFhcB4CvxiwL4kUAn9QIMxIEfT_H-wISQkFhcCX9wJTfT2bUDX9QMKxMKbMBoBQY8fjzm", "L-YDQVfPMNfEDIBQL1Qf0hb_n-wFnhkDcMBoAwJSu8BgT-n-QWjBjygT_YBQQjg0Bc"]
+    },
+    {
+      "type": "tubes",
+      "size": [1.91, 2.48, 2.32],
+      "at": [0.5, 0.9, 0.8],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "tubes": ["AAf7f1f3ASgAgAf4ANgJgMf7AI", "AAf9f1f5ASf-gAgBANgCgMgLAI", "AAf8f1f6ASgDgBf9ANgHgMf-AI", "AAf6f1f2ASf4gAf_ANf4gMgIAI"],
+      "bark": "ridged",
+      "sides": 8
+    },
+    {
+      "type": "sphere",
+      "size": [3.394, 2.333, 3.394],
+      "at": [0, 1.697, 0],
+      "turn": [0, 0, 0],
+      "color": 2
+    }
+  ],
+  "blocksSight": false,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [3.39, 3.97]
+  },
+  "height": 4.59,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cards",
+        "size": [9.66, 5.37, 8.96],
+        "at": [0.3, 1.9, -0.1],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [3.394, 2.333, 3.394],
+        "at": [0, 1.697, 0],
+        "turn": [0, 0, 0]
+      }
+    ],
+    "blocksSight": false
+  }
+}

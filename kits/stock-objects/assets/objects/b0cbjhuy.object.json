@@ -1,0 +1,80 @@
+{
+  "palette": [
+    {
+      "color": "#a8d0e8",
+      "param": true,
+      "name": "ice"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [5, 0.3, 1],
+      "at": [0, 9.15, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cone",
+      "size": [0.411, 2.032, 0.411],
+      "at": [-2.2, 7.984, 0.16],
+      "turn": [0, 0, 180],
+      "color": 0
+    },
+    {
+      "type": "cone",
+      "size": [0.43, 3.626, 0.43],
+      "at": [-1.7, 7.187, -0.143],
+      "turn": [0, 0, 180],
+      "color": 0
+    },
+    {
+      "type": "cone",
+      "size": [0.476, 3.213, 0.476],
+      "at": [-1.2, 7.394, 0.072],
+      "turn": [0, 0, 180],
+      "color": 0
+    },
+    {
+      "type": "cone",
+      "size": [0.271, 1.471, 0.271],
+      "at": [-0.7, 8.265, -0.076],
+      "turn": [0, 0, 180],
+      "color": 0
+    },
+    {
+      "type": "cone",
+      "size": [0.406, 2.685, 0.406],
+      "at": [-0.2, 7.658, 0.179],
+      "turn": [0, 0, 180],
+      "color": 0
+    },
+    {
+      "type": "cone",
+      "size": [0.319, 2.795, 0.319],
+      "at": [0.3, 7.603, 0.145],
+      "turn": [0, 0, 180],
+      "color": 0
+    },
+    {
+      "type": "cone",
+      "size": [0.403, 3.973, 0.403],
+      "at": [0.8, 7.013, 0.068],
+      "turn": [0, 0, 180],
+      "color": 0
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "open": 2.43
+  },
+  "height": 9.3,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

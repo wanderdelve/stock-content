@@ -1,0 +1,168 @@
+{
+  "palette": [
+    {
+      "color": "#a8a29a",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#ffffff",
+      "param": true,
+      "name": "leaves"
+    },
+    {
+      "color": "#ffb46a",
+      "param": true,
+      "name": "orange"
+    },
+    {
+      "color": "#ff6a4a",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [3.54, 14.1, 1.95],
+      "at": [1.1, 5.1, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAf1e5gABHf1fNgABHf1fTgAAuf1fZgAAnf1fff_Alf1flf_Akf1frf_Akf1fxf_Ajf1f3f_Ajf1f-f_Aif1gEf_Aif1gLf_Aif1gRf_Ahf1gYf_APf1gff_APf1gmgAAPf1gtgAAPf1g0gAAP", "ABf1gRf_Aef3gUgAAVf0gXf9ASf3gZgEAQf7gbgBAPf8gdgJAOf_gfgEANgKghgGALgHgjgJAK", "ACgHgjgJAMgEgmgIAIgBgqgIAFf9gsgHAF", "ACgKghgGAMgMgkgFAIgOglgDAFgRgngBAF", "ACf_gfgEAMgCgigDAIgFglgBAFgJgmf_AF", "ABf1g0gAAMf1g7gAAIf1hBgAAFf1hGgAAF", "ABf1gtgAAMf1g0gAAIf1g6gAAFf1hAgAAF", "ABf1gmgAAMf1gtgAAIf1gzgAAFf1g5gAAF", "ABf2fRgAAYf6fMf_APf-fJf-AE", "ABf0fRgBAYfzfMgFAPfyfJgIAE", "ABf0fRf_AYfxfMf7APfvfJf3AE"],
+      "bark": "ridged"
+    },
+    {
+      "type": "cards",
+      "size": [12.69, 10.7, 10.58],
+      "at": [0.1, 10, -0.7],
+      "turn": [0, 0, 0],
+      "color": 2,
+      "sheet": "maple",
+      "kinds": [
+        {
+          "cell": 0,
+          "size": [10, 10],
+          "pivot": "middle"
+        },
+        {
+          "cell": 3,
+          "size": [8, 10],
+          "pivot": "middle"
+        },
+        {
+          "cell": 2,
+          "size": [10, 10],
+          "pivot": "middle"
+        },
+        {
+          "cell": 2,
+          "size": [10, 10],
+          "pivot": "middle"
+        },
+        {
+          "cell": 1,
+          "size": [9, 12],
+          "pivot": "top"
+        },
+        {
+          "cell": 1,
+          "size": [9, 12],
+          "pivot": "top"
+        },
+        {
+          "cell": 2,
+          "size": [10, 13],
+          "pivot": "top"
+        },
+        {
+          "cell": 2,
+          "size": [10, 13],
+          "pivot": "top"
+        }
+      ],
+      "crown": [-0.1, -0.4, 0.7],
+      "cards": ["cFH_v4WP5LFMGYHQGQefYJT637QJsinzAMFoHwIP-riIb7H6v4qBcnJMFYHwRNOOdAMG4FwQJNr5GD-4BPugvkJAb7oCP9r9AtFT8X8P5jf_tI"]
+    },
+    {
+      "type": "cards",
+      "size": [10.84, 9.22, 11.12],
+      "at": [1.7, 8.5, 0.9],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "sheet": "maple",
+      "kinds": [
+        {
+          "cell": 0,
+          "size": [10, 10],
+          "pivot": "middle"
+        },
+        {
+          "cell": 3,
+          "size": [8, 10],
+          "pivot": "middle"
+        },
+        {
+          "cell": 2,
+          "size": [10, 10],
+          "pivot": "middle"
+        },
+        {
+          "cell": 2,
+          "size": [10, 10],
+          "pivot": "middle"
+        },
+        {
+          "cell": 1,
+          "size": [9, 12],
+          "pivot": "top"
+        },
+        {
+          "cell": 1,
+          "size": [9, 12],
+          "pivot": "top"
+        },
+        {
+          "cell": 2,
+          "size": [10, 13],
+          "pivot": "top"
+        },
+        {
+          "cell": 2,
+          "size": [10, 13],
+          "pivot": "top"
+        }
+      ],
+      "crown": [0.1, -0.2, 0],
+      "cards": ["cBYBQUA_BOAUEIAvyYPbKEcBn6v8XTHNAb94Av1qM2jL"]
+    }
+  ],
+  "lowBlocking": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [1.88, 1.88]
+  },
+  "height": 15.35,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [1.1, 5.1, 0],
+        "turn": [0, 0, 0],
+        "tubes": ["AAf1e5gABHf1fNgABHf1fTgAAuf1fZgAAnf1fff_Alf1flf_Akf1frf_Akf1fxf_Ajf1f3f_Ajf1f-f_Aif1gEf_Aif1gLf_Aif1gRf_Ahf1gYf_APf1gff_APf1gmgAAPf1gtgAAPf1g0gAAP"]
+      },
+      {
+        "type": "cards",
+        "size": [12.69, 10.7, 10.58],
+        "at": [0.1, 10, -0.7],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cards",
+        "size": [10.84, 9.22, 11.12],
+        "at": [1.7, 8.5, 0.9],
+        "turn": [0, 0, 0]
+      }
+    ],
+    "lowBlocking": true
+  }
+}

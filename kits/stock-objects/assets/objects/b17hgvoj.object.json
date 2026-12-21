@@ -1,0 +1,93 @@
+{
+  "palette": [
+    {
+      "color": "#8c949c",
+      "param": true,
+      "name": "stone"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "dodecahedron",
+      "size": [9.654, 5.692, 8.095],
+      "at": [0, 2.677, 0],
+      "turn": [54.633, 12.803, 10.431],
+      "color": 0,
+      "tile": {
+        "image": "birock00",
+        "every": 3,
+        "jitter": 0.2
+      }
+    },
+    {
+      "type": "dodecahedron",
+      "size": [7.55, 4.601, 6.44],
+      "at": [1.599, 2.263, -1.355],
+      "turn": [80.542, -10.191, 28.424],
+      "color": 0,
+      "tile": {
+        "image": "birock00",
+        "every": 3,
+        "jitter": 0.2
+      }
+    },
+    {
+      "type": "dodecahedron",
+      "size": [6.607, 3.249, 5.636],
+      "at": [0.615, 2.607, -0.446],
+      "turn": [121.791, 12.26, 34.385],
+      "color": 0,
+      "tile": {
+        "image": "birock00",
+        "every": 3,
+        "jitter": 0.2
+      }
+    },
+    {
+      "type": "dodecahedron",
+      "size": [6.791, 4.171, 5.793],
+      "at": [1.477, 2.846, 0.2],
+      "turn": [218.181, 18.4, 14.301],
+      "color": 0,
+      "tile": {
+        "image": "birock00",
+        "every": 3,
+        "jitter": 0.2
+      }
+    }
+  ],
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [12.66, 13.65]
+  },
+  "height": 7.16,
+  "solid": {
+    "pieces": [
+      {
+        "type": "dodecahedron",
+        "size": [9.654, 5.692, 8.095],
+        "at": [0, 2.677, 0],
+        "turn": [54.633, 12.803, 10.431]
+      },
+      {
+        "type": "dodecahedron",
+        "size": [7.55, 4.601, 6.44],
+        "at": [1.599, 2.263, -1.355],
+        "turn": [80.542, -10.191, 28.424]
+      },
+      {
+        "type": "dodecahedron",
+        "size": [6.607, 3.249, 5.636],
+        "at": [0.615, 2.607, -0.446],
+        "turn": [121.791, 12.26, 34.385]
+      },
+      {
+        "type": "dodecahedron",
+        "size": [6.791, 4.171, 5.793],
+        "at": [1.477, 2.846, 0.2],
+        "turn": [218.181, 18.4, 14.301]
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "palette": [
+    {
+      "color": "#7a5a3a",
+      "param": true,
+      "name": "earth"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [4.956, 2.069, 3.791],
+      "at": [0, 0.1, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [2.399, 0.942, 1.746],
+      "at": [0.108, 0.168, 0.931],
+      "turn": [0, 0, 0],
+      "color": 0
+    }
+  ],
+  "blocksSight": false,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [4.96, 3.79]
+  },
+  "height": 1.13,
+  "solid": {
+    "pieces": [
+      {
+        "type": "sphere",
+        "size": [4.956, 2.069, 3.791],
+        "at": [0, 0.1, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [2.399, 0.942, 1.746],
+        "at": [0.108, 0.168, 0.931],
+        "turn": [0, 0, 0]
+      }
+    ],
+    "blocksSight": false
+  }
+}

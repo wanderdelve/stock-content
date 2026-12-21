@@ -1,0 +1,66 @@
+{
+  "palette": [
+    {
+      "color": "#e6e2dc",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#ffffff",
+      "param": true,
+      "name": "leaves"
+    },
+    {
+      "color": "#c8ac80",
+      "param": true,
+      "name": "cut wood"
+    },
+    {
+      "color": "#7a6448",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [29.91, 36.1, 25],
+      "at": [-0.3, 16.6, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAgDdLgATfgDdagATXgDeAgAPkgDemgANNgDfMgALtgDfygAKvgDgYgAKFgEg-gAJo", "ABgDeigaGHgCdxhKD2gCdWh6BD", "ABfreigLGHetdxgoD2dudWhGBD", "ABfxeiftGHfIdxfED2egdWebBD", "ABgWeifvGHg8dxfND2hhdWerBD", "ABgbeigKGHhWdxgiD2iSdWg6BD", "ABgFgsgdDQgFhTghBzgFh7gkAE", "ABgpgsgbCZgphfgbBUgpiTgcAE", "ABglgsf2C2glhBf2BkglhWf2AE", "ABgYgsfZC7gYhHfbBngXhhfdAE", "ABf7gsfZB-f8hRfaBGf8h3fcAE", "ABfZgsf-Ctfahwf-Bffai0f-AE", "ABftgsgQCTfqhqgSBRfoiogUAE"],
+      "bark": "ridged"
+    },
+    {
+      "type": "tubes",
+      "size": [10.48, 0.8, 10.48],
+      "at": [0.1, 21.6, 0],
+      "turn": [0, 0, 0],
+      "color": 3,
+      "tubes": ["AAgAf8gAIMgAgEgAIM"]
+    }
+  ],
+  "lowBlocking": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [31.14, 25.74]
+  },
+  "height": 34.65,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [-0.3, 16.6, 0],
+        "turn": [0, 0, 0],
+        "tubes": ["AAgDdLgATfgDdagATXgDeAgAPkgDemgANNgDfMgALtgDfygAKvgDgYgAKFgEg-gAJo", "ABgDeigaGHgCdxhKD2gCdWh6BD", "ABfreigLGHetdxgoD2dudWhGBD", "ABfxeiftGHfIdxfED2egdWebBD", "ABgWeifvGHg8dxfND2hhdWerBD", "ABgbeigKGHhWdxgiD2iSdWg6BD", "ABgFgsgdDQgFhTghBzgFh7gkAE", "ABgpgsgbCZgphfgbBUgpiTgcAE", "ABglgsf2C2glhBf2BkglhWf2AE", "ABgYgsfZC7gYhHfbBngXhhfdAE", "ABf7gsfZB-f8hRfaBGf8h3fcAE", "ABfZgsf-Ctfahwf-Bffai0f-AE", "ABftgsgQCTfqhqgSBRfoiogUAE"]
+      },
+      {
+        "type": "tubes",
+        "at": [0.1, 21.6, 0],
+        "turn": [0, 0, 0],
+        "tubes": ["AAgAf8gAIMgAgEgAIM"]
+      }
+    ],
+    "lowBlocking": true
+  }
+}

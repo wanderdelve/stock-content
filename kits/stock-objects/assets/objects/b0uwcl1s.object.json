@@ -1,0 +1,89 @@
+{
+  "palette": [
+    {
+      "color": "#b87a48",
+      "param": true,
+      "name": "copper"
+    },
+    {
+      "color": "#8a6a44",
+      "param": true,
+      "name": "wood"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [3, 3, 3],
+      "at": [0, 1.8, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cone",
+      "size": [1.4, 2, 1.4],
+      "at": [0, 4, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.25, 3.4, 0.25],
+      "at": [1.4, 4.6, 0],
+      "turn": [0, 0, 60],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [1.4, 2.4, 1.4],
+      "at": [3, 1.2, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.8, 1, 0.8],
+      "at": [0, 0.5, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    }
+  ],
+  "footprint": {
+    "rect": [7.4, 3]
+  },
+  "height": 5.56,
+  "solid": {
+    "pieces": [
+      {
+        "type": "sphere",
+        "size": [3, 3, 3],
+        "at": [0, 1.8, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cone",
+        "size": [1.4, 2, 1.4],
+        "at": [0, 4, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.25, 3.4, 0.25],
+        "at": [1.4, 4.6, 0],
+        "turn": [0, 0, 60]
+      },
+      {
+        "type": "cylinder",
+        "size": [1.4, 2.4, 1.4],
+        "at": [3, 1.2, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.8, 1, 0.8],
+        "at": [0, 0.5, 0],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

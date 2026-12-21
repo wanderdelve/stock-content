@@ -1,0 +1,106 @@
+{
+  "palette": [
+    {
+      "color": "#c4b6a8",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#6f9a3a",
+      "param": true,
+      "name": "moss"
+    },
+    {
+      "color": "#5a4430",
+      "param": false
+    },
+    {
+      "color": "#c9ad78",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [16.87, 7.11, 16.97],
+      "at": [-0.7, 2.7, -0.1],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAgHfhgBHQgHgEgAGrgHgigBGH", "AAgegBgECOg6fygHB5hRfjgJBA", "AAgEgBgYCVgBfyg0B_f9fjhSBD", "AAfxgBf6CMfWfyfyB3evfjfnA_", "AAgBgBfrCWf6fyfQCAfyfjevBE"],
+      "bark": "ridged",
+      "sides": 8
+    },
+    {
+      "type": "sphere",
+      "size": [2.262, 1, 2.527],
+      "at": [4.107, 5.467, 2.156],
+      "turn": [68.162, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [2.64, 1, 2.726],
+      "at": [4.46, 5.468, -1.273],
+      "turn": [49.641, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [2.711, 1, 2.235],
+      "at": [-4.556, 5.672, -0.87],
+      "turn": [17.179, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [6.359, 8.134, 6.359],
+      "at": [0, 3.867, 0],
+      "turn": [0, 0, 0],
+      "color": 2,
+      "taper": 1,
+      "cut": true
+    }
+  ],
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "circle": 10.03
+  },
+  "height": 6.26,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [-0.7, 2.7, -0.1],
+        "turn": [0, 0, 0],
+        "tubes": ["AAgHfhgBHQgHgEgAGrgHgigBGH", "AAgegBgECOg6fygHB5hRfjgJBA", "AAgEgBgYCVgBfyg0B_f9fjhSBD", "AAfxgBf6CMfWfyfyB3evfjfnA_", "AAgBgBfrCWf6fyfQCAfyfjevBE"],
+        "sides": 8
+      },
+      {
+        "type": "sphere",
+        "size": [2.262, 1, 2.527],
+        "at": [4.107, 5.467, 2.156],
+        "turn": [68.162, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [2.64, 1, 2.726],
+        "at": [4.46, 5.468, -1.273],
+        "turn": [49.641, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [2.711, 1, 2.235],
+        "at": [-4.556, 5.672, -0.87],
+        "turn": [17.179, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [6.359, 8.134, 6.359],
+        "at": [0, 3.867, 0],
+        "turn": [0, 0, 0],
+        "cut": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "palette": [
+    {
+      "color": "#d8d0b0",
+      "param": true,
+      "name": "shell"
+    },
+    {
+      "color": "#8a7a5a",
+      "param": true,
+      "name": "speckle"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [0.769, 1, 0.769],
+      "at": [0.519, 0.462, 0.826],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.939, 1.22, 0.939],
+      "at": [-0.202, 0.563, 0.055],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.849, 1.104, 0.849],
+      "at": [-0.841, 0.509, -0.458],
+      "turn": [0, 0, 0],
+      "color": 0
+    }
+  ],
+  "blocksSight": false,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [2.53, 2.42]
+  },
+  "height": 1.17,
+  "solid": {
+    "pieces": [
+      {
+        "type": "sphere",
+        "size": [0.769, 1, 0.769],
+        "at": [0.519, 0.462, 0.826],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [0.939, 1.22, 0.939],
+        "at": [-0.202, 0.563, 0.055],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [0.849, 1.104, 0.849],
+        "at": [-0.841, 0.509, -0.458],
+        "turn": [0, 0, 0]
+      }
+    ],
+    "blocksSight": false
+  }
+}

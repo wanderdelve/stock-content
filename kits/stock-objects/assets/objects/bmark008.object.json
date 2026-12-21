@@ -1,0 +1,95 @@
+{
+  "palette": [
+    {
+      "color": "#b08a50",
+      "param": true,
+      "name": "wicker"
+    },
+    {
+      "color": "#a8a8a0",
+      "param": true,
+      "name": "fish"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [2.4, 1.2, 2.4],
+      "at": [0, 0.6, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "taper": 1,
+      "tile": {
+        "image": "bithtch0",
+        "every": 0.4,
+        "jitter": 0.2
+      }
+    },
+    {
+      "type": "sphere",
+      "size": [1.6, 0.35, 0.45],
+      "at": [-0.4, 1.25, 0.2],
+      "turn": [20, 0, 8],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [1.6, 0.35, 0.45],
+      "at": [0.3, 1.25, -0.3],
+      "turn": [-30, 0, 8],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [1.6, 0.35, 0.45],
+      "at": [0.1, 1.25, 0.5],
+      "turn": [70, 0, 8],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [1.6, 0.35, 0.45],
+      "at": [-0.2, 1.25, -0.5],
+      "turn": [110, 0, 8],
+      "color": 1
+    }
+  ],
+  "footprint": {
+    "rect": [2.49, 2.69]
+  },
+  "height": 1.53,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "size": [2.4, 1.2, 2.4],
+        "at": [0, 0.6, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [1.6, 0.35, 0.45],
+        "at": [-0.4, 1.25, 0.2],
+        "turn": [20, 0, 8]
+      },
+      {
+        "type": "sphere",
+        "size": [1.6, 0.35, 0.45],
+        "at": [0.3, 1.25, -0.3],
+        "turn": [-30, 0, 8]
+      },
+      {
+        "type": "sphere",
+        "size": [1.6, 0.35, 0.45],
+        "at": [0.1, 1.25, 0.5],
+        "turn": [70, 0, 8]
+      },
+      {
+        "type": "sphere",
+        "size": [1.6, 0.35, 0.45],
+        "at": [-0.2, 1.25, -0.5],
+        "turn": [110, 0, 8]
+      }
+    ]
+  }
+}

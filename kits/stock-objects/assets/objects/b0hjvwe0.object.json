@@ -1,0 +1,69 @@
+{
+  "palette": [
+    {
+      "color": "#a8acb0",
+      "param": true,
+      "name": "steel"
+    },
+    {
+      "color": "#5c4630",
+      "param": true,
+      "name": "wood"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [3, 0.1, 0.25],
+      "at": [-0.494, 0.06, -1.094],
+      "turn": [56.982, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.15, 0.12, 0.9],
+      "at": [-1.311, 0.08, 0.164],
+      "turn": [56.982, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [3, 0.1, 0.25],
+      "at": [0.481, 0.06, 0.306],
+      "turn": [57.422, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.15, 0.12, 0.9],
+      "at": [-0.327, 0.08, 1.57],
+      "turn": [57.422, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [3, 0.1, 0.25],
+      "at": [-0.192, 0.06, 1.104],
+      "turn": [30.806, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.15, 0.12, 0.9],
+      "at": [-1.481, 0.08, 1.872],
+      "turn": [30.806, 0, 0],
+      "color": 1
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 2.65
+  },
+  "height": 0.14,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

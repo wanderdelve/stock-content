@@ -1,0 +1,117 @@
+{
+  "palette": [
+    {
+      "color": "#c8a040",
+      "param": true,
+      "name": "brass"
+    },
+    {
+      "color": "#8a6a44",
+      "param": true,
+      "name": "wood"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [1.6, 0.3, 1.2],
+      "at": [0, 0.15, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.25, 3, 0.25],
+      "at": [0, 1.6, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [3.2, 0.15, 0.15],
+      "at": [0, 3.1, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.12, 1.2, 0.12],
+      "at": [-1.5, 2.5, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.12, 1.2, 0.12],
+      "at": [1.5, 2.5, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [1.1, 0.2, 1.1],
+      "at": [-1.5, 1.85, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [1.1, 0.2, 1.1],
+      "at": [1.5, 1.85, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    }
+  ],
+  "blocksSight": false,
+  "footprint": {
+    "rect": [4.1, 1.2]
+  },
+  "height": 3.18,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "size": [1.6, 0.3, 1.2],
+        "at": [0, 0.15, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.25, 3, 0.25],
+        "at": [0, 1.6, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [3.2, 0.15, 0.15],
+        "at": [0, 3.1, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [0.12, 1.2, 0.12],
+        "at": [-1.5, 2.5, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [0.12, 1.2, 0.12],
+        "at": [1.5, 2.5, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [1.1, 0.2, 1.1],
+        "at": [-1.5, 1.85, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [1.1, 0.2, 1.1],
+        "at": [1.5, 1.85, 0],
+        "turn": [0, 0, 0]
+      }
+    ],
+    "blocksSight": false
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "palette": [
+    {
+      "color": "#eceaf4",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#ffffff",
+      "param": true,
+      "name": "leaves"
+    },
+    {
+      "color": "#c8ac80",
+      "param": true,
+      "name": "cut wood"
+    },
+    {
+      "color": "#7a6448",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [10.91, 2.09, 2.28],
+      "at": [0.1, 0.9, 0.3],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAfSf-f9BTfbf9f-BBfkf8f_A8ftf8gAA5f2f8gAA4f_f8gAA3gIf8gAA2gRf8gAA2gaf7f_A1gjf7f-A0gsf7f9Az", "ABfUf_gCAQfSf_gDAJfRgAgDAE", "ABfUgCgBAVfPgCgBALfKgDgBAE", "ABfUgBf7APfPgBf8AIfKgBf8AE", "ABfUf_f4ARfQf_f4AJfLf_f4AE", "ABfUf6f7AWfPf5f7AMfLf5f7AE", "ABfUf6f-AUfSf6f-ALfRf6f-AE", "ABgrf7f7AQguf7f6AJgyf7f6AE", "ABgrf9f7APgxf9f7AIg3f9f7AE", "ABgrf_f_AQgsf_f-AJguf_f-AE", "ABgrf7f_AMgvf7f_AGgzf7f_AE", "ABgrf5f_ARgsf5f_AJguf5f_AE", "ABgrf5f8AQgxf5f8AJg2f5f8AE", "ABgYf8f_ATgcgGgDAK", "ABgZf8f_ATghgKf4AK", "ABgIf8gAATgMgDgLAK", "ABgjf7f-ASgngJgEAJ"],
+      "bark": "silverleaf"
+    },
+    {
+      "type": "tubes",
+      "size": [0.8, 1.2, 1.2],
+      "at": [-4.1, 0.7, 0],
+      "turn": [0, 0, 0],
+      "color": 3,
+      "tubes": ["AAgEgAgAA8f8gAgAA8"]
+    },
+    {
+      "type": "tubes",
+      "size": [0.8, 0.88, 0.88],
+      "at": [4.1, 0.4, 0],
+      "turn": [0, 0, 0],
+      "color": 3,
+      "tubes": ["AAf8gAgAAsgEgAgAAs"]
+    }
+  ],
+  "lowBlocking": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [11.28, 3]
+  },
+  "height": 1.94,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [0.1, 0.9, 0.3],
+        "turn": [0, 0, 0],
+        "tubes": ["AAfSf-f9BTfbf9f-BBfkf8f_A8ftf8gAA5f2f8gAA4f_f8gAA3gIf8gAA2gRf8gAA2gaf7f_A1gjf7f-A0gsf7f9Az"]
+      },
+      {
+        "type": "tubes",
+        "at": [-4.1, 0.7, 0],
+        "turn": [0, 0, 0],
+        "tubes": ["AAgEgAgAA8f8gAgAA8"]
+      }
+    ],
+    "lowBlocking": true
+  }
+}

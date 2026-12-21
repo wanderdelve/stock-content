@@ -1,0 +1,73 @@
+{
+  "palette": [
+    {
+      "color": "#a89a84",
+      "param": true,
+      "name": "flowstone"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [5, 1.6, 4.4],
+      "at": [0, 0.4, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [3.8, 1.4, 3.4],
+      "at": [0.2, 1.3, 0.1],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [2.6, 1.2, 2.4],
+      "at": [0.3, 2.1, 0.2],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [1.4, 1, 1.3],
+      "at": [0.4, 2.8, 0.2],
+      "turn": [0, 0, 0],
+      "color": 0
+    }
+  ],
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [5, 4.4]
+  },
+  "height": 3.3,
+  "solid": {
+    "pieces": [
+      {
+        "type": "sphere",
+        "size": [5, 1.6, 4.4],
+        "at": [0, 0.4, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [3.8, 1.4, 3.4],
+        "at": [0.2, 1.3, 0.1],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [2.6, 1.2, 2.4],
+        "at": [0.3, 2.1, 0.2],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [1.4, 1, 1.3],
+        "at": [0.4, 2.8, 0.2],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

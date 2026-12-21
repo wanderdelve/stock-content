@@ -1,0 +1,83 @@
+{
+  "palette": [
+    {
+      "color": "#8a6a44",
+      "param": true,
+      "name": "wood"
+    },
+    {
+      "color": "#d8ccb0",
+      "param": true,
+      "name": "antler"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [1.2, 1.6, 0.2],
+      "at": [0, 6, -0.3],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cone",
+      "size": [0.6, 0.7, 0.6],
+      "at": [0, 5.95, 0.1],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.18, 2.4, 0.18],
+      "at": [-0.688, 6.983, 0.1],
+      "turn": [0, 0, 35],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.13, 0.84, 0.13],
+      "at": [-0.445, 7.106, 0.1],
+      "turn": [0, 0, -5],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.13, 0.84, 0.13],
+      "at": [-0.858, 7.696, 0.1],
+      "turn": [0, 0, -5],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.18, 2.4, 0.18],
+      "at": [0.688, 6.983, 0.1],
+      "turn": [0, 0, -35],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.13, 0.84, 0.13],
+      "at": [0.445, 7.106, 0.1],
+      "turn": [0, 0, 5],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.13, 0.84, 0.13],
+      "at": [0.858, 7.696, 0.1],
+      "turn": [0, 0, 5],
+      "color": 1
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 1.46
+  },
+  "height": 8.12,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

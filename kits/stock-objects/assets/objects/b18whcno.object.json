@@ -1,0 +1,50 @@
+{
+  "palette": [
+    {
+      "color": "#7a5232",
+      "param": true,
+      "name": "leather"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [0.6, 1.2, 0.6],
+      "at": [-0.35, 0.6, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.6, 0.35, 1.1],
+      "at": [-0.35, 0.175, 0.3],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.6, 1.2, 0.6],
+      "at": [0.35, 0.6, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.6, 0.35, 1.1],
+      "at": [0.35, 0.175, 0.3],
+      "turn": [0, 0, 0],
+      "color": 0
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 1.07
+  },
+  "height": 1.2,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

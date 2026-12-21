@@ -1,0 +1,81 @@
+{
+  "palette": [
+    {
+      "color": "#e0ddd0",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#ffffff",
+      "param": true,
+      "name": "leaves"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [7.82, 34.9, 7.25],
+      "at": [-0.2, 16, -0.6],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAgCdRgGEagCdggGEagCdngGEDgCdxgGDigDd-gFC9gDePgFCZgDejgFCDgEfEgEB-gFf2gDB3gGgogCBwgHhrgABngIiuf_AF", "ABf1dogAAzfrdif7AifZddfyAL", "ABgHdof5AzgMdifuAigTddfcAL", "ABgNdogOAzgWdigVAigmddghAL", "ABf3dogOAzfudigVAifeddghAL", "ABgEfngDAkgIfwgkAC", "ABgHiHgAAef6iJf0AC"],
+      "bark": "swamp"
+    },
+    {
+      "type": "cards",
+      "size": [13.94, 28.37, 17.17],
+      "at": [0, 21.6, 0.6],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "sheet": "swamp",
+      "kinds": [
+        {
+          "cell": 0,
+          "size": [10, 10],
+          "pivot": "middle"
+        },
+        {
+          "cell": 1,
+          "size": [8, 16],
+          "pivot": "top"
+        },
+        {
+          "cell": 2,
+          "size": [6, 12],
+          "pivot": "top"
+        },
+        {
+          "cell": 3,
+          "size": [6, 12],
+          "pivot": "top"
+        }
+      ],
+      "crown": [0, -1.8, -0.6],
+      "cards": ["UBHYQBwf4AAcBHYQDvv0AAUBXZwN0P4ACcBnbQYxv0AAcBHYQBO_wAAcBHZQIP_4AAcBXaQRSPwAAUAYnPw5QAAAb_Ynvs5v4AAT-IoPo2wAAA"]
+    }
+  ],
+  "lowBlocking": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "circle": 4.71
+  },
+  "height": 35.79,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [-0.2, 16, -0.6],
+        "turn": [0, 0, 0],
+        "tubes": ["AAgCdRgGEagCdggGEagCdngGEDgCdxgGDigDd-gFC9gDePgFCZgDejgFCDgEfEgEB-gFf2gDB3gGgogCBwgHhrgABngIiuf_AF", "ABf1dogAAzfrdif7AifZddfyAL", "ABgHdof5AzgMdifuAigTddfcAL", "ABgNdogOAzgWdigVAigmddghAL", "ABf3dogOAzfudigVAifeddghAL"]
+      },
+      {
+        "type": "cards",
+        "size": [13.94, 28.37, 17.17],
+        "at": [0, 21.6, 0.6],
+        "turn": [0, 0, 0]
+      }
+    ],
+    "lowBlocking": true
+  }
+}

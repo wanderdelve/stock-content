@@ -1,0 +1,43 @@
+{
+  "palette": [
+    {
+      "color": "#f0e8e0",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#ffe0c0",
+      "param": true,
+      "name": "leaves"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [14.14, 63.51, 21.63],
+      "at": [-3.7, 30.3, -5.7],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAglbCg5DwglbRg5Dwglb4g4C9glcfg1CdgldGgyCVgkdtgvCOgieUgtCGgge6gpB_gefhglB3gcgIgiBwgZgvgeBogWhVgaBhgSh8gVBZgOijgSBWgKjJgNBIgGjwgKA3gBkWgGAmf8k9gBAE", "ABgSh8gVAdgVh7hBAYgYh7hsAS", "ABgLi9gPAWfji1frASe6iufHAN", "ABgGjwgKAOgMjifPALgRjTeUAI", "ABgQiVgTAkgqiLf6AdhFiCfhAW"],
+      "bark": "charred"
+    }
+  ],
+  "lowBlocking": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [4.8, 4.8]
+  },
+  "height": 62.06,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [-3.7, 30.3, -5.7],
+        "turn": [0, 0, 0],
+        "tubes": ["AAglbCg5DwglbRg5Dwglb4g4C9glcfg1CdgldGgyCVgkdtgvCOgieUgtCGgge6gpB_gefhglB3gcgIgiBwgZgvgeBogWhVgaBhgSh8gVBZgOijgSBWgKjJgNBIgGjwgKA3gBkWgGAmf8k9gBAE"]
+      }
+    ],
+    "lowBlocking": true
+  }
+}

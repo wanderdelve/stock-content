@@ -1,0 +1,120 @@
+{
+  "palette": [
+    {
+      "color": "#4f7f8f",
+      "param": true,
+      "name": "water"
+    },
+    {
+      "color": "#eef3f2",
+      "param": true,
+      "name": "foam"
+    },
+    {
+      "color": "#6f6a62",
+      "param": true,
+      "name": "rock"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "flowingSurface",
+      "size": [10.4, 30, 10.5],
+      "at": [0, 15, -4.4],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "surface": "water",
+      "ripple": 0.08,
+      "over": {
+        "surface": "whitewater",
+        "color": 1,
+        "edges": 0.55,
+        "end": 0.7,
+        "fast": 0.6,
+        "sharp": 0.45,
+        "cover": 0.25
+      },
+      "speed": 6,
+      "quicken": 4.016632088371218,
+      "strips": [
+        [
+          [0, 15, -5.3, 9],
+          [0, 10, -3.5, 9.2],
+          [0, 5, -1.8, 9.5],
+          [0, 0, 0, 9.7],
+          [0, -5, 1.7, 9.9],
+          [0, -10, 3.5, 10.1],
+          [0, -15, 5.2, 10.4]
+        ]
+      ]
+    },
+    {
+      "type": "box",
+      "size": [14.4, 33.784, 3],
+      "at": [0, 15, -6.55],
+      "turn": [0, -19.29, 0],
+      "color": 2
+    },
+    {
+      "type": "flowingSurface",
+      "size": [13.8, 0.1, 13.8],
+      "at": [0, 0.2, 0],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "surface": "foam",
+      "over": {
+        "surface": "water",
+        "color": 0,
+        "edges": 0.9,
+        "sharp": 0.3
+      },
+      "patch": {
+        "radius": 6.9,
+        "out": 2.1908902300206647,
+        "swirl": 0.4
+      }
+    },
+    {
+      "type": "cloud",
+      "size": [13.8, 4.5, 11.04],
+      "at": [0, 2.25, 0],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "puff": "soft",
+      "count": 34,
+      "cycle": 2.2,
+      "motion": "spread",
+      "sizes": [1.35, 3.6],
+      "opacity": 0.35
+    },
+    {
+      "type": "cloud",
+      "size": [17.94, 24, 13.8],
+      "at": [0, 12, 2],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "puff": "soft",
+      "count": 17,
+      "cycle": 8,
+      "motion": "rise",
+      "sizes": [4.5, 13.5],
+      "opacity": 0.16
+    }
+  ],
+  "blocksSight": false,
+  "footprint": {
+    "rect": [14.4, 27.09]
+  },
+  "height": 31.44,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "size": [14.4, 33.784, 3],
+        "at": [0, 15, -6.55],
+        "turn": [0, -19.29, 0]
+      }
+    ],
+    "blocksSight": false
+  }
+}

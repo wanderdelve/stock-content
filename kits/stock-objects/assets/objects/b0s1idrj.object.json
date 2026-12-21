@@ -1,0 +1,81 @@
+{
+  "palette": [
+    {
+      "color": "#dcd8e0",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#f0d8f0",
+      "param": true,
+      "name": "leaves"
+    },
+    {
+      "color": "#c8c088",
+      "param": true,
+      "name": "thorns"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [18.95, 14.24, 21.66],
+      "at": [-0.1, 5.6, 0.1],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAgMe5f5CvgMfIf5CggOfbf3B8gTftf0Bngbf-fvBTglgOfqA_gxgbfiAtg-gnfaAchOgwfRAMheg3fIAF", "AAgIe5gJCngIfIgJCZgKfbgMB5gOftgRBngTf9gZBWgagNgjBFgjgagvA1gsglg8Alg3gthLAXhCgyhbAKhOg1hsAF", "AAf3e5gBCpf3fIgBCbf0fdgBB4fvfwgCBkfngDgEBQfdgVgGA9fQglgIArfCgygLAbeyg-gOAMehhHgRAF", "AAf8e5f4B2f8fIf4Bsf5fbf0BUfzfsftBFfrf7fhA4fhgGfUArfVgMfEAefJgPe0ATe8gMejAIewgFeUAF"],
+      "bark": "thornfel"
+    },
+    {
+      "type": "tubes",
+      "size": [14.27, 11.35, 19.95],
+      "at": [0, 6.5, 0.2],
+      "turn": [0, 0, 0],
+      "color": 2,
+      "tubes": ["AAgigEfuAQgcgIgNAD", "AAg0gVfdAMgof5fFAD", "AAgUfcgMARgjfSgGAD", "AAgHfogVASftffgdAD", "AAgZgAgaAQglgBf-AD", "AAgWgDglATf-f4g1AD", "AAglgUg2AMgSf_hGAD", "AAg0gjhJAMgggehPAD", "AAg_gohYAMgmg5hVAD", "AAhHgqhjAMgsg5hiAD", "AAfxfUf3AcfxfIfaAD", "AAfifygCAQfNfbf8AD", "AAfcgSgGAOfygYgGAD", "AAfOgagJAMfLgMgPAD", "AAfAgqgLAMfAgSgWAD", "AAf7fZfvAWgefVfnAD", "AAftfkfsAPfhfdf2AD", "AAfmf1fYAMfsfmfOAD", "AAfXgDfHAMfmgbfVAD", "AAfFgFewAMfBfwfKAD", "AAe6gCegAMe-gRedAD"]
+    }
+  ],
+  "lowBlocking": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "lofi": true,
+  "footprint": {
+    "outlines": [
+      [
+        [-8.15, -10.75],
+        [-8.05, -10.75],
+        [4.23, -2.73],
+        [4.23, -1.47],
+        [3.19, 4.29],
+        [-0.17, 5.53],
+        [-0.23, 5.53],
+        [-5.13, -0.17],
+        [-8.15, -10.65]
+      ],
+      [
+        [3.97, -5.73],
+        [4.03, -5.73],
+        [4.03, -5.67],
+        [3.97, -5.67]
+      ],
+      [
+        [1.77, 7.17],
+        [1.83, 7.17],
+        [1.83, 7.23],
+        [1.77, 7.23]
+      ]
+    ]
+  },
+  "height": 12.72,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [-0.1, 5.6, 0.1],
+        "turn": [0, 0, 0],
+        "tubes": ["AAgMe5f5CvgMfIf5CggOfbf3B8gTftf0Bngbf-fvBTglgOfqA_gxgbfiAtg-gnfaAchOgwfRAMheg3fIAF", "AAgIe5gJCngIfIgJCZgKfbgMB5gOftgRBngTf9gZBWgagNgjBFgjgagvA1gsglg8Alg3gthLAXhCgyhbAKhOg1hsAF", "AAf3e5gBCpf3fIgBCbf0fdgBB4fvfwgCBkfngDgEBQfdgVgGA9fQglgIArfCgygLAbeyg-gOAMehhHgRAF", "AAf8e5f4B2f8fIf4Bsf5fbf0BUfzfsftBFfrf7fhA4fhgGfUArfVgMfEAefJgPe0ATe8gMejAIewgFeUAF"]
+      }
+    ],
+    "lowBlocking": true
+  }
+}

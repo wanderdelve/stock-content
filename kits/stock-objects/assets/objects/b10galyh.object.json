@@ -1,0 +1,66 @@
+{
+  "palette": [
+    {
+      "color": "#c8c4bc",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#ffffff",
+      "param": true,
+      "name": "leaves"
+    },
+    {
+      "color": "#c8ac80",
+      "param": true,
+      "name": "cut wood"
+    },
+    {
+      "color": "#7a6448",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [8.42, 22.6, 6.74],
+      "at": [-0.4, 9.8, -0.1],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAgEePgBFGgEeegBFEgCe8gCD-gBfZgDDlf_f3gEDbf9gUgEDWf7gygFDTf6hQgGDQ", "ABf_e3f5CGf4elftBUfweafgAX", "ABgMe3f-CGgbelf4BUgpeafzAX", "ABgJe3gJCGgPelgUBUgWeaggAX", "ABf9e3gGCGfwelgQBUfjeagaAX", "ABf4hJgWBHf3hdgWAnf2hxgWAE", "ABgDhKgQAsgDhbgRAYgDhtgTAE", "ABgFhKgCAzgEhTgCAcgDhdgDAE", "ABgChKf5A8gChZf5AhgBhof5AE", "ABf1hKf3BAf0hcf1Ajfyhuf0AE", "ABfshJgGA0frhQgGAdfphYgGAE", "ABfvhJgMA0fvhcgMAcfuhvgNAE", "ABf8gqgFBKfig9ftAq", "ABf9gdgFBLfZgzgZAr"],
+      "bark": "scaly"
+    },
+    {
+      "type": "tubes",
+      "size": [3.54, 0.8, 3.54],
+      "at": [-1, 17.2, 0.5],
+      "turn": [0, 0, 0],
+      "color": 3,
+      "tubes": ["AAgAf8gACxgAgEgACx"]
+    }
+  ],
+  "lowBlocking": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [7.86, 7.06]
+  },
+  "height": 21.1,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [-0.4, 9.8, -0.1],
+        "turn": [0, 0, 0],
+        "tubes": ["AAgEePgBFGgEeegBFEgCe8gCD-gBfZgDDlf_f3gEDbf9gUgEDWf7gygFDTf6hQgGDQ", "ABf_e3f5CGf4elftBUfweafgAX", "ABgMe3f-CGgbelf4BUgpeafzAX", "ABgJe3gJCGgPelgUBUgWeaggAX", "ABf9e3gGCGfwelgQBUfjeagaAX", "ABf4hJgWBHf3hdgWAnf2hxgWAE", "ABgFhKgCAzgEhTgCAcgDhdgDAE", "ABgChKf5A8gChZf5AhgBhof5AE", "ABf1hKf3BAf0hcf1Ajfyhuf0AE", "ABfshJgGA0frhQgGAdfphYgGAE", "ABfvhJgMA0fvhcgMAcfuhvgNAE", "ABf8gqgFBKfig9ftAq", "ABf9gdgFBLfZgzgZAr"]
+      },
+      {
+        "type": "tubes",
+        "at": [-1, 17.2, 0.5],
+        "turn": [0, 0, 0],
+        "tubes": ["AAgAf8gACxgAgEgACx"]
+      }
+    ],
+    "lowBlocking": true
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "palette": [
+    {
+      "color": "#efe6c8",
+      "param": true,
+      "name": "wax"
+    },
+    {
+      "color": "#ffe08a",
+      "param": true,
+      "name": "flame"
+    },
+    {
+      "color": "#ffc23a"
+    },
+    {
+      "color": "#fff2b0"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [1.6, 0.1, 1.6],
+      "at": [0, 0.05, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.35, 1.2, 0.35],
+      "at": [0, 0.6, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.35, 0.8, 0.35],
+      "at": [0.5, 0.4, 0.3],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.35, 0.6, 0.35],
+      "at": [-0.4, 0.3, 0.4],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.35, 1, 0.35],
+      "at": [0.2, 0.5, -0.5],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "flowingSurface",
+      "size": [1.18, 1.1, 1.18],
+      "at": [0, 1.2, -0.1],
+      "turn": [0, 0, 0],
+      "color": 2,
+      "surface": "flame",
+      "ramp": 3,
+      "dissolve": {
+        "end": 0.5,
+        "edges": 0.6
+      },
+      "sway": {
+        "reach": 0.03
+      },
+      "speed": 1.6,
+      "tubes": ["AAgAgAgBAMgAgCgBAOgAgDgBAHgAgEgBAEgAgFgBAA", "AAgAgAgBAJgAgBgBAKgAgCgBAFgAgDgBADgAgEgBAA", "AAgAgAgBAIgAgBgBAJgAgCgBAFgAgDgBADgAgEgBAA", "AAgFf8gEAMgFf-gEAOgFf_gEAHgFgAgEAEgFgBgEAA", "AAgFf8gEAJgFf9gEAKgFf-gEAFgFf_gEADgFgAgEAA", "AAgFf8gFAIgFf9gEAJgFf-gEAFgFf_gEADgFgAgEAA", "AAf8f6gFAMf8f8gFAOf8f9gFAHf8f-gFAEf8f_gFAA", "AAf8f6gFAJf8f7gFAKf8f8gFAFf8f9gFADf8f-gFAA", "AAf8f6gFAIf8f7gFAJf8f8gFAFf8f9gFADf8f-gFAA", "AAgCf-f8AMgCgAf8AOgCgBf8AHgCgCf8AEgCgDf8AA", "AAgBf-f8AJgCf_f8AKgCgAf8AFgCgBf8ADgCgCf8AA", "AAgCf-f8AIgCf_f8AJgCgAf8AFgCgBf8ADgCgCf8AA"]
+    }
+  ],
+  "blocksSight": false,
+  "light": {
+    "color": "#ffad5c",
+    "motion": "flicker",
+    "radius": 16,
+    "strength": 0.9,
+    "at": [0.1, 1.1, 0.05]
+  },
+  "footprint": {
+    "rect": [1.6, 1.6]
+  },
+  "height": 1.75,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "size": [1.6, 0.1, 1.6],
+        "at": [0, 0.05, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.35, 1.2, 0.35],
+        "at": [0, 0.6, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.35, 0.8, 0.35],
+        "at": [0.5, 0.4, 0.3],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.35, 0.6, 0.35],
+        "at": [-0.4, 0.3, 0.4],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.35, 1, 0.35],
+        "at": [0.2, 0.5, -0.5],
+        "turn": [0, 0, 0]
+      }
+    ],
+    "blocksSight": false
+  }
+}

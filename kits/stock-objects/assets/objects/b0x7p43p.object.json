@@ -1,0 +1,164 @@
+{
+  "palette": [
+    {
+      "color": "#fff0dc",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#b87267",
+      "param": true,
+      "name": "leaves"
+    },
+    {
+      "color": "#e8f0d0",
+      "param": true,
+      "name": "green leaves"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [3.26, 12.1, 3.27],
+      "at": [0.8, 4.1, -0.8],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAf4fDgIA5f4fXgIA5f4fcgIAkf4fhgIAff4fmgHAdf4fsgHAdf5fxgHAdf5f2gHAcf5f8gHAcf5gBgHAcf5gHgHAbf5gMgHAbf6gSgGANf6gYgGAMf6gegGAMf6gkgGAMf6gqgGAMf7gwgGAM", "ABf5gMgHAYf7gPgFARf8gRgGAPf_gTgFANgAgVgCAMgBgXf7ALgGgZf3AKgJgbf6AJgJgcf2AI", "ACgJgcf2AMgKgff0AIgKggfyAFgLgifwAF", "ACgJgbf6AMgLgdf7AIgOgff7AFgQggf8AF", "ACgGgZf3AMgJgbf4AIgLgdf4AFgOgef4AF", "ABf7gwgGAMf7g1gGAIf7g5gGAFf7g8gGAF", "ABf6gqgGAMf6gvgGAIf7gzgGAFf7g3gGAF", "ABf6gkgGAMf6gpgGAIf6gtgGAFf6gxgGAF", "ABf5fagHATf8fWgFAMf-fTgCAE", "ABf4fagJATf4fWgNAMf4fTgQAE", "ABf3fagIATfzfWgHAMfwfTgHAE"],
+      "bark": "ridged"
+    },
+    {
+      "type": "cards",
+      "size": [10.59, 8.87, 10.87],
+      "at": [0.9, 9.3, -0.2],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "sheet": "autumn",
+      "kinds": [
+        {
+          "cell": 0,
+          "size": [10, 10],
+          "pivot": "middle"
+        },
+        {
+          "cell": 1,
+          "size": [10, 10],
+          "pivot": "middle"
+        },
+        {
+          "cell": 2,
+          "size": [10, 10],
+          "pivot": "middle"
+        },
+        {
+          "cell": 3,
+          "size": [10, 10],
+          "pivot": "middle"
+        },
+        {
+          "cell": 0,
+          "size": [10, 13],
+          "pivot": "top"
+        },
+        {
+          "cell": 1,
+          "size": [10, 13],
+          "pivot": "top"
+        },
+        {
+          "cell": 2,
+          "size": [10, 13],
+          "pivot": "top"
+        },
+        {
+          "cell": 3,
+          "size": [10, 13],
+          "pivot": "top"
+        }
+      ],
+      "crown": [-0.6, -0.9, 0],
+      "cards": ["L_oDQRBtdgAEDoCwIPNmFEb7n7vvrf_hAL9oCPthNgmAcA37wTIfbzAT9H-wG8OeLAUA4EwHGuFdA"]
+    },
+    {
+      "type": "cards",
+      "size": [10.31, 8.47, 8.41],
+      "at": [1.9, 7.4, -2.2],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "sheet": "autumn",
+      "kinds": [
+        {
+          "cell": 0,
+          "size": [10, 10],
+          "pivot": "middle"
+        },
+        {
+          "cell": 1,
+          "size": [10, 10],
+          "pivot": "middle"
+        },
+        {
+          "cell": 2,
+          "size": [10, 10],
+          "pivot": "middle"
+        },
+        {
+          "cell": 3,
+          "size": [10, 10],
+          "pivot": "middle"
+        },
+        {
+          "cell": 0,
+          "size": [10, 13],
+          "pivot": "top"
+        },
+        {
+          "cell": 1,
+          "size": [10, 13],
+          "pivot": "top"
+        },
+        {
+          "cell": 2,
+          "size": [10, 13],
+          "pivot": "top"
+        },
+        {
+          "cell": 3,
+          "size": [10, 13],
+          "pivot": "top"
+        }
+      ],
+      "crown": [-0.2, -0.7, 0.4],
+      "cards": ["MDoAwEN_R2DD-YDv5i9h7AT8H8wAswxcAUA3_v5YP0nA"]
+    }
+  ],
+  "lowBlocking": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [3.96, 3.84]
+  },
+  "height": 13.74,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [0.8, 4.1, -0.8],
+        "turn": [0, 0, 0],
+        "tubes": ["AAf4fDgIA5f4fXgIA5f4fcgIAkf4fhgIAff4fmgHAdf4fsgHAdf5fxgHAdf5f2gHAcf5f8gHAcf5gBgHAcf5gHgHAbf5gMgHAbf6gSgGANf6gYgGAMf6gegGAMf6gkgGAMf6gqgGAMf7gwgGAM"]
+      },
+      {
+        "type": "cards",
+        "size": [10.59, 8.87, 10.87],
+        "at": [0.9, 9.3, -0.2],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cards",
+        "size": [10.31, 8.47, 8.41],
+        "at": [1.9, 7.4, -2.2],
+        "turn": [0, 0, 0]
+      }
+    ],
+    "lowBlocking": true
+  }
+}

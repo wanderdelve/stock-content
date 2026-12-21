@@ -1,0 +1,66 @@
+{
+  "palette": [
+    {
+      "color": "#ffffff",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#ffffff",
+      "param": true,
+      "name": "leaves"
+    },
+    {
+      "color": "#c8ac80",
+      "param": true,
+      "name": "cut wood"
+    },
+    {
+      "color": "#7a6448",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [7.12, 11.5, 8.55],
+      "at": [-0.2, 4.3, 0.6],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAgCfGf6FVgCfVf6FPgCfgf6ESgCfrf7DtgCf2f7DVgDgAf8DFgDgLf8C7gDgWf9C0", "ABgEfpfzBwgKfafkBGgPfRfWAT", "ABgJfpf9BwgWfagBBGgifRgGAT", "ABf-fpgABwf2fagPBGfufRgdAT", "ABf7fpf3BwftfafvBGfefRfoAT", "ABgBgQgJA0gAgWgKAdgAgbgMAE", "ABgKgQgDA7gLglgEAggLg5gFAE", "ABgNgRf9AqgNgZf9AXgOghf9AE", "ABgIgRf0A2gJgbf0AdgJgkfzAE", "ABgAgRfvAsgAgcfvAYgAgmfvAE", "ABf8gRf4Ayf7gaf4Acf7gkf4AE", "ABf4gRf7Axf5gXf7Abf5gcf7AE", "ABf8gRgEAzf8gigEAcf8gzgFAE", "ABgCf4f7BJgRgSgoAq"],
+      "bark": "swamp"
+    },
+    {
+      "type": "tubes",
+      "size": [3.06, 0.8, 3.06],
+      "at": [0.1, 5.9, 0.2],
+      "turn": [0, 0, 0],
+      "color": 3,
+      "tubes": ["AAgAf8gACZgAgEgACZ"]
+    }
+  ],
+  "lowBlocking": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [7.58, 10.04]
+  },
+  "height": 10.05,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [-0.2, 4.3, 0.6],
+        "turn": [0, 0, 0],
+        "tubes": ["AAgCfGf6FVgCfVf6FPgCfgf6ESgCfrf7DtgCf2f7DVgDgAf8DFgDgLf8C7gDgWf9C0", "ABgEfpfzBwgKfafkBGgPfRfWAT", "ABgJfpf9BwgWfagBBGgifRgGAT", "ABf-fpgABwf2fagPBGfufRgdAT", "ABf7fpf3BwftfafvBGfefRfoAT", "ABgBgQgJA0gAgWgKAdgAgbgMAE", "ABgKgQgDA7gLglgEAggLg5gFAE", "ABgIgRf0A2gJgbf0AdgJgkfzAE", "ABf8gRf4Ayf7gaf4Acf7gkf4AE", "ABf8gRgEAzf8gigEAcf8gzgFAE", "ABgCf4f7BJgRgSgoAq"]
+      },
+      {
+        "type": "tubes",
+        "at": [0.1, 5.9, 0.2],
+        "turn": [0, 0, 0],
+        "tubes": ["AAgAf8gACZgAgEgACZ"]
+      }
+    ],
+    "lowBlocking": true
+  }
+}

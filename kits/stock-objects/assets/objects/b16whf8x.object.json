@@ -1,0 +1,47 @@
+{
+  "palette": [
+    {
+      "color": "#6a5038",
+      "param": true,
+      "name": "wood"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [0.3, 3.4, 0.2],
+      "at": [0, 1.6, 0],
+      "turn": [-2.373, -2.353, 7.391],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [1.6, 0.3, 0.2],
+      "at": [0, 2.4, 0],
+      "turn": [-2.373, -2.353, 7.391],
+      "color": 0
+    }
+  ],
+  "blocksSight": false,
+  "footprint": {
+    "rect": [1.63, 0.37]
+  },
+  "height": 3.31,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "size": [0.3, 3.4, 0.2],
+        "at": [0, 1.6, 0],
+        "turn": [-2.373, -2.353, 7.391]
+      },
+      {
+        "type": "box",
+        "size": [1.6, 0.3, 0.2],
+        "at": [0, 2.4, 0],
+        "turn": [-2.373, -2.353, 7.391]
+      }
+    ],
+    "blocksSight": false
+  }
+}

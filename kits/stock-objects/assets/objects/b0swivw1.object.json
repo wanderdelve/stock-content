@@ -1,0 +1,81 @@
+{
+  "palette": [
+    {
+      "color": "#e8e0d4",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#e8d8c8",
+      "param": true,
+      "name": "leaves"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [5.16, 25.4, 5.96],
+      "at": [-1.1, 11.2, -1.5],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAgLeBgPCSgLeQgPCSgGekgJBegBe4gDBbf9fNf-BXf6fif5BUf3f3f2BQf0gMfzBMfzgifwBJfxg3fvBFfwhNftBBfuhjfrA-fth4fpBA", "ABfth4fpBGfth_fpAe"],
+      "bark": "palm"
+    },
+    {
+      "type": "cards",
+      "size": [15.89, 14.95, 15.39],
+      "at": [-3.2, 23.4, -3.3],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "sheet": "palm",
+      "kinds": [
+        {
+          "cell": 0,
+          "size": [6, 6],
+          "pivot": "middle"
+        },
+        {
+          "cell": 1,
+          "size": [6, 6],
+          "pivot": "middle"
+        },
+        {
+          "cell": 2,
+          "size": [6, 6],
+          "pivot": "middle"
+        },
+        {
+          "cell": 3,
+          "size": [6, 6],
+          "pivot": "top"
+        }
+      ],
+      "crown": [0.2, -1.3, -0.5],
+      "cards": ["cAYAP1ifUAecA4AP1fP0AYcCIAP3XfcAgcCIAP6SvoAccCIAP8Pf0AecCYAP-M_sATcBYAQCEfsAlcA4AQDB_cAPcAIAQB9fcAdb_YAQC5vUAXb_IAP9yPwARb-oAP8wvQAkb_IAP2ovMAPb_oAP2mvwAVcBX9v_IO8AacBn9v6Ue4AdcBn9v4XvwAEb_X9v8xfcAVcB39v8OfYAZb_n9v4ovQAJcA39wACPoAU"]
+    }
+  ],
+  "lowBlocking": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [4.54, 5.14]
+  },
+  "height": 30.88,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [-1.1, 11.2, -1.5],
+        "turn": [0, 0, 0],
+        "tubes": ["AAgLeBgPCSgLeQgPCSgGekgJBegBe4gDBbf9fNf-BXf6fif5BUf3f3f2BQf0gMfzBMfzgifwBJfxg3fvBFfwhNftBBfuhjfrA-fth4fpBA", "ABfth4fpBGfth_fpAe"]
+      },
+      {
+        "type": "cards",
+        "size": [15.89, 14.95, 15.39],
+        "at": [-3.2, 23.4, -3.3],
+        "turn": [0, 0, 0]
+      }
+    ],
+    "lowBlocking": true
+  }
+}

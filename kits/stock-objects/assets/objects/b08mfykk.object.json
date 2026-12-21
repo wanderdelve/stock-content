@@ -1,0 +1,109 @@
+{
+  "palette": [
+    {
+      "color": "#c22a08",
+      "param": true,
+      "name": "outer"
+    },
+    {
+      "color": "#ff8a1e",
+      "param": true,
+      "name": "fire"
+    },
+    {
+      "color": "#fff2b0",
+      "param": true,
+      "name": "core"
+    },
+    {
+      "color": "#ffc23a",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "flowingSurface",
+      "size": [1.99, 2.13, 1.89],
+      "at": [0, 0.9, -0.1],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "surface": "flame",
+      "ramp": 1,
+      "dissolve": {
+        "end": 0.55,
+        "edges": 0.7
+      },
+      "sway": {
+        "reach": 0.15
+      },
+      "speed": 2.2,
+      "tubes": ["AAgHf3gBAfgGf6gBAjgFf9gCAegFf_gCATgEgCgCAOgEgFgCAJgEgIgCAA", "AAgEf3gHAfgEf6gGAjgDf8gFAegDf_gFATgDgCgEAOgDgEgEAJgDgHgEAA", "AAf8f3gHAff8f6gGAjf8f-gFAef9gBgFATf9gEgEAOf9gHgEAJf9gLgEAA", "AAf5f3gDAff6f6gCAjf7f-gCAef7gBgCATf8gEgBAOf8gIgBAJf8gLgBAA", "AAf6f3f-Aff7f6f-Ajf7f9f-Aef8gBf-ATf8gEf_AOf9gHf_AJf9gKf-AA", "AAgBf3f6AfgBf6f7AjgBf8f8AegBf_f8ATgBgBf9AOgBgEf9AJgBgGf9AA", "AAgHf3f-AfgGf6f-AjgFf9f_AegEgAf_ATgEgDf_AOgEgGf_AJgEgKf_AA"]
+    },
+    {
+      "type": "flowingSurface",
+      "size": [1.43, 2.57, 1.43],
+      "at": [0, 1.2, 0],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "surface": "flame",
+      "ramp": 3,
+      "dissolve": {
+        "end": 0.55,
+        "edges": 0.7
+      },
+      "sway": {
+        "reach": 0.15
+      },
+      "speed": 2.2,
+      "tubes": ["AAgEf0gBAegEf4gBAigDf7gBAdgDf_gBASgDgDgBAOgDgHgBAIgEgKgBAA", "AAgBf0gEAegBf4gEAigBf8gDAdgBgBgDASgBgFgDAOgBgJgDAIgCgNgDAA", "AAf8f0gCAef9f4gCAif9f8gCAdf-gAgCASf-gEgCAOf-gHgCAIf9gLgCAA", "AAf-f0f8Aef-f4f9Aif_f8f9Adf_gBf9ASf_gFf9AOf_gJf9AIf_gNf9AA", "AAgCf0f8AegCf4f9AigCf8f9AdgCgAf-ASgCgDf-AOgCgHf-AIgCgLf9AA"]
+    },
+    {
+      "type": "flowingSurface",
+      "size": [0.78, 3, 0.78],
+      "at": [0, 1.5, 0],
+      "turn": [0, 0, 0],
+      "color": 3,
+      "surface": "flame",
+      "ramp": 2,
+      "dissolve": {
+        "end": 0.55,
+        "edges": 0.7
+      },
+      "sway": {
+        "reach": 0.15
+      },
+      "speed": 2.2,
+      "tubes": ["AAgBfxgBAagBf2gBAdgBf7gBAZgBgAgBAQgBgFgBAMgCgKgBAHgDgPgBAA", "AAf_fxgBAaf_f2gBAdf_f7gBAZf_gAgBAQf_gFgBAMf_gJgBAHf-gOgCAA", "AAgAfxf_AagAf2f_AdgAf7f_AZgAgAf_AQgAgFf_AMf_gJf-AHf_gOf9AA"]
+    },
+    {
+      "type": "cloud",
+      "size": [1.8, 4.96, 1.8],
+      "at": [0, 3.72, 0],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "puff": "ember",
+      "count": 10,
+      "cycle": 3,
+      "motion": "rise",
+      "sizes": [0.15, 0.05],
+      "opacity": 1,
+      "glow": 1
+    }
+  ],
+  "blocksSight": false,
+  "light": {
+    "color": "#ff9a40",
+    "motion": "flicker",
+    "radius": 32,
+    "strength": 1.5,
+    "at": [0, 1.1, 0]
+  },
+  "footprint": {
+    "open": 1
+  },
+  "height": 6.2,
+  "solid": {
+    "pieces": [],
+    "blocksSight": false
+  }
+}

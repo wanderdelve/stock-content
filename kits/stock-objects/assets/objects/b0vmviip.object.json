@@ -1,0 +1,66 @@
+{
+  "palette": [
+    {
+      "color": "#fff0dc",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#ffffff",
+      "param": true,
+      "name": "leaves"
+    },
+    {
+      "color": "#c8ac80",
+      "param": true,
+      "name": "cut wood"
+    },
+    {
+      "color": "#7a6448",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [7.69, 3.6, 6.92],
+      "at": [0.4, 0.3, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAf8fugAFWf8f9gAFUf8gEgAE6f8gMgAEnf8gSgAEZ", "ABgCgIf5BPgOf_frAygbf5feAN", "ABgFgIgEBPgVf_gLAygmf5gTAN", "ABf1gIgGBPfof_gSAyfbf5gdAN", "ABf1gIf5BPfrf_fuAyfgf5fkAN"],
+      "bark": "scaly"
+    },
+    {
+      "type": "tubes",
+      "size": [5.3, 0.8, 5.3],
+      "at": [0, 1.8, 0],
+      "turn": [0, 0, 0],
+      "color": 2,
+      "tubes": ["AAgAf8gAEJgAgEgAEJ"]
+    }
+  ],
+  "lowBlocking": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [8.66, 7.06]
+  },
+  "height": 2.2,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [0.4, 0.3, 0],
+        "turn": [0, 0, 0],
+        "tubes": ["AAf8fugAFWf8f9gAFUf8gEgAE6f8gMgAEnf8gSgAEZ", "ABgCgIf5BPgOf_frAygbf5feAN", "ABgFgIgEBPgVf_gLAygmf5gTAN", "ABf1gIgGBPfof_gSAyfbf5gdAN", "ABf1gIf5BPfrf_fuAyfgf5fkAN"]
+      },
+      {
+        "type": "tubes",
+        "at": [0, 1.8, 0],
+        "turn": [0, 0, 0],
+        "tubes": ["AAgAf8gAEJgAgEgAEJ"]
+      }
+    ],
+    "lowBlocking": true
+  }
+}

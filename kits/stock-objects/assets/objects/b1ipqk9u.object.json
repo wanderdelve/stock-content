@@ -1,0 +1,99 @@
+{
+  "palette": [
+    {
+      "color": "#4a4a4e",
+      "param": true,
+      "name": "iron"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [2.4, 0.12, 2.4],
+      "at": [0, 0.06, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cone",
+      "size": [0.2, 0.5, 0.2],
+      "at": [1.1, 0.35, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cone",
+      "size": [0.2, 0.5, 0.2],
+      "at": [0.843, 0.35, 0.707],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cone",
+      "size": [0.2, 0.5, 0.2],
+      "at": [0.191, 0.35, 1.083],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cone",
+      "size": [0.2, 0.5, 0.2],
+      "at": [-0.55, 0.35, 0.953],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cone",
+      "size": [0.2, 0.5, 0.2],
+      "at": [-1.034, 0.35, 0.376],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cone",
+      "size": [0.2, 0.5, 0.2],
+      "at": [-1.034, 0.35, -0.376],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cone",
+      "size": [0.2, 0.5, 0.2],
+      "at": [-0.55, 0.35, -0.953],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cone",
+      "size": [0.2, 0.5, 0.2],
+      "at": [0.191, 0.35, -1.083],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cone",
+      "size": [0.2, 0.5, 0.2],
+      "at": [0.843, 0.35, -0.707],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 2, 0.1],
+      "at": [1.8, 0.1, 0.5],
+      "turn": [-20, 0, 90],
+      "color": 0
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 2.87
+  },
+  "height": 0.6,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

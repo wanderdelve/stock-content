@@ -1,0 +1,36 @@
+{
+  "palette": [
+    {
+      "color": "#c8a878",
+      "param": true,
+      "name": "shavings"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [2.4, 0.3, 2],
+      "at": [0, 0.05, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [1.2, 0.2, 1],
+      "at": [0.8, 0.05, 0.6],
+      "turn": [0, 0, 0],
+      "color": 0
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 1.78
+  },
+  "height": 0.2,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

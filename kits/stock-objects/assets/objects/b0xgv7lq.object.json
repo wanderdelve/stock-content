@@ -1,0 +1,76 @@
+{
+  "palette": [
+    {
+      "color": "#54524e",
+      "param": true,
+      "name": "stone"
+    },
+    {
+      "color": "#6a1a1a",
+      "param": true,
+      "name": "blood"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [6, 3, 3],
+      "at": [0, 1.5, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "wedge",
+      "size": [6, 0.5, 3],
+      "at": [0, 3.25, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [1.3, 0.1, 1.8],
+      "at": [0, 3.125, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [0.4, 2, 0.1],
+      "at": [0.8, 2, 1.52],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "footprint": {
+    "rect": [6, 3.14]
+  },
+  "height": 3.5,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "size": [6, 3, 3],
+        "at": [0, 1.5, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "wedge",
+        "size": [6, 0.5, 3],
+        "at": [0, 3.25, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [1.3, 0.1, 1.8],
+        "at": [0, 3.125, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [0.4, 2, 0.1],
+        "at": [0.8, 2, 1.52],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

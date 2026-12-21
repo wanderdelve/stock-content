@@ -1,0 +1,157 @@
+{
+  "palette": [
+    {
+      "color": "#ffffff",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#9cb4a4",
+      "param": true,
+      "name": "leaves"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [7.52, 10.94, 11.34],
+      "at": [0.1, 4.3, -0.8],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAf_fJgIChf_fVgIChf-ffgKBaf9fogNBVf7fxgPBRf9f7gNBMf-gEgKBHf_gNgHBCgBgWgFA-gCgfgCA5gDgof_A0gFgxf9Av", "ABf_gNgHAjgFgQgQAagKgRgZAVgOgRgjAQgTgVgrAM", "ACgTgRgrAGglgVgkAE", "ACgTgRgrAGgcgVg4AE", "ACgTgRgrAGgSgWgdAE", "ABgDgmgAAdf7gof1AVf0gqfpARftgqfdANfmgtfSAK", "AGfmgqfSAGfygsfKAE", "AGfmgqfSAGfagsfRAE", "AGfmgqfSAGfigsfHAE", "ABgFg0f9ATgPg2f8AE", "ABgFg0f9ATf_g2gEAE", "ABgFg0f9ATf4g2gFAE"],
+      "bark": "cloudpine"
+    },
+    {
+      "type": "cards",
+      "size": [8.84, 7.56, 8.94],
+      "at": [2.1, 6.9, 3.5],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "sheet": "cloudpine",
+      "kinds": [
+        {
+          "cell": 0,
+          "size": [8, 8],
+          "pivot": "middle"
+        },
+        {
+          "cell": 1,
+          "size": [6, 6],
+          "pivot": "middle"
+        },
+        {
+          "cell": 2,
+          "size": [5, 5],
+          "pivot": "middle"
+        },
+        {
+          "cell": 3,
+          "size": [8, 8],
+          "pivot": "middle"
+        }
+      ],
+      "crown": [-0.1, -0.3, 0],
+      "cards": ["D_4BwAhMfAAL6X_v5sggAAL83_vslgcAAMA3_vpeQsAAMEX_vxXQsAAMF3_wAQA4AAMEX_wPJAwAAMA3_wYBw4AAL9H_wV6xEAAL6X_wJzgYAAb_39wA9EAAHT_4DQCUQz2bT_4DQCvAMPZ"]
+    },
+    {
+      "type": "cards",
+      "size": [8.79, 7.76, 8.79],
+      "at": [-2.3, 9.8, -5.1],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "sheet": "cloudpine",
+      "kinds": [
+        {
+          "cell": 0,
+          "size": [8, 8],
+          "pivot": "middle"
+        },
+        {
+          "cell": 1,
+          "size": [6, 6],
+          "pivot": "middle"
+        },
+        {
+          "cell": 2,
+          "size": [5, 5],
+          "pivot": "middle"
+        },
+        {
+          "cell": 3,
+          "size": [8, 8],
+          "pivot": "middle"
+        }
+      ],
+      "crown": [-0.2, -0.8, -0.3],
+      "cards": ["D_n-P91sXAAMCX9QOGAwAAL_H9QS_A8AAL739QL3w4AAL6X9P_wwkAAL7X9PxphEAAL-X9Ppig0AAMB39Pqbg0AAMEX9P1UQoAAMEn9QDNQ4AAb_n7P9Z0AABUBoAwG8w_8cUBoAwGNgYOj"]
+    },
+    {
+      "type": "cards",
+      "size": [8.51, 7.21, 7.84],
+      "at": [0.9, 10.5, -1.1],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "sheet": "cloudpine",
+      "kinds": [
+        {
+          "cell": 0,
+          "size": [8, 8],
+          "pivot": "middle"
+        },
+        {
+          "cell": 1,
+          "size": [6, 6],
+          "pivot": "middle"
+        },
+        {
+          "cell": 2,
+          "size": [5, 5],
+          "pivot": "middle"
+        },
+        {
+          "cell": 3,
+          "size": [8, 8],
+          "pivot": "middle"
+        }
+      ],
+      "crown": [-0.3, -0.6, 0],
+      "cards": ["D_X_wA5MHAAMAH-QSBxAAAL83-QQ6gkAAL63-QGzgoAAL63-P5sQoAAL9H-PwlRAAAMAH-PueAYAAMC3-P0XA0AAMD3-QAPw4AAMC3-QMIxAAAb_X8QAk0AAAUCYBP-dwYOeUCYBP-UPryYT9oBQC-fwPWT9oBQCGfIHb"]
+    }
+  ],
+  "lowBlocking": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [7.68, 9.68]
+  },
+  "height": 14.11,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [0.1, 4.3, -0.8],
+        "turn": [0, 0, 0],
+        "tubes": ["AAf_fJgIChf_fVgIChf-ffgKBaf9fogNBVf7fxgPBRf9f7gNBMf-gEgKBHf_gNgHBCgBgWgFA-gCgfgCA5gDgof_A0gFgxf9Av"]
+      },
+      {
+        "type": "cards",
+        "size": [8.84, 7.56, 8.94],
+        "at": [2.1, 6.9, 3.5],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cards",
+        "size": [8.79, 7.76, 8.79],
+        "at": [-2.3, 9.8, -5.1],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cards",
+        "size": [8.51, 7.21, 7.84],
+        "at": [0.9, 10.5, -1.1],
+        "turn": [0, 0, 0]
+      }
+    ],
+    "lowBlocking": true
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "palette": [
+    {
+      "color": "#ffffff",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#ffffff",
+      "param": true,
+      "name": "leaves"
+    },
+    {
+      "color": "#c8ac80",
+      "param": true,
+      "name": "cut wood"
+    },
+    {
+      "color": "#7a6448",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [3.48, 8.5, 4.33],
+      "at": [0, 2.8, 0.4],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAgAfVf8CugAfkf8CsgAfsf8CbgAfzf9CRgAf7f9CKgBgDf9CGgBgLf-CCgBgSf-CA", "ABgBgOgEApgBgUgFAWgCgZgFAE", "ABgHgOgBAdgHgVgCAQgHgcgCAE", "ABgHgPf4AkgHgTf4AUgHgXf4AE", "ABf9gPf3Alf9gUf3AVf8gaf3AE", "ABf4gOgCAof5gcgCAWf5gqgDAE", "ABgBgEf9Avf_gMgVAb"],
+      "bark": "palm"
+    },
+    {
+      "type": "tubes",
+      "size": [2.18, 0.8, 2.18],
+      "at": [0.1, 4.1, 0.2],
+      "turn": [0, 0, 0],
+      "color": 3,
+      "tubes": ["AAgAf8gABtgAgEgABt"]
+    }
+  ],
+  "lowBlocking": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [3.48, 5.54]
+  },
+  "height": 7.05,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [0, 2.8, 0.4],
+        "turn": [0, 0, 0],
+        "tubes": ["AAgAfVf8CugAfkf8CsgAfsf8CbgAfzf9CRgAf7f9CKgBgDf9CGgBgLf-CCgBgSf-CA"]
+      },
+      {
+        "type": "tubes",
+        "at": [0.1, 4.1, 0.2],
+        "turn": [0, 0, 0],
+        "tubes": ["AAgAf8gABtgAgEgABt"]
+      }
+    ],
+    "lowBlocking": true
+  }
+}

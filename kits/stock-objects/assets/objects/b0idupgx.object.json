@@ -1,0 +1,41 @@
+{
+  "palette": [
+    {
+      "color": "#a8acb0",
+      "param": true,
+      "name": "steel"
+    },
+    {
+      "color": "#5c4630",
+      "param": true,
+      "name": "wood"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [3, 0.1, 0.25],
+      "at": [-1.258, 0.06, -0.062],
+      "turn": [103.088, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.15, 0.12, 0.9],
+      "at": [-0.918, 0.08, 1.399],
+      "turn": [103.088, 0, 0],
+      "color": 1
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 2.28
+  },
+  "height": 0.14,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

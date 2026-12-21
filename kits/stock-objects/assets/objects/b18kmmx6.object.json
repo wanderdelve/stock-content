@@ -1,0 +1,64 @@
+{
+  "palette": [
+    {
+      "color": "#e0d4b0",
+      "param": true,
+      "name": "ivory"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [1, 12, 1],
+      "at": [-3.6, 5, 0],
+      "turn": [0, 0, -22],
+      "color": 0,
+      "taper": 0.2
+    },
+    {
+      "type": "cylinder",
+      "size": [1, 12, 1],
+      "at": [3.6, 5, 0],
+      "turn": [0, 0, 22],
+      "color": 0,
+      "taper": 0.2
+    },
+    {
+      "type": "sphere",
+      "size": [4, 1.2, 3],
+      "at": [0, 0.3, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    }
+  ],
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [12.62, 3]
+  },
+  "height": 10.75,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "size": [1, 12, 1],
+        "at": [-3.6, 5, 0],
+        "turn": [0, 0, -22],
+        "taper": 0.2
+      },
+      {
+        "type": "cylinder",
+        "size": [1, 12, 1],
+        "at": [3.6, 5, 0],
+        "turn": [0, 0, 22],
+        "taper": 0.2
+      },
+      {
+        "type": "sphere",
+        "size": [4, 1.2, 3],
+        "at": [0, 0.3, 0],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

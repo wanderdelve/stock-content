@@ -1,0 +1,52 @@
+{
+  "palette": [
+    {
+      "color": "#30145a",
+      "param": true,
+      "name": "rift"
+    },
+    {
+      "color": "#c080ff",
+      "param": true,
+      "name": "edge"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [0.3, 11, 3],
+      "at": [0, 5.8, 0],
+      "turn": [0, 0, 8],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [0.5, 9.6, 2],
+      "at": [0, 5.8, 0],
+      "turn": [0, 0, 8],
+      "color": 0
+    }
+  ],
+  "blocksSight": false,
+  "footprint": {
+    "rect": [1.83, 3]
+  },
+  "height": 11.27,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "size": [0.3, 11, 3],
+        "at": [0, 5.8, 0],
+        "turn": [0, 0, 8]
+      },
+      {
+        "type": "box",
+        "size": [0.5, 9.6, 2],
+        "at": [0, 5.8, 0],
+        "turn": [0, 0, 8]
+      }
+    ],
+    "blocksSight": false
+  }
+}

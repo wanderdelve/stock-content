@@ -1,0 +1,95 @@
+{
+  "palette": [
+    {
+      "color": "#c22a08",
+      "param": true,
+      "name": "outer"
+    },
+    {
+      "color": "#ff8a1e",
+      "param": true,
+      "name": "fire"
+    },
+    {
+      "color": "#fff2b0",
+      "param": true,
+      "name": "core"
+    },
+    {
+      "color": "#ffc23a",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "flowingSurface",
+      "size": [0.64, 0.87, 0.64],
+      "at": [0, 0.4, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "surface": "flame",
+      "ramp": 1,
+      "dissolve": {
+        "end": 0.55,
+        "edges": 0.7
+      },
+      "sway": {
+        "reach": 0.05
+      },
+      "speed": 0.8516129032258065,
+      "tubes": ["AAgCf8gBAKgCf9gBAMgCf-gBAKgBgAgBAGgBgBgBAFgBgCgBADgBgDgBAA", "AAgBf8gCAKgAf9gCAMgAf_gCAKgAgAgCAGgAgBgBAFgAgDgBADgAgEgBAA", "AAf_f8gCAKf_f9gCAMf_f_gCAKf_gAgBAGf_gBgBAFf_gDgBADf_gEgBAA", "AAf-f8gBAKf-f9gBAMf-f-gBAKf_f_gBAGf_gAgBAFf_gCgBADf_gDgBAA", "AAf-f8f-AKf_f9f-AMf_f-f_AKf_f_f_AGf_gAf_AFf_gBf_ADf_gDf_AA", "AAgAf8f-AKgAf9f-AMgAf-f-AKgAf_f-AGgAgAf_AFgAgBf_ADgAgCf_AA", "AAgCf8f-AKgCf9f_AMgBf-f_AKgBf_f_AGgBgBf_AFgBgCf_ADgBgDf_AA"]
+    },
+    {
+      "type": "flowingSurface",
+      "size": [0.42, 1, 0.42],
+      "at": [0, 0.5, 0],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "surface": "flame",
+      "ramp": 3,
+      "dissolve": {
+        "end": 0.55,
+        "edges": 0.7
+      },
+      "sway": {
+        "reach": 0.05
+      },
+      "speed": 0.8516129032258065,
+      "tubes": ["AAgBf7gBAKgBf9gBALgBf-gBAKgBgAgBAGgBgBgBAFgBgDgBADgBgEgBAA", "AAgAf7gBAKgAf8gBALgAf-gBAKgAf_gBAGgAgBgBAFgAgCgBADgAgEgBAA", "AAf_f7gAAKf_f9gAALf_f-gAAKf_gAgAAGf_gCgAAFf_gDgAADf_gFgAAA", "AAf_f7f_AKf_f9f_ALf_f-f_AKf_gAf_AGf_gCf_AFf_gEf_ADf_gFf_AA", "AAgBf7f_AKgBf9f_ALgBf-f_AKgBgAf_AGgBgCf_AFgBgEf_ADgBgFf_AA"]
+    },
+    {
+      "type": "flowingSurface",
+      "size": [0.22, 1.2, 0.24],
+      "at": [0, 0.6, 0],
+      "turn": [0, 0, 0],
+      "color": 3,
+      "surface": "flame",
+      "ramp": 2,
+      "dissolve": {
+        "end": 0.55,
+        "edges": 0.7
+      },
+      "sway": {
+        "reach": 0.05
+      },
+      "speed": 0.8516129032258065,
+      "tubes": ["AAgAf6gAAJgAf8gAAKgAf-gAAIgAf_gAAFgAgBgAAEgBgDgAACgBgFgBAA", "AAgAf6gAAJgAf8gAAKgAf-gAAIgAgAgAAFgAgCgAAEgAgEgBACgAgGgBAA", "AAgAf6gAAJgAf8gAAKgAf9gAAIgAf_gAAFgAgBgAAEgAgCf_ACgAgEf_AA"]
+    }
+  ],
+  "blocksSight": false,
+  "light": {
+    "color": "#ff9a40",
+    "motion": "flicker",
+    "radius": 18,
+    "strength": 1,
+    "at": [0, 0.4, 0]
+  },
+  "footprint": {
+    "open": 1
+  },
+  "height": 1.2,
+  "solid": {
+    "pieces": [],
+    "blocksSight": false
+  }
+}

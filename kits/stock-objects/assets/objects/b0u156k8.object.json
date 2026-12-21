@@ -1,0 +1,66 @@
+{
+  "palette": [
+    {
+      "color": "#ffffff",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#ffffff",
+      "param": true,
+      "name": "leaves"
+    },
+    {
+      "color": "#c8ac80",
+      "param": true,
+      "name": "cut wood"
+    },
+    {
+      "color": "#7a6448",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [15.95, 27.6, 15.88],
+      "at": [0, 12.3, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAgAd2gAMagAeFgAMTgAekgBJbgAfDgDH3gAfjgEG_gBgCgGGegBghgHGKgBhAgIF8", "ABfvezgBD5fReTgCCdeyeBgDAq", "ABf5ezfxD5fseTfSCdffeBezAq", "ABgNezf1D5greTfcCdhJeBfDAq", "ABgNezgKD5gneTgeCdhBeBgyAq", "ABf6ezgQD5fueTguCdfjeBhNAq", "ABf8gzglByf8hfgpA_f7iKguAE", "ABgcg0gUCEgfhVgXBIgih2gaAE", "ABgeg1gIB5gghDgJBCgihRgJAE", "ABgLg2frCDgLhgfsBIgLiJfuAE", "ABf0g1f4BxfzhTf5A-fzhwf5AE", "ABfjg1gFBrfhhRgGA7ffhtgHAE", "ABfug0gWBRfuhVgXAtfuh1gZAE"],
+      "bark": "ridged"
+    },
+    {
+      "type": "tubes",
+      "size": [6.46, 0.8, 6.46],
+      "at": [0.1, 17.8, 0.8],
+      "turn": [0, 0, 0],
+      "color": 3,
+      "tubes": ["AAgAf8gAFDgAgEgAFD"]
+    }
+  ],
+  "lowBlocking": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [16.44, 16.24]
+  },
+  "height": 26.1,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [0, 12.3, 0],
+        "turn": [0, 0, 0],
+        "tubes": ["AAgAd2gAMagAeFgAMTgAekgBJbgAfDgDH3gAfjgEG_gBgCgGGegBghgHGKgBhAgIF8", "ABfvezgBD5fReTgCCdeyeBgDAq", "ABf5ezfxD5fseTfSCdffeBezAq", "ABgNezf1D5greTfcCdhJeBfDAq", "ABgNezgKD5gneTgeCdhBeBgyAq", "ABf6ezgQD5fueTguCdfjeBhNAq", "ABf8gzglByf8hfgpA_f7iKguAE", "ABgcg0gUCEgfhVgXBIgih2gaAE", "ABgeg1gIB5gghDgJBCgihRgJAE", "ABgLg2frCDgLhgfsBIgLiJfuAE", "ABf0g1f4BxfzhTf5A-fzhwf5AE", "ABfjg1gFBrfhhRgGA7ffhtgHAE", "ABfug0gWBRfuhVgXAtfuh1gZAE"]
+      },
+      {
+        "type": "tubes",
+        "at": [0.1, 17.8, 0.8],
+        "turn": [0, 0, 0],
+        "tubes": ["AAgAf8gAFDgAgEgAFD"]
+      }
+    ],
+    "lowBlocking": true
+  }
+}

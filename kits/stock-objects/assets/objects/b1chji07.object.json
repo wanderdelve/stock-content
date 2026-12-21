@@ -1,0 +1,46 @@
+{
+  "palette": [
+    {
+      "color": "#c4baa6",
+      "param": true,
+      "name": "bleached wood"
+    },
+    {
+      "color": "#a8a090",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [25.52, 3.87, 4.41],
+      "at": [0, 1.6, -0.2],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAeBgAgCCafAgBgCChgAgBgECnhAgAf_Cth_gAgCCz", "AAhGgAgCA9hDgKf1A3hAgMfvAr", "AAgRgAgCA-gTgLfyA4gVgNfsAs"],
+      "sides": 8,
+      "tile": {
+        "image": "bigrain0",
+        "every": 2.5,
+        "jitter": 0.15
+      }
+    }
+  ],
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [29.27, 5.35]
+  },
+  "height": 3.54,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [0, 1.6, -0.2],
+        "turn": [0, 0, 0],
+        "tubes": ["AAeBgAgCCafAgBgCChgAgBgECnhAgAf_Cth_gAgCCz", "AAhGgAgCA9hDgKf1A3hAgMfvAr", "AAgRgAgCA-gTgLfyA4gVgNfsAs"],
+        "sides": 8
+      }
+    ]
+  }
+}

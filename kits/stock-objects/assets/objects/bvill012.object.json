@@ -1,0 +1,51 @@
+{
+  "palette": [
+    {
+      "color": "#5c4630",
+      "param": true,
+      "name": "wood"
+    },
+    {
+      "color": "#4a4a4e",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [3.6, 0.3, 3.6],
+      "at": [0, 1.75, 0.4],
+      "turn": [0, 75, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.8, 0.6, 0.8],
+      "at": [0, 1.75, 0.4],
+      "turn": [0, 75, 0],
+      "color": 1
+    }
+  ],
+  "blocksSight": false,
+  "footprint": {
+    "rect": [3.6, 2.02]
+  },
+  "height": 3.53,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "size": [3.6, 0.3, 3.6],
+        "at": [0, 1.75, 0.4],
+        "turn": [0, 75, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.8, 0.6, 0.8],
+        "at": [0, 1.75, 0.4],
+        "turn": [0, 75, 0]
+      }
+    ],
+    "blocksSight": false
+  }
+}

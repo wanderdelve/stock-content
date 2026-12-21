@@ -1,0 +1,63 @@
+{
+  "palette": [
+    {
+      "color": "#6a6a60",
+      "param": true,
+      "name": "pipe"
+    },
+    {
+      "color": "#7a8a60",
+      "param": true,
+      "name": "slime"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [1.8, 3, 1.8],
+      "at": [0, 3, 0],
+      "turn": [90, 0, 90],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [1.2, 0.5, 1.2],
+      "at": [0, 2, 1],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [0.6, 2, 0.1],
+      "at": [0, 1, 1.5],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "footprint": {
+    "rect": [1.8, 3.2]
+  },
+  "height": 3.9,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "size": [1.8, 3, 1.8],
+        "at": [0, 3, 0],
+        "turn": [90, 0, 90]
+      },
+      {
+        "type": "sphere",
+        "size": [1.2, 0.5, 1.2],
+        "at": [0, 2, 1],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [0.6, 2, 0.1],
+        "at": [0, 1, 1.5],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

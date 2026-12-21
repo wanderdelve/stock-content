@@ -1,0 +1,67 @@
+{
+  "palette": [
+    {
+      "color": "#2a3a6a",
+      "param": true,
+      "name": "field"
+    },
+    {
+      "color": "#c8a848",
+      "param": true,
+      "name": "charge"
+    },
+    {
+      "color": "#5c4630",
+      "param": true,
+      "name": "wood"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [2.8, 1.8, 0.12],
+      "at": [0, 6.4, -0.095],
+      "turn": [0, 0, 0],
+      "color": 2
+    },
+    {
+      "type": "pyramid",
+      "size": [2.8, 1.6, 0.12],
+      "at": [0, 4.7, -0.095],
+      "turn": [0, 0, 180],
+      "color": 2
+    },
+    {
+      "type": "box",
+      "size": [2.4, 1.5, 0.12],
+      "at": [0, 6.35, 0.005],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "pyramid",
+      "size": [2.4, 1.4, 0.12],
+      "at": [0, 4.9, 0.005],
+      "turn": [0, 0, 180],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.9, 1.1, 0.1],
+      "at": [0, 5.6, 0.105],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 1.41
+  },
+  "height": 7.3,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

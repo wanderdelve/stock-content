@@ -1,0 +1,85 @@
+{
+  "palette": [
+    {
+      "color": "#c4baa6",
+      "param": true,
+      "name": "bleached wood"
+    },
+    {
+      "color": "#a8a090",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [12.42, 5, 12.53],
+      "at": [0, 1.8, 0.4],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAgAfqf8Fcf_gDf9FIgAgXf8E0", "AAgRgDf_Bogmf4gDBZg7fsgIAv", "AAgFgDgMBggMf4ggBSgVfsg8Ar", "AAfvgDf5Bmfaf4f2BXfEfsfyAu", "AAf-gDfrByf8f4fWBhf6fsfEAz"],
+      "sides": 8,
+      "tile": {
+        "image": "bigrain0",
+        "every": 2.5,
+        "jitter": 0.15
+      }
+    },
+    {
+      "type": "pyramid",
+      "size": [1.994, 0.887, 1.002],
+      "at": [-1.531, 4.104, 1.415],
+      "turn": [140.695, -9.811, -4.568],
+      "color": 1
+    },
+    {
+      "type": "pyramid",
+      "size": [1.769, 0.605, 1.133],
+      "at": [-1.324, 3.963, 1.611],
+      "turn": [347.292, -11.48, -3.152],
+      "color": 1
+    },
+    {
+      "type": "pyramid",
+      "size": [1.89, 0.989, 1.089],
+      "at": [2.016, 4.155, -0.53],
+      "turn": [77.464, -5.611, 9.534],
+      "color": 1
+    }
+  ],
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "circle": 7.33
+  },
+  "height": 4.85,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [0, 1.8, 0.4],
+        "turn": [0, 0, 0],
+        "tubes": ["AAgAfqf8Fcf_gDf9FIgAgXf8E0", "AAgRgDf_Bogmf4gDBZg7fsgIAv", "AAgFgDgMBggMf4ggBSgVfsg8Ar", "AAfvgDf5Bmfaf4f2BXfEfsfyAu", "AAf-gDfrByf8f4fWBhf6fsfEAz"],
+        "sides": 8
+      },
+      {
+        "type": "pyramid",
+        "size": [1.994, 0.887, 1.002],
+        "at": [-1.531, 4.104, 1.415],
+        "turn": [140.695, -9.811, -4.568]
+      },
+      {
+        "type": "pyramid",
+        "size": [1.769, 0.605, 1.133],
+        "at": [-1.324, 3.963, 1.611],
+        "turn": [347.292, -11.48, -3.152]
+      },
+      {
+        "type": "pyramid",
+        "size": [1.89, 0.989, 1.089],
+        "at": [2.016, 4.155, -0.53],
+        "turn": [77.464, -5.611, 9.534]
+      }
+    ]
+  }
+}

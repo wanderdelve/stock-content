@@ -1,0 +1,78 @@
+{
+  "palette": [
+    {
+      "color": "#9a9070",
+      "param": true,
+      "name": "net"
+    },
+    {
+      "color": "#5aa890",
+      "param": true,
+      "name": "floats"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [4, 1.4, 3.4],
+      "at": [0, 0.3, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.4, 0.4, 0.4],
+      "at": [-1, 0.8, 0.8],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.4, 0.4, 0.4],
+      "at": [1.1, 0.8, 0.5],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.4, 0.4, 0.4],
+      "at": [0.2, 0.8, -1],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "blocksSight": false,
+  "footprint": {
+    "rect": [4, 3.4]
+  },
+  "height": 1,
+  "solid": {
+    "pieces": [
+      {
+        "type": "sphere",
+        "size": [4, 1.4, 3.4],
+        "at": [0, 0.3, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [0.4, 0.4, 0.4],
+        "at": [-1, 0.8, 0.8],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [0.4, 0.4, 0.4],
+        "at": [1.1, 0.8, 0.5],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [0.4, 0.4, 0.4],
+        "at": [0.2, 0.8, -1],
+        "turn": [0, 0, 0]
+      }
+    ],
+    "blocksSight": false
+  }
+}

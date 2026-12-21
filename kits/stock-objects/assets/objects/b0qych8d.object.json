@@ -1,0 +1,99 @@
+{
+  "palette": [
+    {
+      "color": "#ffffff",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#ffffff",
+      "param": true,
+      "name": "leaves"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [2.15, 2.37, 2.33],
+      "at": [0.2, 0.8, 0.2],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAgAf1f9AIgFf9f7AGgKgFf5AE", "ABgFf9f7ADgGgBf4ADgIgFf1AC", "AAf-f1gAAIf9f_gEAGf8gHgKAE", "ADf9f_gEADf9gAgIADf9gCgMAC", "AAf9f2f_AIf6gBgDAGf4gMgFAE", "AFf6gBgDADf8gEgGADf-gIgKAC", "AAf_f2f-AIgEgAf8AGgGgLf6AE", "AHgEgAf8ADgDgDf6ADgDgGf3AC", "AAf9f2f_AIf5gBgEAGf2gMgKAE", "AJf5gBgEADf3gEgGADf1gGgIAC"],
+      "bark": "charred"
+    },
+    {
+      "type": "cards",
+      "size": [6.24, 4.64, 6.14],
+      "at": [0.2, 1.8, 0.3],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "sheet": "charred",
+      "kinds": [
+        {
+          "cell": 0,
+          "size": [6, 6],
+          "pivot": "middle"
+        },
+        {
+          "cell": 1,
+          "size": [3, 3],
+          "pivot": "middle"
+        },
+        {
+          "cell": 2,
+          "size": [5, 5],
+          "pivot": "middle"
+        },
+        {
+          "cell": 3,
+          "size": [3, 5],
+          "pivot": "middle"
+        }
+      ],
+      "crown": [-0.2, -0.9, -0.3],
+      "cards": ["ECn_P4RPA3AUCH_P0CPDIAT_H_QJd_DLAT_X_QL3fBMAT-IBQERfDSAT_n_QJt_C7AUBoAv56fB2AEA3_P2gPAmAD9oBQJCfAUAT9X_QHZ_DfA"]
+    }
+  ],
+  "lowBlocking": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "outlines": [
+      [
+        [0.02, -0.08],
+        [0.48, -0.72],
+        [0.98, -0.92],
+        [1.02, -0.92],
+        [1.24, -0.54],
+        [1.24, -0.46],
+        [0.66, -0.14],
+        [0.18, 0.08],
+        [0.02, 0.08]
+      ],
+      [
+        [-0.92, 0.98],
+        [-0.18, 0.02],
+        [-0.02, 0.02],
+        [0.08, 0.12],
+        [0.08, 0.28],
+        [0.02, 1.22],
+        [-0.08, 1.42],
+        [-0.12, 1.42],
+        [-0.84, 1.24],
+        [-0.92, 1.02]
+      ]
+    ]
+  },
+  "height": 4.12,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cards",
+        "size": [6.24, 4.64, 6.14],
+        "at": [0.2, 1.8, 0.3],
+        "turn": [0, 0, 0]
+      }
+    ],
+    "lowBlocking": true
+  }
+}

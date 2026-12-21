@@ -1,0 +1,49 @@
+{
+  "palette": [
+    {
+      "color": "#c9b285",
+      "param": true,
+      "name": "sand"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [5.825, 1.633, 3.594],
+      "at": [0, 0, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [2.185, 0.456, 2.825],
+      "at": [-0.12, 0, 1.091],
+      "turn": [0, 0, 0],
+      "color": 0
+    }
+  ],
+  "blocksSight": false,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [5.83, 5.01]
+  },
+  "height": 0.82,
+  "solid": {
+    "pieces": [
+      {
+        "type": "sphere",
+        "size": [5.825, 1.633, 3.594],
+        "at": [0, 0, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [2.185, 0.456, 2.825],
+        "at": [-0.12, 0, 1.091],
+        "turn": [0, 0, 0]
+      }
+    ],
+    "blocksSight": false
+  }
+}

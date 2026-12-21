@@ -1,0 +1,124 @@
+{
+  "palette": [
+    {
+      "color": "#e8e0cc",
+      "param": true,
+      "name": "face"
+    },
+    {
+      "color": "#b83a2a",
+      "param": true,
+      "name": "rings"
+    },
+    {
+      "color": "#7a5e40",
+      "param": true,
+      "name": "stand"
+    },
+    {
+      "color": "#d8b048",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [4, 0.6, 4],
+      "at": [0, 3.2, 0],
+      "turn": [0, 75, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [3, 0.62, 3],
+      "at": [0, 3.2, 0],
+      "turn": [0, 75, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [2, 0.64, 2],
+      "at": [0, 3.2, 0],
+      "turn": [0, 75, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [1, 0.66, 1],
+      "at": [0, 3.2, 0],
+      "turn": [0, 75, 0],
+      "color": 3
+    },
+    {
+      "type": "box",
+      "size": [0.3, 5, 0.3],
+      "at": [-1.4, 2.4, -0.4],
+      "turn": [0, -15, 0],
+      "color": 2
+    },
+    {
+      "type": "box",
+      "size": [0.3, 5, 0.3],
+      "at": [1.4, 2.4, -0.4],
+      "turn": [0, -15, 0],
+      "color": 2
+    },
+    {
+      "type": "box",
+      "size": [0.3, 4.6, 0.3],
+      "at": [0, 2.1, -1.5],
+      "turn": [0, 30, 0],
+      "color": 2
+    }
+  ],
+  "footprint": {
+    "rect": [4, 5.56]
+  },
+  "height": 5.21,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "size": [4, 0.6, 4],
+        "at": [0, 3.2, 0],
+        "turn": [0, 75, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [3, 0.62, 3],
+        "at": [0, 3.2, 0],
+        "turn": [0, 75, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [2, 0.64, 2],
+        "at": [0, 3.2, 0],
+        "turn": [0, 75, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [1, 0.66, 1],
+        "at": [0, 3.2, 0],
+        "turn": [0, 75, 0]
+      },
+      {
+        "type": "box",
+        "size": [0.3, 5, 0.3],
+        "at": [-1.4, 2.4, -0.4],
+        "turn": [0, -15, 0]
+      },
+      {
+        "type": "box",
+        "size": [0.3, 5, 0.3],
+        "at": [1.4, 2.4, -0.4],
+        "turn": [0, -15, 0]
+      },
+      {
+        "type": "box",
+        "size": [0.3, 4.6, 0.3],
+        "at": [0, 2.1, -1.5],
+        "turn": [0, 30, 0]
+      }
+    ]
+  }
+}

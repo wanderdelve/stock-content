@@ -1,0 +1,47 @@
+{
+  "palette": [
+    {
+      "color": "#c8b060",
+      "param": true,
+      "name": "hay"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [8, 6, 8],
+      "at": [0, 3, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "taper": 0.8
+    },
+    {
+      "type": "cone",
+      "size": [6.6, 4, 6.6],
+      "at": [0, 8, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    }
+  ],
+  "footprint": {
+    "rect": [8, 8]
+  },
+  "height": 10,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "size": [8, 6, 8],
+        "at": [0, 3, 0],
+        "turn": [0, 0, 0],
+        "taper": 0.8
+      },
+      {
+        "type": "cone",
+        "size": [6.6, 4, 6.6],
+        "at": [0, 8, 0],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "palette": [
+    {
+      "color": "#3a5a3a",
+      "param": true,
+      "name": "cloth"
+    },
+    {
+      "color": "#c8a860",
+      "param": true,
+      "name": "border"
+    },
+    {
+      "color": "#8a6a44",
+      "param": true,
+      "name": "wood"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [0.2, 2.6, 0.2],
+      "at": [0, 9.1, 0.05],
+      "turn": [0, 0, 90],
+      "color": 2
+    },
+    {
+      "type": "box",
+      "size": [2, 5.5, 0.1],
+      "at": [0, 6.35, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [1.4, 4.9, 0.1],
+      "at": [0, 6.35, 0.05],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cone",
+      "size": [0.8, 1, 0.8],
+      "at": [0, 3.1, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cone",
+      "size": [0.2, 0.6, 0.2],
+      "at": [-0.7, 3.4, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cone",
+      "size": [0.2, 0.6, 0.2],
+      "at": [0.7, 3.4, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 1
+  },
+  "height": 9.2,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

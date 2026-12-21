@@ -1,0 +1,67 @@
+{
+  "palette": [
+    {
+      "color": "#b09068",
+      "param": true,
+      "name": "block"
+    },
+    {
+      "color": "#a8acb0",
+      "param": true,
+      "name": "cleaver"
+    },
+    {
+      "color": "#a85a4a",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [2.6, 3, 2.6],
+      "at": [0, 1.5, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [1, 0.1, 0.5],
+      "at": [0.2, 3.04, 0.1],
+      "turn": [30, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.9, 0.3, 0.7],
+      "at": [-0.5, 3.1, -0.4],
+      "turn": [0, 0, 0],
+      "color": 2
+    }
+  ],
+  "footprint": {
+    "rect": [2.6, 2.6]
+  },
+  "height": 3.25,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "size": [2.6, 3, 2.6],
+        "at": [0, 1.5, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [1, 0.1, 0.5],
+        "at": [0.2, 3.04, 0.1],
+        "turn": [30, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [0.9, 0.3, 0.7],
+        "at": [-0.5, 3.1, -0.4],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

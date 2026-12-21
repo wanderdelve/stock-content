@@ -1,0 +1,55 @@
+{
+  "palette": [
+    {
+      "color": "#5c4630",
+      "param": true,
+      "name": "wood"
+    },
+    {
+      "color": "#e0d6b8",
+      "param": true,
+      "name": "sail"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [0.9, 48, 0.9],
+      "at": [0, 19.5, 0],
+      "turn": [0, 0, 90],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [44, 9.6, 0.15],
+      "at": [0, 14.5, 0.8],
+      "turn": [0, 10, 0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [44, 9.6, 0.15],
+      "at": [0, 5.1, 0.8],
+      "turn": [0, -10, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.2, 44, 0.2],
+      "at": [0, 0.4, 0],
+      "turn": [0, 0, 90],
+      "color": 0
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 22.07
+  },
+  "height": 19.95,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

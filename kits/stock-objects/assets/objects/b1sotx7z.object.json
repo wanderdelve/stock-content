@@ -1,0 +1,88 @@
+{
+  "palette": [
+    {
+      "color": "#8a4a7a",
+      "param": true,
+      "name": "potion"
+    },
+    {
+      "color": "#4a8a6a",
+      "param": true,
+      "name": "potion"
+    },
+    {
+      "color": "#c84a40",
+      "param": true,
+      "name": "potion"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [0.455, 0.455, 0.455],
+      "at": [-0.089, 0.228, 0.338],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.159, 0.273, 0.159],
+      "at": [-0.089, 0.524, 0.338],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.471, 0.471, 0.471],
+      "at": [0.358, 0.235, 0.237],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.165, 0.283, 0.165],
+      "at": [0.358, 0.542, 0.237],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.53, 0.53, 0.53],
+      "at": [-0.356, 0.265, -0.042],
+      "turn": [0, 0, 0],
+      "color": 2
+    },
+    {
+      "type": "cylinder",
+      "size": [0.186, 0.318, 0.186],
+      "at": [-0.356, 0.61, -0.042],
+      "turn": [0, 0, 0],
+      "color": 2
+    },
+    {
+      "type": "sphere",
+      "size": [0.482, 0.482, 0.482],
+      "at": [-0.08, 0.241, -0.221],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.169, 0.289, 0.169],
+      "at": [-0.08, 0.554, -0.221],
+      "turn": [0, 0, 0],
+      "color": 0
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 0.76
+  },
+  "height": 0.77,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

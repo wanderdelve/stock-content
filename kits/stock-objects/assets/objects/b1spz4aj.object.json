@@ -1,0 +1,118 @@
+{
+  "palette": [
+    {
+      "color": "#8a6a44",
+      "param": true,
+      "name": "wood"
+    },
+    {
+      "color": "#6a5034",
+      "param": false
+    },
+    {
+      "color": "#120d0a",
+      "param": false
+    },
+    {
+      "color": "#201712",
+      "param": false
+    },
+    {
+      "color": "#29231b",
+      "param": false
+    },
+    {
+      "color": "#2a3227",
+      "param": false
+    },
+    {
+      "color": "#402c1b",
+      "param": false
+    },
+    {
+      "color": "#333c2f",
+      "param": false
+    },
+    {
+      "color": "#4a3522",
+      "param": false
+    },
+    {
+      "color": "#593d29",
+      "param": false
+    },
+    {
+      "color": "#42483b",
+      "param": false
+    },
+    {
+      "color": "#4d5344",
+      "param": false
+    },
+    {
+      "color": "#624c3b",
+      "param": false
+    },
+    {
+      "color": "#6f6053",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [2.32, 0.16, 0.16],
+      "at": [0, 4.02, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [2.32, 0.16, 0.16],
+      "at": [0, 6.78, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.16, 2.6, 0.16],
+      "at": [-1.08, 5.4, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.16, 2.6, 0.16],
+      "at": [1.08, 5.4, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [2, 2.6, 0.1],
+      "at": [0, 5.4, -0.03],
+      "turn": [0, 0, 0],
+      "color": 2,
+      "decals": [
+        {
+          "image": "bilru1te",
+          "face": "0,0,1",
+          "at": [0.5, 0.5],
+          "size": [2, 2.6],
+          "turn": 0
+        }
+      ]
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 1.16
+  },
+  "height": 6.86,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

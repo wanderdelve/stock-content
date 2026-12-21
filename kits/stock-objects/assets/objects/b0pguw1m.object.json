@@ -1,0 +1,120 @@
+{
+  "palette": [
+    {
+      "color": "#7a6a54",
+      "param": true,
+      "name": "planks"
+    },
+    {
+      "color": "#5c4630",
+      "param": true,
+      "name": "wood"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [8, 0.4, 16],
+      "at": [0, 5.8, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tile": {
+        "image": "biplank0",
+        "every": 3,
+        "jitter": 0.15
+      }
+    },
+    {
+      "type": "cylinder",
+      "size": [0.9, 7, 0.9],
+      "at": [-3.6, 3.5, -7],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.9, 7, 0.9],
+      "at": [-3.6, 3.5, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.9, 7, 0.9],
+      "at": [-3.6, 3.5, 7],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.9, 7, 0.9],
+      "at": [3.6, 3.5, -7],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.9, 7, 0.9],
+      "at": [3.6, 3.5, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.9, 7, 0.9],
+      "at": [3.6, 3.5, 7],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "footprint": {
+    "rect": [8.1, 16]
+  },
+  "height": 7,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "size": [8, 0.4, 16],
+        "at": [0, 5.8, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.9, 7, 0.9],
+        "at": [-3.6, 3.5, -7],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.9, 7, 0.9],
+        "at": [-3.6, 3.5, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.9, 7, 0.9],
+        "at": [-3.6, 3.5, 7],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.9, 7, 0.9],
+        "at": [3.6, 3.5, -7],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.9, 7, 0.9],
+        "at": [3.6, 3.5, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.9, 7, 0.9],
+        "at": [3.6, 3.5, 7],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

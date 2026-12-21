@@ -1,0 +1,62 @@
+{
+  "palette": [
+    {
+      "color": "#e0d0a8",
+      "param": true,
+      "name": "paper"
+    },
+    {
+      "color": "#b84a3a",
+      "param": true,
+      "name": "ties"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [0.28, 1.476, 0.28],
+      "at": [-0.064, 0.15, 0.069],
+      "turn": [48.783, 0, 90],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.28, 1.435, 0.28],
+      "at": [-0.021, 0.41, -0.035],
+      "turn": [87.814, 0, 90],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.28, 1.228, 0.28],
+      "at": [-0.12, 0.67, -0.353],
+      "turn": [170.053, 0, 90],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.28, 1.317, 0.28],
+      "at": [0.246, 0.15, -0.226],
+      "turn": [175.934, 0, 90],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.28, 1.373, 0.28],
+      "at": [-0.032, 0.41, -0.24],
+      "turn": [111.869, 0, 90],
+      "color": 0
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 0.97
+  },
+  "height": 0.81,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "palette": [
+    {
+      "color": "#e8dcc0",
+      "param": true,
+      "name": "stems"
+    },
+    {
+      "color": "#9a6a3a",
+      "param": true,
+      "name": "caps"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [0.227, 0.79, 0.227],
+      "at": [0.883, 0.395, 0.024],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "taper": 0.85
+    },
+    {
+      "type": "sphere",
+      "size": [0.597, 0.358, 0.597],
+      "at": [0.883, 0.79, 0.024],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.238, 0.558, 0.238],
+      "at": [-0.309, 0.279, 0.937],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "taper": 0.85
+    },
+    {
+      "type": "sphere",
+      "size": [0.628, 0.377, 0.628],
+      "at": [-0.309, 0.558, 0.937],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.19, 0.305, 0.19],
+      "at": [-0.371, 0.152, 0.412],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "taper": 0.85
+    },
+    {
+      "type": "sphere",
+      "size": [0.5, 0.3, 0.5],
+      "at": [-0.371, 0.305, 0.412],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.182, 0.532, 0.182],
+      "at": [0.31, 0.266, -0.284],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "taper": 0.85
+    },
+    {
+      "type": "sphere",
+      "size": [0.478, 0.287, 0.478],
+      "at": [0.31, 0.532, -0.284],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.213, 0.519, 0.213],
+      "at": [0.899, 0.259, -0.221],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "taper": 0.85
+    },
+    {
+      "type": "sphere",
+      "size": [0.56, 0.336, 0.56],
+      "at": [0.899, 0.519, -0.221],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "open": 1.4
+  },
+  "height": 0.97,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

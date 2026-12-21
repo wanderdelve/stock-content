@@ -1,0 +1,41 @@
+{
+  "palette": [
+    {
+      "color": "#b89a48",
+      "param": true,
+      "name": "frame"
+    },
+    {
+      "color": "#bcd0d8",
+      "param": true,
+      "name": "glass"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [2.2, 3, 0.15],
+      "at": [0, 5.3, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [1.8, 2.6, 0.1],
+      "at": [0, 5.3, 0.1],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 1.1
+  },
+  "height": 6.8,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

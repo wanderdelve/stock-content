@@ -1,0 +1,125 @@
+{
+  "palette": [
+    {
+      "color": "#e6e2dc",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#c9ad78",
+      "param": true,
+      "name": "cut wood"
+    },
+    {
+      "color": "#a8865a",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [35.15, 7.34, 8.13],
+      "at": [0, 3, 0.4],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAdTgAf8EpeqgDgCEygAgBf6E8hWf-gDFFitgAf8FP", "AAgygAf8Bxg7gRf8BlhBgUf8BP", "AAf7gAf8Buf-gTgbBjgAgXgmBN"],
+      "bark": "ridged",
+      "sides": 8
+    },
+    {
+      "type": "cylinder",
+      "size": [5.625, 0.12, 5.625],
+      "at": [17.289, 3.014, 0],
+      "turn": [0, 0, 90],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [2.813, 0.12, 2.813],
+      "at": [17.349, 3.014, 0],
+      "turn": [0, 0, 90],
+      "color": 2
+    },
+    {
+      "type": "pyramid",
+      "size": [1.983, 1.673, 1.614],
+      "at": [-17.856, 3.019, 1.483],
+      "turn": [-9.108, 0, 90],
+      "color": 1
+    },
+    {
+      "type": "pyramid",
+      "size": [1.786, 1.589, 1.389],
+      "at": [-17.814, 4.46, -0.325],
+      "turn": [9.729, 0, 90],
+      "color": 1
+    },
+    {
+      "type": "pyramid",
+      "size": [1.857, 0.911, 1.191],
+      "at": [-17.475, 3.134, -1.478],
+      "turn": [5.131, 0, 90],
+      "color": 1
+    },
+    {
+      "type": "pyramid",
+      "size": [1.747, 1.747, 1.677],
+      "at": [-17.893, 1.547, 0.217],
+      "turn": [9.286, 0, 90],
+      "color": 1
+    }
+  ],
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [41.85, 10.07]
+  },
+  "height": 6.67,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [0, 3, 0.4],
+        "turn": [0, 0, 0],
+        "tubes": ["AAdTgAf8EpeqgDgCEygAgBf6E8hWf-gDFFitgAf8FP", "AAgygAf8Bxg7gRf8BlhBgUf8BP", "AAf7gAf8Buf-gTgbBjgAgXgmBN"],
+        "sides": 8
+      },
+      {
+        "type": "cylinder",
+        "size": [5.625, 0.12, 5.625],
+        "at": [17.289, 3.014, 0],
+        "turn": [0, 0, 90]
+      },
+      {
+        "type": "cylinder",
+        "size": [2.813, 0.12, 2.813],
+        "at": [17.349, 3.014, 0],
+        "turn": [0, 0, 90]
+      },
+      {
+        "type": "pyramid",
+        "size": [1.983, 1.673, 1.614],
+        "at": [-17.856, 3.019, 1.483],
+        "turn": [-9.108, 0, 90]
+      },
+      {
+        "type": "pyramid",
+        "size": [1.786, 1.589, 1.389],
+        "at": [-17.814, 4.46, -0.325],
+        "turn": [9.729, 0, 90]
+      },
+      {
+        "type": "pyramid",
+        "size": [1.857, 0.911, 1.191],
+        "at": [-17.475, 3.134, -1.478],
+        "turn": [5.131, 0, 90]
+      },
+      {
+        "type": "pyramid",
+        "size": [1.747, 1.747, 1.677],
+        "at": [-17.893, 1.547, 0.217],
+        "turn": [9.286, 0, 90]
+      }
+    ]
+  }
+}

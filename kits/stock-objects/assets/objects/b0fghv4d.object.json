@@ -1,0 +1,93 @@
+{
+  "palette": [
+    {
+      "color": "#8c949c",
+      "param": true,
+      "name": "stone"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "dodecahedron",
+      "size": [9.372, 5.62, 8.162],
+      "at": [0, 2.676, 0],
+      "turn": [57.08, 13.752, 11.185],
+      "color": 0,
+      "tile": {
+        "image": "birock00",
+        "every": 3,
+        "jitter": 0.2
+      }
+    },
+    {
+      "type": "dodecahedron",
+      "size": [7.586, 3.969, 6.472],
+      "at": [-0.314, 2.27, 1.148],
+      "turn": [207.731, -29.458, 39.169],
+      "color": 0,
+      "tile": {
+        "image": "birock00",
+        "every": 3,
+        "jitter": 0.2
+      }
+    },
+    {
+      "type": "dodecahedron",
+      "size": [6.732, 3.234, 5.743],
+      "at": [-1.93, 2.38, 1.173],
+      "turn": [67.887, -34.392, -35.627],
+      "color": 0,
+      "tile": {
+        "image": "birock00",
+        "every": 3,
+        "jitter": 0.2
+      }
+    },
+    {
+      "type": "dodecahedron",
+      "size": [5.61, 2.821, 4.786],
+      "at": [-2.211, 2.23, -0.31],
+      "turn": [220.031, 15.731, 21.256],
+      "color": 0,
+      "tile": {
+        "image": "birock00",
+        "every": 3,
+        "jitter": 0.2
+      }
+    }
+  ],
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "circle": 6.84
+  },
+  "height": 7.29,
+  "solid": {
+    "pieces": [
+      {
+        "type": "dodecahedron",
+        "size": [9.372, 5.62, 8.162],
+        "at": [0, 2.676, 0],
+        "turn": [57.08, 13.752, 11.185]
+      },
+      {
+        "type": "dodecahedron",
+        "size": [7.586, 3.969, 6.472],
+        "at": [-0.314, 2.27, 1.148],
+        "turn": [207.731, -29.458, 39.169]
+      },
+      {
+        "type": "dodecahedron",
+        "size": [6.732, 3.234, 5.743],
+        "at": [-1.93, 2.38, 1.173],
+        "turn": [67.887, -34.392, -35.627]
+      },
+      {
+        "type": "dodecahedron",
+        "size": [5.61, 2.821, 4.786],
+        "at": [-2.211, 2.23, -0.31],
+        "turn": [220.031, 15.731, 21.256]
+      }
+    ]
+  }
+}

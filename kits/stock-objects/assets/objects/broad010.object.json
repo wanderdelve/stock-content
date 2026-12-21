@@ -1,0 +1,41 @@
+{
+  "palette": [
+    {
+      "color": "#8c8a84",
+      "param": true,
+      "name": "stone"
+    },
+    {
+      "color": "#5f7f3a",
+      "param": true,
+      "name": "moss"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [1.3, 0.7, 1],
+      "at": [0, 0.2, 0],
+      "turn": [20, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.5, 0.15, 0.4],
+      "at": [0.2, 0.52, 0.1],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "footprint": {
+    "open": 0.82
+  },
+  "height": 0.6,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

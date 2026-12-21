@@ -1,0 +1,93 @@
+{
+  "palette": [
+    {
+      "color": "#8c949c",
+      "param": true,
+      "name": "stone"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "dodecahedron",
+      "size": [7.747, 5.626, 7.564],
+      "at": [0, 2.689, 0],
+      "turn": [289.999, -13.192, -10.074],
+      "color": 0,
+      "tile": {
+        "image": "birock00",
+        "every": 3,
+        "jitter": 0.2
+      }
+    },
+    {
+      "type": "dodecahedron",
+      "size": [5.662, 2.911, 5.552],
+      "at": [0.923, 2.118, 0.002],
+      "turn": [260.474, 15.802, 33.451],
+      "color": 0,
+      "tile": {
+        "image": "birock00",
+        "every": 3,
+        "jitter": 0.2
+      }
+    },
+    {
+      "type": "dodecahedron",
+      "size": [5.451, 3.764, 5.346],
+      "at": [0.472, 2.093, 0.878],
+      "turn": [19.09, 21.323, 14.485],
+      "color": 0,
+      "tile": {
+        "image": "birock00",
+        "every": 3,
+        "jitter": 0.2
+      }
+    },
+    {
+      "type": "dodecahedron",
+      "size": [5.968, 4.015, 5.853],
+      "at": [-1.578, 2.179, 0.986],
+      "turn": [185.545, 35.123, 17.841],
+      "color": 0,
+      "tile": {
+        "image": "birock00",
+        "every": 3,
+        "jitter": 0.2
+      }
+    }
+  ],
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [10.76, 10.28]
+  },
+  "height": 6.91,
+  "solid": {
+    "pieces": [
+      {
+        "type": "dodecahedron",
+        "size": [7.747, 5.626, 7.564],
+        "at": [0, 2.689, 0],
+        "turn": [289.999, -13.192, -10.074]
+      },
+      {
+        "type": "dodecahedron",
+        "size": [5.662, 2.911, 5.552],
+        "at": [0.923, 2.118, 0.002],
+        "turn": [260.474, 15.802, 33.451]
+      },
+      {
+        "type": "dodecahedron",
+        "size": [5.451, 3.764, 5.346],
+        "at": [0.472, 2.093, 0.878],
+        "turn": [19.09, 21.323, 14.485]
+      },
+      {
+        "type": "dodecahedron",
+        "size": [5.968, 4.015, 5.853],
+        "at": [-1.578, 2.179, 0.986],
+        "turn": [185.545, 35.123, 17.841]
+      }
+    ]
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "palette": [
+    {
+      "color": "#8a5a3a",
+      "param": true,
+      "name": "rust"
+    },
+    {
+      "color": "#6a6e72",
+      "param": true,
+      "name": "metal"
+    },
+    {
+      "color": "#7a5e40",
+      "param": true,
+      "name": "wood"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [0.5, 8, 0.5],
+      "at": [-4, 4, 0],
+      "turn": [0, 0, 0],
+      "color": 2
+    },
+    {
+      "type": "box",
+      "size": [0.5, 8, 0.5],
+      "at": [4, 4, 0],
+      "turn": [0, 0, 0],
+      "color": 2
+    },
+    {
+      "type": "box",
+      "size": [4.2, 4, 0.15],
+      "at": [-1.9, 2.2, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tile": {
+        "image": "biplank0",
+        "every": 0.6,
+        "jitter": 0.15
+      }
+    },
+    {
+      "type": "box",
+      "size": [4, 4.4, 0.15],
+      "at": [2, 2.4, 0.1],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "tile": {
+        "image": "biplank0",
+        "every": 0.6,
+        "jitter": 0.15
+      }
+    },
+    {
+      "type": "box",
+      "size": [5, 3.6, 0.15],
+      "at": [-0.8, 5.8, -0.05],
+      "turn": [0, 0, 4],
+      "color": 1,
+      "tile": {
+        "image": "biplank0",
+        "every": 0.6,
+        "jitter": 0.15
+      }
+    },
+    {
+      "type": "box",
+      "size": [3, 3, 0.15],
+      "at": [2.5, 6.2, 0.06],
+      "turn": [0, 0, -6],
+      "color": 0
+    }
+  ],
+  "footprint": {
+    "rect": [8.5, 0.5]
+  },
+  "height": 8,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "size": [0.5, 8, 0.5],
+        "at": [-4, 4, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [0.5, 8, 0.5],
+        "at": [4, 4, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [4.2, 4, 0.15],
+        "at": [-1.9, 2.2, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [4, 4.4, 0.15],
+        "at": [2, 2.4, 0.1],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [5, 3.6, 0.15],
+        "at": [-0.8, 5.8, -0.05],
+        "turn": [0, 0, 4]
+      },
+      {
+        "type": "box",
+        "size": [3, 3, 0.15],
+        "at": [2.5, 6.2, 0.06],
+        "turn": [0, 0, -6]
+      }
+    ]
+  }
+}

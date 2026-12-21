@@ -1,0 +1,68 @@
+{
+  "palette": [
+    {
+      "color": "#b83a30",
+      "param": true,
+      "name": "float"
+    },
+    {
+      "color": "#e8e0d0",
+      "param": true,
+      "name": "band"
+    },
+    {
+      "color": "#4a4a4e",
+      "param": true,
+      "name": "iron"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cone",
+      "size": [1.8, 2.761, 1.8],
+      "at": [0, 1.98, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [1.7, 0.6, 1.7],
+      "at": [0, 0.3, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.4, 0.4, 0.4],
+      "at": [0, 3.8, 0],
+      "turn": [0, 0, 0],
+      "color": 2
+    }
+  ],
+  "footprint": {
+    "rect": [1.8, 1.8]
+  },
+  "height": 4,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cone",
+        "size": [1.8, 2.761, 1.8],
+        "at": [0, 1.98, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [1.7, 0.6, 1.7],
+        "at": [0, 0.3, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [0.4, 0.4, 0.4],
+        "at": [0, 3.8, 0],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

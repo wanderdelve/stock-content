@@ -1,0 +1,62 @@
+{
+  "palette": [
+    {
+      "color": "#e0d8c0",
+      "param": true,
+      "name": "bone"
+    },
+    {
+      "color": "#7a3a2a",
+      "param": true,
+      "name": "scraps"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [0.25, 1.8, 0.25],
+      "at": [0, 0.15, 0],
+      "turn": [30, 0, 90],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.2, 1.4, 0.2],
+      "at": [0.8, 0.12, 0.6],
+      "turn": [110, 0, 90],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.7, 0.6, 0.8],
+      "at": [-0.7, 0.3, 0.5],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.9, 0.4, 0.7],
+      "at": [0.5, 0.2, -0.7],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.5, 0.3, 0.4],
+      "at": [-0.4, 0.15, -0.6],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 1.67
+  },
+  "height": 0.6,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

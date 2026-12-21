@@ -1,0 +1,92 @@
+{
+  "palette": [
+    {
+      "color": "#e6f4d4",
+      "param": true,
+      "name": "leaves"
+    },
+    {
+      "color": "#e6e2dc",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#4e6e30",
+      "param": true,
+      "name": "shade"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cards",
+      "size": [5.54, 4.51, 5.99],
+      "at": [0.3, 1.5, 0.1],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "sheet": "broadleaf",
+      "kinds": [
+        {
+          "cell": 0,
+          "size": [2.2, 2.2],
+          "pivot": "middle"
+        },
+        {
+          "cell": 1,
+          "size": [2.2, 2.2],
+          "pivot": "middle"
+        },
+        {
+          "cell": 2,
+          "size": [2.2, 2.2],
+          "pivot": "middle"
+        },
+        {
+          "cell": 3,
+          "size": [2.2, 2.2],
+          "pivot": "middle"
+        }
+      ],
+      "crown": [-0.1, -0.1, -0.1],
+      "cards": ["b9n9wIOOr4mcAIAwGDxcDiT-IAwKlOnzgEB4Av-TwMKiD-4CwJIQ3-hL-3_QNNvoPlT-oCP5KQcSeL_H9wM9fv6fD-oBPzFev8aEAX_PzFBANjL-YAv5GBgGgcB4CQACQwRib9n-QHgfn7jb_IBQLFP8Ogb_IAP7ofQMcEBH-wCZ_H8ccAICQDZwcCeL_X_wAcujxhb_3_P5FwH3iUAH_P5GwEFjL-4CwMWQ0Blb-H_P9kezvjD-4Cv_ofH6kEAoCQKO_j5aT-n-v_zOnvjUBYAwEagX2cb_3_QJMAEQhb_YBwJU-vwdL_oAwBavf7mEAH-v0Jf70ecCn9wApwkPmT_oAwBuf74c", "cAoBP1pAEKZMB3_P6eP75lL_X-P-qPUDdMBX_v8YBbykT_YBv-cBb6h"]
+    },
+    {
+      "type": "tubes",
+      "size": [2.83, 1.98, 2.13],
+      "at": [-0.1, 0.7, -0.5],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "tubes": ["AAgCf3gFAPgEf_f-ALgGgJf2AH", "AAgAf3gGAPf6gAgHALfygJgKAH", "AAgAf3gHAPgHgAgAALgNgJf4AH"],
+      "bark": "ridged",
+      "sides": 8
+    },
+    {
+      "type": "sphere",
+      "size": [2.542, 1.748, 2.542],
+      "at": [0, 1.335, 0],
+      "turn": [0, 0, 0],
+      "color": 2
+    }
+  ],
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [3.15, 3.15]
+  },
+  "height": 3.76,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cards",
+        "size": [5.54, 4.51, 5.99],
+        "at": [0.3, 1.5, 0.1],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [2.542, 1.748, 2.542],
+        "at": [0, 1.335, 0],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

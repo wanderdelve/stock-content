@@ -1,0 +1,73 @@
+{
+  "palette": [
+    {
+      "color": "#e6e2dc",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#c9ad78",
+      "param": true,
+      "name": "cut"
+    },
+    {
+      "color": "#a8865a",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [2.62, 1.22, 2.62],
+      "at": [0.2, 0.4, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAf-f6gABof-gGgABd", "AAgEgBgAAhgMf7gAAO", "AAf7gBgFAhf3f7gMAO", "AAf7gBf7Ahf3f7f0AO"],
+      "bark": "ridged",
+      "sides": 8
+    },
+    {
+      "type": "cylinder",
+      "size": [1.574, 0.1, 1.574],
+      "at": [0, 1.074, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.746, 0.1, 0.746],
+      "at": [0, 1.124, 0],
+      "turn": [0, 0, 0],
+      "color": 2
+    }
+  ],
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "circle": 1.6
+  },
+  "height": 1.17,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [0.2, 0.4, 0],
+        "turn": [0, 0, 0],
+        "tubes": ["AAf-f6gABof-gGgABd"],
+        "sides": 8
+      },
+      {
+        "type": "cylinder",
+        "size": [1.574, 0.1, 1.574],
+        "at": [0, 1.074, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.746, 0.1, 0.746],
+        "at": [0, 1.124, 0],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

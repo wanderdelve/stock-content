@@ -1,0 +1,63 @@
+{
+  "palette": [
+    {
+      "color": "#5a6a7a",
+      "param": true,
+      "name": "hull"
+    },
+    {
+      "color": "#8a6a44",
+      "param": true,
+      "name": "wood"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [10, 3, 3.8],
+      "at": [0, 0.5, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [1, 1, 1.6],
+      "at": [-3, 0.5, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [1, 1, 1.6],
+      "at": [3, 0.5, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "footprint": {
+    "rect": [10, 3.8]
+  },
+  "height": 2,
+  "solid": {
+    "pieces": [
+      {
+        "type": "sphere",
+        "size": [10, 3, 3.8],
+        "at": [0, 0.5, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [1, 1, 1.6],
+        "at": [-3, 0.5, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [1, 1, 1.6],
+        "at": [3, 0.5, 0],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

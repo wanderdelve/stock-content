@@ -1,0 +1,63 @@
+{
+  "palette": [
+    {
+      "color": "#5c4630",
+      "param": true,
+      "name": "wood"
+    },
+    {
+      "color": "#b8a878",
+      "param": true,
+      "name": "rope"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [1, 6, 1],
+      "at": [0, 3, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [1.1, 0.5, 1.1],
+      "at": [0, 4.25, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [1.1, 0.5, 1.1],
+      "at": [0, 4.95, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "footprint": {
+    "rect": [1.1, 1.1]
+  },
+  "height": 6,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "size": [1, 6, 1],
+        "at": [0, 3, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [1.1, 0.5, 1.1],
+        "at": [0, 4.25, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [1.1, 0.5, 1.1],
+        "at": [0, 4.95, 0],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "palette": [
+    {
+      "color": "#a89860",
+      "param": true,
+      "name": "straw"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [3.2, 0.5, 6],
+      "at": [0, 0.1, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 3.4
+  },
+  "height": 0.35,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

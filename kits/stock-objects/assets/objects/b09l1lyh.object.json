@@ -1,0 +1,113 @@
+{
+  "palette": [
+    {
+      "color": "#7a9a5e",
+      "param": true,
+      "name": "stalks"
+    },
+    {
+      "color": "#a058c0",
+      "param": true,
+      "name": "heads"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [0.16, 1.541, 0.16],
+      "at": [-0.086, 0.771, 0.662],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.8, 0.2, 0.8],
+      "at": [-0.086, 0.462, 0.662],
+      "turn": [147.667, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.42, 0.42, 0.42],
+      "at": [-0.086, 1.541, 0.662],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cone",
+      "size": [0.38, 0.4, 0.38],
+      "at": [-0.086, 1.841, 0.662],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.16, 2.618, 0.16],
+      "at": [-0.504, 1.309, 0.223],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.8, 0.2, 0.8],
+      "at": [-0.504, 0.786, 0.223],
+      "turn": [50.396, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.42, 0.42, 0.42],
+      "at": [-0.504, 2.618, 0.223],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cone",
+      "size": [0.38, 0.4, 0.38],
+      "at": [-0.504, 2.918, 0.223],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.16, 1.686, 0.16],
+      "at": [-0.378, 0.843, 0.418],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.8, 0.2, 0.8],
+      "at": [-0.378, 0.506, 0.418],
+      "turn": [86.651, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.42, 0.42, 0.42],
+      "at": [-0.378, 1.686, 0.418],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cone",
+      "size": [0.38, 0.4, 0.38],
+      "at": [-0.378, 1.986, 0.418],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "open": 1.21
+  },
+  "height": 3.12,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

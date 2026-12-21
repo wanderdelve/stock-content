@@ -1,0 +1,164 @@
+{
+  "palette": [
+    {
+      "color": "#6a5038",
+      "param": true,
+      "name": "wood"
+    },
+    {
+      "color": "#4a4c50",
+      "param": true,
+      "name": "iron"
+    },
+    {
+      "color": "#ffe08a",
+      "param": true,
+      "name": "flame"
+    },
+    {
+      "color": "#ffc23a"
+    },
+    {
+      "color": "#fff2b0"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [0.6, 7, 0.6],
+      "at": [0, 3.5, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [2, 0.4, 0.4],
+      "at": [0.8, 6.8, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 0.8, 0.1],
+      "at": [1.6, 6.3, 0],
+      "turn": [0, 0, 180],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 1, 0.1],
+      "at": [1.95, 5.4, 0.35000000000000003],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 1, 0.1],
+      "at": [1.95, 5.4, -0.35000000000000003],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 1, 0.1],
+      "at": [1.25, 5.4, 0.35000000000000003],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 1, 0.1],
+      "at": [1.25, 5.4, -0.35000000000000003],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cone",
+      "size": [0.9, 0.4, 0.9],
+      "at": [1.6, 6.05, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "flowingSurface",
+      "size": [0.24, 0.5, 0.24],
+      "at": [1.6, 5.2, 0],
+      "turn": [0, 0, 0],
+      "color": 3,
+      "surface": "flame",
+      "ramp": 4,
+      "dissolve": {
+        "end": 0.5,
+        "edges": 0.6
+      },
+      "sway": {
+        "reach": 0.03
+      },
+      "speed": 1.6,
+      "tubes": ["AAgAf-gAAKgAf_gAAMgAgAgAAGgAgBgAAEgAgDgAAA", "AAgAf-gAAIgAf_gAAJgAgAgAAFgAgAgAADgAgBgAAA", "AAgAf-gAAHgAf_gAAIgAf_gAAEgAgAgAADgAgBgAAA"]
+    }
+  ],
+  "light": {
+    "color": "#ffb86b",
+    "motion": "steady",
+    "radius": 28,
+    "strength": 1,
+    "at": [1.6, 5.4, 0]
+  },
+  "footprint": {
+    "rect": [4.1, 0.9]
+  },
+  "height": 7,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "size": [0.6, 7, 0.6],
+        "at": [0, 3.5, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [2, 0.4, 0.4],
+        "at": [0.8, 6.8, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.1, 0.8, 0.1],
+        "at": [1.6, 6.3, 0],
+        "turn": [0, 0, 180]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.1, 1, 0.1],
+        "at": [1.9500000000000002, 5.4, 0.35000000000000003],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.1, 1, 0.1],
+        "at": [1.9500000000000002, 5.4, -0.35000000000000003],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.1, 1, 0.1],
+        "at": [1.25, 5.4, 0.35000000000000003],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.1, 1, 0.1],
+        "at": [1.25, 5.4, -0.35000000000000003],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cone",
+        "size": [0.9, 0.4, 0.9],
+        "at": [1.6, 6.05, 0],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "palette": [
+    {
+      "color": "#7c7a74",
+      "param": true,
+      "name": "stone"
+    },
+    {
+      "color": "#5a8aa0",
+      "param": true,
+      "name": "water"
+    },
+    {
+      "color": "#b89a48",
+      "param": true,
+      "name": "brass"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [2.4, 5, 0.8],
+      "at": [0, 2.5, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [2.8, 1, 1.8],
+      "at": [0, 0.5, 1],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [2.2, 0.1, 1.2],
+      "at": [0, 1, 1],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [0.2, 0.2, 0.7],
+      "at": [0, 3.1, 0.6],
+      "turn": [0, 0, 0],
+      "color": 2
+    }
+  ],
+  "footprint": {
+    "rect": [2.8, 3.8]
+  },
+  "height": 5,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "size": [2.4, 5, 0.8],
+        "at": [0, 2.5, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [2.8, 1, 1.8],
+        "at": [0, 0.5, 1],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [2.2, 0.1, 1.2],
+        "at": [0, 1, 1],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [0.2, 0.2, 0.7],
+        "at": [0, 3.1, 0.6],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

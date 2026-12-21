@@ -1,0 +1,68 @@
+{
+  "palette": [
+    {
+      "color": "#9a7a50",
+      "param": true,
+      "name": "wood"
+    },
+    {
+      "color": "#5c4630",
+      "param": true,
+      "name": "bands"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [2, 2, 2],
+      "at": [0, 1, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tile": {
+        "image": "biplank0",
+        "every": 1,
+        "jitter": 0.15
+      }
+    },
+    {
+      "type": "box",
+      "size": [2.08, 0.24, 2.08],
+      "at": [0, 0.16, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [2.08, 0.24, 2.08],
+      "at": [0, 1.84, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "footprint": {
+    "rect": [2.08, 2.08]
+  },
+  "height": 2,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "size": [2, 2, 2],
+        "at": [0, 1, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [2.08, 0.24, 2.08],
+        "at": [0, 0.16, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [2.08, 0.24, 2.08],
+        "at": [0, 1.84, 0],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

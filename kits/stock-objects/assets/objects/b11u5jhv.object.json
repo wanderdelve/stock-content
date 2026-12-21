@@ -1,0 +1,85 @@
+{
+  "palette": [
+    {
+      "color": "#a8785a",
+      "param": true,
+      "name": "brick"
+    },
+    {
+      "color": "#2a2622",
+      "param": false
+    },
+    {
+      "color": "#f08030",
+      "param": true,
+      "name": "fire"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [6, 2, 5],
+      "at": [0, 1, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tile": {
+        "image": "bibrick0",
+        "every": 3,
+        "jitter": 0.15
+      }
+    },
+    {
+      "type": "sphere",
+      "size": [6, 4.4, 5],
+      "at": [0, 2, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [1.8, 1.2, 0.4],
+      "at": [0, 2.6, 2.5],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.8, 3, 0.8],
+      "at": [-1.8, 5.1, -1.6],
+      "turn": [0, 0, 0],
+      "color": 0
+    }
+  ],
+  "footprint": {
+    "rect": [6, 5.4]
+  },
+  "height": 6.6,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "size": [6, 2, 5],
+        "at": [0, 1, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [6, 4.4, 5],
+        "at": [0, 2, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [1.8, 1.2, 0.4],
+        "at": [0, 2.6, 2.5],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.8, 3, 0.8],
+        "at": [-1.8, 5.1, -1.6],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

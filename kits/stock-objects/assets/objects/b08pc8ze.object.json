@@ -1,0 +1,93 @@
+{
+  "palette": [
+    {
+      "color": "#c4b6a8",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#6f9a3a",
+      "param": true,
+      "name": "moss"
+    },
+    {
+      "color": "#5a4430",
+      "param": false
+    },
+    {
+      "color": "#c9ad78",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [16.12, 6.72, 13.94],
+      "at": [-0.1, 2.6, -0.5],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAgBfigFGbgBgDgEF8gBgggFFd", "AAgUf_gMCBgsfxgUBuhOfkggA6", "AAgJf_gYB8gTfxguBqgcfkhCA4", "AAf5f_gYCJfwfxgvB0fpfkhCA-", "AAftf_gJB4fUfxgNBmeyfkgTA2", "AAf3f_fzB3fsfxfdBlfcfke-A2", "AAgHf_fxCHgOfxfaBzgVfkfEA9"],
+      "bark": "ridged",
+      "sides": 8
+    },
+    {
+      "type": "sphere",
+      "size": [2.292, 1, 2.244],
+      "at": [-0.501, 5.21, 4.076],
+      "turn": [299.85, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [2.258, 1, 2.329],
+      "at": [-2.363, 5.268, 3.359],
+      "turn": [326.913, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [5.611, 7.827, 5.611],
+      "at": [0, 3.713, 0],
+      "turn": [0, 0, 0],
+      "color": 2,
+      "taper": 1,
+      "cut": true
+    }
+  ],
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "circle": 8.97
+  },
+  "height": 5.96,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [-0.1, 2.6, -0.5],
+        "turn": [0, 0, 0],
+        "tubes": ["AAgBfigFGbgBgDgEF8gBgggFFd", "AAgUf_gMCBgsfxgUBuhOfkggA6", "AAgJf_gYB8gTfxguBqgcfkhCA4", "AAf5f_gYCJfwfxgvB0fpfkhCA-", "AAftf_gJB4fUfxgNBmeyfkgTA2", "AAf3f_fzB3fsfxfdBlfcfke-A2", "AAgHf_fxCHgOfxfaBzgVfkfEA9"],
+        "sides": 8
+      },
+      {
+        "type": "sphere",
+        "size": [2.292, 1, 2.244],
+        "at": [-0.501, 5.21, 4.076],
+        "turn": [299.85, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [2.258, 1, 2.329],
+        "at": [-2.363, 5.268, 3.359],
+        "turn": [326.913, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [5.611, 7.827, 5.611],
+        "at": [0, 3.713, 0],
+        "turn": [0, 0, 0],
+        "cut": true
+      }
+    ]
+  }
+}

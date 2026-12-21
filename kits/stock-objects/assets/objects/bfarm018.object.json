@@ -1,0 +1,106 @@
+{
+  "palette": [
+    {
+      "color": "#b8963c",
+      "param": true,
+      "name": "straw"
+    },
+    {
+      "color": "#ddd6ae",
+      "param": true,
+      "name": "cloth"
+    },
+    {
+      "color": "#8c6c24",
+      "param": true,
+      "name": "old straw"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [4, 4.2, 4],
+      "at": [0, 2.1, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "taper": 0.4,
+      "tile": {
+        "image": "bithtch0",
+        "every": 1.6,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "cylinder",
+      "size": [1.7, 0.5, 1.7],
+      "at": [0.05, 4.4, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [1.6, 1.2, 1.6],
+      "at": [0.05, 5.15, 0],
+      "turn": [0, 180, 0],
+      "color": 0,
+      "taper": 0.75,
+      "tile": {
+        "image": "bithtch0",
+        "every": 1.6,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "tubes",
+      "size": [3.68, 2.24, 3.68],
+      "at": [0.1, 5.7, -0.1],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAgEf1gAANgHf8gAAMgMgFf_AJgPgAf_AF", "AAgDf1gEANgGf7gGAMgJgDgIAJgLf-gKAF", "AAf_f1gFANf-f9gIAMf-gHgNAJf-gDgQAF", "AAf8f1gDANf6f_gFAMfzgKgJAJfxgGgLAF", "AAf8f1f_ANf6f7f-AMf1gDf7AJfyf-f5AF", "AAf-f1f8ANf-f9f5AMf9gHfyAJf9gDfuAF", "AAgBf1f-ANgCf8f7AMgGgFf1AJgIgBfyAF", "AAgEf1gBANgHf9gBAMgLgHgBAJgOgDgBAF", "AAgDf1gDANgGf7gEAMgKgDgFAJgMf-gGAF", "AAf-f1gEANf-f-gHAMf9gJgMAJf8gEgPAF", "AAf9f1gDANf7f-gFAMf1gJgLAJfzgFgOAF", "AAf8f1gAANf5f8f_AMfygFf9AJfvgBf8AF", "AAf7f1f_ANf4f-f9AMfzgKf6AJfwgFf4AF", "AAf_f1f9ANgAf7f6AMgAgCf2AJgBf9fzAF", "AAgDf1f_ANgGf-f9AMgMgIf6AJgPgEf5AF", "AAgCf1gBANgFf-gBAMgOgJgBAJgSgFgBAF", "AAgAf1gGANgBf7gJAMgCgDgOAJgDf_gRAF", "AAf-f1gGANf9f-gJAMf8gJgPAJf7gFgSAF", "AAf7f1gBANf4f7gBAMfxgDgCAJfuf_gCAF", "AAf7f1f-ANf5f9f8AMf0gHf4AJfygCf1AF", "AAf_f1f9ANf_f_f6AMf_gKfzAJf_gGfwAF", "AAgDf1f-ANgFf7f8AMgHgDf5AJgJf_f3AF"]
+    },
+    {
+      "type": "tubes",
+      "size": [3.78, 2.34, 3.48],
+      "at": [0.1, 5.7, 0.1],
+      "turn": [0, 0, 0],
+      "color": 2,
+      "tubes": ["AAgCf1f_ANgFf-gAAMgOgKgBAJgSgFgCAF", "AAgCf1gDANgEf7gGAMgGgDgJAJgIf-gLAF", "AAf9f1gEANf8f_gHAMf6gLgNAJf5gGgRAF", "AAf8f1f_ANf5f9f-AMfxgHf9AJfugCf9AF", "AAf7f1f8ANf4f_f7AMfygKf3AJfugGf0AF", "AAf-f1f6ANf-f6f3AMf-gBf0AJf9f9fxAF", "AAgDf1f7ANgFf8f5AMgKgGf0AJgMgBfxAF", "AAgCf1f_ANgFf9f-AMgPgHf-AJgTgDf9AF", "AAgCf1gEANgDf7gHAMgEgCgJAJgFf-gLAF", "AAf8f1gEANf6f-gHAMf5gJgJAJf3gFgLAF", "AAf9f1gBANf6f7gCAMfzgDgIAJfwf-gKAF", "AAf8f1f9ANf5f-f8AMfzgJf4AJfwgFf3AF", "AAf9f1f6ANf8f-f3AMf6gIfyAJf5gEfvAF", "AAgCf1f7ANgEf-f5AMgIgIf0AJgKgEfxAF", "AAgDf1f9ANgGf9f8AMgLgHf6AJgOgDf5AF", "AAgCf1gDANgEf-gFAMgHgIgJAJgJgEgMAF", "AAf-f1gDANf9f-gGAMf8gIgLAJf8gDgOAF", "AAf8f1gCANf6f7gEAMf2gDgIAJfzf_gKAF", "AAf8f1f-ANf5f7f8AMfzgDf6AJfxf_f5AF", "AAf8f1f8ANf6f7f7AMf1gCf2AJfyf-f0AF", "AAgBf1f8ANgCf8f5AMgFgEfzAJgGf_fwAF", "AAgDf1f-ANgGf7f-AMgNgCf8AJgRf-f8AF"]
+    },
+    {
+      "type": "tubes",
+      "size": [4.65, 0.91, 4.84],
+      "at": [0, 0.5, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAgPgEf-AKgTf-f9AJgXf8f9AF", "AAgNgEgHAKgRf-gJAJgXf8gLAF", "AAgJgEgMAKgLf-gQAJgNf8gSAF", "AAgHgEgNAKgJf-gRAJgLf8gWAF", "AAf-gEgPAKf-f-gTAJf9f8gYAF", "AAf8gEgPAKf7f-gTAJf6f8gXAF", "AAf1gEgLAKfyf-gOAJfwf8gQAF", "AAfygEgFAKfuf-gHAJfrf8gIAF", "AAfxgEf_AKftf-f_AJfpf8f_AF", "AAfygEf7AKftf-f6AJfpf8f4AF", "AAf1gEf2AKfyf-fzAJfwf8fxAF", "AAf8gEfxAKf7f-ftAJf6f8fqAF", "AAgAgEfxAKgAf-ftAJgAf8foAF", "AAgHgEfzAKgKf-fvAJgMf8fqAF", "AAgMgEf3AKgPf-f0AJgTf8fwAF", "AAgNgEf5AKgSf-f3AJgUf8f2AF"]
+    }
+  ],
+  "footprint": {
+    "rect": [4.7, 4.9]
+  },
+  "height": 6.87,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "size": [4, 4.2, 4],
+        "at": [0, 2.1, 0],
+        "turn": [0, 0, 0],
+        "taper": 0.4
+      },
+      {
+        "type": "cylinder",
+        "size": [1.7, 0.5, 1.7],
+        "at": [0.05, 4.4, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [1.6, 1.2, 1.6],
+        "at": [0.05, 5.15, 0],
+        "turn": [0, 180, 0],
+        "taper": 0.75
+      }
+    ]
+  }
+}

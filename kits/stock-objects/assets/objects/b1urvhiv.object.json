@@ -1,0 +1,79 @@
+{
+  "palette": [
+    {
+      "color": "#e6e2dc",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#3a7048",
+      "param": true,
+      "name": "needles"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [0.43, 3.2, 0.43],
+      "at": [0, 1.3, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAgAfwgAAUgAgQgAAJ"],
+      "bark": "ridged",
+      "sides": 8
+    },
+    {
+      "type": "cone",
+      "size": [3.514, 2.928, 3.514],
+      "at": [0, 2.518, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cone",
+      "size": [2.694, 2.46, 2.694],
+      "at": [0, 3.69, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cone",
+      "size": [1.757, 2.108, 1.757],
+      "at": [0, 4.803, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "blocksSight": false,
+  "lowBlocking": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [3.51, 3.51]
+  },
+  "height": 5.86,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cone",
+        "size": [3.514, 2.928, 3.514],
+        "at": [0, 2.518, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cone",
+        "size": [2.694, 2.46, 2.694],
+        "at": [0, 3.69, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cone",
+        "size": [1.757, 2.108, 1.757],
+        "at": [0, 4.803, 0],
+        "turn": [0, 0, 0]
+      }
+    ],
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

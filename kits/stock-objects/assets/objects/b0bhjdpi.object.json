@@ -1,0 +1,97 @@
+{
+  "palette": [
+    {
+      "color": "#6a8a70",
+      "param": true,
+      "name": "glass"
+    },
+    {
+      "color": "#7a4a2a",
+      "param": true,
+      "name": "amber"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [0.42, 1.001, 0.42],
+      "at": [0.31, 0.5, 0.04],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.14, 0.45, 0.14],
+      "at": [0.31, 1.226, 0.04],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.42, 0.871, 0.42],
+      "at": [0.036, 0.435, 0.079],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.14, 0.45, 0.14],
+      "at": [0.036, 1.096, 0.079],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.42, 0.854, 0.42],
+      "at": [-0.337, 0.427, 0.473],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.14, 0.45, 0.14],
+      "at": [-0.337, 1.079, 0.473],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.42, 1.155, 0.42],
+      "at": [-0.175, 0.577, -0.025],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.14, 0.45, 0.14],
+      "at": [-0.175, 1.38, -0.025],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.42, 0.747, 0.42],
+      "at": [0.236, 0.373, 0.046],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.14, 0.45, 0.14],
+      "at": [0.236, 0.972, 0.046],
+      "turn": [0, 0, 0],
+      "color": 0
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 0.88
+  },
+  "height": 1.61,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

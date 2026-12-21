@@ -1,0 +1,73 @@
+{
+  "palette": [
+    {
+      "color": "#8c8a84",
+      "param": true,
+      "name": "stone"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [8, 2, 2],
+      "at": [0, 1, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tile": {
+        "image": "bistone0",
+        "every": 2,
+        "jitter": 0.15
+      }
+    },
+    {
+      "type": "box",
+      "size": [2.6, 2.4, 2],
+      "at": [-2.7, 3.2, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tile": {
+        "image": "bistone0",
+        "every": 2,
+        "jitter": 0.15
+      }
+    },
+    {
+      "type": "box",
+      "size": [2.6, 2.4, 2],
+      "at": [2.7, 3.2, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tile": {
+        "image": "bistone0",
+        "every": 2,
+        "jitter": 0.15
+      }
+    }
+  ],
+  "footprint": {
+    "rect": [8, 2]
+  },
+  "height": 4.4,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "size": [8, 2, 2],
+        "at": [0, 1, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [2.6, 2.4, 2],
+        "at": [-2.7, 3.2, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [2.6, 2.4, 2],
+        "at": [2.7, 3.2, 0],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

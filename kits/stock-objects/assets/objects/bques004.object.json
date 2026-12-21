@@ -1,0 +1,91 @@
+{
+  "palette": [
+    {
+      "color": "#4e3a28",
+      "param": true,
+      "name": "wood"
+    },
+    {
+      "color": "#e8dcb8",
+      "param": true,
+      "name": "scroll"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [1.6, 0.3, 1.4],
+      "at": [0, 0.15, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.6, 3.4, 0.6],
+      "at": [0, 1.9, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [2, 0.2, 1.6],
+      "at": [0, 3.8, 0],
+      "turn": [0, -25, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [1.4, 0.1, 1.1],
+      "at": [0, 3.95, 0.1],
+      "turn": [0, -25, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.3, 1.6, 0.3],
+      "at": [0, 4.05, -0.5],
+      "turn": [0, 0, 90],
+      "color": 1
+    }
+  ],
+  "blocksSight": false,
+  "footprint": {
+    "rect": [2, 1.53]
+  },
+  "height": 4.23,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "size": [1.6, 0.3, 1.4],
+        "at": [0, 0.15, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [0.6, 3.4, 0.6],
+        "at": [0, 1.9, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [2, 0.2, 1.6],
+        "at": [0, 3.8, 0],
+        "turn": [0, -25, 0]
+      },
+      {
+        "type": "box",
+        "size": [1.4, 0.1, 1.1],
+        "at": [0, 3.95, 0.1],
+        "turn": [0, -25, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.3, 1.6, 0.3],
+        "at": [0, 4.05, -0.5],
+        "turn": [0, 0, 90]
+      }
+    ],
+    "blocksSight": false
+  }
+}

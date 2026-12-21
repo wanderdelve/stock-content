@@ -1,0 +1,81 @@
+{
+  "palette": [
+    {
+      "color": "#b8a070",
+      "param": true,
+      "name": "stone"
+    },
+    {
+      "color": "#c8a848",
+      "param": true,
+      "name": "gold"
+    },
+    {
+      "color": "#3a6a7a",
+      "param": true,
+      "name": "paint"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [3.4, 3, 8],
+      "at": [0, 1.5, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [2.4, 1, 6],
+      "at": [0, 3, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [1.5, 1.2, 1.4],
+      "at": [0, 3.2, -2.7],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [3.45, 0.3, 8.05],
+      "at": [0, 1.55, 0],
+      "turn": [0, 0, 0],
+      "color": 2
+    }
+  ],
+  "footprint": {
+    "rect": [3.45, 8.05]
+  },
+  "height": 3.8,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "size": [3.4, 3, 8],
+        "at": [0, 1.5, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [2.4, 1, 6],
+        "at": [0, 3, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [1.5, 1.2, 1.4],
+        "at": [0, 3.2, -2.7],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [3.45, 0.3, 8.05],
+        "at": [0, 1.55, 0],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

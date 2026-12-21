@@ -1,0 +1,80 @@
+{
+  "palette": [
+    {
+      "color": "#f4f0e8",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#ffffff",
+      "param": true,
+      "name": "leaves"
+    },
+    {
+      "color": "#c8ac80",
+      "param": true,
+      "name": "cut wood"
+    },
+    {
+      "color": "#7a6448",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [30.62, 9.28, 11.78],
+      "at": [0, 3.1, -0.6],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAeBf-gGFbeaf4gIESe0f2gJDzfNf0gLDlfnf0gLDdgAfzgMDZgZfzgLDVgzfzgLDShMfzgJDOhmfygIDLh_fygGDI", "ABeIf-gGB_d6gWgPBKdqgugZAO", "ABeIf-gGB_d6gUfzBKdogpffAO", "ABeIf-gGB_d6f8flBKdyf6fFAO", "ABeIf-gGB_d6fof_BKdpfTf5AO", "ABeIf-gGB_d6fxgYBKdvfkgqAO", "ABeIf-gGB_d6gGgbBKd1gPgvAO", "ABh5fxf5BGiDfxf5AmiNfxf5AE", "ABh5f7f5A0iDf8f4AdiNf9f3AE", "ABh5gBgIA3iEgCgIAfiQgEgIAE", "ABh5f4gPAwiBf4gPAaiIf4gPAE", "ABh5fzgVAziEf0gXAciOf0gZAE", "ABh5frgNAuiJfqgOAZiZfpgPAE", "ABh5flgEA-iHfkgEAiiVfjgDAE", "ABh5fof8BCiAfnf7AkiGfmf6AE", "ABg6fzgKBJhZgKg4Am", "ABfyf0gMBNgGgagaAn"],
+      "bark": "sycamore"
+    },
+    {
+      "type": "tubes",
+      "size": [0.8, 4.86, 4.86],
+      "at": [-12.9, 2.9, 0],
+      "turn": [0, 0, 0],
+      "color": 3,
+      "tubes": ["AAgEgAgADzf8gAgADz"]
+    },
+    {
+      "type": "tubes",
+      "size": [0.8, 3.4, 3.4],
+      "at": [12.1, 1.7, 0],
+      "turn": [0, 0, 0],
+      "color": 3,
+      "tubes": ["AAf8gAgACqgEgAgACq"]
+    }
+  ],
+  "lowBlocking": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [32.34, 13.28]
+  },
+  "height": 7.74,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [0, 3.1, -0.6],
+        "turn": [0, 0, 0],
+        "tubes": ["AAeBf-gGFbeaf4gIESe0f2gJDzfNf0gLDlfnf0gLDdgAfzgMDZgZfzgLDVgzfzgLDShMfzgJDOhmfygIDLh_fygGDI", "ABeIf-gGB_d6gWgPBKdqgugZAO", "ABeIf-gGB_d6gUfzBKdogpffAO", "ABeIf-gGB_d6f8flBKdyf6fFAO", "ABeIf-gGB_d6fof_BKdpfTf5AO", "ABeIf-gGB_d6fxgYBKdvfkgqAO", "ABeIf-gGB_d6gGgbBKd1gPgvAO", "ABh5fxf5BGiDfxf5AmiNfxf5AE", "ABh5f7f5A0iDf8f4AdiNf9f3AE", "ABh5gBgIA3iEgCgIAfiQgEgIAE", "ABh5fzgVAziEf0gXAciOf0gZAE", "ABh5flgEA-iHfkgEAiiVfjgDAE", "ABh5fof8BCiAfnf7AkiGfmf6AE", "ABg6fzgKBJhZgKg4Am", "ABfyf0gMBNgGgagaAn"]
+      },
+      {
+        "type": "tubes",
+        "at": [-12.9, 2.9, 0],
+        "turn": [0, 0, 0],
+        "tubes": ["AAgEgAgADzf8gAgADz"]
+      },
+      {
+        "type": "tubes",
+        "at": [12.1, 1.7, 0],
+        "turn": [0, 0, 0],
+        "tubes": ["AAf8gAgACqgEgAgACq"]
+      }
+    ],
+    "lowBlocking": true
+  }
+}

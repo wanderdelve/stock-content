@@ -1,0 +1,80 @@
+{
+  "palette": [
+    {
+      "color": "#ffffff",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#ffffff",
+      "param": true,
+      "name": "leaves"
+    },
+    {
+      "color": "#c8ac80",
+      "param": true,
+      "name": "cut wood"
+    },
+    {
+      "color": "#7a6448",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [15.9, 4.22, 4.77],
+      "at": [0.4, 1.9, 0.1],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAe7gAf_DifIf7gACgfVf4gCCFfif3gDB5fvf3gEBzf8f3gEBwgJf2gEBugWf2gDBsgjf2gCBrgwf2gABpg9f2f_Bo", "ABfBgAgLA9e-gAgMAie8gAgNAE", "ABfBgMgGAse8gNgGAYe3gOgHAE", "ABfBgDf0A2e4gDf0AeewgDf0AE", "ABfBf7f2Aoe8f6f1AWe3f6f0AE", "ABfBf2gCA4e_f1gCAfe8f1gCAE", "ABg6f1f5AihAf1f5AThHf1f5AE", "ABg6f7f8AghBf7f8ARhIf7f7AE", "ABg6f9gAAfhCf9gAARhJf9gAAE", "ABg6f5gDAWhEf5gDAMhOf5gDAE", "ABg6f3gEAfhEf3gEARhPf3gFAE", "ABg6fxgFAhg_fxgFAShFfxgFAE", "ABg6fvf_AZg9fuf_AOhBftf_AE", "ABg6fwf7AWhBfwf6AMhIfvf6AE", "ABgkf2gCAlgsgEgXAT", "ABgFf2gEAngRgNgRAU"],
+      "bark": "pale"
+    },
+    {
+      "type": "tubes",
+      "size": [0.8, 3.26, 3.26],
+      "at": [-5.9, 1.9, 0],
+      "turn": [0, 0, 0],
+      "color": 3,
+      "tubes": ["AAgEgAgACjf8gAgACj"]
+    },
+    {
+      "type": "tubes",
+      "size": [0.8, 1.76, 1.76],
+      "at": [6, 0.9, 0],
+      "turn": [0, 0, 0],
+      "color": 3,
+      "tubes": ["AAf8gAgABYgEgAgABY"]
+    }
+  ],
+  "lowBlocking": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [17.52, 5.18]
+  },
+  "height": 4.01,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [0.4, 1.9, 0.1],
+        "turn": [0, 0, 0],
+        "tubes": ["AAe7gAf_DifIf7gACgfVf4gCCFfif3gDB5fvf3gEBzf8f3gEBwgJf2gEBugWf2gDBsgjf2gCBrgwf2gABpg9f2f_Bo", "ABfBgAgLA9e-gAgMAie8gAgNAE", "ABfBgDf0A2e4gDf0AeewgDf0AE", "ABfBf2gCA4e_f1gCAfe8f1gCAE"]
+      },
+      {
+        "type": "tubes",
+        "at": [-5.9, 1.9, 0],
+        "turn": [0, 0, 0],
+        "tubes": ["AAgEgAgACjf8gAgACj"]
+      },
+      {
+        "type": "tubes",
+        "at": [6, 0.9, 0],
+        "turn": [0, 0, 0],
+        "tubes": ["AAf8gAgABYgEgAgABY"]
+      }
+    ],
+    "lowBlocking": true
+  }
+}

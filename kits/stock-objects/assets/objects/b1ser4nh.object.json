@@ -1,0 +1,115 @@
+{
+  "palette": [
+    {
+      "color": "#7c7a74",
+      "param": true,
+      "name": "stone"
+    },
+    {
+      "color": "#5a8aa0",
+      "param": true,
+      "name": "water"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [12, 1.8, 12],
+      "at": [0, 0.9, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [11, 0.1, 11],
+      "at": [0, 1.8, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [1.6, 4, 1.6],
+      "at": [0, 3.7, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [5, 0.6, 5],
+      "at": [0, 5.6, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [4.4, 0.1, 4.4],
+      "at": [0, 5.9, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.7, 2.2, 0.7],
+      "at": [0, 6.9, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [1.4, 1, 1.4],
+      "at": [0, 8.2, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "footprint": {
+    "rect": [12, 12]
+  },
+  "height": 8.7,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "size": [12, 1.8, 12],
+        "at": [0, 0.9, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [11, 0.1, 11],
+        "at": [0, 1.8, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [1.6, 4, 1.6],
+        "at": [0, 3.7, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [5, 0.6, 5],
+        "at": [0, 5.6, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [4.4, 0.1, 4.4],
+        "at": [0, 5.9, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.7, 2.2, 0.7],
+        "at": [0, 6.9, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [1.4, 1, 1.4],
+        "at": [0, 8.2, 0],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

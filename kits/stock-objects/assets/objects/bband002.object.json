@@ -1,0 +1,80 @@
+{
+  "palette": [
+    {
+      "color": "#a89878",
+      "param": true,
+      "name": "canvas"
+    },
+    {
+      "color": "#7a5e40",
+      "param": true,
+      "name": "poles"
+    },
+    {
+      "color": "#2a241c",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [14, 5, 14],
+      "at": [0, 2.5, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cone",
+      "size": [16, 6, 16],
+      "at": [0, 8, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.4, 12, 0.4],
+      "at": [0, 6, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [3, 4, 0.1],
+      "at": [0, 2, 7.02],
+      "turn": [0, 0, 0],
+      "color": 2
+    }
+  ],
+  "footprint": {
+    "rect": [16, 16]
+  },
+  "height": 12,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "size": [14, 5, 14],
+        "at": [0, 2.5, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cone",
+        "size": [16, 6, 16],
+        "at": [0, 8, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.4, 12, 0.4],
+        "at": [0, 6, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [3, 4, 0.1],
+        "at": [0, 2, 7.02],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "palette": [
+    {
+      "color": "#e0d8c0",
+      "param": true,
+      "name": "bone"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [0.7, 0.7, 0.8],
+      "at": [-0.045, 0.3, -2.6],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 1.5, 0.1],
+      "at": [0, 0.25, -1.8],
+      "turn": [2.665, 0, 90],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 1.5, 0.1],
+      "at": [0, 0.25, -1.3],
+      "turn": [3.605, 0, 90],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 1.5, 0.1],
+      "at": [0, 0.25, -0.8],
+      "turn": [5.774, 0, 90],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 1.5, 0.1],
+      "at": [0, 0.25, -0.3],
+      "turn": [5.938, 0, 90],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.12, 2.6, 0.12],
+      "at": [0, 0.12, -1],
+      "turn": [90, 0, 90],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [1.1, 0.4, 0.7],
+      "at": [0, 0.2, 0.3],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.12, 2.8, 0.12],
+      "at": [-0.257, 0.1, 1.8],
+      "turn": [87.523, 0, 90],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.12, 2.8, 0.12],
+      "at": [0.468, 0.1, 1.8],
+      "turn": [96.25, 0, 90],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 2.4, 0.1],
+      "at": [-1.2, 0.1, -1],
+      "turn": [68.318, 0, 90],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 2.4, 0.1],
+      "at": [1.2, 0.1, -1],
+      "turn": [96.812, 0, 90],
+      "color": 0
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "open": 3.26
+  },
+  "height": 0.65,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

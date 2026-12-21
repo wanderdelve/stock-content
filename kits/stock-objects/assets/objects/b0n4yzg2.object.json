@@ -1,0 +1,91 @@
+{
+  "palette": [
+    {
+      "color": "#c8c4b8",
+      "param": true,
+      "name": "marble"
+    },
+    {
+      "color": "#7c7a74",
+      "param": true,
+      "name": "stone"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [2.6, 1.2, 2.6],
+      "at": [0, 0.6, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [1.6, 3.4, 1.6],
+      "at": [0, 2.9, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "taper": 0.7
+    },
+    {
+      "type": "sphere",
+      "size": [1.5, 2.2, 1],
+      "at": [0, 5.4, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.9, 1, 0.9],
+      "at": [0, 7, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.5, 1.5, 0.5],
+      "at": [0, 5.1, 0.6],
+      "turn": [0, 0, 0],
+      "color": 0
+    }
+  ],
+  "footprint": {
+    "rect": [2.6, 2.6]
+  },
+  "height": 7.5,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "size": [2.6, 1.2, 2.6],
+        "at": [0, 0.6, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [1.6, 3.4, 1.6],
+        "at": [0, 2.9, 0],
+        "turn": [0, 0, 0],
+        "taper": 0.7
+      },
+      {
+        "type": "sphere",
+        "size": [1.5, 2.2, 1],
+        "at": [0, 5.4, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [0.9, 1, 0.9],
+        "at": [0, 7, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [0.5, 1.5, 0.5],
+        "at": [0, 5.1, 0.6],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

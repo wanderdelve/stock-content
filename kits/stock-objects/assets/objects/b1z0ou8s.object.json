@@ -1,0 +1,77 @@
+{
+  "palette": [
+    {
+      "color": "#347888",
+      "param": true,
+      "name": "moss"
+    },
+    {
+      "color": "#4878a8",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [1.392, 0.236, 1.668],
+      "at": [1.132, 0.05, -0.783],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [1.245, 0.219, 2.053],
+      "at": [0.962, 0.05, 1.019],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [2.255, 0.245, 1.313],
+      "at": [-1.117, 0.05, -0.396],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [2.138, 0.225, 1.757],
+      "at": [-0.34, 0.05, -1.072],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [1.988, 0.252, 2.506],
+      "at": [-0.394, 0.05, 0.808],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [1.426, 0.335, 1.73],
+      "at": [-1.017, 0.05, 0.168],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [1.74, 0.26, 1.853],
+      "at": [0.038, 0.05, -0.133],
+      "turn": [0, 0, 0],
+      "color": 0
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "open": 2.59
+  },
+  "height": 0.22,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

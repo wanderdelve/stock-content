@@ -1,0 +1,91 @@
+{
+  "palette": [
+    {
+      "color": "#8a6a44",
+      "param": true,
+      "name": "wood"
+    },
+    {
+      "color": "#4a4a4e",
+      "param": true,
+      "name": "iron"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [0.14, 6, 0.14],
+      "at": [0, 3, 0],
+      "turn": [0, 0, 6],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.8, 0.1, 0.1],
+      "at": [0.3, 6.05, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cone",
+      "size": [0.1, 1, 0.1],
+      "at": [0, 6.5, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cone",
+      "size": [0.1, 1, 0.1],
+      "at": [0.3, 6.5, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cone",
+      "size": [0.1, 1, 0.1],
+      "at": [0.6, 6.5, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "blocksSight": false,
+  "footprint": {
+    "rect": [1.4, 0.14]
+  },
+  "height": 7,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "size": [0.14, 6, 0.14],
+        "at": [0, 3, 0],
+        "turn": [0, 0, 6]
+      },
+      {
+        "type": "box",
+        "size": [0.8, 0.1, 0.1],
+        "at": [0.3, 6.05, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cone",
+        "size": [0.1, 1, 0.1],
+        "at": [0, 6.5, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cone",
+        "size": [0.1, 1, 0.1],
+        "at": [0.3, 6.5, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cone",
+        "size": [0.1, 1, 0.1],
+        "at": [0.6, 6.5, 0],
+        "turn": [0, 0, 0]
+      }
+    ],
+    "blocksSight": false
+  }
+}

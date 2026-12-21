@@ -1,0 +1,155 @@
+{
+  "palette": [
+    {
+      "color": "#e8e0ec",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#ffffff",
+      "param": true,
+      "name": "leaves"
+    },
+    {
+      "color": "#c8c088",
+      "param": true,
+      "name": "thorns"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [15.65, 11.91, 16.81],
+      "at": [1, 5, 1.2],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAf6fEf1Agf6fOf1AggOfef7Aagkfuf3AVgvgGf0AQg1ggfuAL", "ABgOfef7AQgefwgBALgpgGf_AG", "ACgefwgBAHgff9f_AGgcgIf5AG", "ACgefwgBAHgff7f9AGgegFf3AG", "ABgkfuf3AMgxgIfuAIg8gdfaAG", "AFgxgIfuAFg-gIfkAGhOgIffAG", "AFgxgIfuAFg0gMffAGg7gRfTAG", "AAfyfEf0AgfyfOf0Agfqfjf9Abfcf1gCAXfMgGgAATfAgZgHAPe4gugPAL", "AIfMgGgAAOfJggf5AKfHg7f7AG", "AJfJggf5AGfRgqf2AGfbgzf3AG", "AJfJggf5AGfAgof5AGe4gxf2AG", "AIfcf1gCANfqgJgSAJfygcgnAG", "AMfqgJgSAFf5gQgbAGgGgSgpAG", "AMfqgJgSAFfigPgcAGfcgVgnAG", "AAfzfEfyAgfzfOfyAgfufhfkAbfrfxfTAXfsgFfGATfugce9APftg0e9AL", "APfrfxfTAQf7gHfOALgKgefRAG", "AQf7gHfOAHgCgRfKAGgLgVfCAG", "AQf7gHfOAGf9gZfPAGf9gpfKAG", "APfrfxfTARfvgDfBANf1gbe6AJf4g1e3AG", "ATf1gbe6AFf1grfGAGf1g5fVAG", "ATfvgDfBAJfpgRezAGfjgkesAG", "AAf1fEfwAgf1fOfwAgfvfkfrAbfmf6fnAXfigRfkATfggkfWAPfbg5fMAL", "AWfmf6fnARfcgOfmAOfQgefdAKfAgsfYAG", "AXfQgefdAHfAgifbAGeygrfaAG", "AXfcgOfmAIfRgYfpAGfFgiftAG", "AWfvfkfrAUfnfwfSANfbf2e5AH", "AafnfwfSAIfZf4fMAGfJgBfJAG", "AafnfwfSAKfifufGAHfifoe6AG", "AAf4fEf3Agf4fOf3Agf2fjgBAbf7f4gFAXgGgMgIATgTgfgIAPgegygEAL", "AdgGgMgIAMgPgZf5AKgbgffoAHgrgnfbAG", "AegPgZf5AGgjgcf0AGg4gdf1AG", "AegPgZf5AGgiggf0AGg2glf3AG", "Adf7f4gFAPf9gNgLAMgHgegWAIgQgtgjAG", "Ahf9gNgLAIgNgXgLAGgcgjgKAG", "Ahf9gNgLAIf9gNgcAGf7gNguAG", "AAf0fEf4Agf0fOf4AgfsffgMAafmfvgiAVflf9g7AQfdgJhTAL", "AkfsffgMAQflfdgdANfkfdgyAJfifdhFAG", "AlfkfdgyAGfYfig8AGfMfqhDAG", "AlflfdgdAJfmfdgnAGfgfdgvAG", "AkfsffgMAUfhfwgZAPfagBgoALfSgWgtAH", "AofagBgoAGfggQghAGfggggcAG", "AofhfwgZAKfUfzgiAHfLf2gvAG"],
+      "bark": "thorn"
+    },
+    {
+      "type": "tubes",
+      "size": [15.93, 10.93, 18.04],
+      "at": [0.8, 5.9, 1.2],
+      "turn": [0, 0, 0],
+      "color": 2,
+      "tubes": ["AAgPfUf6ARgdfPfpAD", "AAgRfWf7AVgKfjf7AD", "AAgffgf4ASgdfpfkAD", "AAgrfwf2APgqfxfpAD", "AAgvf4f1AOgff-fqAD", "AAgygCfzAMgygDfkAD", "AAg0gMfxALg_gLf4AD", "AAgVfbf9ALgjfbfvAD", "AAgffmgBAJgafogWAD", "AAgifsgAAIgnfqfzAD", "AAgpf4f_AGgYgCf3AD", "AAggfpgAAGgYfwgNAD", "AAggf1f-AFgWf_gRAD", "AAghfwf-AFgVf2gJAD", "AAggf2f7AFg3f9f5AD", "AAgrfvf0AJg-fkfuAD", "AAgxf7fvAHgzf2feAD", "AAg0gCfrAGgmgKflAD", "AAg5gMfiAGg3gDfXAD", "AAg9gTfbAFgtgXfMAD", "AAg8f_fnAEg4gSfZAD", "AAhFf_fiAFhIgMfPAD", "AAgzgAfrAEg0gSfvAD", "AAg7gGfXAFhQgLffAD", "AAfxfNf4ASf7fPgKAD", "AAfnfgf-AVfXfdf0AD", "AAfffsgCATfafqgUAD", "AAfcfvgCASfUfvgRAD", "AAfUf3gBARfIfwgGAD", "AAfKgEgCAOfJgKf1AD", "AAfFgMgFANfIgWf6AD", "AAe_gZgKALeygdf9AD", "AAfOgBf_ALfcgEf8AD", "AAfNgKf8AKfigRf8AD", "AAfLgXf5AIfOgUfmAD", "AAfKgif6AHe3gmf7AD", "AAfJgvf7AFfRg2fnAD", "AAfNgZf4AFfDgqgBAD", "AAfTghf2AFfFgwfyAD", "AAfagnf3AFfVg1fwAD", "AAfEgef5AFe3gQf1AD", "AAe8glf3AFexgjf9AD", "AAfkf0gIAJfjgBgAAD", "AAfqf8gPAIfgf9gfAD", "AAftgBgTAHfkgPgNAD", "AAfwgKgeAGfsgAgwAD", "AAfzgDgWAEfugPgbAD", "AAf7gHgbAFf_gbgUAD", "AAgAgHggAFgOf4gZAD", "AAfqgCgVAEfbgCgPAD", "AAfggKgkAFfogFgyAD", "AAf0fOfrAVgBfXftAD", "AAfxfXfmAWf0flfxAD", "AAfxfZfkAWf9frfsAD", "AAfufffcAUfefXfPAD", "AAftfpfTATfafxfaAD", "AAfuf0fLARfXf4fOAD", "AAfuf9fFAPgAf3e6AD", "AAfvgIfCAOfogOfMAD", "AAfwgRe-AMfigUe8AD", "AAfwgXe9ALftgafSAD", "AAfvgie9AKfygjerAD", "AAfyfwfRALf-frfLAD", "AAf5f6fPAJgBf-ffAD", "AAgBgFfPAIgVf5fKAD", "AAgGgNfQAGf5gafPAD", "AAgEgIfKAFf9gIe6AD", "AAgMgMfCAFgIgbfAAD", "AAf9gBfPAFf-gFfgAD", "AAf_gNfPAFgNgQfSAD", "AAf_gafMAFf5gXe5AD", "AAftfqfRANf0f4faAD", "AAfvfyfJAMgBf3fLAD", "AAfzgBe_AKfpgIfJAD", "AAf2gPe7AIf0gTfIAD", "AAf4gae5AHfygeemAD", "AAf5gje4AGgJgle0AD", "AAf3gWe9AEfqgQfPAD", "AAf3gefDAFfogpe4AD", "AAf3gkfIAFgMgqfDAD", "AAf3grfQAFgDgkfbAD", "AAfugBe7AGf6gMe-AD", "AAfogPexAFf3gYewAD", "AAf0fQftAXf0fTfZAD", "AAfsflfpAUfififhAD", "AAfmf6fmARfif3fQAD", "AAfkgEfkAQfZgAfSAD", "AAfjgOffAOf5gRfcAD", "AAfigXfYANfvgkfjAD", "AAfhgcfVAMfSghfeAD", "AAffgnfQAKfkg0fdAD", "AAfkf4fnANfgf2fbAD", "AAfggBfmALfcgGfPAD", "AAfbgKfjAKflgUfnAD", "AAfUgTfeAIfXgTfJAD", "AAfNgafbAHfVgsfgAD", "AAfDgjfYAFfJgxfRAD", "AAfPgWfdAFfLgNfNAD", "AAe4gffaAFe0gafpAD", "AAfdgFfmAGfqgXfvAD", "AAfWgMfoAFfcgbfpAD", "AAfOgTfqAFfDgIfrAD", "AAfufffkAOfxfyfpAD", "AAfsfifcANfgfUfVAD", "AAfnfofNAKfdfUfLAD", "AAfifqfEAIfUf6fHAD", "AAfkfpfQAGfaftfiAD", "AAfRf1fKAFfOfxe5AD", "AAfnfmfMAHfTfcfVAD", "AAfkffe7AFfZfxezAD", "AAf5fLf5AYf5fYfmAD", "AAf4fZgAAWf3fgfyAD", "AAf7flgEAUgAfigUAD", "AAgAfzgFASgLftgGAD", "AAgEf7gHARgZfygAAD", "AAgLgHgIAPgAgUgEAD", "AAgUgUgIAMgMgff7AD", "AAgWgXgHAMgTgcgaAD", "AAgbgggGAKgNgpf2AD", "AAgfgpgEAJgfgqf3AD", "AAgMgHgDAJgNgRgLAD", "AAgRgPf6AIgAgPfrAD", "AAgSgQf4AIgSglf5AD", "AAgXgTfxAHgQgIflAD", "AAgigZfkAFgvgUfrAD", "AAgWgRf4AFgbgSgIAD", "AAgpgTf1AFgogngAAD", "AAgzgTf1AFg0gTgGAD", "AAgcgUf2AFgWgffsAD", "AAgugZf1AFgwgnfvAD", "AAf-f3gHALf5f9f7AD", "AAgAgFgLAJf3gTgDAD", "AAgFgNgRAIf5gUgXAD", "AAgNgbgcAGgJgTgpAD", "AAgAgFgLAGgDgAf2AD", "AAgJgKgLAFgWf-gWAD", "AAgZgWgKAFgTgngLAD", "AAf_gEgVAFgJgUgYAD", "AAf-gEglAFgMgDgqAD", "AAfvfWgMAVfvfrgEAD", "AAfufZgPAUftflgIAD", "AAfrfhgbASfofugRAD", "AAfofoglARfdf0geAD", "AAfnfugvAPfVf1gvAD", "AAfnf0g6ANf1f2g-AD", "AAfkf4hDAMfWf6g_AD", "AAfgf_hPAJfrfyhaAD", "AAftfWgRAMf8fegbAD", "AAfofUgcAKf1fegpAD", "AAfnfUglAJfeflgrAD", "AAfmfUgxAHfsfigzAD", "AAflfUg4AHfZfcg6AD", "AAfhfWg2AFfifLhCAD", "AAfTffhAAFfbfzg-AD", "AAfnfUggAGfZfggnAD", "AAfofUgnAFfbfLgjAD", "AAfpfegSAOfcfhgFAD", "AAfkfmgYANfvf3gVAD", "AAfgfwghALfnfsgsAD", "AAfZgBgqAHfJf7g0AD", "AAfUgMgsAGfTgOg9AD", "AAfdf5gnAFfxf4gkAD", "AAfggCgjAFfkf7gNAD", "AAfigNgfAFf1gQgRAD", "AAfigVgcAFfWgVgYAD", "AAfdfogdAHfkfxgnAD", "AAfVfqgjAFfMfggiAD", "AAfOfsgtAFfSgAg0AD"]
+    },
+    {
+      "type": "cards",
+      "size": [22.95, 14.65, 23.25],
+      "at": [1, 7.4, 1.5],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "sheet": "thorn",
+      "kinds": [
+        {
+          "cell": 0,
+          "size": [6, 6],
+          "pivot": "middle"
+        },
+        {
+          "cell": 1,
+          "size": [6, 6],
+          "pivot": "middle"
+        },
+        {
+          "cell": 2,
+          "size": [6, 6],
+          "pivot": "middle"
+        },
+        {
+          "cell": 3,
+          "size": [6, 6],
+          "pivot": "top"
+        }
+      ],
+      "crown": [-1, -5.3, -1.5],
+      "cards": ["UGH9vx9_UKIUHX7vuDvH9IULn8v6Sg4BIUWn4PZJijeIUWn4PZi_A3EUQX-vGeiIMIUQYHPP4ukFIUN4KPoSQj7IT44SP2lvESIT44SP2eteDETr4QvvAPYWITr4Qvv8NjXEDxoYP5if79IUDn9wv2fjUIUDn9wvXuxKET14BQuhuPuIT9YGQuKhQQIT9YGQuTdkyEDs4QwQKP0OIDs4QwQH88jEEE4BO2hBoaIEE4BO2oOS4ET_YOvEM_34IT_YOvEwMgbEUEYIPPgf0RIT9YUvbkOr3ID34LuljA37ID34Lul3c7iED-oUuzHgD7ID-oUuznMXtED7IUO5xgEBITp4MvX7A8aI", "DvIIvtFPsaIDvIIvtDdssELt4OPSBPUYILt4OPS9NozETv33vDc_zhITv33vD99-VED4XoOswfVBID4XoOswQETET1nwurnCcJIT2YWPElg0BIT2YWPE080IEURICvzu9IDIURICvzfu5fEUQoIP2eAIoIUQoIP2eujeEENIKPRrO8gIENIKPRnOO5EMJoJwGhf4aIT-X6Q3Ng4wIT-X6Q3O_HzEEFYPQoW_8XIUI4Sv_8fb1IUI4Sv_jc_uETw3sxFsBXpITw3sxFFd51ED23oQzIfZUIL4HoRNRzVNIL4HoRNOwM8ET4IKQVA_f_IDw3wQ2mu3ZIDw3wQ2JurtETzYFQsxQv7I", "T2n7xbJQ4eI"]
+    }
+  ],
+  "lowBlocking": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "lofi": true,
+  "footprint": {
+    "outlines": [
+      [
+        [-4.83, 1.77],
+        [-4.56, -4.36],
+        [-4.23, -5.93],
+        [-3.13, -6.53],
+        [-1.36, -6.56],
+        [-1.24, -6.56],
+        [0.83, -5.83],
+        [6.96, -3.36],
+        [8.86, -2.16],
+        [8.86, -2.04],
+        [7.13, 0.43],
+        [-1.27, 10.23],
+        [-1.33, 10.23],
+        [-2.61, 9.61],
+        [-4.26, 7.96],
+        [-4.73, 6.43],
+        [-4.83, 1.83]
+      ],
+      [
+        [6.27, -2.93],
+        [6.33, -2.93],
+        [6.33, -2.87],
+        [6.27, -2.87]
+      ],
+      [
+        [-5.23, 1.57],
+        [-4.97, 1.57],
+        [-4.97, 1.83],
+        [-5.23, 1.83]
+      ],
+      [
+        [-4.4, 0.7],
+        [-4.2, 0.7],
+        [-4.2, 0.9],
+        [-4.4, 0.9]
+      ],
+      [
+        [0.82, -3.78],
+        [2.87, -4.23],
+        [2.93, -4.23],
+        [2.93, -4.17],
+        [0.98, -3.62],
+        [0.82, -3.62]
+      ],
+      [
+        [-5.33, -0.93],
+        [-5.27, -0.93],
+        [-5.27, -0.87],
+        [-5.33, -0.87]
+      ],
+      [
+        [2.37, -1.53],
+        [2.43, -1.53],
+        [2.43, -1.47],
+        [2.37, -1.47]
+      ],
+      [
+        [1.65, 2.25],
+        [1.75, 2.25],
+        [3.03, 3.37],
+        [3.03, 3.43],
+        [2.97, 3.43],
+        [1.65, 2.35]
+      ]
+    ]
+  },
+  "height": 14.73,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cards",
+        "size": [22.95, 14.65, 23.25],
+        "at": [1, 7.4, 1.5],
+        "turn": [0, 0, 0]
+      }
+    ],
+    "lowBlocking": true
+  }
+}

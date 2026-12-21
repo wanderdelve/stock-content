@@ -1,0 +1,41 @@
+{
+  "palette": [
+    {
+      "color": "#6a5a3c",
+      "param": true,
+      "name": "blanket"
+    },
+    {
+      "color": "#8a3a30",
+      "param": true,
+      "name": "roll"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [2.6, 0.25, 5.5],
+      "at": [0, 0.13, 0.4],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [1.1, 2.6, 1.1],
+      "at": [0, 0.55, -2.5],
+      "turn": [0, 0, 90],
+      "color": 1
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 3.41
+  },
+  "height": 1.1,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

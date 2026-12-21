@@ -1,0 +1,119 @@
+{
+  "palette": [
+    {
+      "color": "#e8dcc0",
+      "param": true,
+      "name": "stems"
+    },
+    {
+      "color": "#9a6a3a",
+      "param": true,
+      "name": "caps"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [0.28, 0.498, 0.28],
+      "at": [0.76, 0.249, -0.598],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "taper": 0.85
+    },
+    {
+      "type": "sphere",
+      "size": [0.737, 0.442, 0.737],
+      "at": [0.76, 0.498, -0.598],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.285, 0.538, 0.285],
+      "at": [0.293, 0.269, 0.766],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "taper": 0.85
+    },
+    {
+      "type": "sphere",
+      "size": [0.751, 0.451, 0.751],
+      "at": [0.293, 0.538, 0.766],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.247, 0.774, 0.247],
+      "at": [-0.65, 0.387, 0.063],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "taper": 0.85
+    },
+    {
+      "type": "sphere",
+      "size": [0.651, 0.391, 0.651],
+      "at": [-0.65, 0.774, 0.063],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.173, 0.657, 0.173],
+      "at": [-0.486, 0.329, -0.694],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "taper": 0.85
+    },
+    {
+      "type": "sphere",
+      "size": [0.456, 0.274, 0.456],
+      "at": [-0.486, 0.657, -0.694],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.376, 0.763, 0.376],
+      "at": [0.824, 0.381, -0.562],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "taper": 0.85
+    },
+    {
+      "type": "sphere",
+      "size": [0.989, 0.593, 0.989],
+      "at": [0.824, 0.763, -0.562],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.38, 0.47, 0.38],
+      "at": [0.441, 0.235, 0.139],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "taper": 0.85
+    },
+    {
+      "type": "sphere",
+      "size": [0.999, 0.599, 0.999],
+      "at": [0.441, 0.47, 0.139],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "open": 1.69
+  },
+  "height": 1.06,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

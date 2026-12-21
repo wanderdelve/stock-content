@@ -1,0 +1,101 @@
+{
+  "palette": [
+    {
+      "color": "#efe6c8",
+      "param": true,
+      "name": "wax"
+    },
+    {
+      "color": "#ffe08a",
+      "param": true,
+      "name": "flame"
+    },
+    {
+      "color": "#7a746c",
+      "param": true,
+      "name": "rock"
+    },
+    {
+      "color": "#ffc23a"
+    },
+    {
+      "color": "#fff2b0"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [2.6, 2, 2.2],
+      "at": [0, 0.8, 0],
+      "turn": [0, 0, 0],
+      "color": 2
+    },
+    {
+      "type": "cylinder",
+      "size": [0.35, 0.9, 0.35],
+      "at": [0, 2.15, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.8, 0.1, 0.8],
+      "at": [0, 1.72, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "flowingSurface",
+      "size": [0.28, 0.5, 0.28],
+      "at": [0, 2.9, 0],
+      "turn": [0, 0, 0],
+      "color": 3,
+      "surface": "flame",
+      "ramp": 4,
+      "dissolve": {
+        "end": 0.5,
+        "edges": 0.6
+      },
+      "sway": {
+        "reach": 0.03
+      },
+      "speed": 1.6,
+      "tubes": ["AAgAf9gAAMgAf_gAAOgAgAgAAHgAgBgAAEgAgCgAAA", "AAgAf9gAAJgAf-gAAKgAf_gAAFgAgAgAADgAgBgAAA", "AAgAf9gAAIgAf-gAAJgAf_gAAFgAgAgAADgAgBgAAA"]
+    }
+  ],
+  "blocksSight": false,
+  "light": {
+    "color": "#ffad5c",
+    "motion": "flicker",
+    "radius": 16,
+    "strength": 0.9,
+    "at": [0, 2.8, 0]
+  },
+  "footprint": {
+    "rect": [2.6, 2.2]
+  },
+  "height": 3.15,
+  "solid": {
+    "pieces": [
+      {
+        "type": "sphere",
+        "size": [2.6, 2, 2.2],
+        "at": [0, 0.8, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.35, 0.9, 0.35],
+        "at": [0, 2.15, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.8, 0.1, 0.8],
+        "at": [0, 1.72, 0],
+        "turn": [0, 0, 0]
+      }
+    ],
+    "blocksSight": false
+  }
+}

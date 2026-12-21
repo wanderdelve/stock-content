@@ -1,0 +1,109 @@
+{
+  "palette": [
+    {
+      "color": "#5c4630",
+      "param": true,
+      "name": "wood"
+    },
+    {
+      "color": "#e0d8c0",
+      "param": true,
+      "name": "bone"
+    },
+    {
+      "color": "#a84a3a",
+      "param": true,
+      "name": "rags"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [0.4, 9, 0.4],
+      "at": [0, 4.5, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [1, 1.1, 1.2],
+      "at": [0, 9.4, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.2, 3, 0.2],
+      "at": [0, 7, 0],
+      "turn": [0, 0, 90],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.7, 0.7, 0.8],
+      "at": [-1.5, 6.7, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [0.7, 3, 0.1],
+      "at": [1.4, 5.5, 0],
+      "turn": [0, 0, 0],
+      "color": 2
+    },
+    {
+      "type": "sphere",
+      "size": [0.6, 0.6, 0.6],
+      "at": [0, 5.6, 0.3],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "blocksSight": false,
+  "footprint": {
+    "rect": [3.7, 1.2]
+  },
+  "height": 9.95,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "size": [0.4, 9, 0.4],
+        "at": [0, 4.5, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [1, 1.1, 1.2],
+        "at": [0, 9.4, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.2, 3, 0.2],
+        "at": [0, 7, 0],
+        "turn": [0, 0, 90]
+      },
+      {
+        "type": "sphere",
+        "size": [0.7, 0.7, 0.8],
+        "at": [-1.5, 6.7, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [0.7, 3, 0.1],
+        "at": [1.4, 5.5, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [0.6, 0.6, 0.6],
+        "at": [0, 5.6, 0.3],
+        "turn": [0, 0, 0]
+      }
+    ],
+    "blocksSight": false
+  }
+}

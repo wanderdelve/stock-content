@@ -1,0 +1,118 @@
+{
+  "palette": [
+    {
+      "color": "#d8b040",
+      "param": true,
+      "name": "gold"
+    },
+    {
+      "color": "#c83a50",
+      "param": true,
+      "name": "gem"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [1, 0.3, 1],
+      "at": [0, 0.15, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cone",
+      "size": [0.25, 0.4, 0.25],
+      "at": [0.46, 0.5, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.1, 0.1, 0.1],
+      "at": [0.46, 0.15, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cone",
+      "size": [0.25, 0.4, 0.25],
+      "at": [0.23, 0.5, 0.398],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.1, 0.1, 0.1],
+      "at": [0.23, 0.15, 0.418],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cone",
+      "size": [0.25, 0.4, 0.25],
+      "at": [-0.23, 0.5, 0.398],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.1, 0.1, 0.1],
+      "at": [-0.23, 0.15, 0.418],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cone",
+      "size": [0.25, 0.4, 0.25],
+      "at": [-0.46, 0.5, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.1, 0.1, 0.1],
+      "at": [-0.46, 0.15, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cone",
+      "size": [0.25, 0.4, 0.25],
+      "at": [-0.23, 0.5, -0.398],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.1, 0.1, 0.1],
+      "at": [-0.23, 0.15, -0.418],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cone",
+      "size": [0.25, 0.4, 0.25],
+      "at": [0.23, 0.5, -0.398],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.1, 0.1, 0.1],
+      "at": [0.23, 0.15, -0.418],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 0.71
+  },
+  "height": 0.7,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

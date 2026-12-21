@@ -1,0 +1,81 @@
+{
+  "palette": [
+    {
+      "color": "#a86a44",
+      "param": true,
+      "name": "clay"
+    },
+    {
+      "color": "#4f7f30",
+      "param": false
+    },
+    {
+      "color": "#e8c030",
+      "param": true,
+      "name": "flowers"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [0.7, 1, 0.7],
+      "at": [0, 0.5, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "taper": 0.8
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 1.2, 0.1],
+      "at": [-0.2, 1.4, 0],
+      "turn": [0, 0, 12],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.3, 0.25, 0.3],
+      "at": [-0.32, 2, -0.1],
+      "turn": [0, 0, 0],
+      "color": 2
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 1.2, 0.1],
+      "at": [0.05, 1.4, 0],
+      "turn": [120, 0, 12],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.3, 0.25, 0.3],
+      "at": [0.08, 2, 0],
+      "turn": [0, 0, 0],
+      "color": 2
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 1.2, 0.1],
+      "at": [0.25, 1.4, 0],
+      "turn": [240, 0, 12],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.3, 0.25, 0.3],
+      "at": [0.4, 2, 0.1],
+      "turn": [0, 0, 0],
+      "color": 2
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 0.6
+  },
+  "height": 2.13,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

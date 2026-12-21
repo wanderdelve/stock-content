@@ -1,0 +1,77 @@
+{
+  "palette": [
+    {
+      "color": "#4f7f8f",
+      "param": true,
+      "name": "water"
+    },
+    {
+      "color": "#eef3f2",
+      "param": true,
+      "name": "foam"
+    },
+    {
+      "color": "#6f6a62",
+      "param": true,
+      "name": "rock"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "flowingSurface",
+      "size": [19.6, 0.1, 19.6],
+      "at": [0, 0.2, 0],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "surface": "foam",
+      "over": {
+        "surface": "water",
+        "color": 0,
+        "edges": 0.9,
+        "sharp": 0.3
+      },
+      "patch": {
+        "radius": 9.8,
+        "out": 2.039607805437114,
+        "swirl": 0.4
+      }
+    },
+    {
+      "type": "cloud",
+      "size": [19.614, 3.9, 15.692],
+      "at": [0, 1.95, 0],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "puff": "soft",
+      "count": 32,
+      "cycle": 2.2,
+      "motion": "spread",
+      "sizes": [2.1268051002547144, 5.671480267345906],
+      "opacity": 0.35
+    },
+    {
+      "type": "cloud",
+      "size": [25.499, 20.8, 19.614],
+      "at": [0, 10.4, 2],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "puff": "soft",
+      "count": 16,
+      "cycle": 8,
+      "motion": "rise",
+      "sizes": [7.089350334182382, 18.078700668364764],
+      "opacity": 0.16
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 1
+  },
+  "height": 20.8,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

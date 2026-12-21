@@ -1,0 +1,41 @@
+{
+  "palette": [
+    {
+      "color": "#5c4630",
+      "param": true,
+      "name": "wood"
+    },
+    {
+      "color": "#b89a48",
+      "param": true,
+      "name": "brass"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [2, 1.2, 0.15],
+      "at": [0, 5.6, -0.038],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [1.6, 0.8, 0.1],
+      "at": [0, 5.6, 0.062],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 1.01
+  },
+  "height": 6.2,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

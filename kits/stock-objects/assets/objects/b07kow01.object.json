@@ -1,0 +1,66 @@
+{
+  "palette": [
+    {
+      "color": "#d4ccbc",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#ffffff",
+      "param": true,
+      "name": "leaves"
+    },
+    {
+      "color": "#c8ac80",
+      "param": true,
+      "name": "cut wood"
+    },
+    {
+      "color": "#7a6448",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [5.69, 9.3, 5.24],
+      "at": [0.3, 3.2, 0.1],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAf9fRf_Ddf9fgf_Daf-fpf_Cqf-fzf-CRf_f8f-CDf_gFf9B8gAgOf9B3gAgYf9B0", "ABf5ftf9BJfufjf3AufkfcfxAM", "ABf_ftf6BJgDfjfxAugGfcfnAM", "ABgAftgCBJgJfjgKAugRfcgSAM", "ABf8ftgEBJf4fjgPAuf1fcgaAM", "ABgAgUgGAagBgdgGAOgBgmgGAE", "ABgFgUgBAfgFgfgBARgGgqgAAE", "ABgGgUf8AlgHghf7AVgIguf7AE", "ABgHgTf4AkgIgaf4AUgJghf3AE", "ABgAgUf3AkgBgff2AUgBgqf2AE", "ABf5gUf4Aof5gff4AWf6gqf3AE", "ABf7gUf9Alf7gZf9AVf7gdf9AE", "ABf6gVgBAgf6gfgAASf7gpgAAE", "ABf_gLf9AqgbgXgDAY"],
+      "bark": "swamp"
+    },
+    {
+      "type": "tubes",
+      "size": [1.98, 0.8, 1.98],
+      "at": [0.3, 5.1, -0.2],
+      "turn": [0, 0, 0],
+      "color": 3,
+      "tubes": ["AAgAf8gABjgAgEgABj"]
+    }
+  ],
+  "lowBlocking": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "circle": 3.3
+  },
+  "height": 7.85,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [0.3, 3.2, 0.1],
+        "turn": [0, 0, 0],
+        "tubes": ["AAf9fRf_Ddf9fgf_Daf-fpf_Cqf-fzf-CRf_f8f-CDf_gFf9B8gAgOf9B3gAgYf9B0", "ABf5ftf9BJfufjf3AufkfcfxAM", "ABf_ftf6BJgDfjfxAugGfcfnAM", "ABgAftgCBJgJfjgKAugRfcgSAM", "ABf8ftgEBJf4fjgPAuf1fcgaAM"]
+      },
+      {
+        "type": "tubes",
+        "at": [0.3, 5.1, -0.2],
+        "turn": [0, 0, 0],
+        "tubes": ["AAgAf8gABjgAgEgABj"]
+      }
+    ],
+    "lowBlocking": true
+  }
+}

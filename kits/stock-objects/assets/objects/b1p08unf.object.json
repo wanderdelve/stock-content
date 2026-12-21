@@ -1,0 +1,30 @@
+{
+  "palette": [
+    {
+      "color": "#8a6a44",
+      "param": true,
+      "name": "wood"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [1, 0.4, 1],
+      "at": [0, 0.2, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "taper": 0.7
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 0.71
+  },
+  "height": 0.4,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "palette": [
+    {
+      "color": "#e8e4e0",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#ffffff",
+      "param": true,
+      "name": "leaves"
+    },
+    {
+      "color": "#c8ac80",
+      "param": true,
+      "name": "cut wood"
+    },
+    {
+      "color": "#7a6448",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [2.65, 6.4, 2.75],
+      "at": [0, 1.7, -0.1],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAgAfggBBqgAfvgBBngAf1gBBUgAf7gABLgAgBgABGgAgIgABDgAgOgABBgAgUf_BA", "ABgCf3gCApgGfwgFAagKfrgHAH", "ABf_f3gDApf8fwgIAaf5frgNAH", "ABf9f3gBApf4fwgAAafzfrf_AH", "ABgBf3f-ApgBfwf6AagCfrf3AH", "ABgBgSgDAUgBgVgEALgBgYgEAE", "ABgEgSgDATgEgUgDAKgEgXgDAE", "ABgDgSgAARgDgVgAAJgDgXgAAE", "ABgDgSf7AQgDgWf7AJgDgZf7AE", "ABf_gSf8APf_gYf7AIf_gff7AE", "ABf9gSf9AWf8gZf8AMf8ggf8AE", "ABf9gSf_ARf9gYf_AKf9gef-AE", "ABf9gSgCAUf9gXgCALf8gbgCAE", "ABgAgDgAAYgMgHfzAO"],
+      "bark": "magnolia"
+    },
+    {
+      "type": "tubes",
+      "size": [1.08, 0.8, 1.08],
+      "at": [0, 3.3, -0.2],
+      "turn": [0, 0, 0],
+      "color": 3,
+      "tubes": ["AAgAf8gAA2gAgEgAA2"]
+    }
+  ],
+  "lowBlocking": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [2.74, 3.08]
+  },
+  "height": 4.9,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [0, 1.7, -0.1],
+        "turn": [0, 0, 0],
+        "tubes": ["AAgAfggBBqgAfvgBBngAf1gBBUgAf7gABLgAgBgABGgAgIgABDgAgOgABBgAgUf_BA"]
+      },
+      {
+        "type": "tubes",
+        "at": [0, 3.3, -0.2],
+        "turn": [0, 0, 0],
+        "tubes": ["AAgAf8gAA2gAgEgAA2"]
+      }
+    ],
+    "lowBlocking": true
+  }
+}

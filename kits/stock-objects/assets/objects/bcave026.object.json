@@ -1,0 +1,48 @@
+{
+  "palette": [
+    {
+      "color": "#8a6a4a",
+      "param": true,
+      "name": "hides"
+    },
+    {
+      "color": "#b09070",
+      "param": true,
+      "name": "fur"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [5, 0.3, 3.4],
+      "at": [0, 0.15, 0],
+      "turn": [8, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [4, 0.3, 3],
+      "at": [0.4, 0.4, 0.2],
+      "turn": [-12, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [1.6, 0.7, 1],
+      "at": [-1.6, 0.8, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 3.02
+  },
+  "height": 1.15,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

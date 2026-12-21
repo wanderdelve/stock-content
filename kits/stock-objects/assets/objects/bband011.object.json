@@ -1,0 +1,92 @@
+{
+  "palette": [
+    {
+      "color": "#7a5e40",
+      "param": true,
+      "name": "wood"
+    },
+    {
+      "color": "#e0d4b0",
+      "param": true,
+      "name": "paper"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [0.4, 6, 0.4],
+      "at": [-1.4, 3, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.4, 6, 0.4],
+      "at": [1.4, 3, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [3.6, 2.6, 0.2],
+      "at": [0, 4, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tile": {
+        "image": "biplank0",
+        "every": 1,
+        "jitter": 0.15
+      }
+    },
+    {
+      "type": "box",
+      "size": [1.6, 2, 0.1],
+      "at": [0, 4, 0.13],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "texts": [
+        {
+          "name": "title",
+          "text": "WANTED",
+          "ink": "7",
+          "face": "0,0,1",
+          "at": [0.5, 0.5],
+          "size": [1.4, 0.35],
+          "turn": 0
+        }
+      ]
+    }
+  ],
+  "footprint": {
+    "rect": [3.6, 0.4]
+  },
+  "height": 6,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "size": [0.4, 6, 0.4],
+        "at": [-1.4, 3, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.4, 6, 0.4],
+        "at": [1.4, 3, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [3.6, 2.6, 0.2],
+        "at": [0, 4, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [1.6, 2, 0.1],
+        "at": [0, 4, 0.13],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "palette": [
+    {
+      "color": "#8c8a84",
+      "param": true,
+      "name": "stone"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [1.8, 2.6, 0.9],
+      "at": [0, 1.3, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tile": {
+        "image": "bistone0",
+        "every": 1.5,
+        "jitter": 0.1
+      },
+      "texts": [
+        {
+          "name": "says",
+          "text": "MILLBROOK 2",
+          "ink": "7",
+          "face": "0,0,1",
+          "at": [0.5, 0.5],
+          "size": [1.5, 0.8],
+          "turn": 0
+        }
+      ]
+    },
+    {
+      "type": "cylinder",
+      "size": [1.8, 0.9, 1.8],
+      "at": [0, 2.6, 0],
+      "turn": [90, 0, 90],
+      "color": 0,
+      "tile": {
+        "image": "bistone0",
+        "every": 1.5,
+        "jitter": 0.1
+      }
+    }
+  ],
+  "footprint": {
+    "rect": [1.8, 0.9]
+  },
+  "height": 3.5,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "size": [1.8, 2.6, 0.9],
+        "at": [0, 1.3, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [1.8, 0.9, 1.8],
+        "at": [0, 2.6, 0],
+        "turn": [90, 0, 90]
+      }
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "palette": [
+    {
+      "color": "#c4baa6",
+      "param": true,
+      "name": "bleached wood"
+    },
+    {
+      "color": "#a8a090",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [22.33, 4.59, 4.5],
+      "at": [0, 2, 0.1],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAeSf-f_CkfJf_gDCsgAf_gBC1g3gCgCC-huf-f_DG", "AAfzf-f_A2f3gIgOAxf6gJgUAm"],
+      "sides": 8,
+      "tile": {
+        "image": "bigrain0",
+        "every": 2.5,
+        "jitter": 0.15
+      }
+    },
+    {
+      "type": "pyramid",
+      "size": [0.872, 1.052, 0.835],
+      "at": [-11.26, 1.957, 0.8],
+      "turn": [7.225, 0, 90],
+      "color": 1
+    },
+    {
+      "type": "pyramid",
+      "size": [1.194, 1.753, 0.981],
+      "at": [-11.611, 2.581, -0.184],
+      "turn": [3.325, 0, 90],
+      "color": 1
+    },
+    {
+      "type": "pyramid",
+      "size": [1.165, 1.361, 0.933],
+      "at": [-11.415, 1.026, -0.31],
+      "turn": [-3.929, 0, 90],
+      "color": 1
+    }
+  ],
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [26.29, 5.02]
+  },
+  "height": 4.3,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [0, 2, 0.1],
+        "turn": [0, 0, 0],
+        "tubes": ["AAeSf-f_CkfJf_gDCsgAf_gBC1g3gCgCC-huf-f_DG", "AAfzf-f_A2f3gIgOAxf6gJgUAm"],
+        "sides": 8
+      },
+      {
+        "type": "pyramid",
+        "size": [0.872, 1.052, 0.835],
+        "at": [-11.26, 1.957, 0.8],
+        "turn": [7.225, 0, 90]
+      },
+      {
+        "type": "pyramid",
+        "size": [1.194, 1.753, 0.981],
+        "at": [-11.611, 2.581, -0.184],
+        "turn": [3.325, 0, 90]
+      },
+      {
+        "type": "pyramid",
+        "size": [1.165, 1.361, 0.933],
+        "at": [-11.415, 1.026, -0.31],
+        "turn": [-3.929, 0, 90]
+      }
+    ]
+  }
+}

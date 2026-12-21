@@ -1,0 +1,53 @@
+{
+  "palette": [
+    {
+      "color": "#6a5038",
+      "param": true,
+      "name": "wood"
+    },
+    {
+      "color": "#6a2a4a",
+      "param": true,
+      "name": "cloth"
+    },
+    {
+      "color": "#c8a848",
+      "param": true,
+      "name": "gold"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [0.15, 4, 0.15],
+      "at": [0, 9, 0],
+      "turn": [0, 0, 90],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [3.2, 6.5, 0.1],
+      "at": [0, 5.65, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [1, 1, 0.12],
+      "at": [0, 6, 0],
+      "turn": [0, 0, 0],
+      "color": 2
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 1.6
+  },
+  "height": 9.07,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

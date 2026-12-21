@@ -1,0 +1,88 @@
+{
+  "palette": [
+    {
+      "color": "#4a7a48",
+      "param": true,
+      "name": "cactus"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [1.553, 10.841, 1.553],
+      "at": [0, 5.42, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "taper": 0.8
+    },
+    {
+      "type": "cylinder",
+      "size": [0.6, 2, 0.6],
+      "at": [1, 4.878, 0],
+      "turn": [0, 0, 90],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.6, 3.252, 0.6],
+      "at": [2, 6.504, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.6, 1.8, 0.6],
+      "at": [-0.9, 5.962, 0],
+      "turn": [0, 0, 90],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.6, 2.385, 0.6],
+      "at": [-1.8, 7.155, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    }
+  ],
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [4.6, 1.55]
+  },
+  "height": 10.84,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "size": [1.553, 10.841, 1.553],
+        "at": [0, 5.42, 0],
+        "turn": [0, 0, 0],
+        "taper": 0.8
+      },
+      {
+        "type": "cylinder",
+        "size": [0.6, 2, 0.6],
+        "at": [1, 4.878, 0],
+        "turn": [0, 0, 90]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.6, 3.252, 0.6],
+        "at": [2, 6.504, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.6, 1.8, 0.6],
+        "at": [-0.9, 5.962, 0],
+        "turn": [0, 0, 90]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.6, 2.385, 0.6],
+        "at": [-1.8, 7.155, 0],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

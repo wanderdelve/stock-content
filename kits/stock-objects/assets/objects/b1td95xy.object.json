@@ -1,0 +1,78 @@
+{
+  "palette": [
+    {
+      "color": "#6a7a38",
+      "param": true,
+      "name": "bog"
+    },
+    {
+      "color": "#8a9a58",
+      "param": true,
+      "name": "bubbles"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [4, 0.1, 4],
+      "at": [0, 0.02, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.434, 0.303, 0.434],
+      "at": [-1.23, 0.1, -0.592],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.339, 0.237, 0.339],
+      "at": [1.098, 0.1, -0.781],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.267, 0.187, 0.267],
+      "at": [0.494, 0.1, 1.296],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.377, 0.264, 0.377],
+      "at": [-0.631, 0.1, 0.527],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.283, 0.198, 0.283],
+      "at": [-0.997, 0.1, 0.884],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.322, 0.226, 0.322],
+      "at": [-0.665, 0.1, -0.162],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "open": 2.83
+  },
+  "height": 0.25,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "palette": [
+    {
+      "color": "#7c7a74",
+      "param": true,
+      "name": "stone"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [1.6, 3, 1],
+      "at": [0, 1.5, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [1.6, 1, 1.6],
+      "at": [0, 3, 0],
+      "turn": [0, 90, 0],
+      "color": 0
+    }
+  ],
+  "footprint": {
+    "rect": [1.6, 1]
+  },
+  "height": 3.8,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "size": [1.6, 3, 1],
+        "at": [0, 1.5, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [1.6, 1, 1.6],
+        "at": [0, 3, 0],
+        "turn": [0, 90, 0]
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "palette": [
+    {
+      "color": "#5aa890",
+      "param": true,
+      "name": "glass"
+    },
+    {
+      "color": "#b8a878",
+      "param": true,
+      "name": "rope"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [0.96, 0.96, 0.96],
+      "at": [0, 0.48, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.8, 0.8, 0.8],
+      "at": [0.8, 0.4, 0.3],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.72, 0.72, 0.72],
+      "at": [-0.7, 0.36, 0.4],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.8, 0.8, 0.8],
+      "at": [0.1, 0.4, -0.8],
+      "turn": [0, 0, 0],
+      "color": 0
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 1.39
+  },
+  "height": 0.96,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

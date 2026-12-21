@@ -1,0 +1,76 @@
+{
+  "palette": [
+    {
+      "color": "#c8b898",
+      "param": true,
+      "name": "antler"
+    },
+    {
+      "color": "#8a6a44",
+      "param": true,
+      "name": "wood"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [1.6, 0.2, 1.6],
+      "at": [0, 6, 0],
+      "turn": [0, 90, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.2, 2.4, 0.2],
+      "at": [-0.9, 7, 0.2],
+      "turn": [0, 0, -35],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 1, 0.1],
+      "at": [-1.6, 7.8, 0.2],
+      "turn": [0, 0, -5],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 1, 0.1],
+      "at": [-0.9, 7.8, 0.2],
+      "turn": [0, 0, 15],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.2, 2.4, 0.2],
+      "at": [0.9, 7, 0.2],
+      "turn": [0, 0, 35],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 1, 0.1],
+      "at": [1.6, 7.8, 0.2],
+      "turn": [0, 0, 5],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 1, 0.1],
+      "at": [0.9, 7.8, 0.2],
+      "turn": [0, 0, -15],
+      "color": 0
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 1.7
+  },
+  "height": 8.3,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

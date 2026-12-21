@@ -1,0 +1,166 @@
+{
+  "palette": [
+    {
+      "color": "#b8963c",
+      "param": true,
+      "name": "straw"
+    },
+    {
+      "color": "#7a5430",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#8c6c24",
+      "param": true,
+      "name": "old straw"
+    },
+    {
+      "color": "#c9ad78",
+      "param": false,
+      "name": "pale wood"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [0.4, 3.7, 0.4],
+      "at": [-3.6, 1.85, 0],
+      "turn": [0, 0, 0.3550662481575273],
+      "color": 1
+    },
+    {
+      "type": "cone",
+      "size": [0.4, 0.3, 0.4],
+      "at": [-3.588164458394749, 3.85, 0],
+      "turn": [0, 0, 0],
+      "color": 3
+    },
+    {
+      "type": "cylinder",
+      "size": [0.4, 3.7, 0.4],
+      "at": [-1.2, 1.85, 0],
+      "turn": [0, 0, -1.9592414222715888],
+      "color": 1
+    },
+    {
+      "type": "cone",
+      "size": [0.4, 0.3, 0.4],
+      "at": [-1.265308047409053, 3.85, 0],
+      "turn": [0, 0, 0],
+      "color": 3
+    },
+    {
+      "type": "cylinder",
+      "size": [0.4, 3.7, 0.4],
+      "at": [1.2, 1.85, 0],
+      "turn": [0, 0, 2.663169311636011],
+      "color": 1
+    },
+    {
+      "type": "cone",
+      "size": [0.4, 0.3, 0.4],
+      "at": [1.288772310387867, 3.85, 0],
+      "turn": [0, 0, 0],
+      "color": 3
+    },
+    {
+      "type": "cylinder",
+      "size": [0.4, 3.7, 0.4],
+      "at": [3.6, 1.85, 0],
+      "turn": [0, 0, 0.7411736463691341],
+      "color": 1
+    },
+    {
+      "type": "cone",
+      "size": [0.4, 0.3, 0.4],
+      "at": [3.624705788212304, 3.85, 0],
+      "turn": [0, 0, 0],
+      "color": 3
+    },
+    {
+      "type": "tubes",
+      "size": [8.36, 2.42, 0.72],
+      "at": [0, 1.6, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAfXf1f-APfef1gCAPflf1f-APfrf1gCAPfyf1f-APf5f1gCAPgAf1f-APgHf1gCAPgNf1f-APgUf1gCAPgbf1f-APgif1gCAPgpf1f-AP", "AAfXf8gCAPfef8f-APflf7gCAPfrf7f-APfyf8gCAPf5f8f-APgAf8gCAPgHf8f-APgNf7gCAPgUf8f-APgbf8gCAPgif7f-APgpf8gCAP", "AAfXgDf-APfegDgCAPflgDf-APfrgCgCAPfygCf-APf5gDgCAPgAgDf-APgHgDgCAPgNgCf-APgUgDgCAPgbgDf-APgigDgCAPgpgDf-AP", "AAfXgJgCAPfegKf-APflgKgCAPfrgKf-APfygKgCAPf5gKf-APgAgJgCAPgHgKf-APgNgKgCAPgUgJf-APgbgJgCAPgigJf-APgpgJgCAP"],
+      "sides": 8,
+      "tile": {
+        "image": "bigrain0",
+        "every": 1,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "tubes",
+      "size": [8.36, 2.42, 0.72],
+      "at": [0, 1.8, 0],
+      "turn": [0, 0, 0],
+      "color": 2,
+      "tubes": ["AAfXf3gCAPfef3f-APflf2gCAPfrf3f-APfyf2gCAPf5f3f-APgAf2gCAPgHf3f-APgNf2gCAPgUf2f-APgbf3gCAPgif3f-APgpf3gCAP", "AAfXf9f-APfef9gCAPflf-f-APfrf9gCAPfyf9f-APf5f9gCAPgAf9f-APgHf9gCAPgNf9f-APgUf9gCAPgbf9f-APgif9gCAPgpf-f-AP", "AAfXgEgCAPfegEf-APflgEgCAPfrgEf-APfygEgCAPf5gEf-APgAgEgCAPgHgEf-APgNgEgCAPgUgEf-APgbgEgCAPgigEf-APgpgEgCAP", "AAfXgLf-APfegLgCAPflgLf-APfrgLgCAPfygLf-APf5gLgCAPgAgKf-APgHgLgCAPgNgLf-APgUgLgCAPgbgKf-APgigLgCAPgpgLf-AP"],
+      "sides": 8,
+      "tile": {
+        "image": "bigrain0",
+        "every": 1,
+        "jitter": 0.12
+      }
+    }
+  ],
+  "footprint": {
+    "rect": [8.52, 0.72]
+  },
+  "height": 4,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "size": [0.4, 3.7, 0.4],
+        "at": [-3.6, 1.85, 0],
+        "turn": [0, 0, 0.3550662481575273]
+      },
+      {
+        "type": "cone",
+        "size": [0.4, 0.3, 0.4],
+        "at": [-3.588164458394749, 3.85, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.4, 3.7, 0.4],
+        "at": [-1.2, 1.85, 0],
+        "turn": [0, 0, -1.9592414222715888]
+      },
+      {
+        "type": "cone",
+        "size": [0.4, 0.3, 0.4],
+        "at": [-1.265308047409053, 3.85, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.4, 3.7, 0.4],
+        "at": [1.2, 1.85, 0],
+        "turn": [0, 0, 2.663169311636011]
+      },
+      {
+        "type": "cone",
+        "size": [0.4, 0.3, 0.4],
+        "at": [1.288772310387867, 3.85, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.4, 3.7, 0.4],
+        "at": [3.6, 1.85, 0],
+        "turn": [0, 0, 0.7411736463691341]
+      },
+      {
+        "type": "cone",
+        "size": [0.4, 0.3, 0.4],
+        "at": [3.6247057882123044, 3.85, 0],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "name": "primeval valley",
+  "tags": [
+    "primeval valley"
+  ],
+  "color": "#5cbb50",
+  "ground": {
+    "flat": {
+      "look": "brightGrass",
+      "patch": "jungleMoss",
+      "share": 0.4
+    },
+    "slope": {
+      "look": "jungleMoss",
+      "patch": "jungleMud",
+      "share": 0.35
+    },
+    "steep": {
+      "look": "redRock",
+      "patch": "rock",
+      "share": 0.4
+    },
+    "shore": {
+      "look": "jungleMud",
+      "patch": "sand",
+      "share": 0.3
+    },
+    "bank": {
+      "look": "jungleMud",
+      "patch": "gravel",
+      "share": 0.3
+    }
+  },
+  "water": {
+    "color": "#5cbba4"
+  },
+  "clutter": [
+    {
+      "kind": "stock-objects:clutter/big fern",
+      "per": 0.5,
+      "patches": 0.55
+    },
+    {
+      "kind": "stock-objects:clutter/bright grass",
+      "per": 0.5
+    },
+    {
+      "kind": "stock-objects:clutter/bright flowers",
+      "per": 0.2,
+      "patches": 0.3
+    },
+    {
+      "kind": "stock-objects:clutter/stone",
+      "per": 0.05
+    },
+    {
+      "kind": "stock-objects:clutter/reeds",
+      "per": 1.4,
+      "patches": 0.6,
+      "water": {
+        "side": [
+          "in",
+          "out"
+        ],
+        "running": false,
+        "sea": false,
+        "edge": [
+          -1,
+          1
+        ]
+      }
+    },
+    {
+      "kind": "stock-objects:clutter/reeds",
+      "per": 0.5,
+      "patches": 0.35,
+      "water": {
+        "side": [
+          "in",
+          "out"
+        ],
+        "running": true,
+        "sea": false,
+        "edge": [
+          -1,
+          1
+        ]
+      }
+    },
+    {
+      "kind": "stock-objects:clutter/pebble",
+      "per": 1.5,
+      "water": {
+        "side": [
+          "out"
+        ],
+        "running": true,
+        "edge": [
+          null,
+          3
+        ]
+      }
+    },
+    {
+      "kind": "stock-objects:clutter/stone",
+      "per": 0.35,
+      "water": {
+        "side": [
+          "out"
+        ],
+        "running": true,
+        "edge": [
+          null,
+          3
+        ]
+      }
+    },
+    {
+      "kind": "stock-objects:clutter/pebble",
+      "per": 0.4,
+      "water": {
+        "side": [
+          "out"
+        ],
+        "running": false,
+        "edge": [
+          null,
+          3
+        ]
+      }
+    },
+    {
+      "kind": "stock-objects:clutter/pebble",
+      "per": 1.0,
+      "water": {
+        "side": [
+          "in"
+        ],
+        "running": true,
+        "sea": false,
+        "edge": [
+          -2,
+          null
+        ]
+      }
+    },
+    {
+      "kind": "stock-objects:clutter/stone",
+      "per": 0.3,
+      "water": {
+        "side": [
+          "in"
+        ],
+        "running": true,
+        "sea": false,
+        "edge": [
+          -2,
+          null
+        ]
+      }
+    },
+    {
+      "kind": "stock-objects:clutter/lily",
+      "per": 0.3,
+      "patches": 0.45,
+      "water": {
+        "side": [
+          "on"
+        ],
+        "running": false,
+        "sea": false,
+        "edge": [
+          -6,
+          -0.5
+        ]
+      }
+    },
+    {
+      "kind": "stock-objects:clutter/waterweed",
+      "per": 0.5,
+      "patches": 0.4,
+      "water": {
+        "side": [
+          "in"
+        ],
+        "running": false,
+        "sea": false,
+        "edge": [
+          null,
+          -1.5
+        ]
+      }
+    },
+    {
+      "kind": "stock-objects:clutter/big fern",
+      "per": 0.4,
+      "patches": 0.5,
+      "water": {
+        "side": [
+          "out"
+        ],
+        "edge": [
+          null,
+          3
+        ]
+      }
+    },
+    {
+      "kind": "stock-objects:clutter/bright flowers",
+      "per": 0.2,
+      "patches": 0.3,
+      "water": {
+        "side": [
+          "out"
+        ],
+        "edge": [
+          null,
+          3
+        ]
+      }
+    }
+  ],
+  "subBiomes": [
+    {
+      "id": 1,
+      "name": "sparse"
+    },
+    {
+      "id": 2,
+      "name": "rocky",
+      "groundAs": "rocky",
+      "clutterAs": "rocky"
+    }
+  ]
+}

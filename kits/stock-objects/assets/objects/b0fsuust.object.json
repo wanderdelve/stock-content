@@ -1,0 +1,53 @@
+{
+  "palette": [
+    {
+      "color": "#ffffff",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#ffffff",
+      "param": true,
+      "name": "leaves"
+    },
+    {
+      "color": "#c8ac80",
+      "param": true,
+      "name": "cut wood"
+    },
+    {
+      "color": "#7a6448",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [1, 2.7, 1],
+      "at": [0, -0.2, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAgAfzgAAvgAgCgAAtgAgGgAAjgAgKgAAfgAgOgAAe", "ABf_gFf_ASf9gBf-ALf7f-f9AD", "ABgBgFf_ASgCgBf-ALgEf-f8AD", "ABgBgFgBASgCgBgCALgEf-gEAD", "ABf_gFgBASf_gBgDALf-f-gFAD"],
+      "bark": "magnolia"
+    },
+    {
+      "type": "tubes",
+      "size": [0.56, 0.8, 0.56],
+      "at": [0, 0.8, 0],
+      "turn": [0, 0, 0],
+      "color": 2,
+      "tubes": ["AAgAf8gAAcgAgEgAAc"]
+    }
+  ],
+  "lowBlocking": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [1.06, 1.06]
+  },
+  "height": 1.2,
+  "solid": {
+    "pieces": [],
+    "lowBlocking": true
+  }
+}

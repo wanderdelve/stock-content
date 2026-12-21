@@ -1,0 +1,66 @@
+{
+  "palette": [
+    {
+      "color": "#f4f2ea",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#ffffff",
+      "param": true,
+      "name": "leaves"
+    },
+    {
+      "color": "#c8ac80",
+      "param": true,
+      "name": "cut wood"
+    },
+    {
+      "color": "#7a6448",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [14.31, 23.9, 13.48],
+      "at": [1.1, 10.5, -0.7],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAf1eIgHJcf1eXgHJYf3e0gIGpf5fQgIFaf6ftgJE2f8gJgJEkf-gmgKEbgAhCgLEV", "ABfye3f8CwfpegfdBvfheTe-Ae", "ABgAe3gDCwgfegf4Bvg-eTftAe", "ABf2e3gTCwf4eggrBvf6eThCAe", "ABfpe3gJCwfTeggNBve9eTgRAe", "ABf8g6gbA9f9hSgbAif_hrgbAE", "ABgRg4gUBZgShRgUAxgThpgUAE", "ABgOg5gIBegQhSgIA0gThrgJAE", "ABgFg6f2A4gHhYf3AfgJh3f4AE", "ABf9g6f9A7f-hRf8Ahf_hof7AE", "ABftg7gKBffthRgLA0fthogLAE", "ABf0g6gSBHf0hGgTAnf0hRgUAE", "ABf6fmgJBvhFf5fqA_"],
+      "bark": "silverleaf"
+    },
+    {
+      "type": "tubes",
+      "size": [4.72, 0.8, 4.72],
+      "at": [1.1, 16.4, 0.4],
+      "turn": [0, 0, 0],
+      "color": 3,
+      "tubes": ["AAgAf8gADsgAgEgADs"]
+    }
+  ],
+  "lowBlocking": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "circle": 8.54
+  },
+  "height": 22.45,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [1.1, 10.5, -0.7],
+        "turn": [0, 0, 0],
+        "tubes": ["AAf1eIgHJcf1eXgHJYf3e0gIGpf5fQgIFaf6ftgJE2f8gJgJEkf-gmgKEbgAhCgLEV", "ABfye3f8CwfpegfdBvfheTe-Ae", "ABgAe3gDCwgfegf4Bvg-eTftAe", "ABf2e3gTCwf4eggrBvf6eThCAe", "ABfpe3gJCwfTeggNBve9eTgRAe", "ABf8g6gbA9f9hSgbAif_hrgbAE", "ABgRg4gUBZgShRgUAxgThpgUAE", "ABgOg5gIBegQhSgIA0gThrgJAE", "ABgFg6f2A4gHhYf3AfgJh3f4AE", "ABf9g6f9A7f-hRf8Ahf_hof7AE", "ABftg7gKBffthRgLA0fthogLAE", "ABf0g6gSBHf0hGgTAnf0hRgUAE", "ABf6fmgJBvhFf5fqA_"]
+      },
+      {
+        "type": "tubes",
+        "at": [1.1, 16.4, 0.4],
+        "turn": [0, 0, 0],
+        "tubes": ["AAgAf8gADsgAgEgADs"]
+      }
+    ],
+    "lowBlocking": true
+  }
+}

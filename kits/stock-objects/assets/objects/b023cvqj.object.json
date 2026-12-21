@@ -1,0 +1,66 @@
+{
+  "palette": [
+    {
+      "color": "#f4f0e8",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#ffffff",
+      "param": true,
+      "name": "leaves"
+    },
+    {
+      "color": "#c8ac80",
+      "param": true,
+      "name": "cut wood"
+    },
+    {
+      "color": "#7a6448",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [8.17, 14.8, 8.27],
+      "at": [0.2, 5.9, -0.2],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAf-e2gCFPf-fFgCFMf_fVgCEYf_flgDD7gAf0gDDqgAgEgDDfgBgUgDDZgBgkgEDU", "ABgBfdgKCFgGfMgZBUgLfBgoAX", "ABf1fdgECFfnfMgIBUfZfBgMAX", "ABf8fdf5CFf6fMfpBUf3fBfYAX", "ABgHfdgBCFgXfMgABUgofBf-AX", "ABgBgdgOBJgCgngPAogCgxgQAE", "ABgNgdgFBAgOgmgFAjgQgugGAE", "ABgOgdf6AzgQgmf5AcgRgvf5AE", "ABf2gef9BIf3g0f9Aof3hKf9AE", "ABf1gegHBCf1glgHAkf1gtgIAE", "ABgAgBgDBPflgkfgAt"],
+      "bark": "sycamore"
+    },
+    {
+      "type": "tubes",
+      "size": [3.62, 0.8, 3.62],
+      "at": [0.3, 8.8, 0.1],
+      "turn": [0, 0, 0],
+      "color": 3,
+      "tubes": ["AAgAf8gAC1gAgEgAC1"]
+    }
+  ],
+  "lowBlocking": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "circle": 4.74
+  },
+  "height": 13.3,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [0.2, 5.9, -0.2],
+        "turn": [0, 0, 0],
+        "tubes": ["AAf-e2gCFPf-fFgCFMf_fVgCEYf_flgDD7gAf0gDDqgAgEgDDfgBgUgDDZgBgkgEDU", "ABgBfdgKCFgGfMgZBUgLfBgoAX", "ABf1fdgECFfnfMgIBUfZfBgMAX", "ABf8fdf5CFf6fMfpBUf3fBfYAX", "ABgHfdgBCFgXfMgABUgofBf-AX", "ABgBgdgOBJgCgngPAogCgxgQAE", "ABgNgdgFBAgOgmgFAjgQgugGAE", "ABgOgdf6AzgQgmf5AcgRgvf5AE", "ABf2gef9BIf3g0f9Aof3hKf9AE", "ABf1gegHBCf1glgHAkf1gtgIAE", "ABgAgBgDBPflgkfgAt"]
+      },
+      {
+        "type": "tubes",
+        "at": [0.3, 8.8, 0.1],
+        "turn": [0, 0, 0],
+        "tubes": ["AAgAf8gAC1gAgEgAC1"]
+      }
+    ],
+    "lowBlocking": true
+  }
+}

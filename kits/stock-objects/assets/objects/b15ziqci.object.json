@@ -1,0 +1,43 @@
+{
+  "palette": [
+    {
+      "color": "#6a8a70",
+      "param": true,
+      "name": "glass"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [0.5, 1, 0.5],
+      "at": [0, 0.5, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cone",
+      "size": [0.5, 0.35, 0.5],
+      "at": [0, 1.175, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.16, 0.5, 0.16],
+      "at": [0, 1.45, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 0.35
+  },
+  "height": 1.7,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

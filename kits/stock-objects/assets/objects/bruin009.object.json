@@ -1,0 +1,118 @@
+{
+  "palette": [
+    {
+      "color": "#6a5a48",
+      "param": true,
+      "name": "wood"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [1.8, 12, 1.8],
+      "at": [0, 6, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "taper": 0.4
+    },
+    {
+      "type": "cylinder",
+      "size": [2.6, 1.2, 2.6],
+      "at": [0, 0.6, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "taper": 0.6
+    },
+    {
+      "type": "cylinder",
+      "size": [0.6, 6, 0.6],
+      "at": [2.2, 9, 0],
+      "turn": [0, 0, 130],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.5, 5, 0.5],
+      "at": [-1.8, 8, 0.6],
+      "turn": [160, 0, 125],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.4, 4, 0.4],
+      "at": [0.4, 11, -1.6],
+      "turn": [80, 0, 135],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.3, 3, 0.3],
+      "at": [4.4, 11.2, 0],
+      "turn": [0, 0, 160],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.3, 2.6, 0.3],
+      "at": [-3.6, 10, 1.2],
+      "turn": [200, 0, 150],
+      "color": 0
+    }
+  ],
+  "lowBlocking": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [9.38, 3.17]
+  },
+  "height": 12.66,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "size": [1.8, 12, 1.8],
+        "at": [0, 6, 0],
+        "turn": [0, 0, 0],
+        "taper": 0.4
+      },
+      {
+        "type": "cylinder",
+        "size": [2.6, 1.2, 2.6],
+        "at": [0, 0.6, 0],
+        "turn": [0, 0, 0],
+        "taper": 0.6
+      },
+      {
+        "type": "cylinder",
+        "size": [0.6, 6, 0.6],
+        "at": [2.2, 9, 0],
+        "turn": [0, 0, 130]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.5, 5, 0.5],
+        "at": [-1.8, 8, 0.6],
+        "turn": [160, 0, 125]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.4, 4, 0.4],
+        "at": [0.4, 11, -1.6],
+        "turn": [80, 0, 135]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.3, 3, 0.3],
+        "at": [4.4, 11.2, 0],
+        "turn": [0, 0, 160]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.3, 2.6, 0.3],
+        "at": [-3.6, 10, 1.2],
+        "turn": [200, 0, 150]
+      }
+    ],
+    "lowBlocking": true
+  }
+}

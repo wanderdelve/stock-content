@@ -1,0 +1,65 @@
+{
+  "palette": [
+    {
+      "color": "#4a4a4e",
+      "param": true,
+      "name": "iron"
+    },
+    {
+      "color": "#6a1a1a",
+      "param": true,
+      "name": "rust"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [3.4, 6.4, 3.4],
+      "at": [0, 3.2, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "taper": 0.8
+    },
+    {
+      "type": "sphere",
+      "size": [2.4, 1.8, 2.4],
+      "at": [0, 6.6, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.1, 7, 0.15],
+      "at": [0, 3.7, 1.7],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "footprint": {
+    "rect": [3.4, 3.55]
+  },
+  "height": 7.5,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "size": [3.4, 6.4, 3.4],
+        "at": [0, 3.2, 0],
+        "turn": [0, 0, 0],
+        "taper": 0.8
+      },
+      {
+        "type": "sphere",
+        "size": [2.4, 1.8, 2.4],
+        "at": [0, 6.6, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [0.1, 7, 0.15],
+        "at": [0, 3.7, 1.7],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

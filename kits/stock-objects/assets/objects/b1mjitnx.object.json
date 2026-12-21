@@ -1,0 +1,85 @@
+{
+  "palette": [
+    {
+      "color": "#5f9a40",
+      "param": true,
+      "name": "tops"
+    },
+    {
+      "color": "#d87a30",
+      "param": true,
+      "name": "carrot"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cone",
+      "size": [0.5, 0.464, 0.5],
+      "at": [-0.164, 0.282, 0.449],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.2, 0.1, 0.2],
+      "at": [-0.164, 0.04, 0.449],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cone",
+      "size": [0.5, 0.635, 0.5],
+      "at": [-0.651, 0.368, 0.626],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.2, 0.1, 0.2],
+      "at": [-0.651, 0.04, 0.626],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cone",
+      "size": [0.5, 0.871, 0.5],
+      "at": [-0.824, 0.486, -0.254],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.2, 0.1, 0.2],
+      "at": [-0.824, 0.04, -0.254],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cone",
+      "size": [0.5, 0.804, 0.5],
+      "at": [0.229, 0.452, -0.238],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.2, 0.1, 0.2],
+      "at": [0.229, 0.04, -0.238],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "open": 1.26
+  },
+  "height": 0.92,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

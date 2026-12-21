@@ -1,0 +1,81 @@
+{
+  "palette": [
+    {
+      "color": "#2f2f33",
+      "param": true,
+      "name": "lead"
+    },
+    {
+      "color": "#3a6a9a",
+      "param": true,
+      "name": "glass"
+    },
+    {
+      "color": "#b83a40",
+      "param": true,
+      "name": "glass"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [4, 8, 0.2],
+      "at": [0, 4, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [3.4, 3.4, 0.25],
+      "at": [0, 5.9, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [3.4, 3.4, 0.25],
+      "at": [0, 2.1, 0],
+      "turn": [0, 0, 0],
+      "color": 2
+    },
+    {
+      "type": "wedge",
+      "size": [3.8, 0.1, 0.2],
+      "at": [0, 8, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    }
+  ],
+  "footprint": {
+    "rect": [4, 0.25]
+  },
+  "height": 8.05,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "size": [4, 8, 0.2],
+        "at": [0, 4, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [3.4, 3.4, 0.25],
+        "at": [0, 5.9, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [3.4, 3.4, 0.25],
+        "at": [0, 2.1, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "wedge",
+        "size": [3.8, 0.1, 0.2],
+        "at": [0, 8, 0],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

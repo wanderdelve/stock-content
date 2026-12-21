@@ -1,0 +1,69 @@
+{
+  "palette": [
+    {
+      "color": "#6a5038",
+      "param": true,
+      "name": "handle"
+    },
+    {
+      "color": "#4a4c50",
+      "param": true,
+      "name": "head"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [0.2, 3.4, 0.2],
+      "at": [0, 0.15, 0],
+      "turn": [0, 0, 90],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.3, 1.2, 0.3],
+      "at": [1.7, 0.15, 0.6],
+      "turn": [0, 90, 0],
+      "color": 1,
+      "taper": 0.3
+    },
+    {
+      "type": "cylinder",
+      "size": [0.3, 1.2, 0.3],
+      "at": [1.7, 0.15, -0.6],
+      "turn": [0, -90, 0],
+      "color": 1,
+      "taper": 0.3
+    }
+  ],
+  "blocksSight": false,
+  "footprint": {
+    "rect": [3.7, 2.4]
+  },
+  "height": 0.3,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "size": [0.2, 3.4, 0.2],
+        "at": [0, 0.15, 0],
+        "turn": [0, 0, 90]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.3, 1.2, 0.3],
+        "at": [1.7, 0.15, 0.6],
+        "turn": [0, 90, 0],
+        "taper": 0.3
+      },
+      {
+        "type": "cylinder",
+        "size": [0.3, 1.2, 0.3],
+        "at": [1.7, 0.15, -0.6],
+        "turn": [0, -90, 0],
+        "taper": 0.3
+      }
+    ],
+    "blocksSight": false
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "palette": [
+    {
+      "color": "#e4ece4",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#ffffff",
+      "param": true,
+      "name": "leaves"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [12.66, 13.21, 13.71],
+      "at": [-2.7, 5.1, 0.2],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAgbe-f-BFgbfJf-BAgafTf-AsgafegAAi", "ABgcfTf-AWgkfPf-APgrfLf_AJgvfHf_AI", "ABgcfTf9AWggfPf4APgkfLf1AJgmfHfyAI", "ABgafTf_AWgYfPgFAPgWfLgJAJgVfHgNAI", "ABgafagAAUgTfkgDASgOftgIARgIf3gKAQgGgBgQAPgAgLgTAOf-gXgWANgDghgXALgEgsgcAKgCg3giAJgChCgjAI", "ABgafagAAVgPfff_ATgFflgCASf7frgBARfyfzgCAQfof1f8APfff8f3ANfVf_fxAMfMgEfsALfHgOfnAKfBgXfkAI", "ABgafbgAAVgfflf7ATgcftfyASgUf1frARgMf9fnAPgGgGfhAOgEgOfXAMgBgZfRALf_ghfHAKf-gne8AI", "ABgafagAAXghfjgBAWglftf-AUgjf3f5ATglgBf1ARgtgJfxAQgxgTfuAPg3gbfoANg5gmfqAMg8gxfoALg-g8fqAJ", "ABgafcgAAXgdfngAAWgifxgCAUgqf5gDATgvgEgFARg1gOgFAQg4gZgIAPg5gjgPANg7gugRAMg7g1gaALg7hAgeAJ", "ABgafZgAAVgVfegJAUgNfjgQASgHfrgWARgBfxgeAQf8f1gnAPf0f9grANfvgFgyAMfvgOg5ALfrgXg_AKfsgihEAI"],
+      "bark": "gnarled"
+    },
+    {
+      "type": "cards",
+      "size": [23.2, 12.02, 23.74],
+      "at": [-2.6, 11.2, 0],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "sheet": "dead",
+      "kinds": [
+        {
+          "cell": 0,
+          "size": [6, 6],
+          "pivot": "middle"
+        },
+        {
+          "cell": 1,
+          "size": [6, 6],
+          "pivot": "middle"
+        },
+        {
+          "cell": 2,
+          "size": [5, 10],
+          "pivot": "top"
+        },
+        {
+          "cell": 3,
+          "size": [6, 6],
+          "pivot": "middle"
+        }
+      ],
+      "crown": [2.5, -4.9, 0.2],
+      "cards": ["EBoJwWSxflacCoJQzitwKZb-oIQXXQ7ZVbwX4voRAIDebwH0vYz_IcZbtX3vlOO0CfD939u36_gSXD_HxuuxgxQREDH3uwENnRccSIEPjjhIlQcM4JPmDO8PdcPIFP9nN3lZcQYIvobAwCUcSoJvsZw8TfcOYHQw2x7kXEPoLQmu_b1YcM4LQZP_Hybb6n6xJ3Qb7Qb8n3xTdN8aSb5X6RSrwDjZb-n5REIxvpa"]
+    }
+  ],
+  "lowBlocking": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [17, 12.02]
+  },
+  "height": 17.21,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [-2.7, 5.1, 0.2],
+        "turn": [0, 0, 0],
+        "tubes": ["AAgbe-f-BFgbfJf-BAgafTf-AsgafegAAi"]
+      },
+      {
+        "type": "cards",
+        "size": [23.2, 12.02, 23.74],
+        "at": [-2.6, 11.2, 0],
+        "turn": [0, 0, 0]
+      }
+    ],
+    "lowBlocking": true
+  }
+}

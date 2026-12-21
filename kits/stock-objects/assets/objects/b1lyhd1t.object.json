@@ -1,0 +1,105 @@
+{
+  "palette": [
+    {
+      "color": "#4a4a4e",
+      "param": false
+    },
+    {
+      "color": "#ffd27a",
+      "param": false
+    },
+    {
+      "color": "#ffc23a"
+    },
+    {
+      "color": "#fff2b0"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [0.1, 1.6, 0.1],
+      "at": [0, 8.8, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cone",
+      "size": [1, 0.35, 1],
+      "at": [0, 7.975, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 1, 0.1],
+      "at": [0.18473164658498556, 7.3, 0.18473164658498553],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 1, 0.1],
+      "at": [-0.18473164658498553, 7.3, 0.18473164658498556],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 1, 0.1],
+      "at": [-0.1847316465849856, 7.3, -0.18473164658498553],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 1, 0.1],
+      "at": [0.1847316465849855, 7.3, -0.1847316465849856],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.9, 0.1, 0.9],
+      "at": [0, 6.79, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "flowingSurface",
+      "size": [0.24, 0.4, 0.24],
+      "at": [0, 7.1, 0],
+      "turn": [0, 0, 0],
+      "color": 2,
+      "surface": "flame",
+      "ramp": 3,
+      "dissolve": {
+        "end": 0.5,
+        "edges": 0.6
+      },
+      "sway": {
+        "reach": 0.03
+      },
+      "speed": 1.6,
+      "tubes": ["AAgAf-gAAKgAf_gAAMgAgAgAAGgAgBgAAEgAgCgAAA", "AAgAf-gAAIgAf_gAAJgAgAgAAFgAgAgAADgAgBgAAA", "AAgAf-gAAHgAf_gAAIgAf_gAAEgAgAgAADgAgBgAAA"]
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "light": {
+    "color": "#ffb86b",
+    "motion": "steady",
+    "radius": 28,
+    "strength": 1,
+    "at": [0, 7.3, 0]
+  },
+  "footprint": {
+    "open": 0.64
+  },
+  "height": 9.6,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

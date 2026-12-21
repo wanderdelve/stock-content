@@ -1,0 +1,112 @@
+{
+  "palette": [
+    {
+      "color": "#b8a050",
+      "param": true,
+      "name": "stalks"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cone",
+      "size": [3, 6, 3],
+      "at": [0, 3, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 6, 0.1],
+      "at": [0.7, 3, 0],
+      "turn": [0, 0, 8],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 6, 0.1],
+      "at": [0.35, 3, 0.606],
+      "turn": [-60, 0, 8],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 6, 0.1],
+      "at": [-0.35, 3, 0.606],
+      "turn": [-120, 0, 8],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 6, 0.1],
+      "at": [-0.7, 3, 0],
+      "turn": [-180, 0, 8],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 6, 0.1],
+      "at": [-0.35, 3, -0.606],
+      "turn": [-240, 0, 8],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 6, 0.1],
+      "at": [0.35, 3, -0.606],
+      "turn": [-300, 0, 8],
+      "color": 0
+    }
+  ],
+  "blocksSight": false,
+  "footprint": {
+    "rect": [3, 3]
+  },
+  "height": 6,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cone",
+        "size": [3, 6, 3],
+        "at": [0, 3, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.1, 6, 0.1],
+        "at": [0.7, 3, 0],
+        "turn": [0, 0, 8]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.1, 6, 0.1],
+        "at": [0.35, 3, 0.606],
+        "turn": [-60, 0, 8]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.1, 6, 0.1],
+        "at": [-0.35, 3, 0.606],
+        "turn": [-120, 0, 8]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.1, 6, 0.1],
+        "at": [-0.7, 3, 0],
+        "turn": [-180, 0, 8]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.1, 6, 0.1],
+        "at": [-0.35, 3, -0.606],
+        "turn": [-240, 0, 8]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.1, 6, 0.1],
+        "at": [0.35, 3, -0.606],
+        "turn": [-300, 0, 8]
+      }
+    ],
+    "blocksSight": false
+  }
+}

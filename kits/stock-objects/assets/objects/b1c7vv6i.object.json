@@ -1,0 +1,51 @@
+{
+  "palette": [
+    {
+      "color": "#b89a48",
+      "param": true,
+      "name": "gold"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cone",
+      "size": [0.6, 0.5, 0.6],
+      "at": [0, 0.75, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 0.5, 0.1],
+      "at": [0, 0.25, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.4, 0.1, 0.4],
+      "at": [0, 0.025, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.62, 0.45, 0.62],
+      "at": [0, 0.975, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "taper": 0.8
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 0.44
+  },
+  "height": 1.2,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

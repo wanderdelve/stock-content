@@ -1,0 +1,104 @@
+{
+  "palette": [
+    {
+      "color": "#e8e4dc",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#d8b878",
+      "param": true,
+      "name": "leaves"
+    },
+    {
+      "color": "#c8ac80",
+      "param": true,
+      "name": "cut wood"
+    },
+    {
+      "color": "#7a6448",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [15.91, 27.5, 16.27],
+      "at": [0, 12.3, -0.2],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAgAd2gCMagAeFgCMTf_eigCKVf_e-gCJGf-fbgCITf9f4gCHwf9gUgBHYf8gxgBHG", "ABgPe7f1EngteWfaC6hMeBfAAy", "ABgNe7gREngneWgvC6hBeBhNAy", "ABfye7gQEnfYeWgqC6e_eBhFAy", "ABf2e7fxEnfieWfSC6fPeBeyAy", "ABgEgkgjCTgDhTgkBRgCiCgkAE", "ABgQgkgSBvgQhXgUA9gRiJgWAE", "ABgfgkgFCBgeg6gFBHgchQgFAE", "ABgYgkftBbgahOfrAygbh5foAE", "ABgAgjfhBugAg9feA9gAhXfbAE", "ABfogjfxB_fohNfxBGfoh4fyAE", "ABfbgjf-BufYhOf9A8fVh5f9AE", "ABfrgjgRCDfrg3gRBIfqhKgRAE"],
+      "bark": "blight"
+    },
+    {
+      "type": "tubes",
+      "size": [7.72, 0.8, 7.72],
+      "at": [-0.4, 16.2, -0.1],
+      "turn": [0, 0, 0],
+      "color": 3,
+      "tubes": ["AAgAf8gAGCgAgEgAGC"]
+    },
+    {
+      "type": "cards",
+      "size": [9.27, 14.72, 14.35],
+      "at": [-5.3, 9.8, -0.3],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "sheet": "mushroom",
+      "kinds": [
+        {
+          "cell": 0,
+          "size": [3, 3],
+          "pivot": "middle"
+        },
+        {
+          "cell": 1,
+          "size": [8, 8],
+          "pivot": "middle"
+        },
+        {
+          "cell": 2,
+          "size": [4, 4],
+          "pivot": "middle"
+        },
+        {
+          "cell": 3,
+          "size": [6, 6],
+          "pivot": "middle"
+        }
+      ],
+      "crown": [5.3, -1.2, 0.3],
+      "cards": ["MAnqPgp-i4CMEn1vVmugmBMC4UQm3ujMIL_INP6uujqSL_H7QCwOieJMA32PlqegmCMA4OPtrug0E"]
+    }
+  ],
+  "lowBlocking": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [16.2, 17]
+  },
+  "height": 26.05,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [0, 12.3, -0.2],
+        "turn": [0, 0, 0],
+        "tubes": ["AAgAd2gCMagAeFgCMTf_eigCKVf_e-gCJGf-fbgCITf9f4gCHwf9gUgBHYf8gxgBHG", "ABgPe7f1EngteWfaC6hMeBfAAy", "ABgNe7gREngneWgvC6hBeBhNAy", "ABfye7gQEnfYeWgqC6e_eBhFAy", "ABf2e7fxEnfieWfSC6fPeBeyAy", "ABgEgkgjCTgDhTgkBRgCiCgkAE", "ABgQgkgSBvgQhXgUA9gRiJgWAE", "ABgfgkgFCBgeg6gFBHgchQgFAE", "ABgYgkftBbgahOfrAygbh5foAE", "ABgAgjfhBugAg9feA9gAhXfbAE", "ABfogjfxB_fohNfxBGfoh4fyAE", "ABfbgjf-BufYhOf9A8fVh5f9AE", "ABfrgjgRCDfrg3gRBIfqhKgRAE"]
+      },
+      {
+        "type": "tubes",
+        "at": [-0.4, 16.2, -0.1],
+        "turn": [0, 0, 0],
+        "tubes": ["AAgAf8gAGCgAgEgAGC"]
+      },
+      {
+        "type": "cards",
+        "size": [9.27, 14.72, 14.35],
+        "at": [-5.3, 9.8, -0.3],
+        "turn": [0, 0, 0]
+      }
+    ],
+    "lowBlocking": true
+  }
+}

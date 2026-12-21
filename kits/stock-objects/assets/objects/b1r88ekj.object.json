@@ -1,0 +1,52 @@
+{
+  "palette": [
+    {
+      "color": "#8a5a30",
+      "param": true,
+      "name": "cones"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [0.4, 0.55, 0.4],
+      "at": [-0.093, 0.2, -0.971],
+      "turn": [118.784, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.4, 0.55, 0.4],
+      "at": [0.689, 0.2, 1.105],
+      "turn": [40.212, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.4, 0.55, 0.4],
+      "at": [0.099, 0.2, 0.01],
+      "turn": [77.613, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.4, 0.55, 0.4],
+      "at": [0.879, 0.2, 0.376],
+      "turn": [44.84, 0, 0],
+      "color": 0
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "open": 1.54
+  },
+  "height": 0.48,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

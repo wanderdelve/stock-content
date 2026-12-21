@@ -1,0 +1,76 @@
+{
+  "palette": [
+    {
+      "color": "#54524e",
+      "param": true,
+      "name": "stone"
+    },
+    {
+      "color": "#c8a848",
+      "param": true,
+      "name": "gold"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [5, 0.8, 5],
+      "at": [0, 0.4, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 0.1, 0.1],
+      "at": [0, 0.05, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [2.8, 15, 2.8],
+      "at": [0, 8.3, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "pyramid",
+      "size": [2.8, 2, 2.8],
+      "at": [0, 16.8, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "footprint": {
+    "rect": [5, 5]
+  },
+  "height": 17.8,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "size": [5, 0.8, 5],
+        "at": [0, 0.4, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.1, 0.1, 0.1],
+        "at": [0, 0.05, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [2.8, 15, 2.8],
+        "at": [0, 8.3, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "pyramid",
+        "size": [2.8, 2, 2.8],
+        "at": [0, 16.8, 0],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "palette": [
+    {
+      "color": "#e0d0a8",
+      "param": true,
+      "name": "paper"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [0.3, 1.6, 0.3],
+      "at": [0, 0.15, 0],
+      "turn": [0, 0, 90],
+      "color": 0
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 0.81
+  },
+  "height": 0.3,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "palette": [
+    {
+      "color": "#7a5e40",
+      "param": true,
+      "name": "wood"
+    },
+    {
+      "color": "#c8a040",
+      "param": true,
+      "name": "band"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [0.5, 3.6, 0.5],
+      "at": [0, 1.8, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "taper": 0.85
+    },
+    {
+      "type": "cylinder",
+      "size": [0.54, 0.4, 0.54],
+      "at": [0, 3.1, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "footprint": {
+    "rect": [0.54, 0.54]
+  },
+  "height": 3.6,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "size": [0.5, 3.6, 0.5],
+        "at": [0, 1.8, 0],
+        "turn": [0, 0, 0],
+        "taper": 0.85
+      },
+      {
+        "type": "cylinder",
+        "size": [0.54, 0.4, 0.54],
+        "at": [0, 3.1, 0],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

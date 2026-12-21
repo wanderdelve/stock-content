@@ -1,0 +1,85 @@
+{
+  "palette": [
+    {
+      "color": "#4a4a4e",
+      "param": true,
+      "name": "iron"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [4, 0.2, 0.2],
+      "at": [0, 6.1, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.14, 0.24, 0.1],
+      "at": [-1.6, 5.6, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.14, 0.24, 0.1],
+      "at": [-1.6, 5.2, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.14, 0.24, 0.1],
+      "at": [-1.6, 4.8, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.6, 0.15, 0.6],
+      "at": [-1.6, 4.4, 0],
+      "turn": [0, 90, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.14, 0.24, 0.1],
+      "at": [1.6, 5.6, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.14, 0.24, 0.1],
+      "at": [1.6, 5.2, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.14, 0.24, 0.1],
+      "at": [1.6, 4.8, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.6, 0.15, 0.6],
+      "at": [1.6, 4.4, 0],
+      "turn": [0, 90, 0],
+      "color": 0
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 2
+  },
+  "height": 6.2,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

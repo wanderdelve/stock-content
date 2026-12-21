@@ -1,0 +1,64 @@
+{
+  "palette": [
+    {
+      "color": "#5a9a40",
+      "param": true,
+      "name": "pads"
+    },
+    {
+      "color": "#f4c4d4",
+      "param": true,
+      "name": "flowers"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [1.026, 0.1, 1.026],
+      "at": [-0.302, 0.07, 1.071],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [1.791, 0.1, 1.791],
+      "at": [1.216, 0.07, 1.206],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [1.386, 0.1, 1.386],
+      "at": [0.043, 0.07, 0.365],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [1.204, 0.1, 1.204],
+      "at": [-1.062, 0.07, 1.155],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.977, 0.1, 0.977],
+      "at": [0.384, 0.07, -1.548],
+      "turn": [0, 0, 0],
+      "color": 0
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "open": 2.98
+  },
+  "height": 0.12,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

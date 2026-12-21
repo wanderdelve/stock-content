@@ -1,0 +1,55 @@
+{
+  "palette": [
+    {
+      "color": "#2a2420",
+      "param": true,
+      "name": "char"
+    },
+    {
+      "color": "#4a3a2c",
+      "param": true,
+      "name": "burnt wood"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [0.852, 8.034, 0.852],
+      "at": [-1.093, 0.45, -0.715],
+      "turn": [46.25, 0, 93.536],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.74, 6.527, 0.74],
+      "at": [-1.076, 0.45, 0.565],
+      "turn": [121.159, 0, 88.605],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [1.069, 5.971, 1.069],
+      "at": [2.395, 0.45, -1.261],
+      "turn": [76.984, 0, 95.744],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.83, 7.652, 0.83],
+      "at": [-0.483, 0.45, -0.855],
+      "turn": [44.909, 0, 85.063],
+      "color": 1
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 5.44
+  },
+  "height": 1.28,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

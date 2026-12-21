@@ -1,0 +1,109 @@
+{
+  "palette": [
+    {
+      "color": "#7c7a74",
+      "param": true,
+      "name": "stone"
+    },
+    {
+      "color": "#54524e",
+      "param": true,
+      "name": "stone"
+    },
+    {
+      "color": "#a8acb0",
+      "param": true,
+      "name": "steel"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [2.6, 1.2, 2.6],
+      "at": [0, 0.6, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [1.6, 3.4, 1.6],
+      "at": [0, 2.9, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "taper": 0.7
+    },
+    {
+      "type": "sphere",
+      "size": [1.5, 2.2, 1],
+      "at": [0, 5.4, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.9, 1, 0.9],
+      "at": [0, 7, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.3, 7, 0.1],
+      "at": [1.2, 4.8, 0.4],
+      "turn": [0, 0, 0],
+      "color": 2
+    },
+    {
+      "type": "box",
+      "size": [1.3, 0.2, 0.2],
+      "at": [1.2, 5.7, 0.4],
+      "turn": [0, 0, 0],
+      "color": 2
+    }
+  ],
+  "footprint": {
+    "rect": [3.7, 2.6]
+  },
+  "height": 8.3,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "size": [2.6, 1.2, 2.6],
+        "at": [0, 0.6, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [1.6, 3.4, 1.6],
+        "at": [0, 2.9, 0],
+        "turn": [0, 0, 0],
+        "taper": 0.7
+      },
+      {
+        "type": "sphere",
+        "size": [1.5, 2.2, 1],
+        "at": [0, 5.4, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [0.9, 1, 0.9],
+        "at": [0, 7, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [0.3, 7, 0.1],
+        "at": [1.2, 4.8, 0.4],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [1.3, 0.2, 0.2],
+        "at": [1.2, 5.7, 0.4],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

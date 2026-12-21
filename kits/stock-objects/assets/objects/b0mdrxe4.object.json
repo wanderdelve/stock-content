@@ -1,0 +1,78 @@
+{
+  "palette": [
+    {
+      "color": "#70c8f0",
+      "param": true,
+      "name": "glow"
+    },
+    {
+      "color": "#7c7a74",
+      "param": true,
+      "name": "stone"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [3, 0.8, 3],
+      "at": [0, 0.4, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [1.4, 1.4, 1.4],
+      "at": [0, 1.5, 0],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "taper": 0.6
+    },
+    {
+      "type": "cone",
+      "size": [1.6, 2.6, 1.6],
+      "at": [0, 4.1, 0],
+      "turn": [0, 0, 180],
+      "color": 0
+    },
+    {
+      "type": "cone",
+      "size": [1.6, 2.6, 1.6],
+      "at": [0, 6.7, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    }
+  ],
+  "footprint": {
+    "rect": [3, 3]
+  },
+  "height": 8,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "size": [3, 0.8, 3],
+        "at": [0, 0.4, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [1.4, 1.4, 1.4],
+        "at": [0, 1.5, 0],
+        "turn": [0, 0, 0],
+        "taper": 0.6
+      },
+      {
+        "type": "cone",
+        "size": [1.6, 2.6, 1.6],
+        "at": [0, 4.1, 0],
+        "turn": [0, 0, 180]
+      },
+      {
+        "type": "cone",
+        "size": [1.6, 2.6, 1.6],
+        "at": [0, 6.7, 0],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

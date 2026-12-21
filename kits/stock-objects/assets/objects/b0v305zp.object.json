@@ -1,0 +1,43 @@
+{
+  "palette": [
+    {
+      "color": "#a8d0e8",
+      "param": true,
+      "name": "ice"
+    },
+    {
+      "color": "#e8eef4",
+      "param": true,
+      "name": "snow"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [9, 0.2, 7],
+      "at": [0, 0.02, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [7, 0.1, 7],
+      "at": [0, 0.125, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "open": 5.7
+  },
+  "height": 0.18,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

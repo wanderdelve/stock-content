@@ -1,0 +1,53 @@
+{
+  "palette": [
+    {
+      "color": "#1a3040",
+      "param": true,
+      "name": "water"
+    },
+    {
+      "color": "#e8eef4",
+      "param": true,
+      "name": "snow"
+    },
+    {
+      "color": "#8a6a44",
+      "param": true,
+      "name": "wood"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [5, 0.2, 5],
+      "at": [0, 0, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [1.6, 0.1, 1.6],
+      "at": [0, 0.125, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 4, 0.1],
+      "at": [1.6, 1.4, 0],
+      "turn": [180, 0, 40],
+      "color": 2
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 3.54
+  },
+  "height": 2.96,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

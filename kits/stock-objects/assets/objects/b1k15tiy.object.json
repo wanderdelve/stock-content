@@ -1,0 +1,55 @@
+{
+  "palette": [
+    {
+      "color": "#b8a47c",
+      "param": true,
+      "name": "sack"
+    },
+    {
+      "color": "#d8b040",
+      "param": true,
+      "name": "gold"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [1.4, 1.4, 1.4],
+      "at": [0, 0.6, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.4, 0.5, 0.4],
+      "at": [0, 1.45, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.3, 0.1, 0.3],
+      "at": [0.8, 0.045, 0.3],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.3, 0.1, 0.3],
+      "at": [0.6, 0.045, 0.7],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 1.13
+  },
+  "height": 1.7,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

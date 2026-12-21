@@ -1,0 +1,79 @@
+{
+  "palette": [
+    {
+      "color": "#b83a2a",
+      "param": true,
+      "name": "paint"
+    },
+    {
+      "color": "#6a6e72",
+      "param": false
+    },
+    {
+      "color": "#3a3c40",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [2, 3, 2],
+      "at": [0, 1.5, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [2.06, 0.15, 2.06],
+      "at": [0, 0.8, 0],
+      "turn": [0, 0, 0],
+      "color": 2
+    },
+    {
+      "type": "cylinder",
+      "size": [2.06, 0.15, 2.06],
+      "at": [0, 2.2, 0],
+      "turn": [0, 0, 0],
+      "color": 2
+    },
+    {
+      "type": "cylinder",
+      "size": [0.4, 0.15, 0.4],
+      "at": [0.5, 3.05, 0],
+      "turn": [0, 0, 0],
+      "color": 2
+    }
+  ],
+  "footprint": {
+    "rect": [2.06, 2.06]
+  },
+  "height": 3.13,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "size": [2, 3, 2],
+        "at": [0, 1.5, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [2.06, 0.15, 2.06],
+        "at": [0, 0.8, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [2.06, 0.15, 2.06],
+        "at": [0, 2.2, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.4, 0.15, 0.4],
+        "at": [0.5, 3.05, 0],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

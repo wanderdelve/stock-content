@@ -1,0 +1,78 @@
+{
+  "palette": [
+    {
+      "color": "#6a5038",
+      "param": true,
+      "name": "wood"
+    },
+    {
+      "color": "#a88a48",
+      "param": true,
+      "name": "bronze"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [0.4, 6, 0.4],
+      "at": [-2.2, 3, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.4, 6, 0.4],
+      "at": [2.2, 3, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [5, 0.4, 0.4],
+      "at": [0, 6.2, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [3.6, 0.15, 3.6],
+      "at": [0, 3.6, 0],
+      "turn": [0, 90, 0],
+      "color": 1
+    }
+  ],
+  "blocksSight": false,
+  "footprint": {
+    "rect": [5, 0.4]
+  },
+  "height": 6.4,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "size": [0.4, 6, 0.4],
+        "at": [-2.2, 3, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [0.4, 6, 0.4],
+        "at": [2.2, 3, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [5, 0.4, 0.4],
+        "at": [0, 6.2, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [3.6, 0.15, 3.6],
+        "at": [0, 3.6, 0],
+        "turn": [0, 90, 0]
+      }
+    ],
+    "blocksSight": false
+  }
+}

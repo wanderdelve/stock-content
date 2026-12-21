@@ -1,0 +1,91 @@
+{
+  "palette": [
+    {
+      "color": "#a8d0e8",
+      "param": true,
+      "name": "ice"
+    },
+    {
+      "color": "#7a8a98",
+      "param": true,
+      "name": "figure"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [3, 7, 3],
+      "at": [0, 3.5, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "taper": 0.7
+    },
+    {
+      "type": "sphere",
+      "size": [3, 4.4, 3],
+      "at": [0, 6.2, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [1, 3, 1],
+      "at": [0, 2.5, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [1.3, 2, 0.8],
+      "at": [0, 5, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.8, 0.8, 0.8],
+      "at": [0, 6.6, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "footprint": {
+    "rect": [3, 3]
+  },
+  "height": 8.4,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "size": [3, 7, 3],
+        "at": [0, 3.5, 0],
+        "turn": [0, 0, 0],
+        "taper": 0.7
+      },
+      {
+        "type": "sphere",
+        "size": [3, 4.4, 3],
+        "at": [0, 6.2, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [1, 3, 1],
+        "at": [0, 2.5, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [1.3, 2, 0.8],
+        "at": [0, 5, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [0.8, 0.8, 0.8],
+        "at": [0, 6.6, 0],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

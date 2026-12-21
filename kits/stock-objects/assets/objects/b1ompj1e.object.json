@@ -1,0 +1,106 @@
+{
+  "palette": [
+    {
+      "color": "#c8a848",
+      "param": true,
+      "name": "gilt"
+    },
+    {
+      "color": "#2a2a3a",
+      "param": true,
+      "name": "ground"
+    },
+    {
+      "color": "#4a2a6a",
+      "param": true,
+      "name": "robe"
+    },
+    {
+      "color": "#d8b898",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [4, 0.45, 0.4],
+      "at": [0, 2.825, -0.15],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [4, 0.45, 0.4],
+      "at": [0, 8.775, -0.15],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.45, 5.5, 0.4],
+      "at": [-1.775, 5.8, -0.15],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.45, 5.5, 0.4],
+      "at": [1.775, 5.8, -0.15],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [3.6, 0.3, 0.5],
+      "at": [0, 2.45, -0.05],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [3.1, 5.5, 0.1],
+      "at": [0, 5.8, -0.1],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [2, 4.6, 0.1],
+      "at": [0, 4.6, -0.05],
+      "turn": [0, 0, 0],
+      "color": 2
+    },
+    {
+      "type": "box",
+      "size": [1.8, 2, 0.1],
+      "at": [0, 4.05, -0.05],
+      "turn": [0, 0, 0],
+      "color": 2
+    },
+    {
+      "type": "sphere",
+      "size": [0.7, 0.85, 0.1],
+      "at": [0, 7.3, 0],
+      "turn": [0, 0, 0],
+      "color": 3
+    },
+    {
+      "type": "cone",
+      "size": [0.8, 0.5, 0.8],
+      "at": [0, 7.95, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 2.03
+  },
+  "height": 9,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

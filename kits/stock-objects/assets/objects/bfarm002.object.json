@@ -1,0 +1,68 @@
+{
+  "palette": [
+    {
+      "color": "#b8963c",
+      "param": true,
+      "name": "straw"
+    },
+    {
+      "color": "#c8a860",
+      "param": true,
+      "name": "rope"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [4.6, 4.2, 4.6],
+      "at": [0, 2.3, 0],
+      "turn": [0, 90, 0],
+      "color": 0,
+      "tile": {
+        "image": "bithtch0",
+        "every": 1.4,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "cylinder",
+      "size": [4.72, 0.26, 4.72],
+      "at": [0, 2.3, -1.2],
+      "turn": [0, 90, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [4.72, 0.26, 4.72],
+      "at": [0, 2.3, 1.2],
+      "turn": [0, 90, 0],
+      "color": 1
+    }
+  ],
+  "footprint": {
+    "rect": [4.72, 4.2]
+  },
+  "height": 4.66,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "size": [4.6, 4.2, 4.6],
+        "at": [0, 2.3, 0],
+        "turn": [0, 90, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [4.72, 0.26, 4.72],
+        "at": [0, 2.3, -1.2],
+        "turn": [0, 90, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [4.72, 0.26, 4.72],
+        "at": [0, 2.3, 1.2],
+        "turn": [0, 90, 0]
+      }
+    ]
+  }
+}

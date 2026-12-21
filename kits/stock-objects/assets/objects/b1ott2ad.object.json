@@ -1,0 +1,93 @@
+{
+  "palette": [
+    {
+      "color": "#8c949c",
+      "param": true,
+      "name": "stone"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [4.72, 4.134, 4.774],
+      "at": [0, 1.946, 0],
+      "turn": [284.33, 2.522, 3.332],
+      "color": 0,
+      "tile": {
+        "image": "birock00",
+        "every": 3,
+        "jitter": 0.2
+      }
+    },
+    {
+      "type": "dodecahedron",
+      "size": [3.5, 2.798, 3.246],
+      "at": [-1.177, 1.622, 0.896],
+      "turn": [76.471, 32.146, 23.788],
+      "color": 0,
+      "tile": {
+        "image": "birock00",
+        "every": 3,
+        "jitter": 0.2
+      }
+    },
+    {
+      "type": "dodecahedron",
+      "size": [3.078, 2.183, 2.854],
+      "at": [0.794, 1.639, 0.148],
+      "turn": [349.581, -26.069, 28.291],
+      "color": 0,
+      "tile": {
+        "image": "birock00",
+        "every": 3,
+        "jitter": 0.2
+      }
+    },
+    {
+      "type": "dodecahedron",
+      "size": [3.878, 3.161, 3.596],
+      "at": [0.59, 1.823, 0.726],
+      "turn": [179.591, 21.072, -12.405],
+      "color": 0,
+      "tile": {
+        "image": "birock00",
+        "every": 3,
+        "jitter": 0.2
+      }
+    }
+  ],
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "circle": 4.01
+  },
+  "height": 4.3,
+  "solid": {
+    "pieces": [
+      {
+        "type": "sphere",
+        "size": [4.72, 4.134, 4.774],
+        "at": [0, 1.946, 0],
+        "turn": [284.33, 2.522, 3.332]
+      },
+      {
+        "type": "dodecahedron",
+        "size": [3.5, 2.798, 3.246],
+        "at": [-1.177, 1.622, 0.896],
+        "turn": [76.471, 32.146, 23.788]
+      },
+      {
+        "type": "dodecahedron",
+        "size": [3.078, 2.183, 2.854],
+        "at": [0.794, 1.639, 0.148],
+        "turn": [349.581, -26.069, 28.291]
+      },
+      {
+        "type": "dodecahedron",
+        "size": [3.878, 3.161, 3.596],
+        "at": [0.59, 1.823, 0.726],
+        "turn": [179.591, 21.072, -12.405]
+      }
+    ]
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "palette": [
+    {
+      "color": "#2a4a8a",
+      "param": true,
+      "name": "banner"
+    },
+    {
+      "color": "#d8b048",
+      "param": true,
+      "name": "trim"
+    },
+    {
+      "color": "#4e3a28",
+      "param": true,
+      "name": "pole"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [0.4, 16, 0.4],
+      "at": [0, 8, 0],
+      "turn": [0, 0, 0],
+      "color": 2
+    },
+    {
+      "type": "cylinder",
+      "size": [0.25, 4.4, 0.25],
+      "at": [0, 15, 0],
+      "turn": [0, 0, 90],
+      "color": 2
+    },
+    {
+      "type": "box",
+      "size": [4, 7, 0.1],
+      "at": [0, 11.3, 0.25],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [4.1, 0.4, 0.12],
+      "at": [0, 14.6, 0.25],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "wedge",
+      "size": [4, 1.2, 0.1],
+      "at": [0, 7.2, 0.25],
+      "turn": [0, 180, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [1.4, 1.4, 0.12],
+      "at": [0, 11.6, 0.26],
+      "turn": [0, 0, 45],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.7, 0.7, 0.7],
+      "at": [0, 16.3, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "blocksSight": false,
+  "footprint": {
+    "rect": [4, 0.6]
+  },
+  "height": 16.65,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "size": [0.4, 16, 0.4],
+        "at": [0, 8, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.25, 4.4, 0.25],
+        "at": [0, 15, 0],
+        "turn": [0, 0, 90]
+      },
+      {
+        "type": "box",
+        "size": [4, 7, 0.1],
+        "at": [0, 11.3, 0.25],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [4.1, 0.4, 0.12],
+        "at": [0, 14.6, 0.25],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "wedge",
+        "size": [4, 1.2, 0.1],
+        "at": [0, 7.2, 0.25],
+        "turn": [0, 180, 0]
+      },
+      {
+        "type": "box",
+        "size": [1.4, 1.4, 0.12],
+        "at": [0, 11.6, 0.26],
+        "turn": [0, 0, 45]
+      },
+      {
+        "type": "sphere",
+        "size": [0.7, 0.7, 0.7],
+        "at": [0, 16.3, 0],
+        "turn": [0, 0, 0]
+      }
+    ],
+    "blocksSight": false
+  }
+}

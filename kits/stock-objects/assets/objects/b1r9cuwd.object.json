@@ -1,0 +1,66 @@
+{
+  "palette": [
+    {
+      "color": "#ffffff",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#ffffff",
+      "param": true,
+      "name": "leaves"
+    },
+    {
+      "color": "#c8ac80",
+      "param": true,
+      "name": "cut wood"
+    },
+    {
+      "color": "#7a6448",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [7.29, 3.4, 6.99],
+      "at": [0, 0.2, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAgAfvgAFAgAf-gAE8gAgFgAEigAgLgAEOgAgRgAEA", "ABgAgIf4BIgBf_fqAtgBf6fdAM", "ABgIgIgCBIgWf_gFAtgkf6gJAM", "ABf-gIgIBIf7f_gVAtf5f6giAM", "ABf4gIgBBIfqf_gCAtfcf6gDAM"],
+      "bark": "willow"
+    },
+    {
+      "type": "tubes",
+      "size": [4.82, 0.8, 4.82],
+      "at": [0, 1.6, 0],
+      "turn": [0, 0, 0],
+      "color": 2,
+      "tubes": ["AAgAf8gADxgAgEgADx"]
+    }
+  ],
+  "lowBlocking": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [7.44, 7.24]
+  },
+  "height": 2,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [0, 0.2, 0],
+        "turn": [0, 0, 0],
+        "tubes": ["AAgAfvgAFAgAf-gAE8gAgFgAEigAgLgAEOgAgRgAEA", "ABgAgIf4BIgBf_fqAtgBf6fdAM", "ABgIgIgCBIgWf_gFAtgkf6gJAM", "ABf-gIgIBIf7f_gVAtf5f6giAM", "ABf4gIgBBIfqf_gCAtfcf6gDAM"]
+      },
+      {
+        "type": "tubes",
+        "at": [0, 1.6, 0],
+        "turn": [0, 0, 0],
+        "tubes": ["AAgAf8gADxgAgEgADx"]
+      }
+    ],
+    "lowBlocking": true
+  }
+}

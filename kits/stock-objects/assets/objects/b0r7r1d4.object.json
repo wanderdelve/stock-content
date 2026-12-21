@@ -1,0 +1,196 @@
+{
+  "palette": [
+    {
+      "color": "#ecdcd0",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#f2f6e0",
+      "param": true,
+      "name": "leaves"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [21.97, 62.41, 18.91],
+      "at": [-0.7, 29.7, -0.9],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAgHbIgJFWgHbXgJFWgIcUgIDZgJdRgIC9gJeOgICogIfLgICUgHgIgJCAgGhFgKBsgFiCgKBYgFi_gKBEgGj8gKAvgHk4gJAb", "ABgJcsgIAfgJcnf8AF", "ABgJdNgIAdgAdHf5AF", "ABgJd0gIAbgedvgUAF", "ABgJd9gIAvfjdpgdAhe_dQgxAVecc1hFAM", "AFfjdpgdATe7dKgFAE", "ABgJd9gIAqgKdpflAdgLdUfDATgMc8eiAK", "AHgKdpflARgtdJfKAE", "AHgLdUfDARgoc6ewAE", "ABgJd9gIAjgqdwgRAYhJdggZAQhodPghAJ", "AKhJdggZAOhudKgMAE", "ABgJehgIAofheRgPAce5eAgWASeTdrgcAK", "AMfheRgPAQfJd-gpAE", "AMfheRgPAQfEd-f7AE", "ABgJehgIAfgYeNflAWgnd4fCAOg1dfeiAI", "APgYeNflANgKd3fHAE", "ABgJehgIAlgTeTgmAagdeChDAQgndwheAJ", "ARgdeChDAPhCdphRAE", "ARgTeTgmAPgseAg4AE", "ABgIfDgIAcfvezf6ATfXegfsAMfAeLfeAH", "AUfvezf6ALftecfcAE", "AUfvezf6ALfJeVgGAE", "ABgIfmgJAdglfXgNAUhBfGgSANhdezgWAH", "AXglfXgNAMhCe9fzAE", "AXglfXgNAMg8e7gvAE", "ABgHgTgJAWfzgIgXAQfff7glAKfMftgzAG", "Aafff7glAJfBfogbAE", "ABgHgTgJAdf7gGfwAVfvf3fZANfkflfDAH", "Acf7gGfwAMf-fxfSAE", "Acf7gGfwAMgMfufTAE", "ABgHgTgJAbgfgJgLATg1f8gNAMhLftgPAH", "Afg1f8gNALhMfogfAE", "AfgfgJgLALgtf5geAE", "ABgGgygKAagAgtgiASf6gmg6AMf0gdhRAG", "AigAgtgiAKfogig4AE", "ABgGgygKAff2gwf5AVfmgrfoAOfXglfYAI", "AkfmgrfoAMfKgjfjAE", "Akf2gwf5AMfXgmf4AE", "ABgGhVgKAUgYhQgJAOgphKgIAJg6hDgHAF", "AngphKgIAIhAg_gTAE", "ABgGhVgKAYgAhTgcARf6hPgtALf0hJg-AG", "ApgAhTgcAJfphLgmAE", "ABgGhVgKAagIhSf1ASgLhMfgAMgNhGfLAG", "ArgLhMfgAKgAhGfMAE", "ArgLhMfgAKgahGfPAE", "ABgFiAgKAVgVh-gRAOglh7gYAJg0h2gfAF", "AugVh-gRAIgZh4gnAE", "Auglh7gYAIg9h0gUAE", "ABgFiAgKAWf8h9gYAPfzh5gmAKfrh0g0AF", "Axf8h9gYAJf_h3gpAE", "Axf8h9gYAJf8h2guAE", "ABgFiogKATgEikf7ANgEiffsAIgDiYfeAF", "A0gEiffsAHgQiVfbAE", "A0gEikf7AHgNidfvAE", "ABgFiogKASgSilgOAMgeihgRAIgqidgVAE", "A3geihgRAHgmidgbAE", "A3gSilgOAHgiiegGAE", "ABgFiogKAPf3ikgNALfoiggQAHfaibgTAE", "A6f3ikgNAGflidgDAE", "ABgFjOgKAQgMjQgCALgTjRf6AHgajSfyAE", "A8gTjRf6AGgijSf4AE", "A8gMjQgCAGgNjQf2AE", "ABgFjOgKAMgLjQgTAIgQjQgcAFgWjQgmAD", "A_gLjQgTAFgHjPghAE", "A_gLjQgTAFgFjPgfAE", "ABgGjugKALgAjugFAIf6jtgBAFf0jrf9AD", "BCgAjugFAEgAjsf-AE", "ABgGkPgKAIgLkRgHAGgPkSgEAEgUkSgBAC", "BEgPkSgEADgUkSgGAE", "ABgGkPgKALgFkPgQAIgDkOgXAFgCkMgdAD", "BGgDkOgXAEf8kLgaAE", "BGgFkPgQAEf-kMgVAE", "ABgGkPgKAIgCkPgFAGf9kOgAAEf5kMf8AC", "BJgCkPgFADgEkMf8AE", "BJgCkPgFADf7kNgFAE", "ABgHkpgJAJgMkrgHAGgRksgFAEgXksgDAC", "BMgRksgFAEgUksf-AE", "ABgHkpgJAIgDkqgNAGgAkqgSAEf8kpgWAC", "BOgDkqgNADgDkpgSAE", "ABgHkpgJAIgGkrgDAGgFkrf8AEgFkrf2AC", "BQgFkrf8ADf_krf3AE", "BQgFkrf8ADgKkrf2AE"],
+      "bark": "pine"
+    },
+    {
+      "type": "cards",
+      "size": [44.03, 37.88, 40.51],
+      "at": [-1.6, 19.4, -1.9],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "sheet": "pine",
+      "kinds": [
+        {
+          "cell": 0,
+          "size": [8, 8],
+          "pivot": "middle"
+        },
+        {
+          "cell": 1,
+          "size": [9, 9],
+          "pivot": "top"
+        },
+        {
+          "cell": 2,
+          "size": [6, 6],
+          "pivot": "middle"
+        },
+        {
+          "cell": 3,
+          "size": [8, 8],
+          "pivot": "middle"
+        }
+      ],
+      "crown": [1.8, -6.6, 1.8],
+      "cards": ["Di3PRdGN48rDv3dRYrNTIsDsnbQF-NowlEFnTuXEMnvjEK3eu3ps44tERnZvItsskeERXSOu7cbqiMOnqQc6vgAxMQHoQe6_sAsMSHmQgcf8AuEhXbwxgM00dEYnlQvat85bEjHaQPl9c2hLvHxQhkv0AzL1H3Qdff4AzDf3twratHfsDrn0wY9Og8cDwH1xHMNYwuDtn3P1U9fXpMKXzvcPP4AzMMHuvNsvwAzMI35PruPwAzESHkuWJdTMkEQ32u-0NcJmECXwO8TuDGiMKHzRQzv8ApMIX4w-xfwAqEOXuyDXtctpEOn3xc2NrQsEZXqxl18zbvESX6xSxtvlpL64Hv8c_0Av", "L7IIP9bP0AtDtn-vdVd_chD1oJvb4OIpsD9IEvG5coetDvH_wWI8wpjT4IDv2awCmgMQIZQaAv0ArMS4WQc7fwAxEgIOQk8MzKmEZYewekuQirEYIVvr9MzroEUIWRJs9fpc"]
+    },
+    {
+      "type": "cards",
+      "size": [31.41, 33.91, 33.23],
+      "at": [0.6, 33.2, -0.3],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "sheet": "pine",
+      "kinds": [
+        {
+          "cell": 0,
+          "size": [8, 8],
+          "pivot": "middle"
+        },
+        {
+          "cell": 1,
+          "size": [9, 9],
+          "pivot": "top"
+        },
+        {
+          "cell": 2,
+          "size": [6, 6],
+          "pivot": "middle"
+        },
+        {
+          "cell": 3,
+          "size": [8, 8],
+          "pivot": "middle"
+        }
+      ],
+      "crown": [-0.6, -2.3, 0.3],
+      "cards": ["L43xwUjv8AiL5HyQTJPgAnL43xwTG_0AjDqXow9fdDeoDtnwwqG98wtDn3pQOAOsnjL53svdSPgAsL43pvUx_kAmDznkupRODTfD0HrPKZtfJcD83sO30d8lgECXsu91NwSfMMHpwH-_0AeML3pwHfvoAkMHnvQGgPwAmEVXqQKmtcgiEQXvQCsskWrEUHrwmjt8RnELXtQqhsoUcL7oBwxtvoAfL8IDwmqfoAeD4H-xlPdY4nD44GRLpejSlDy4FxAV9UGhL5oGPwavwAWL34EvnWvgAWL6YGPyWvoAdDvIHvCKtf3hDwYGPieuDKmDpoFPZQ9D2kDrIDPxAec8sMEIVwCC_oAK", "MIoSQBCf0AQME4VQCgP4AVER4Sv_oM0itELoVQTZuM5lERoQQX39bPkL64VQsMP4AOL8YXQatP8APD34cxQbNsGtD5IXw7quLIhDzIVwoT8gDaL_IWPmwfoAWL_IWPmuQAAYL-4XvvuP0AaEA4ZOwIOPjkECoWvKAcnkgD64Xu3Kt3vaEG4TO5G9_LcMEoswPbP4ASMCotwMd_kAPME4sQQcvkAREQYrwjdt03rEI4uwlaNUsoED4zQ2ZuIZnEQ4uwLutgLdL6orwbLfwAOL7YswVo_oAQD1Iuw8lunfbD6ouxAcskTuD9otw5XdYodD74xQ9WuUcj"]
+    },
+    {
+      "type": "cards",
+      "size": [24.17, 27.76, 27.33],
+      "at": [0.5, 52.2, -0.9],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "sheet": "pine",
+      "kinds": [
+        {
+          "cell": 0,
+          "size": [8, 8],
+          "pivot": "middle"
+        },
+        {
+          "cell": 1,
+          "size": [9, 9],
+          "pivot": "top"
+        },
+        {
+          "cell": 2,
+          "size": [6, 6],
+          "pivot": "middle"
+        },
+        {
+          "cell": 3,
+          "size": [8, 8],
+          "pivot": "middle"
+        }
+      ],
+      "crown": [-0.7, -4.2, 1],
+      "cards": ["L-HePqSvsAIL-HfvyvfkAID93fPFOOTPkD7HmvTQOfbtEFXgPDG-XUtEEHovbAuHsuMD3gQRAP0AIMB3hwOfvwAIEN3jwbydPunEHHiwlo8rwnEKnnwvmtoBuEK3gv77cfmjL2HewRhPcAIL33gQQhPgAML53hQOg_8AJDu3ewYEtg1cD0nhwiltDWhDyHgP69OEziMAn3wAqfsAIMBH3v-J_sAIMB34P7qfsAIEH37PgGeDNtEGn6P56s_aeELH9v00tH2iEA35vgLtPQiMAH3wWVfkAIMA33wb3fsAIEFoAQ6Z-sjpEDn5Q7pcTnvD9X4w4seDGjD7H4w4N9E1rD2YJvxEtQRa", "D44Gvo7cQjnD9IHPnN9TKgEG4ZP1md88fEH4Zv2C8_IuEIYdQTktEZqD8IdQ1qOvbpD5YfQmbdvzqD24XQhHtAviD3IewlZdj2tD3ocPsKNf5iD4IYvr4uE3rD_YfPi0uQcuD14bwEK9MRl"]
+    },
+    {
+      "type": "cards",
+      "size": [22.72, 16.12, 23.22],
+      "at": [0.6, 60.8, 0],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "sheet": "pine",
+      "kinds": [
+        {
+          "cell": 0,
+          "size": [8, 8],
+          "pivot": "middle"
+        },
+        {
+          "cell": 1,
+          "size": [9, 9],
+          "pivot": "top"
+        },
+        {
+          "cell": 2,
+          "size": [6, 6],
+          "pivot": "middle"
+        },
+        {
+          "cell": 3,
+          "size": [8, 8],
+          "pivot": "middle"
+        }
+      ],
+      "crown": [-0.6, -1.4, 0],
+      "cards": ["EJYCPu8dnjuEFX7PtoOM8dEEX8PZxMgtrD43_wcf93qeD8H_QoReswuD9H7wjqs_UqD9oAPa69oVdD938PbyOI3nD23-PZWOTOuEC38vdruAzlb-n2wAhAAAKb-n2wARAAAK"]
+    }
+  ],
+  "lowBlocking": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "lofi": true,
+  "footprint": {
+    "rect": [6.84, 6.84]
+  },
+  "height": 68.86,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [-0.7, 29.7, -0.9],
+        "turn": [0, 0, 0],
+        "tubes": ["AAgHbIgJFWgHbXgJFWgIcUgIDZgJdRgIC9gJeOgICogIfLgICUgHgIgJCAgGhFgKBsgFiCgKBYgFi_gKBEgGj8gKAvgHk4gJAb"]
+      },
+      {
+        "type": "cards",
+        "size": [44.03, 37.88, 40.51],
+        "at": [-1.6, 19.4, -1.9],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cards",
+        "size": [31.41, 33.91, 33.23],
+        "at": [0.6, 33.2, -0.3],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cards",
+        "size": [24.17, 27.76, 27.33],
+        "at": [0.5, 52.2, -0.9],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cards",
+        "size": [22.72, 16.12, 23.22],
+        "at": [0.6, 60.8, 0],
+        "turn": [0, 0, 0]
+      }
+    ],
+    "lowBlocking": true
+  }
+}

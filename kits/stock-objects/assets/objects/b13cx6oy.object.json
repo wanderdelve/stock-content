@@ -1,0 +1,85 @@
+{
+  "palette": [
+    {
+      "color": "#3e3224",
+      "param": true,
+      "name": "post"
+    },
+    {
+      "color": "#b8e070",
+      "param": true,
+      "name": "glow"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [0.3, 6, 0.3],
+      "at": [0, 3, 0],
+      "turn": [0, 0, 8],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.15, 1.6, 0.15],
+      "at": [0.9, 6, 0],
+      "turn": [0, 0, 90],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.1, 0.6, 0.1],
+      "at": [1.5, 5.7, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.6, 0.8, 0.6],
+      "at": [1.5, 5, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "blocksSight": false,
+  "light": {
+    "color": "#b8e070",
+    "motion": "pulse",
+    "radius": 30,
+    "strength": 0.9,
+    "at": [1.5, 5, 0]
+  },
+  "footprint": {
+    "rect": [3.6, 0.6]
+  },
+  "height": 6.08,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "size": [0.3, 6, 0.3],
+        "at": [0, 3, 0],
+        "turn": [0, 0, 8]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.15, 1.6, 0.15],
+        "at": [0.9, 6, 0],
+        "turn": [0, 0, 90]
+      },
+      {
+        "type": "box",
+        "size": [0.1, 0.6, 0.1],
+        "at": [1.5, 5.7, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [0.6, 0.8, 0.6],
+        "at": [1.5, 5, 0],
+        "turn": [0, 0, 0]
+      }
+    ],
+    "blocksSight": false
+  }
+}

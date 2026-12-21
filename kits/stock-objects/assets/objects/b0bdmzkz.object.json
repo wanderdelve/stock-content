@@ -1,0 +1,174 @@
+{
+  "palette": [
+    {
+      "color": "#c8a848",
+      "param": true,
+      "name": "gilt"
+    },
+    {
+      "color": "#8a6a30",
+      "param": false
+    },
+    {
+      "color": "#271610",
+      "param": false
+    },
+    {
+      "color": "#3d2520",
+      "param": false
+    },
+    {
+      "color": "#512f2d",
+      "param": false
+    },
+    {
+      "color": "#3d3d43",
+      "param": false
+    },
+    {
+      "color": "#65433d",
+      "param": false
+    },
+    {
+      "color": "#68504a",
+      "param": false
+    },
+    {
+      "color": "#715724",
+      "param": false
+    },
+    {
+      "color": "#6b6869",
+      "param": false
+    },
+    {
+      "color": "#8d6d54",
+      "param": false
+    },
+    {
+      "color": "#95732e",
+      "param": false
+    },
+    {
+      "color": "#878380",
+      "param": false
+    },
+    {
+      "color": "#af8a44",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [4, 0.42, 0.38],
+      "at": [0, 3.11, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [4, 0.42, 0.38],
+      "at": [0, 7.69, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.42, 4.16, 0.38],
+      "at": [-1.79, 5.4, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.42, 4.16, 0.38],
+      "at": [1.79, 5.4, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [3.16, 0.1, 0.228],
+      "at": [0, 3.36, -0.076],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [3.16, 0.1, 0.228],
+      "at": [0, 7.44, -0.076],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [0.1, 4, 0.228],
+      "at": [-1.54, 5.4, -0.076],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [0.1, 4, 0.228],
+      "at": [1.54, 5.4, -0.076],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [0.63, 0.63, 0.44],
+      "at": [-1.79, 3.11, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.63, 0.63, 0.44],
+      "at": [-1.79, 7.69, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.63, 0.63, 0.44],
+      "at": [1.79, 3.11, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.63, 0.63, 0.44],
+      "at": [1.79, 7.69, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [3, 4, 0.1],
+      "at": [0, 5.4, -0.14],
+      "turn": [0, 0, 0],
+      "color": 2,
+      "decals": [
+        {
+          "image": "bi7osnre",
+          "face": "0,0,1",
+          "at": [0.5, 0.5],
+          "size": [3, 4],
+          "turn": 0
+        }
+      ]
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 2.12
+  },
+  "height": 8.01,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

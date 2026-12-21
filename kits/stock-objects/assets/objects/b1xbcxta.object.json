@@ -1,0 +1,81 @@
+{
+  "palette": [
+    {
+      "color": "#d8c8a0",
+      "param": true,
+      "name": "parchment"
+    },
+    {
+      "color": "#5a7a9a",
+      "param": true,
+      "name": "sea"
+    },
+    {
+      "color": "#a89060",
+      "param": true,
+      "name": "land"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [4.4, 3.2, 0.1],
+      "at": [0, 5.4, -0.115],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [4, 2.8, 0.1],
+      "at": [0, 5.4, -0.065],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [1.6, 1, 0.1],
+      "at": [-1.1, 6.1, -0.015],
+      "turn": [0, 0, 0],
+      "color": 2
+    },
+    {
+      "type": "sphere",
+      "size": [1, 1.4, 0.1],
+      "at": [1.2, 4.5, -0.015],
+      "turn": [0, 0, 0],
+      "color": 2
+    },
+    {
+      "type": "box",
+      "size": [0.8, 0.1, 0.1],
+      "at": [0.4, 5.35, 0.015],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.1, 0.8, 0.1],
+      "at": [0.4, 5.3, 0.015],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cone",
+      "size": [0.3, 0.3, 0.3],
+      "at": [0.4, 5.85, 0.015],
+      "turn": [0, 0, 0],
+      "color": 0
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 2.21
+  },
+  "height": 7,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

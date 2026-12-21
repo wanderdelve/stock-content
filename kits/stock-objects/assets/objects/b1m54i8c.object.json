@@ -1,0 +1,76 @@
+{
+  "palette": [
+    {
+      "color": "#5c4630",
+      "param": true,
+      "name": "wood"
+    },
+    {
+      "color": "#6a8a48",
+      "param": true,
+      "name": "boughs"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [0.4, 5.5, 0.4],
+      "at": [-3, 2.75, 2],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.4, 5.5, 0.4],
+      "at": [3, 2.75, 2],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.3, 6.4, 0.3],
+      "at": [0, 5.4, 2],
+      "turn": [0, 0, 90],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [7, 0.3, 6.4],
+      "at": [0, 2.8, -0.5],
+      "turn": [0, -44, 0],
+      "color": 1
+    }
+  ],
+  "footprint": {
+    "rect": [7, 5.81]
+  },
+  "height": 5.55,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "size": [0.4, 5.5, 0.4],
+        "at": [-3, 2.75, 2],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.4, 5.5, 0.4],
+        "at": [3, 2.75, 2],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.3, 6.4, 0.3],
+        "at": [0, 5.4, 2],
+        "turn": [0, 0, 90]
+      },
+      {
+        "type": "box",
+        "size": [7, 0.3, 6.4],
+        "at": [0, 2.8, -0.5],
+        "turn": [0, -44, 0]
+      }
+    ]
+  }
+}

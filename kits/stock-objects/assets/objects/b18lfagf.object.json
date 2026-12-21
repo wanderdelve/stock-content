@@ -1,0 +1,93 @@
+{
+  "palette": [
+    {
+      "color": "#8c949c",
+      "param": true,
+      "name": "stone"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "dodecahedron",
+      "size": [9.031, 5.571, 7.47],
+      "at": [0, 2.663, 0],
+      "turn": [48.468, 8.618, -1.55],
+      "color": 0,
+      "tile": {
+        "image": "birock00",
+        "every": 3,
+        "jitter": 0.2
+      }
+    },
+    {
+      "type": "dodecahedron",
+      "size": [5.81, 2.748, 4.874],
+      "at": [0.989, 2.142, -0.253],
+      "turn": [70.197, -20.715, 29.007],
+      "color": 0,
+      "tile": {
+        "image": "birock00",
+        "every": 3,
+        "jitter": 0.2
+      }
+    },
+    {
+      "type": "dodecahedron",
+      "size": [7.486, 3.671, 6.281],
+      "at": [-1.774, 2.788, 1.098],
+      "turn": [194.436, 28.369, -3.317],
+      "color": 0,
+      "tile": {
+        "image": "birock00",
+        "every": 3,
+        "jitter": 0.2
+      }
+    },
+    {
+      "type": "dodecahedron",
+      "size": [6.274, 3.76, 5.264],
+      "at": [0.885, 1.864, 1.017],
+      "turn": [272.861, -4.938, 19.511],
+      "color": 0,
+      "tile": {
+        "image": "birock00",
+        "every": 3,
+        "jitter": 0.2
+      }
+    }
+  ],
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [12.75, 12.12]
+  },
+  "height": 6.1,
+  "solid": {
+    "pieces": [
+      {
+        "type": "dodecahedron",
+        "size": [9.031, 5.571, 7.47],
+        "at": [0, 2.663, 0],
+        "turn": [48.468, 8.618, -1.55]
+      },
+      {
+        "type": "dodecahedron",
+        "size": [5.81, 2.748, 4.874],
+        "at": [0.989, 2.142, -0.253],
+        "turn": [70.197, -20.715, 29.007]
+      },
+      {
+        "type": "dodecahedron",
+        "size": [7.486, 3.671, 6.281],
+        "at": [-1.774, 2.788, 1.098],
+        "turn": [194.436, 28.369, -3.317]
+      },
+      {
+        "type": "dodecahedron",
+        "size": [6.274, 3.76, 5.264],
+        "at": [0.885, 1.864, 1.017],
+        "turn": [272.861, -4.938, 19.511]
+      }
+    ]
+  }
+}

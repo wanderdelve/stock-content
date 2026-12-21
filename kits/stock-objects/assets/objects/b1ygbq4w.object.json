@@ -1,0 +1,75 @@
+{
+  "palette": [
+    {
+      "color": "#e0d8d0",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#f4ecd0",
+      "param": true,
+      "name": "leaves"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [3.23, 10.76, 2.72],
+      "at": [-0.5, 4.4, -0.9],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAgFfKgJAsgFfUgJAigFf8gFAbgEgjf7AU", "ABgEgjf7AOfwg1fzAI", "ABgEgjf7AOgPgxgKAI"],
+      "bark": "acacia"
+    },
+    {
+      "type": "cards",
+      "size": [12.77, 10.09, 11.97],
+      "at": [-0.3, 10.3, -0.8],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "sheet": "acacia",
+      "kinds": [
+        {
+          "cell": 0,
+          "size": [10, 10],
+          "pivot": "middle"
+        },
+        {
+          "cell": 1,
+          "size": [8, 8],
+          "pivot": "top"
+        },
+        {
+          "cell": 2,
+          "size": [10, 10],
+          "pivot": "middle"
+        },
+        {
+          "cell": 3,
+          "size": [6, 6],
+          "pivot": "middle"
+        }
+      ],
+      "crown": [0.2, -2.4, -0.6],
+      "cards": ["b7oCPyfwn5cb7oCPyUv4MkD7oDPyScAAAcDYAQJkgoGocDYAQJfP70lEDYBQJQcAAA"]
+    }
+  ],
+  "lowBlocking": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [0.88, 1.34]
+  },
+  "height": 15.35,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cards",
+        "size": [12.77, 10.09, 11.97],
+        "at": [-0.3, 10.3, -0.8],
+        "turn": [0, 0, 0]
+      }
+    ],
+    "lowBlocking": true
+  }
+}

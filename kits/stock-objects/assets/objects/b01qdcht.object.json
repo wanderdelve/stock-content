@@ -1,0 +1,93 @@
+{
+  "palette": [
+    {
+      "color": "#c4b6a8",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#6f9a3a",
+      "param": true,
+      "name": "moss"
+    },
+    {
+      "color": "#5a4430",
+      "param": false
+    },
+    {
+      "color": "#c9ad78",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [15.93, 7.05, 16.67],
+      "at": [-0.4, 2.7, -0.5],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAgEfhgFHHgEgDgGGjgEgigFGA", "AAgagAgCCJg1fyf9B0hMfjf6A9", "AAgDgAgcCWgBfyg3B_f_fjhPBD", "AAftgAgHB8fSfygJBpezfjgLA4", "AAf9gAfvB_f0fyfWBsfnfjevA5"],
+      "bark": "ridged",
+      "sides": 8
+    },
+    {
+      "type": "sphere",
+      "size": [2.354, 1, 2.54],
+      "at": [-0.717, 5.431, -4.497],
+      "turn": [118.788, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [2.574, 1, 2.386],
+      "at": [4.365, 5.483, -1.297],
+      "turn": [103.022, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [6.062, 8.079, 6.062],
+      "at": [0, 3.839, 0],
+      "turn": [0, 0, 0],
+      "color": 2,
+      "taper": 1,
+      "cut": true
+    }
+  ],
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "circle": 9.87
+  },
+  "height": 6.23,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [-0.4, 2.7, -0.5],
+        "turn": [0, 0, 0],
+        "tubes": ["AAgEfhgFHHgEgDgGGjgEgigFGA", "AAgagAgCCJg1fyf9B0hMfjf6A9", "AAgDgAgcCWgBfyg3B_f_fjhPBD", "AAftgAgHB8fSfygJBpezfjgLA4", "AAf9gAfvB_f0fyfWBsfnfjevA5"],
+        "sides": 8
+      },
+      {
+        "type": "sphere",
+        "size": [2.354, 1, 2.54],
+        "at": [-0.717, 5.431, -4.497],
+        "turn": [118.788, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [2.574, 1, 2.386],
+        "at": [4.365, 5.483, -1.297],
+        "turn": [103.022, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [6.062, 8.079, 6.062],
+        "at": [0, 3.839, 0],
+        "turn": [0, 0, 0],
+        "cut": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "palette": [
+    {
+      "color": "#a88a58",
+      "param": true,
+      "name": "wicker"
+    },
+    {
+      "color": "#b83a30",
+      "param": true,
+      "name": "contents"
+    },
+    {
+      "color": "#7a9040",
+      "param": true,
+      "name": "contents"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [1.668, 1.101, 1.668],
+      "at": [0, 0.551, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [1.5, 0.5, 1.5],
+      "at": [0, 1.005, 0],
+      "turn": [0, 0, 0],
+      "color": 2
+    }
+  ],
+  "blocksSight": false,
+  "footprint": {
+    "rect": [1.67, 1.67]
+  },
+  "height": 1.25,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "size": [1.668, 1.101, 1.668],
+        "at": [0, 0.551, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [1.5, 0.5, 1.5],
+        "at": [0, 1.005, 0],
+        "turn": [0, 0, 0]
+      }
+    ],
+    "blocksSight": false
+  }
+}

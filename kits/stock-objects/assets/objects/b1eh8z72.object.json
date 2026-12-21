@@ -1,0 +1,51 @@
+{
+  "palette": [
+    {
+      "color": "#c8b060",
+      "param": true,
+      "name": "hay"
+    },
+    {
+      "color": "#b0983c",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [4.841, 3.358, 3.566],
+      "at": [0, 0.947, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [1.371, 0.667, 1.682],
+      "at": [-1.556, 0.2, 1.977],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [4.84, 5.64]
+  },
+  "height": 2.63,
+  "solid": {
+    "pieces": [
+      {
+        "type": "sphere",
+        "size": [4.841, 3.358, 3.566],
+        "at": [0, 0.947, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [1.371, 0.667, 1.682],
+        "at": [-1.556, 0.2, 1.977],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

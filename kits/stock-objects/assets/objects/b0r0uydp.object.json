@@ -1,0 +1,60 @@
+{
+  "palette": [
+    {
+      "color": "#c8c4b8",
+      "param": true,
+      "name": "marble"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [3.9, 0.5, 3.9],
+      "at": [0, 0.25, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [2.6, 17, 2.6],
+      "at": [0, 9, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "taper": 0.88
+    },
+    {
+      "type": "box",
+      "size": [3.64, 0.5, 3.64],
+      "at": [0, 17.75, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    }
+  ],
+  "footprint": {
+    "rect": [3.9, 3.9]
+  },
+  "height": 18,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "size": [3.9, 0.5, 3.9],
+        "at": [0, 0.25, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [2.6, 17, 2.6],
+        "at": [0, 9, 0],
+        "turn": [0, 0, 0],
+        "taper": 0.88
+      },
+      {
+        "type": "box",
+        "size": [3.64, 0.5, 3.64],
+        "at": [0, 17.75, 0],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

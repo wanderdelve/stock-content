@@ -1,0 +1,75 @@
+{
+  "palette": [
+    {
+      "color": "#e0d8f0",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#e0c0ff",
+      "param": true,
+      "name": "leaves"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [1.97, 6.94, 1.74],
+      "at": [-0.1, 2, 0.5],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAgBfdf7AVgBfsf7AVgBf1f6ANgAf9f7AMgCgGf7AKgBgPf7AJgBgYf7AIgBggf7AG", "ABgBggf7AFgAgif_AEf-ghgDAD", "ABgBggf7AFgAgif5AEf_ghf3AD", "ABgBgAf7AMgFgJf6AJgIgRf8AHgJgYf7AF", "AEgJgYf7AFgHgbf7AEgEgbf8AD", "AEgJgYf7AFgHgZf-AEgFgZgCAD", "ABgBgJf7AMgEgOf-AJgFgTgBAHgFgYgCAF", "AHgFgYgCAFgGgZgFAEgIgYgHAD", "AHgFgYgCAFgDgYgFAEgBgWgIAD", "ABgBgSf7AMf9gUf6AJf7gXf5AHf7gZf4AF", "AKf7gZf4AFf4gbf6AEf2gaf7AD", "AKf7gZf4AFf9gaf8AEgAgYgAAD"],
+      "bark": "lantern"
+    },
+    {
+      "type": "cards",
+      "size": [8.42, 7.45, 8.24],
+      "at": [0.1, 5.1, 0.2],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "sheet": "lantern",
+      "kinds": [
+        {
+          "cell": 0,
+          "size": [3, 3],
+          "pivot": "top"
+        },
+        {
+          "cell": 1,
+          "size": [3, 10],
+          "pivot": "top"
+        },
+        {
+          "cell": 2,
+          "size": [6, 6],
+          "pivot": "middle"
+        },
+        {
+          "cell": 3,
+          "size": [4, 4],
+          "pivot": "middle"
+        }
+      ],
+      "crown": [-0.1, -11.4, -0.2],
+      "cards": ["cAYDP6cABcXcAYDP6mwCTkcAoBP4awAmncAoBP4lgDFhb_4DwC_AA5gb_4DwCJwCfZb_n-QHzgCjjb_n-QH-QBkocBn9QBZABiicBn9QBjwDOYcBX9QKEwDElcBX9QKPgC4lb_H9QCEwARkb_H9QCPQDhfb93_v1iAA7fb93_v1swAceb83-P_1ABpbb83-P__wCTgcC39P8VABlfcC39P8fwALjcBH9P9twAwbcBH9P94gAckcDn9P_NwBphcDn9P_YQBtc"]
+    }
+  ],
+  "lowBlocking": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [2.26, 2.66]
+  },
+  "height": 8.82,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cards",
+        "size": [8.42, 7.45, 8.24],
+        "at": [0.1, 5.1, 0.2],
+        "turn": [0, 0, 0]
+      }
+    ],
+    "lowBlocking": true
+  }
+}

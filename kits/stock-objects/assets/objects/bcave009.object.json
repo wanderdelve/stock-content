@@ -1,0 +1,76 @@
+{
+  "palette": [
+    {
+      "color": "#4a4c50",
+      "param": true,
+      "name": "rails"
+    },
+    {
+      "color": "#6a5038",
+      "param": true,
+      "name": "sleepers"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [8, 0.3, 0.25],
+      "at": [0, 0.45, -1.2],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [8, 0.3, 0.25],
+      "at": [0, 0.45, 1.2],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.6, 0.3, 3.4],
+      "at": [-3.4, 0.15, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [0.6, 0.3, 3.4],
+      "at": [-1.7, 0.15, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [0.6, 0.3, 3.4],
+      "at": [0, 0.15, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [0.6, 0.3, 3.4],
+      "at": [1.7, 0.15, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [0.6, 0.3, 3.4],
+      "at": [3.4, 0.15, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 4.21
+  },
+  "height": 0.6,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

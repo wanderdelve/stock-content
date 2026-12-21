@@ -1,0 +1,41 @@
+{
+  "palette": [
+    {
+      "color": "#6a2a4a",
+      "param": true,
+      "name": "rug"
+    },
+    {
+      "color": "#c8a860",
+      "param": true,
+      "name": "border"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [3, 0.1, 12],
+      "at": [0, 0.025, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [2.5, 0.1, 11.5],
+      "at": [0, 0.03, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 6.18
+  },
+  "height": 0.08,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

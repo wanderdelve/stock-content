@@ -1,0 +1,184 @@
+{
+  "palette": [
+    {
+      "color": "#e6e2dc",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#8f6c48",
+      "param": true,
+      "name": "earth"
+    },
+    {
+      "color": "#c9ad78",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [69.91, 8.18, 8.76],
+      "at": [0, 3.2, -0.5],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAakgAgFE8dSgGgEFGgAgAgFFRiuf9f9FblcgAgFFm", "AAicgAgFB0ifgUfjBpiggYfXBR", "AAiagAgFBeihgUfwBVimgXfqBC", "AAdbgAgFB2dkgVf6Bqdpgaf2BT"],
+      "bark": "ridged",
+      "sides": 8
+    },
+    {
+      "type": "pyramid",
+      "size": [1.667, 1.148, 1.789],
+      "at": [-35.149, 2.633, 1.464],
+      "turn": [1.327, 0, 90],
+      "color": 2
+    },
+    {
+      "type": "pyramid",
+      "size": [2.392, 1.663, 1.621],
+      "at": [-35.406, 4.698, -0.558],
+      "turn": [-1.829, 0, 90],
+      "color": 2
+    },
+    {
+      "type": "pyramid",
+      "size": [1.719, 1.476, 1.463],
+      "at": [-35.313, 3.665, -1.514],
+      "turn": [-6.804, 0, 90],
+      "color": 2
+    },
+    {
+      "type": "pyramid",
+      "size": [2.163, 1.018, 1.877],
+      "at": [-35.084, 1.649, 0.134],
+      "turn": [-3.125, 0, 90],
+      "color": 2
+    },
+    {
+      "type": "cylinder",
+      "size": [17.893, 2.864, 17.893],
+      "at": [35.125, 7.515, 0],
+      "turn": [0, 0, 90],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [11.511, 2.148, 11.511],
+      "at": [35.325, 8.398, -1.2],
+      "turn": [0, 0, 90],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [5.001, 3.79, 5.095],
+      "at": [36.972, 7.754, 3.93],
+      "turn": [26.874, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [4.051, 4.09, 4.408],
+      "at": [36.972, 7.482, 1.905],
+      "turn": [354.087, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [4.759, 3.983, 4.733],
+      "at": [36.972, 8.34, 5.23],
+      "turn": [331.364, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "tubes",
+      "size": [8.14, 21.43, 19.28],
+      "at": [36.7, 10.6, -3.6],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAfffSgkA-frfsgxA2f0gFg-Avf_gjhJAngMhEhTAggZhoheAZ", "AAfffSgkBHfsfzgWA_fzgSgGA2gAgwf6AugLhLfpAlgXhmfbAc", "AAfffSgkBQfrfzgcBHf4gWgNA9gHgygFAzgVhOf7AqgjhpftAg", "AAfffSgkA-fofkgUA3f4f4gFAvgEgMfvAogRgnfhAggchCfOAZ", "AAfffSgkBUfvfLgLBKf9fBfxBAgJe1fVA2gXene8AsgkeYeiAi", "AAfffSgkBAfsfJgkA4f3fAglAxgAe3glApgPemglAhgbeYgkAa", "AAfffSgkBIfqfCgXBAfyezgIA3f_eof3AugJefflAmgVeYfYAd", "AAfffSgkBCfufMgqA6f5fCg1AygIe1g9AqgXeohFAigmeYhRAa", "AAfffSgkBKfqfMgnBBf0fBgtA4gAe3gxAvgMeogyAngUeYg3Ae", "AAfffSgkBGfrflgUA-f4f7f_A2gFgUfrAtgUgufbAlgjhNfJAc"],
+      "bark": "ridged",
+      "sides": 8
+    }
+  ],
+  "lowBlocking": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "lofi": true,
+  "footprint": {
+    "rect": [81.56, 26.74]
+  },
+  "height": 21.32,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [0, 3.2, -0.5],
+        "turn": [0, 0, 0],
+        "tubes": ["AAakgAgFE8dSgGgEFGgAgAgFFRiuf9f9FblcgAgFFm", "AAicgAgFB0ifgUfjBpiggYfXBR", "AAiagAgFBeihgUfwBVimgXfqBC", "AAdbgAgFB2dkgVf6Bqdpgaf2BT"],
+        "sides": 8
+      },
+      {
+        "type": "pyramid",
+        "size": [1.667, 1.148, 1.789],
+        "at": [-35.149, 2.633, 1.464],
+        "turn": [1.327, 0, 90]
+      },
+      {
+        "type": "pyramid",
+        "size": [2.392, 1.663, 1.621],
+        "at": [-35.406, 4.698, -0.558],
+        "turn": [-1.829, 0, 90]
+      },
+      {
+        "type": "pyramid",
+        "size": [1.719, 1.476, 1.463],
+        "at": [-35.313, 3.665, -1.514],
+        "turn": [-6.804, 0, 90]
+      },
+      {
+        "type": "pyramid",
+        "size": [2.163, 1.018, 1.877],
+        "at": [-35.084, 1.649, 0.134],
+        "turn": [-3.125, 0, 90]
+      },
+      {
+        "type": "cylinder",
+        "size": [17.893, 2.864, 17.893],
+        "at": [35.125, 7.515, 0],
+        "turn": [0, 0, 90]
+      },
+      {
+        "type": "cylinder",
+        "size": [11.511, 2.148, 11.511],
+        "at": [35.325, 8.398, -1.2],
+        "turn": [0, 0, 90]
+      },
+      {
+        "type": "sphere",
+        "size": [5.001, 3.79, 5.095],
+        "at": [36.972, 7.754, 3.93],
+        "turn": [26.874, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [4.051, 4.09, 4.408],
+        "at": [36.972, 7.482, 1.905],
+        "turn": [354.087, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [4.759, 3.983, 4.733],
+        "at": [36.972, 8.34, 5.23],
+        "turn": [331.364, 0, 0]
+      },
+      {
+        "type": "tubes",
+        "at": [36.7, 10.6, -3.6],
+        "turn": [0, 0, 0],
+        "tubes": ["AAfffSgkA-frfsgxA2f0gFg-Avf_gjhJAngMhEhTAggZhoheAZ", "AAfffSgkBHfsfzgWA_fzgSgGA2gAgwf6AugLhLfpAlgXhmfbAc", "AAfffSgkBQfrfzgcBHf4gWgNA9gHgygFAzgVhOf7AqgjhpftAg", "AAfffSgkA-fofkgUA3f4f4gFAvgEgMfvAogRgnfhAggchCfOAZ", "AAfffSgkBUfvfLgLBKf9fBfxBAgJe1fVA2gXene8AsgkeYeiAi", "AAfffSgkBAfsfJgkA4f3fAglAxgAe3glApgPemglAhgbeYgkAa", "AAfffSgkBIfqfCgXBAfyezgIA3f_eof3AugJefflAmgVeYfYAd", "AAfffSgkBCfufMgqA6f5fCg1AygIe1g9AqgXeohFAigmeYhRAa", "AAfffSgkBKfqfMgnBBf0fBgtA4gAe3gxAvgMeogyAngUeYg3Ae", "AAfffSgkBGfrflgUA-f4f7f_A2gFgUfrAtgUgufbAlgjhNfJAc"],
+        "sides": 8
+      }
+    ],
+    "lowBlocking": true
+  }
+}

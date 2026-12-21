@@ -1,0 +1,41 @@
+{
+  "palette": [
+    {
+      "color": "#22221f",
+      "param": true,
+      "name": "ink"
+    },
+    {
+      "color": "#e8e8e8",
+      "param": true,
+      "name": "quill"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [0.3, 0.3, 0.3],
+      "at": [0, 0.15, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 1.3, 0.1],
+      "at": [0.2, 0.7, 0],
+      "turn": [0, 0, 25],
+      "color": 1
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 0.52
+  },
+  "height": 1.31,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

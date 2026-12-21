@@ -1,0 +1,81 @@
+{
+  "palette": [
+    {
+      "color": "#8a7a50",
+      "param": true,
+      "name": "thatch"
+    },
+    {
+      "color": "#7a5e40",
+      "param": true,
+      "name": "poles"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [0.4, 5.5, 0.4],
+      "at": [-3.5, 2.75, 2],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.4, 5.5, 0.4],
+      "at": [3.5, 2.75, 2],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.35, 8, 0.35],
+      "at": [0, 5.4, 2],
+      "turn": [0, 0, 90],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [8, 0.4, 7],
+      "at": [0, 3.1, -0.6],
+      "turn": [0, -40, 0],
+      "color": 0,
+      "tile": {
+        "image": "bithtch0",
+        "every": 1.5,
+        "jitter": 0.15
+      }
+    }
+  ],
+  "footprint": {
+    "rect": [8, 6.82]
+  },
+  "height": 5.58,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "size": [0.4, 5.5, 0.4],
+        "at": [-3.5, 2.75, 2],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.4, 5.5, 0.4],
+        "at": [3.5, 2.75, 2],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.35, 8, 0.35],
+        "at": [0, 5.4, 2],
+        "turn": [0, 0, 90]
+      },
+      {
+        "type": "box",
+        "size": [8, 0.4, 7],
+        "at": [0, 3.1, -0.6],
+        "turn": [0, -40, 0]
+      }
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "palette": [
+    {
+      "color": "#c8b060",
+      "param": true,
+      "name": "straw"
+    },
+    {
+      "color": "#8a7a5a",
+      "param": true,
+      "name": "blanket"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [3.6, 1, 6.8],
+      "at": [0, 0.3, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [3, 0.2, 3.4],
+      "at": [0, 0.7, 1.2],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "blocksSight": false,
+  "footprint": {
+    "rect": [3.6, 6.8]
+  },
+  "height": 0.8,
+  "solid": {
+    "pieces": [
+      {
+        "type": "sphere",
+        "size": [3.6, 1, 6.8],
+        "at": [0, 0.3, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [3, 0.2, 3.4],
+        "at": [0, 0.7, 1.2],
+        "turn": [0, 0, 0]
+      }
+    ],
+    "blocksSight": false
+  }
+}

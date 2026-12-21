@@ -1,0 +1,73 @@
+{
+  "palette": [
+    {
+      "color": "#dcd8e0",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#ffffff",
+      "param": true,
+      "name": "leaves"
+    },
+    {
+      "color": "#c8c088",
+      "param": true,
+      "name": "thorns"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [12.26, 8.85, 11.35],
+      "at": [-1.2, 2.9, 0.1],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAgOfUgDBLgOfjgDBFgPf0gGAygSgEgMAngWgSgUAbgagdgeARgggmgrAHgmgsg4AF", "AAgEfUgBB3gEfjgBBtgBf0gCBQf6gEgDA9fvgTgGArfjgfgJAbfSgjgNAMfDgZgQAF", "AAgLfUf6BJgLfjf6BDgLfyf4AxgKf_fyAlgJgLfqAagIgVfgAQgGgZfTAHgEgSfHAF", "AAgQfUf7BbgQfjf7BTgTfxf5A9gZf9f0AvgggGftAhgpgMflAUgzgOfcAJg9gNfTAF"],
+      "bark": "thornfel"
+    },
+    {
+      "type": "tubes",
+      "size": [11.52, 6.63, 10.71],
+      "at": [-1.1, 4.3, 0.5],
+      "turn": [0, 0, 0],
+      "color": 2,
+      "tubes": ["AAgUgDgPAMf0gEf5AD", "AAgVgFgRAMgWgPfrAD", "AAglgeg0AMgsgJgxAD", "AAfzf5gAAQfhffgAAD", "AAfugIgDAMf_gPgOAD", "AAfagSgGAMfcf6fyAD", "AAfOgTgJAMfHghgFAD", "AAgJf4fpAMgafvfhAD", "AAgHgFffAMfmgDfvAD", "AAgGgJfWAMgXf8faAD", "AAgEgJfLAMgLf8fZAD", "AAgXfnf2AMgifggGAD", "AAgif6foAMgnf6f4AD", "AAgvgAfbAMgmfsfXAD", "AAg5f_fTAMgofsfTAD"]
+    }
+  ],
+  "lowBlocking": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "outlines": [
+      [
+        [-7.35, 1.65],
+        [-0.85, -5.65],
+        [-0.75, -5.65],
+        [4.95, -4.45],
+        [4.95, -4.35],
+        [2.07, 4.47],
+        [1.93, 4.47],
+        [-7.35, 1.75]
+      ],
+      [
+        [3.27, 5.37],
+        [3.33, 5.37],
+        [3.33, 5.43],
+        [3.27, 5.43]
+      ]
+    ]
+  },
+  "height": 7.62,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [-1.2, 2.9, 0.1],
+        "turn": [0, 0, 0],
+        "tubes": ["AAgOfUgDBLgOfjgDBFgPf0gGAygSgEgMAngWgSgUAbgagdgeARgggmgrAHgmgsg4AF", "AAgEfUgBB3gEfjgBBtgBf0gCBQf6gEgDA9fvgTgGArfjgfgJAbfSgjgNAMfDgZgQAF", "AAgLfUf6BJgLfjf6BDgLfyf4AxgKf_fyAlgJgLfqAagIgVfgAQgGgZfTAHgEgSfHAF", "AAgQfUf7BbgQfjf7BTgTfxf5A9gZf9f0AvgggGftAhgpgMflAUgzgOfcAJg9gNfTAF"]
+      }
+    ],
+    "lowBlocking": true
+  }
+}

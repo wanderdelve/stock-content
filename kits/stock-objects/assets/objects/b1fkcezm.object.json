@@ -1,0 +1,92 @@
+{
+  "palette": [
+    {
+      "color": "#e6f4d4",
+      "param": true,
+      "name": "leaves"
+    },
+    {
+      "color": "#e6e2dc",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#4e6e30",
+      "param": true,
+      "name": "shade"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cards",
+      "size": [5.26, 4.21, 5.02],
+      "at": [-0.1, 1.4, -0.1],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "sheet": "broadleaf",
+      "kinds": [
+        {
+          "cell": 0,
+          "size": [2.2, 2.2],
+          "pivot": "middle"
+        },
+        {
+          "cell": 1,
+          "size": [2.2, 2.2],
+          "pivot": "middle"
+        },
+        {
+          "cell": 2,
+          "size": [2.2, 2.2],
+          "pivot": "middle"
+        },
+        {
+          "cell": 3,
+          "size": [2.2, 2.2],
+          "pivot": "middle"
+        }
+      ],
+      "crown": [0, -0.2, 0],
+      "cards": ["T_X9P5FgXzbb_YAwKv-rzdUAoBQFlhQFiD_n_P4nOgKlEA4BQIOAsHgL_IBwCpRQJmUCX_wGo_L6cD_H9v9ZQsLeL-3-P-FO8GdcA3_P_MPr7fb-oBv7VvYNeEBIAwA7RfxZb-4Av8Hv3zlEAIBP-7_H4kD_3-v27RMGcD_IBP6yusHgb9n_v-Vg4Bib-4Av9HwYRhUAH_v-Ku0QeUCX-QGzAnylEAYAQJ_Q7whcAn_QJcBDzgD_YAQF7-kAf"]
+    },
+    {
+      "type": "tubes",
+      "size": [1.83, 1.52, 0.89],
+      "at": [-0.1, 0.5, 0.1],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "tubes": ["AAgCf5f-APf_gAf9ALf8gHf8AH", "AAgBf5gBAPgEgAgDALgIgHgDAH", "AAf_f5f_APf8gAf_ALf3gHf_AH"],
+      "bark": "ridged",
+      "sides": 8
+    },
+    {
+      "type": "sphere",
+      "size": [1.984, 1.364, 1.984],
+      "at": [0, 1.041, 0],
+      "turn": [0, 0, 0],
+      "color": 2
+    }
+  ],
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [2.15, 1.98]
+  },
+  "height": 3.51,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cards",
+        "size": [5.26, 4.21, 5.02],
+        "at": [-0.1, 1.4, -0.1],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [1.984, 1.364, 1.984],
+        "at": [0, 1.041, 0],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

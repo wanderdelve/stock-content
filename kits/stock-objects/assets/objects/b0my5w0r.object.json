@@ -1,0 +1,113 @@
+{
+  "palette": [
+    {
+      "color": "#f8f6f0",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#ffe060",
+      "param": true,
+      "name": "leaves"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [1.84, 10.44, 2.83],
+      "at": [0.6, 3.7, 0.7],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAf5fMf6APf5fbf6APf4fqf5AKf5f4f6AJf4gHf7AIf4gVf5AHf4gkf5AGf6gyf5AF", "ABf6gyf5AFf6g0f2AEf6gzfyAD", "ABf6gyf5AFf8g0f3AEf9gzf0AD", "ABf4gJf7AMf_gRf_AJgFgYgDAHgJgfgGAF", "AEgJgfgGAFgFgkgIAEgCgmgKAD", "AEgJgfgGAFgEgfgKAEf_gcgOAD"],
+      "bark": "birch"
+    },
+    {
+      "type": "cards",
+      "size": [6.14, 5.45, 7.25],
+      "at": [0.1, 9, 0.5],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "sheet": "birch",
+      "kinds": [
+        {
+          "cell": 0,
+          "size": [5, 5],
+          "pivot": "middle"
+        },
+        {
+          "cell": 1,
+          "size": [3, 8],
+          "pivot": "top"
+        },
+        {
+          "cell": 2,
+          "size": [5, 5],
+          "pivot": "middle"
+        },
+        {
+          "cell": 3,
+          "size": [3, 3],
+          "pivot": "middle"
+        }
+      ],
+      "crown": [-0.1, -0.3, -0.5],
+      "cards": ["D_oEQF_tZvAD_oEQFfuXCAEBH8v2YCvUAD-39PxjiFpAD-39PxjvMVAD-H_Pwlw16AD-IDwA29ZiAEAH9vxfR33AD9IBP1qvEoAD84BP_zvBVAD84BP_zsMsAEA3_vwcQdrAEDYBv5Re-DAD83-v7wBNMAD83-v7wNszAEBoCQEG-PaAEBoCQEm9jOAEA4AQHDft-AD_YBQI-fLhAD94DwA2NSeAD94DwAWNctAEDIAv1U_n0AEDIAv1U8LsAD-YEv4rczBAD-H8P5sy6-AD-H8P5s_hGAD_oAvvhPdBAEBn_PxZwxoAEAoBPtdvOHAEBn9QAJiOaAT_3-v7YS01AcAn_QKvAABp", "b_n_QK3AATi"]
+    },
+    {
+      "type": "cards",
+      "size": [6.73, 5.64, 6.04],
+      "at": [1.1, 7.2, 1.4],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "sheet": "birch",
+      "kinds": [
+        {
+          "cell": 0,
+          "size": [5, 5],
+          "pivot": "middle"
+        },
+        {
+          "cell": 1,
+          "size": [3, 8],
+          "pivot": "top"
+        },
+        {
+          "cell": 2,
+          "size": [5, 5],
+          "pivot": "middle"
+        },
+        {
+          "cell": 3,
+          "size": [3, 3],
+          "pivot": "middle"
+        }
+      ],
+      "crown": [0.4, -0.4, -0.1],
+      "cards": ["D_IDQH4eNAAD_IDQHYc0IAEEIBQFLvGXAEEIBQFrsUYAD_X-wJ6gZtAEEIAQFLvs6AEBoFwBJsh5AEBoFwBpuOtAEDYBv4W-7sAEAX7QJ9SFzAECoBPzbPE2AD_H8QG3hq7AECIBwKEutYAD_4DwI7txwAEDIEwELNh1AEDIEwErNnaAD_4FP4ldT5AECH8v0chT4AEAH7QE6StMAEBH7QJAiOMAEBH7QJAuXpAD9oAwCyPZXAD9oAwCyMSnAECH_P0cQGcAECH_P0ccxbAEBX8vzehQ9AD-X9v3pAtuAD-X9v3pN-nAED4Bv-RO18AED4Bv-xMJZAEBH_QMAwJHAECYCP0besUA", "D-oBv5qO2vAD-oBv58cAAAEEIAP8SvrLAEBYCv1eeQmAUBH-P_XDGAAb9YBwCwgDxj"]
+    }
+  ],
+  "lowBlocking": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [3.1, 4.26]
+  },
+  "height": 11.73,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cards",
+        "size": [6.14, 5.45, 7.25],
+        "at": [0.1, 9, 0.5],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cards",
+        "size": [6.73, 5.64, 6.04],
+        "at": [1.1, 7.2, 1.4],
+        "turn": [0, 0, 0]
+      }
+    ],
+    "lowBlocking": true
+  }
+}

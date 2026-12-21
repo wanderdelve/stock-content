@@ -1,0 +1,115 @@
+{
+  "palette": [
+    {
+      "color": "#8a7c50",
+      "param": true,
+      "name": "reeds"
+    },
+    {
+      "color": "#5a4634",
+      "param": true,
+      "name": "posts"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [0.5, 4, 0.5],
+      "at": [-3.4, 2, -3.4],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.5, 4, 0.5],
+      "at": [3.4, 2, -3.4],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.5, 4, 0.5],
+      "at": [-3.4, 2, 3.4],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.5, 4, 0.5],
+      "at": [3.4, 2, 3.4],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [8, 0.3, 8],
+      "at": [0, 3.15, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [7, 4.2, 7],
+      "at": [0, 5.4, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cone",
+      "size": [11, 5, 11],
+      "at": [0, 9.9, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    }
+  ],
+  "footprint": {
+    "rect": [8, 8]
+  },
+  "height": 12.4,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "size": [0.5, 4, 0.5],
+        "at": [-3.4, 2, -3.4],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.5, 4, 0.5],
+        "at": [3.4, 2, -3.4],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.5, 4, 0.5],
+        "at": [-3.4, 2, 3.4],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.5, 4, 0.5],
+        "at": [3.4, 2, 3.4],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [8, 0.3, 8],
+        "at": [0, 3.15, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [7, 4.2, 7],
+        "at": [0, 5.4, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cone",
+        "size": [11, 5, 11],
+        "at": [0, 9.9, 0],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

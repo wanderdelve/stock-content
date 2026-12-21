@@ -1,0 +1,91 @@
+{
+  "palette": [
+    {
+      "color": "#c8bc98",
+      "param": true,
+      "name": "canvas"
+    },
+    {
+      "color": "#5c4630",
+      "param": true,
+      "name": "wood"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [0.1, 5.831, 8],
+      "at": [-1.5, 2.5, 0],
+      "turn": [0, 0, -30.964],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.1, 5.831, 8],
+      "at": [1.5, 2.5, 0],
+      "turn": [0, 0, 30.964],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.2, 5, 0.2],
+      "at": [0, 2.5, -4],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.2, 5, 0.2],
+      "at": [0, 2.5, 4],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.15, 8, 0.15],
+      "at": [0, 5, 0],
+      "turn": [90, 0, 90],
+      "color": 1
+    }
+  ],
+  "blocksSight": false,
+  "footprint": {
+    "rect": [6.09, 8.2]
+  },
+  "height": 5.08,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "size": [0.1, 5.831, 8],
+        "at": [-1.5, 2.5, 0],
+        "turn": [0, 0, -30.964]
+      },
+      {
+        "type": "box",
+        "size": [0.1, 5.831, 8],
+        "at": [1.5, 2.5, 0],
+        "turn": [0, 0, 30.964]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.2, 5, 0.2],
+        "at": [0, 2.5, -4],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.2, 5, 0.2],
+        "at": [0, 2.5, 4],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.15, 8, 0.15],
+        "at": [0, 5, 0],
+        "turn": [90, 0, 90]
+      }
+    ],
+    "blocksSight": false
+  }
+}

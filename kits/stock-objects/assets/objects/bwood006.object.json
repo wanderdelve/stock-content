@@ -1,0 +1,113 @@
+{
+  "palette": [
+    {
+      "color": "#7a9040",
+      "param": true,
+      "name": "reeds"
+    },
+    {
+      "color": "#6a4a2a",
+      "param": true,
+      "name": "heads"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [0.12, 5, 0.12],
+      "at": [0, 2.5, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "taper": 0.5
+    },
+    {
+      "type": "cylinder",
+      "size": [0.25, 0.8, 0.25],
+      "at": [0, 4, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.12, 4.2, 0.12],
+      "at": [0.5, 2.1, 0.3],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "taper": 0.5
+    },
+    {
+      "type": "cylinder",
+      "size": [0.12, 4.6, 0.12],
+      "at": [-0.4, 2.3, 0.4],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "taper": 0.5
+    },
+    {
+      "type": "cylinder",
+      "size": [0.25, 0.8, 0.25],
+      "at": [-0.4, 3.68, 0.4],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.12, 3.8, 0.12],
+      "at": [0.3, 1.9, -0.5],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "taper": 0.5
+    },
+    {
+      "type": "cylinder",
+      "size": [0.12, 4, 0.12],
+      "at": [-0.6, 2, -0.3],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "taper": 0.5
+    },
+    {
+      "type": "cylinder",
+      "size": [0.25, 0.8, 0.25],
+      "at": [-0.6, 3.2, -0.3],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.12, 3.4, 0.12],
+      "at": [0.9, 1.7, -0.1],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "taper": 0.5
+    },
+    {
+      "type": "cylinder",
+      "size": [0.12, 3.2, 0.12],
+      "at": [-0.9, 1.6, 0.6],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "taper": 0.5
+    },
+    {
+      "type": "cylinder",
+      "size": [0.25, 0.8, 0.25],
+      "at": [-0.9, 2.5600000000000005, 0.6],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "open": 1.26
+  },
+  "height": 5,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

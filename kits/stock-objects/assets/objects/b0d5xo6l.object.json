@@ -1,0 +1,69 @@
+{
+  "palette": [
+    {
+      "color": "#7a6048",
+      "param": true,
+      "name": "fur"
+    },
+    {
+      "color": "#5a4634",
+      "param": true,
+      "name": "dark fur"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [5, 0.15, 7],
+      "at": [0, 0.03, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [2, 0.1, 1],
+      "at": [-2.4, 0.03, -2.6],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [2, 0.1, 1],
+      "at": [2.4, 0.03, -2.6],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [2, 0.1, 1],
+      "at": [-2.4, 0.03, 2.6],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [2, 0.1, 1],
+      "at": [2.4, 0.03, 2.6],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [1.2, 0.35, 1.4],
+      "at": [0, 0.12, 3.4],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 4.6
+  },
+  "height": 0.3,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

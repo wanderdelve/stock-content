@@ -1,0 +1,52 @@
+{
+  "palette": [
+    {
+      "color": "#4a7a48",
+      "param": true,
+      "name": "cactus"
+    },
+    {
+      "color": "#d85060",
+      "param": true,
+      "name": "flowers"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [1.439, 1.583, 1.439],
+      "at": [0.09, 0.648, -0.424],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.432, 0.216, 0.432],
+      "at": [0.09, 1.439, -0.424],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [1.62, 2.29]
+  },
+  "height": 1.55,
+  "solid": {
+    "pieces": [
+      {
+        "type": "sphere",
+        "size": [1.439, 1.583, 1.439],
+        "at": [0.09, 0.648, -0.424],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [0.432, 0.216, 0.432],
+        "at": [0.09, 1.439, -0.424],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

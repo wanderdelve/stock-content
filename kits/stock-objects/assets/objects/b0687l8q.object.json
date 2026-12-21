@@ -1,0 +1,58 @@
+{
+  "palette": [
+    {
+      "color": "#e0d8c0",
+      "param": true,
+      "name": "sacks"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [2, 1.5, 1.4],
+      "at": [-1, 0.7, 0.5],
+      "turn": [-30, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [2, 1.5, 1.4],
+      "at": [1, 0.8, 0.3],
+      "turn": [30, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [2, 1.5, 1.4],
+      "at": [0, 1.8, 0.6],
+      "turn": [0, 0, 0],
+      "color": 0
+    }
+  ],
+  "footprint": {
+    "rect": [4.43, 3.21]
+  },
+  "height": 2.55,
+  "solid": {
+    "pieces": [
+      {
+        "type": "sphere",
+        "size": [2, 1.5, 1.4],
+        "at": [-1, 0.7, 0.5],
+        "turn": [-30, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [2, 1.5, 1.4],
+        "at": [1, 0.8, 0.3],
+        "turn": [30, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [2, 1.5, 1.4],
+        "at": [0, 1.8, 0.6],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

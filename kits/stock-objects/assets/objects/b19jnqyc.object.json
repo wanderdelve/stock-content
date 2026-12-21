@@ -1,0 +1,29 @@
+{
+  "palette": [
+    {
+      "color": "#e0c060",
+      "param": true,
+      "name": "cheese"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [1.6, 0.5, 1.6],
+      "at": [0, 0.25, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 1.13
+  },
+  "height": 0.5,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

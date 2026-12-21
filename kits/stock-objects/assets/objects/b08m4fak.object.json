@@ -1,0 +1,82 @@
+{
+  "palette": [
+    {
+      "color": "#8a6a44",
+      "param": true,
+      "name": "wood"
+    },
+    {
+      "color": "#7a5232",
+      "param": true,
+      "name": "leather"
+    },
+    {
+      "color": "#e8e8e0",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [0.25, 3, 0.25],
+      "at": [0, 1.5, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [1, 0.1, 1],
+      "at": [0, 0.05, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.7, 2, 0.7],
+      "at": [0, 3, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cone",
+      "size": [0.8, 0.5, 0.8],
+      "at": [0, 4.25, 0],
+      "turn": [0, 0, 0],
+      "color": 2
+    }
+  ],
+  "blocksSight": false,
+  "footprint": {
+    "rect": [1, 1]
+  },
+  "height": 4.5,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "size": [0.25, 3, 0.25],
+        "at": [0, 1.5, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [1, 0.1, 1],
+        "at": [0, 0.05, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.7, 2, 0.7],
+        "at": [0, 3, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cone",
+        "size": [0.8, 0.5, 0.8],
+        "at": [0, 4.25, 0],
+        "turn": [0, 0, 0]
+      }
+    ],
+    "blocksSight": false
+  }
+}

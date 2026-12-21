@@ -1,0 +1,40 @@
+{
+  "palette": [
+    {
+      "color": "#a85a4a",
+      "param": true,
+      "name": "meat"
+    },
+    {
+      "color": "#e0d8c0",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [1.2, 0.8, 0.9],
+      "at": [0, 0.35, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.2, 0.6, 0.2],
+      "at": [0.6, 0.6, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 0.75
+  },
+  "height": 0.9,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

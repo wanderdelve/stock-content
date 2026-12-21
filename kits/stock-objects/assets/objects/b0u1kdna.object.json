@@ -1,0 +1,62 @@
+{
+  "palette": [
+    {
+      "color": "#7c7a74",
+      "param": true,
+      "name": "stone"
+    },
+    {
+      "color": "#5a5048",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [4, 13, 4],
+      "at": [0, 6.5, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [4.6, 0.8, 4.6],
+      "at": [0, 0.4, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [4.6, 0.8, 4.6],
+      "at": [0, 12.6, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    }
+  ],
+  "footprint": {
+    "rect": [4.6, 4.6]
+  },
+  "height": 13,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "size": [4, 13, 4],
+        "at": [0, 6.5, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [4.6, 0.8, 4.6],
+        "at": [0, 0.4, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [4.6, 0.8, 4.6],
+        "at": [0, 12.6, 0],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

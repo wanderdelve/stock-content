@@ -1,0 +1,64 @@
+{
+  "palette": [
+    {
+      "color": "#a86a44",
+      "param": true,
+      "name": "clay"
+    },
+    {
+      "color": "#4f7f30",
+      "param": true,
+      "name": "leaves"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [1.2, 1.1, 1.2],
+      "at": [0, 0.55, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "taper": 1
+    },
+    {
+      "type": "sphere",
+      "size": [1.6, 1.6, 1.6],
+      "at": [0, 1.8, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.9, 0.9, 0.9],
+      "at": [0.5, 2.3, 0.2],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "footprint": {
+    "rect": [1.9, 1.6]
+  },
+  "height": 2.75,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "size": [1.2, 1.1, 1.2],
+        "at": [0, 0.55, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [1.6, 1.6, 1.6],
+        "at": [0, 1.8, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [0.9, 0.9, 0.9],
+        "at": [0.5, 2.3, 0.2],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

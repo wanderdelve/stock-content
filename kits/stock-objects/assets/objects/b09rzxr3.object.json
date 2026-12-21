@@ -1,0 +1,109 @@
+{
+  "palette": [
+    {
+      "color": "#c22a08",
+      "param": true,
+      "name": "outer"
+    },
+    {
+      "color": "#ff8a1e",
+      "param": true,
+      "name": "fire"
+    },
+    {
+      "color": "#fff2b0",
+      "param": true,
+      "name": "core"
+    },
+    {
+      "color": "#ffc23a",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "flowingSurface",
+      "size": [4.99, 5.36, 4.89],
+      "at": [0.1, 2.3, -0.1],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "surface": "flame",
+      "ramp": 1,
+      "dissolve": {
+        "end": 0.55,
+        "edges": 0.7
+      },
+      "sway": {
+        "reach": 0.37
+      },
+      "speed": 5.322580645161291,
+      "tubes": ["AAgRfpgEBOgPfwgEBYgNf3gEBLgLf-gDAwgKgFgDAkgJgMgDAWgKgTgDAA", "AAgJfpgQBOgHfvgOBYgGf1gNBLgEf8gMAwgDgCgLAkgDgIgLAWgCgOgLAA", "AAf2fpgRBOf3fxgOBYf3f6gMBLf4gCgKAwf4gKgJAkf4gTgIAWf3gbgIAA", "AAfufpgGBOfwfvgGBYfyf1gFBLf0f7gFAwf1gBgFAkf1gHgFAWf1gNgFAA", "AAfyfpf0BOf1fvf1BYf2f1f2BLf4f8f3Awf5gCf4Akf5gIf4AWf6gOf4AA", "AAgBfpfvBOgBfxfxBYgBf5fzBLgBgCf1AwgBgKf2AkgBgSf3AWgBgaf2AA", "AAgOfpf3BOgMfwf5BYgLf2f6BLgJf9f7AwgJgDf8AkgIgKf8AWgJgQf8AA"]
+    },
+    {
+      "type": "flowingSurface",
+      "size": [3.46, 6.55, 3.38],
+      "at": [0, 3.1, 0],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "surface": "flame",
+      "ramp": 3,
+      "dissolve": {
+        "end": 0.55,
+        "edges": 0.7
+      },
+      "sway": {
+        "reach": 0.37
+      },
+      "speed": 5.322580645161291,
+      "tubes": ["AAgKfhgCBKgJfrgCBUgIf1gBBIgHf_gBAugHgJgBAigHgTgBAVgJgcgCAA", "AAf-fhgKBKf-frgJBUf-f1gIBIf-f_gHAuf-gJgHAif9gTgHAVf8gdgIAA", "AAf2fhgEBKf4frgEBUf5f0gEBIf6f-gEAuf6gIgEAif6gRgEAVf5gbgFAA", "AAf5fhf4BKf6frf5BUf7f0f6BIf8f-f6Auf8gHf6Aif8gRf6AVf8gaf4AA", "AAgGfhf4BKgFfsf4BUgEf2f5BIgEgBf6AugDgLf6AigDgWf5AVgEghf4AA"]
+    },
+    {
+      "type": "flowingSurface",
+      "size": [1.97, 7.16, 1.97],
+      "at": [0.1, 3.5, 0],
+      "turn": [0, 0, 0],
+      "color": 3,
+      "surface": "flame",
+      "ramp": 2,
+      "dissolve": {
+        "end": 0.55,
+        "edges": 0.7
+      },
+      "sway": {
+        "reach": 0.37
+      },
+      "speed": 5.322580645161291,
+      "tubes": ["AAgDfdgABAgCfogABJgCfzgAA-gCf_gAAngDgKgAAegEgVgAASgGgggAAA", "AAf9fdgDBAf9fpgCBJf9f1gCA-f9gBgCAnf8gMgDAef8gYgEASf6gkgFAA", "AAf-fdf9BAf-fof9BJf-f0f9A-f-f_f9Anf-gKf9Aef9gWf7ASf8ghf6AA"]
+    },
+    {
+      "type": "cloud",
+      "size": [4.5, 12, 4.5],
+      "at": [0, 9, 0],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "puff": "ember",
+      "count": 24,
+      "cycle": 3,
+      "motion": "rise",
+      "sizes": [0.15, 0.05],
+      "opacity": 1,
+      "glow": 1
+    }
+  ],
+  "blocksSight": false,
+  "light": {
+    "color": "#ff9a40",
+    "motion": "flicker",
+    "radius": 60,
+    "strength": 2,
+    "at": [0, 2.6, 0]
+  },
+  "footprint": {
+    "open": 1
+  },
+  "height": 15,
+  "solid": {
+    "pieces": [],
+    "blocksSight": false
+  }
+}

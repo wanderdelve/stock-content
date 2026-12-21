@@ -1,0 +1,92 @@
+{
+  "palette": [
+    {
+      "color": "#b88858",
+      "param": true,
+      "name": "sandstone"
+    },
+    {
+      "color": "#8a5f3e",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [3.105, 9.133, 3.105],
+      "at": [0, 4.566, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "taper": 0.7
+    },
+    {
+      "type": "cylinder",
+      "size": [2.851, 0.5, 2.851],
+      "at": [0, 2.533, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [2.412, 0.5, 2.412],
+      "at": [0, 5.273, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [2.704, 0.5, 2.704],
+      "at": [0, 7.556, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [3.772, 1.536, 4.365],
+      "at": [0, 9.533, 0],
+      "turn": [49.97, 0, 0],
+      "color": 1
+    }
+  ],
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [3.11, 3.11]
+  },
+  "height": 10.3,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "size": [3.105, 9.133, 3.105],
+        "at": [0, 4.566, 0],
+        "turn": [0, 0, 0],
+        "taper": 0.7
+      },
+      {
+        "type": "cylinder",
+        "size": [2.851, 0.5, 2.851],
+        "at": [0, 2.533, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [2.412, 0.5, 2.412],
+        "at": [0, 5.273, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [2.704, 0.5, 2.704],
+        "at": [0, 7.556, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [3.772, 1.536, 4.365],
+        "at": [0, 9.533, 0],
+        "turn": [49.97, 0, 0]
+      }
+    ]
+  }
+}

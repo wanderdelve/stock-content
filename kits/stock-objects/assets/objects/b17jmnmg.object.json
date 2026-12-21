@@ -1,0 +1,122 @@
+{
+  "palette": [
+    {
+      "color": "#b84a3a",
+      "param": true,
+      "name": "stripe"
+    },
+    {
+      "color": "#e8e0d0",
+      "param": true,
+      "name": "stripe"
+    },
+    {
+      "color": "#4a4a4e",
+      "param": true,
+      "name": "iron"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [1.2, 0.1, 4.2],
+      "at": [-2.4, 7.5, 2],
+      "turn": [0, 25, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [1.2, 0.1, 4.2],
+      "at": [-1.2, 7.5, 2],
+      "turn": [0, 25, 0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [1.2, 0.1, 4.2],
+      "at": [0, 7.5, 2],
+      "turn": [0, 25, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [1.2, 0.1, 4.2],
+      "at": [1.2, 7.5, 2],
+      "turn": [0, 25, 0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [1.2, 0.1, 4.2],
+      "at": [2.4, 7.5, 2],
+      "turn": [0, 25, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.15, 7.6, 0.15],
+      "at": [-3, 3.8, 3.6],
+      "turn": [0, 0, 0],
+      "color": 2
+    },
+    {
+      "type": "cylinder",
+      "size": [0.15, 7.6, 0.15],
+      "at": [3, 3.8, 3.6],
+      "turn": [0, 0, 0],
+      "color": 2
+    }
+  ],
+  "blocksSight": false,
+  "footprint": {
+    "rect": [6.15, 7.85]
+  },
+  "height": 8.43,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "size": [1.2, 0.1, 4.2],
+        "at": [-2.4, 7.5, 2],
+        "turn": [0, 25, 0]
+      },
+      {
+        "type": "box",
+        "size": [1.2, 0.1, 4.2],
+        "at": [-1.2, 7.5, 2],
+        "turn": [0, 25, 0]
+      },
+      {
+        "type": "box",
+        "size": [1.2, 0.1, 4.2],
+        "at": [0, 7.5, 2],
+        "turn": [0, 25, 0]
+      },
+      {
+        "type": "box",
+        "size": [1.2, 0.1, 4.2],
+        "at": [1.2, 7.5, 2],
+        "turn": [0, 25, 0]
+      },
+      {
+        "type": "box",
+        "size": [1.2, 0.1, 4.2],
+        "at": [2.4, 7.5, 2],
+        "turn": [0, 25, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.15, 7.6, 0.15],
+        "at": [-3, 3.8, 3.6],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.15, 7.6, 0.15],
+        "at": [3, 3.8, 3.6],
+        "turn": [0, 0, 0]
+      }
+    ],
+    "blocksSight": false
+  }
+}

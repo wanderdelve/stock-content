@@ -1,0 +1,81 @@
+{
+  "palette": [
+    {
+      "color": "#ffffff",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#e8d8c8",
+      "param": true,
+      "name": "leaves"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [2.1, 16.35, 2.28],
+      "at": [-0.1, 6.7, -0.1],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAgBeugBBcgBe9gBBcgBfLgBA9gAfZgAA9gAfngAA9gAf1gAA9f_gDgAA9f_gRgAA9f_gfgAA9f_gtgAA9f_g7gAA9f_hJgABD", "ABf_hJgABGf_hQf_Af", "ABf_hAgAATf-hHgLAH", "ABf_hGgAAVf7hNgGAJ", "ABf_hGgAATf2hQgDAI", "ABf_hJgAASf2hQgCAH", "ABf_hIgAAUf7hRf7AI", "ABf_g_gAARf6hGf6AH", "ABf_hHgAAUf9hOf1AI", "ABf_hJgAAVgEhPf4AI", "ABf_hBgAAUgDhKf7AI", "ABf_hGgAAUgHhOf-AI", "ABf_hDgAAPgKhKgEAG", "ABf_hHgAAUgEhNgIAI"],
+      "bark": "fern"
+    },
+    {
+      "type": "cards",
+      "size": [9.77, 9.35, 9.67],
+      "at": [-0.4, 14, 0],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "sheet": "treefern",
+      "kinds": [
+        {
+          "cell": 0,
+          "size": [4, 6],
+          "pivot": "middle"
+        },
+        {
+          "cell": 1,
+          "size": [3, 6],
+          "pivot": "middle"
+        },
+        {
+          "cell": 2,
+          "size": [3, 6],
+          "pivot": "middle"
+        },
+        {
+          "cell": 3,
+          "size": [3, 6],
+          "pivot": "top"
+        }
+      ],
+      "crown": [0.2, -0.8, -0.1],
+      "cards": ["cAoBQE_fgAJb_oBQF5_gAQb_IBQAy_0ARb_IBP_wvsACb-4BP8sPQAGb_oBP5nPUAIcAoBP4gPsAGcBYBP5aPQANcB4BP5X_kAHcCIBP8UvkAGcCYBQAOvUAKcCIBQCLPQANcBIBQEE_YAPcAH-v6kfAAIb_X7P9r_UAIcBn-v9T-8AIcB37P-SPYAIb_X-v9sPUAIcA37QDC_wAIcBH-wDFfAAIcAX7P6hfQAIcAH-wD7_EAIcA37P6ePUAI"]
+    }
+  ],
+  "lowBlocking": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [1.84, 1.84]
+  },
+  "height": 18.68,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [-0.1, 6.7, -0.1],
+        "turn": [0, 0, 0],
+        "tubes": ["AAgBeugBBcgBe9gBBcgBfLgBA9gAfZgAA9gAfngAA9gAf1gAA9f_gDgAA9f_gRgAA9f_gfgAA9f_gtgAA9f_g7gAA9f_hJgABD", "ABf_hJgABGf_hQf_Af"]
+      },
+      {
+        "type": "cards",
+        "size": [9.77, 9.35, 9.67],
+        "at": [-0.4, 14, 0],
+        "turn": [0, 0, 0]
+      }
+    ],
+    "lowBlocking": true
+  }
+}

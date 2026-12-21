@@ -1,0 +1,154 @@
+{
+  "palette": [
+    {
+      "color": "#ffffff",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#70fff0",
+      "param": true,
+      "name": "leaves"
+    },
+    {
+      "color": "#ffffff",
+      "param": true,
+      "name": "cap"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [9.35, 19.29, 9.84],
+      "at": [-0.7, 8.1, 1],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAgHegf2GMgHevf2GMgGe5f3ElgDfsf7EcgAggf_EWf-hIgDE0f9hcgFG4"],
+      "bark": "stalk"
+    },
+    {
+      "type": "tubes",
+      "size": [28.12, 13.94, 27.92],
+      "at": [-1.5, 22.9, 2.2],
+      "turn": [0, 0, 0],
+      "color": 2,
+      "tubes": ["AAgGfDf4F2gDfUf7NFgCfgf-Vyf_f2gBWAf8gQgGVIf6gmgKQWf3g6gNIuf3hCgPBG"],
+      "bark": "cap"
+    },
+    {
+      "type": "tubes",
+      "size": [24.31, 8.05, 24.21],
+      "at": [-1.3, 19.8, 1.9],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "tubes": ["AAgEfff7F2gCfxf-L_gAf8gATLf9gVgEPQ"],
+      "bark": "gills"
+    },
+    {
+      "type": "cards",
+      "size": [23.23, 8.76, 21.5],
+      "at": [0.1, 18.4, 1.8],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "sheet": "mushroom",
+      "kinds": [
+        {
+          "cell": 0,
+          "size": [3, 3],
+          "pivot": "middle"
+        },
+        {
+          "cell": 1,
+          "size": [8, 8],
+          "pivot": "middle"
+        },
+        {
+          "cell": 2,
+          "size": [4, 4],
+          "pivot": "middle"
+        },
+        {
+          "cell": 3,
+          "size": [6, 6],
+          "pivot": "middle"
+        }
+      ],
+      "crown": [-0.1, -10.2, -1.8],
+      "cards": ["EYYIP-TiugbEGYIuvay9_qDv4BO-hjBarDpX2wuyDaZoEAX4RVHjasj"]
+    },
+    {
+      "type": "cards",
+      "size": [13.3, 6.9, 12.9],
+      "at": [3, 3.5, 4.1],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "sheet": "mushroom",
+      "kinds": [
+        {
+          "cell": 0,
+          "size": [3, 3],
+          "pivot": "middle"
+        },
+        {
+          "cell": 1,
+          "size": [8, 8],
+          "pivot": "middle"
+        },
+        {
+          "cell": 2,
+          "size": [4, 4],
+          "pivot": "middle"
+        },
+        {
+          "cell": 3,
+          "size": [6, 6],
+          "pivot": "middle"
+        }
+      ],
+      "crown": [-3, -5.5, -4.1],
+      "cards": ["UIX_vheQAAoUIX_vhpAAAoT4IAQePwAApT4IAQeagAAp"]
+    }
+  ],
+  "lowBlocking": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [30.48, 31.88]
+  },
+  "height": 29.87,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [-0.7, 8.1, 1],
+        "turn": [0, 0, 0],
+        "tubes": ["AAgHegf2GMgHevf2GMgGe5f3ElgDfsf7EcgAggf_EWf-hIgDE0f9hcgFG4"]
+      },
+      {
+        "type": "tubes",
+        "at": [-1.5, 22.9, 2.2],
+        "turn": [0, 0, 0],
+        "tubes": ["AAgGfDf4F2gDfUf7NFgCfgf-Vyf_f2gBWAf8gQgGVIf6gmgKQWf3g6gNIuf3hCgPBG"]
+      },
+      {
+        "type": "tubes",
+        "at": [-1.3, 19.8, 1.9],
+        "turn": [0, 0, 0],
+        "tubes": ["AAgEfff7F2gCfxf-L_gAf8gATLf9gVgEPQ"]
+      },
+      {
+        "type": "cards",
+        "size": [23.23, 8.76, 21.5],
+        "at": [0.1, 18.4, 1.8],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cards",
+        "size": [13.3, 6.9, 12.9],
+        "at": [3, 3.5, 4.1],
+        "turn": [0, 0, 0]
+      }
+    ],
+    "lowBlocking": true
+  }
+}

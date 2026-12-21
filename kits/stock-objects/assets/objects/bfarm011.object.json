@@ -1,0 +1,102 @@
+{
+  "palette": [
+    {
+      "color": "#c9ad78",
+      "param": true,
+      "name": "pale wood"
+    },
+    {
+      "color": "#d88a36",
+      "param": true,
+      "name": "light wood"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [0.65, 3.9, 0.65],
+      "at": [-4, 1.95, 0],
+      "turn": [0, 0, -1.2856133829045575],
+      "color": 0,
+      "tile": {
+        "image": "bigrain0",
+        "every": 2,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "wedge",
+      "size": [0.65, 0.45, 0.65],
+      "at": [-3.957146220569848, 4.12, 0],
+      "turn": [90, 0, -1.2856133829045575],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.65, 3.9, 0.65],
+      "at": [4, 1.95, 0],
+      "turn": [0, 0, -2.295240278952406],
+      "color": 0,
+      "tile": {
+        "image": "bigrain0",
+        "every": 2,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "wedge",
+      "size": [0.65, 0.45, 0.65],
+      "at": [4.076508009298413, 4.12, 0],
+      "turn": [90, 0, -2.295240278952406],
+      "color": 0
+    },
+    {
+      "type": "tubes",
+      "size": [9.83, 2.36, 0.76],
+      "at": [0, 2.2, 0.5],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "tubes": ["AAfPf5gAAafjf6gAAaf2f4gAAagKf5gBAagdf3gBAagxf3gAAa", "AAfPgIgAAafjgJgBAaf2gJgBAagKgIf_AagdgHgAAagxgIgAAa"],
+      "sides": 8,
+      "tile": {
+        "image": "bigrain0",
+        "every": 1.5,
+        "jitter": 0.12
+      }
+    }
+  ],
+  "blocksSight": false,
+  "footprint": {
+    "rect": [10.36, 1.76]
+  },
+  "height": 4.36,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "size": [0.65, 3.9, 0.65],
+        "at": [-4, 1.95, 0],
+        "turn": [0, 0, -1.2856133829045575]
+      },
+      {
+        "type": "wedge",
+        "size": [0.65, 0.45, 0.65],
+        "at": [-3.957146220569848, 4.12, 0],
+        "turn": [90, 0, -1.2856133829045575]
+      },
+      {
+        "type": "box",
+        "size": [0.65, 3.9, 0.65],
+        "at": [4, 1.95, 0],
+        "turn": [0, 0, -2.295240278952406]
+      },
+      {
+        "type": "wedge",
+        "size": [0.65, 0.45, 0.65],
+        "at": [4.076508009298413, 4.12, 0],
+        "turn": [90, 0, -2.295240278952406]
+      }
+    ],
+    "blocksSight": false
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "palette": [
+    {
+      "color": "#e8e4e0",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#ffffff",
+      "param": true,
+      "name": "leaves"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [2.25, 2.46, 1.56],
+      "at": [-0.4, 0.9, 0.4],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAgEf1f9AIgDf9gBAGgCgGgGAE", "ABgDf9gBADgFgDgBADgGgJgBAC", "AAgDf0f9AIgAf_gDAGf-gKgHAE", "ADgAf_gDADf9gDgCADf6gIgCAC", "AAgFf1f7AIgHgAf6AGgHgMf6AE", "AFgHgAf6ADgJgEf9ADgLgHgAAC", "AAgCf0f8AIf7f7f9AGf1gCf8AE", "AHf7f7f9ADf6gAf6ADf6gEf4AC"],
+      "bark": "charred"
+    },
+    {
+      "type": "cards",
+      "size": [5.74, 4.84, 5.74],
+      "at": [-0.4, 1.8, 0.4],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "sheet": "charred",
+      "kinds": [
+        {
+          "cell": 0,
+          "size": [6, 6],
+          "pivot": "middle"
+        },
+        {
+          "cell": 1,
+          "size": [3, 3],
+          "pivot": "middle"
+        },
+        {
+          "cell": 2,
+          "size": [5, 5],
+          "pivot": "middle"
+        },
+        {
+          "cell": 3,
+          "size": [3, 5],
+          "pivot": "middle"
+        }
+      ],
+      "crown": [0.4, -0.9, -0.4],
+      "cards": ["UAn-wG5vBCAUBoAQBVPD3AD_oAwHR_AiAT-n_wCVvAKAEB4Bv6vfAdAUC3_QACfCZAT9X-v8TPDEAD-n-v4LPDIA"]
+    }
+  ],
+  "lowBlocking": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "outlines": [
+      [
+        [-1.54, -0.04],
+        [-1.02, -0.42],
+        [-0.98, -0.42],
+        [-0.12, -0.08],
+        [0.08, 0.02],
+        [0.22, 0.48],
+        [0.22, 0.52],
+        [-0.16, 1.04],
+        [-0.56, 1.14],
+        [-0.64, 1.14],
+        [-1.54, 0.04]
+      ],
+      [
+        [0.02, -0.18],
+        [0.24, -0.26],
+        [0.36, -0.26],
+        [0.72, 0.38],
+        [0.72, 0.42],
+        [0.68, 0.42],
+        [0.02, -0.02]
+      ]
+    ]
+  },
+  "height": 4.22,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cards",
+        "size": [5.74, 4.84, 5.74],
+        "at": [-0.4, 1.8, 0.4],
+        "turn": [0, 0, 0]
+      }
+    ],
+    "lowBlocking": true
+  }
+}

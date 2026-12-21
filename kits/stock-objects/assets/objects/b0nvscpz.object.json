@@ -1,0 +1,109 @@
+{
+  "palette": [
+    {
+      "color": "#c22a08",
+      "param": true,
+      "name": "outer"
+    },
+    {
+      "color": "#ff8a1e",
+      "param": true,
+      "name": "fire"
+    },
+    {
+      "color": "#fff2b0",
+      "param": true,
+      "name": "core"
+    },
+    {
+      "color": "#ffc23a",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "flowingSurface",
+      "size": [1.31, 1.32, 1.38],
+      "at": [0, 0.5, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "surface": "flame",
+      "ramp": 1,
+      "dissolve": {
+        "end": 0.55,
+        "edges": 0.7
+      },
+      "sway": {
+        "reach": 0.1
+      },
+      "speed": 1.4193548387096775,
+      "tubes": ["AAgEf7gCAVgEf9gCAXgDf-gCAUgDgAgBANgDgCgBAKgCgDgBAGgDgFgBAA", "AAgBf7gFAVgAf9gEAXgAf_gEAUgAgBgDANgAgDgDAKgAgFgDAGgAgGgDAA", "AAf-f7gFAVf-f9gEAXf_f_gDAUf_gBgDANf_gDgDAKf_gFgCAGf-gHgCAA", "AAf8f7gCAVf8f9gCAXf9f_gCAUf9gBgBANf9gDgBAKf-gFgBAGf9gHgBAA", "AAf8f7f9AVf9f9f9AXf9f_f-AUf9gBf-ANf-gDf_AKf-gFf_AGf9gHf_AA", "AAf_f7f7AVf_f9f8AXf_f-f8AUf_gAf9ANf_gCf9AKf_gDf9AGf_gFf9AA", "AAgFf7f-AVgEf9f_AXgEf_f_AUgDgBf_ANgDgDf_AKgDgFf_AGgDgHgAAA"]
+    },
+    {
+      "type": "flowingSurface",
+      "size": [0.91, 1.76, 0.91],
+      "at": [0, 0.8, 0],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "surface": "flame",
+      "ramp": 3,
+      "dissolve": {
+        "end": 0.55,
+        "edges": 0.7
+      },
+      "sway": {
+        "reach": 0.1
+      },
+      "speed": 1.4193548387096775,
+      "tubes": ["AAgDf4gBAUgCf7gBAWgCf9gBATgCgAgBAMgCgCgBAJgCgFgBAGgCgIgBAA", "AAgAf4gDAUgAf7gCAWgAf9gCATgAgAgCAMgAgDgCAJgAgFgCAGgAgIgCAA", "AAf-f4gBAUf-f7gBAWf-f-gBATf-gBgBAMf-gDgBAJf-gGgBAGf-gJgBAA", "AAf_f4f-AUf_f7f-AWf_f-f-ATf_gAf-AMf_gDf-AJf_gGf-AGf_gJf-AA", "AAgCf4f-AUgCf7f-AWgCf-f_ATgBgBf_AMgCgEf_AJgCgGf_AGgCgJf_AA"]
+    },
+    {
+      "type": "flowingSurface",
+      "size": [0.58, 1.9, 0.58],
+      "at": [0, 1, 0],
+      "turn": [0, 0, 0],
+      "color": 3,
+      "surface": "flame",
+      "ramp": 2,
+      "dissolve": {
+        "end": 0.55,
+        "edges": 0.7
+      },
+      "sway": {
+        "reach": 0.1
+      },
+      "speed": 1.4193548387096775,
+      "tubes": ["AAgBf2gAARgBf5gAATgBf8gAARgBgAgAALgBgDgAAIgBgGgAAFgCgJgBAA", "AAf_f2gBARf_f5gBATgAf8gBARgAgAgBALf_gDgBAIf_gGgBAFf_gJgCAA", "AAgAf2f_ARgAf5f_ATgAf8f_ARgAf_f_ALgAgCf_AIgAgFf_AFgAgIf-AA"]
+    },
+    {
+      "type": "cloud",
+      "size": [1.2, 3.2, 1.2],
+      "at": [0, 2.4, 0],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "puff": "ember",
+      "count": 6,
+      "cycle": 3,
+      "motion": "rise",
+      "sizes": [0.15, 0.05],
+      "opacity": 1,
+      "glow": 1
+    }
+  ],
+  "blocksSight": false,
+  "light": {
+    "color": "#ff9a40",
+    "motion": "flicker",
+    "radius": 24,
+    "strength": 1.2,
+    "at": [0, 0.7, 0]
+  },
+  "footprint": {
+    "open": 1
+  },
+  "height": 4,
+  "solid": {
+    "pieces": [],
+    "blocksSight": false
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "palette": [
+    {
+      "color": "#d8d4cc",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#d8ecdc",
+      "param": true,
+      "name": "leaves"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [2.97, 16.46, 3.09],
+      "at": [-0.3, 6.7, 0.3],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAgDeuf9B5gDe9f9B5gCfJf-BRgCfWf_BRgBfigABSgBfugBBSgBf7gBBSgAgHgCBTgAgTgCBTgAgggDBUf_gsgDBUf_g4gEBUf_hFgEBd", "ABf_hFgEBhf_hPgFAq", "ABf_g6gEAdf4hDgOAM", "ABf_g7gEAWfyhEgLAJ", "ABf_g_gEAcf4hLgIAL", "ABf_g-gEAdf1hJgBAL", "ABf_g-gEAZf5hIf_AK", "ABf_g9gEAWf4hLf8AJ", "ABf_hCgEAbf5hJf8AL", "ABf_hAgEAagAhHf6AK", "ABf_hEgEAcgFhSf-AL", "ABf_g8gEAWgIhJf_AJ", "ABf_hAgEAWgIhOgCAJ", "ABf_g-gEAbgIhMgGAL", "ABf_hCgEAXgMhLgIAJ", "ABf_hEgEAZgJhMgLAK", "ABf_g7gEAXgChEgPAJ", "ABf_g6gEAXgAhFgNAJ", "ABf_hEgEAaf5hQgPAK"],
+      "bark": "fern"
+    },
+    {
+      "type": "cards",
+      "size": [16.05, 12.29, 14.15],
+      "at": [-0.3, 12.8, 0.8],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "sheet": "treefern",
+      "kinds": [
+        {
+          "cell": 0,
+          "size": [4, 6],
+          "pivot": "middle"
+        },
+        {
+          "cell": 1,
+          "size": [3, 6],
+          "pivot": "middle"
+        },
+        {
+          "cell": 2,
+          "size": [3, 6],
+          "pivot": "middle"
+        },
+        {
+          "cell": 3,
+          "size": [3, 6],
+          "pivot": "top"
+        }
+      ],
+      "crown": [-0.1, -0.4, -0.1],
+      "cards": ["D9oJQMR9kbAD9oJQMjN3fAD54LQeFtRRAD54LQes9awAL24FQv_OdyAL24FQvyuiRAD8IKv6EeAbAD8IKv6Tt3qAD1oNPy6dtMAD1oNPyh9CrALwIGPrzOtzALwIGPrneqMAD9oJPy-9UaAD9oJPyRd_ZAD54KPcwdRZAD54KPcaNmsAL24CvKrOl0AL24CvKfeuPAECIJv2u-EfAECIJv2-trrAEGYMvlls5LAEGYMvlJdq6AMKIHvVgeVpAMKIHvVS-GQAEDYLQCn98TAEDYLQC2eLnAEJ4OwHbc9MAEJ4OwH_tq5AMP4IQMT-ZxAMP4IQMHuiRAEAoKQMa98YAEAoKQMp9_oA", "EBoNQiQdRJAEBoNQi0dS3AMC4Hw2JeduAMC4Hw28uWPAT_4KP-3fQIAT_4KP-B_P6Ab-IBv_vPMAdb-H-P_vPUAdcA4BwFHPgAdb-3-P6nPwAdb-YBwD1PEAdcAH-QGBfkAdcBYBwCMfcAdb-H-P9svIAdb-oBv7pfsAdcAH-P5e_MAdb_oBv5hvYAd"]
+    }
+  ],
+  "lowBlocking": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [2.42, 2.66]
+  },
+  "height": 18.95,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [-0.3, 6.7, 0.3],
+        "turn": [0, 0, 0],
+        "tubes": ["AAgDeuf9B5gDe9f9B5gCfJf-BRgCfWf_BRgBfigABSgBfugBBSgBf7gBBSgAgHgCBTgAgTgCBTgAgggDBUf_gsgDBUf_g4gEBUf_hFgEBd", "ABf_hFgEBhf_hPgFAq"]
+      },
+      {
+        "type": "cards",
+        "size": [16.05, 12.29, 14.15],
+        "at": [-0.3, 12.8, 0.8],
+        "turn": [0, 0, 0]
+      }
+    ],
+    "lowBlocking": true
+  }
+}

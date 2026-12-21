@@ -1,0 +1,80 @@
+{
+  "palette": [
+    {
+      "color": "#c8402c",
+      "param": true,
+      "name": "paint"
+    },
+    {
+      "color": "#e8e0d0",
+      "param": true,
+      "name": "band"
+    },
+    {
+      "color": "#3e4044",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [2.4, 2.4, 2.4],
+      "at": [0, 1.2, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [2.42, 0.4, 2.42],
+      "at": [0, 1.2, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.3, 1.2, 0.3],
+      "at": [0, 2.8, 0],
+      "turn": [0, 0, 0],
+      "color": 2
+    },
+    {
+      "type": "sphere",
+      "size": [0.5, 0.5, 0.5],
+      "at": [0, 3.5, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    }
+  ],
+  "footprint": {
+    "rect": [2.42, 2.42]
+  },
+  "height": 3.75,
+  "solid": {
+    "pieces": [
+      {
+        "type": "sphere",
+        "size": [2.4, 2.4, 2.4],
+        "at": [0, 1.2, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [2.42, 0.4, 2.42],
+        "at": [0, 1.2, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.3, 1.2, 0.3],
+        "at": [0, 2.8, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [0.5, 0.5, 0.5],
+        "at": [0, 3.5, 0],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

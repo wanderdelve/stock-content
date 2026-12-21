@@ -1,0 +1,101 @@
+{
+  "palette": [
+    {
+      "color": "#8a8070",
+      "param": true,
+      "name": "net"
+    },
+    {
+      "color": "#7a5e40",
+      "param": true,
+      "name": "wood"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [0.4, 6, 0.4],
+      "at": [-4, 3, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.4, 6, 0.4],
+      "at": [4, 3, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.3, 8.6, 0.3],
+      "at": [0, 5.8, 0],
+      "turn": [0, 0, 90],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [7.6, 4.4, 0.12],
+      "at": [0, 3.6, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tile": {
+        "image": "bithtch0",
+        "every": 0.8,
+        "jitter": 0.3
+      }
+    },
+    {
+      "type": "sphere",
+      "size": [7, 1.2, 0.8],
+      "at": [0, 1.4, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tile": {
+        "image": "bithtch0",
+        "every": 0.8,
+        "jitter": 0.3
+      }
+    }
+  ],
+  "blocksSight": false,
+  "footprint": {
+    "rect": [8.6, 0.8]
+  },
+  "height": 6,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "size": [0.4, 6, 0.4],
+        "at": [-4, 3, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.4, 6, 0.4],
+        "at": [4, 3, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.3, 8.6, 0.3],
+        "at": [0, 5.8, 0],
+        "turn": [0, 0, 90]
+      },
+      {
+        "type": "box",
+        "size": [7.6, 4.4, 0.12],
+        "at": [0, 3.6, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [7, 1.2, 0.8],
+        "at": [0, 1.4, 0],
+        "turn": [0, 0, 0]
+      }
+    ],
+    "blocksSight": false
+  }
+}

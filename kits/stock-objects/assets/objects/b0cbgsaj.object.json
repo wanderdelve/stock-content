@@ -1,0 +1,146 @@
+{
+  "palette": [
+    {
+      "color": "#3a5a4a",
+      "param": true,
+      "name": "paint"
+    },
+    {
+      "color": "#c8b070",
+      "param": false
+    },
+    {
+      "color": "#161a10",
+      "param": false
+    },
+    {
+      "color": "#242f1c",
+      "param": false
+    },
+    {
+      "color": "#4f2314",
+      "param": false
+    },
+    {
+      "color": "#38372a",
+      "param": false
+    },
+    {
+      "color": "#2c4122",
+      "param": false
+    },
+    {
+      "color": "#464839",
+      "param": false
+    },
+    {
+      "color": "#8c3d21",
+      "param": false
+    },
+    {
+      "color": "#585544",
+      "param": false
+    },
+    {
+      "color": "#706859",
+      "param": false
+    },
+    {
+      "color": "#9e5c48",
+      "param": false
+    },
+    {
+      "color": "#927c6b",
+      "param": false
+    },
+    {
+      "color": "#aa947f",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [2.5, 0.2, 0.2],
+      "at": [0, 3.95, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [2.5, 0.2, 0.2],
+      "at": [0, 6.85, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.2, 2.7, 0.2],
+      "at": [-1.15, 5.4, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.2, 2.7, 0.2],
+      "at": [1.15, 5.4, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [2.1, 0.1, 0.12],
+      "at": [0, 4.075, -0.04],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [2.1, 0.1, 0.12],
+      "at": [0, 6.725, -0.04],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [0.1, 2.6, 0.12],
+      "at": [-1.025, 5.4, -0.04],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [0.1, 2.6, 0.12],
+      "at": [1.025, 5.4, -0.04],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [2, 2.6, 0.1],
+      "at": [0, 5.4, -0.05],
+      "turn": [0, 0, 0],
+      "color": 2,
+      "decals": [
+        {
+          "image": "bigzw1xi",
+          "face": "0,0,1",
+          "at": [0.5, 0.5],
+          "size": [2, 2.6],
+          "turn": 0
+        }
+      ]
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 1.25
+  },
+  "height": 6.95,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

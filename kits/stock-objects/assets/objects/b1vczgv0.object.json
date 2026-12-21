@@ -1,0 +1,92 @@
+{
+  "palette": [
+    {
+      "color": "#8a6a44",
+      "param": true,
+      "name": "wood"
+    },
+    {
+      "color": "#9ab8c8",
+      "param": true,
+      "name": "sky"
+    },
+    {
+      "color": "#5a7a3a",
+      "param": true,
+      "name": "land"
+    },
+    {
+      "color": "#7a8a6a",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [2.4, 0.2, 0.2],
+      "at": [0, 4.7, -0.025],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [2.4, 0.2, 0.2],
+      "at": [0, 6.3, -0.025],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.2, 1.4, 0.2],
+      "at": [-1.1, 5.5, -0.025],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.2, 1.4, 0.2],
+      "at": [1.1, 5.5, -0.025],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [2, 1.4, 0.1],
+      "at": [0, 5.5, 0.025],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [2, 0.543, 0.1],
+      "at": [0, 5.071, 0.075],
+      "turn": [0, 0, 0],
+      "color": 2
+    },
+    {
+      "type": "sphere",
+      "size": [0.828, 0.48, 0.1],
+      "at": [-0.34, 5.289, 0.055],
+      "turn": [0, 0, 0],
+      "color": 3
+    },
+    {
+      "type": "sphere",
+      "size": [0.81, 0.479, 0.1],
+      "at": [-0.53, 5.311, 0.055],
+      "turn": [0, 0, 0],
+      "color": 3
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 1.21
+  },
+  "height": 6.4,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "palette": [
+    {
+      "color": "#fff0dc",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#ffffff",
+      "param": true,
+      "name": "leaves"
+    },
+    {
+      "color": "#c8ac80",
+      "param": true,
+      "name": "cut wood"
+    },
+    {
+      "color": "#7a6448",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [23.2, 11.04, 10.38],
+      "at": [0.7, 5.1, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAenf5gAIHe3fwgAGgfIfrf_FhfYfof_E6fpfmf_Eif5fkf_ERgJfjf_EGgafjf_D-gqfif_D3g7figADyhLfhgADt", "ABe0f6gXB9enf6gZBFeaf6gbAE", "ABe0gQgZBzevgRgbBAepgTgcAE", "ABe0gZf6B_eqgaf6BGefgaf6AE", "ABe0gFfvCDejgFfvBIeSgFfuAE", "ABe0f4ffB9egf4fhBFeMf4fiAE", "ABe0fsftB-esfsftBFekfsfuAE", "ABe0fdf6CMejfcf6BNeSfaf5AE", "ABe0flgSBcehfjgTAzeNfigUAE", "ABhEfffxA5hNfffyAfhVfffyAE", "ABhEfyf3BIhNfxf4AohWfxf4AE", "ABhEfxgFBFhcfxgFAmh0fxgFAE", "ABhEfmgMBNhNfmgMAqhWfmgMAE", "ABhEfZgMBKhNfZgNAphVfZgNAE", "ABhEfVgGA9hXfWgGAhhrfWgGAE", "ABhEfSf4AyhcfSf4Abh0fSf4AE", "ABf4fkf_BggLglfRAx", "ABgIfjf_BcgrgefWAv", "ABgifif_BYgvgUgZAt", "ABftflf_Bkf-g2gCAz"],
+      "bark": "ridged"
+    },
+    {
+      "type": "tubes",
+      "size": [0.8, 7.5, 7.5],
+      "at": [-7.2, 4.4, 0],
+      "turn": [0, 0, 0],
+      "color": 3,
+      "tubes": ["AAgEgAgAF3f8gAgAF3"]
+    },
+    {
+      "type": "tubes",
+      "size": [0.8, 4.04, 4.04],
+      "at": [7.5, 2, 0],
+      "turn": [0, 0, 0],
+      "color": 3,
+      "tubes": ["AAf8gAgADKgEgAgADK"]
+    }
+  ],
+  "lowBlocking": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "lofi": true,
+  "footprint": {
+    "rect": [26.78, 10.38]
+  },
+  "height": 10.62,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [0.7, 5.1, 0],
+        "turn": [0, 0, 0],
+        "tubes": ["AAenf5gAIHe3fwgAGgfIfrf_FhfYfof_E6fpfmf_Eif5fkf_ERgJfjf_EGgafjf_D-gqfif_D3g7figADyhLfhgADt", "ABe0f6gXB9enf6gZBFeaf6gbAE", "ABe0gQgZBzevgRgbBAepgTgcAE", "ABe0gZf6B_eqgaf6BGefgaf6AE", "ABe0gFfvCDejgFfvBIeSgFfuAE", "ABe0f4ffB9egf4fhBFeMf4fiAE", "ABe0fsftB-esfsftBFekfsfuAE", "ABe0fdf6CMejfcf6BNeSfaf5AE", "ABe0flgSBcehfjgTAzeNfigUAE", "ABhEfffxA5hNfffyAfhVfffyAE", "ABhEfyf3BIhNfxf4AohWfxf4AE", "ABhEfxgFBFhcfxgFAmh0fxgFAE", "ABhEfmgMBNhNfmgMAqhWfmgMAE", "ABhEfZgMBKhNfZgNAphVfZgNAE", "ABhEfVgGA9hXfWgGAhhrfWgGAE", "ABhEfSf4AyhcfSf4Abh0fSf4AE", "ABf4fkf_BggLglfRAx", "ABgIfjf_BcgrgefWAv", "ABgifif_BYgvgUgZAt", "ABftflf_Bkf-g2gCAz"]
+      },
+      {
+        "type": "tubes",
+        "at": [-7.2, 4.4, 0],
+        "turn": [0, 0, 0],
+        "tubes": ["AAgEgAgAF3f8gAgAF3"]
+      },
+      {
+        "type": "tubes",
+        "at": [7.5, 2, 0],
+        "turn": [0, 0, 0],
+        "tubes": ["AAf8gAgADKgEgAgADK"]
+      }
+    ],
+    "lowBlocking": true
+  }
+}

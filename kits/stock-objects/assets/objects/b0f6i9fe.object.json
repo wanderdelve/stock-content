@@ -1,0 +1,93 @@
+{
+  "palette": [
+    {
+      "color": "#8c949c",
+      "param": true,
+      "name": "stone"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "dodecahedron",
+      "size": [8.957, 6.197, 7.645],
+      "at": [0, 2.863, 0],
+      "turn": [59.037, -6.74, -6.764],
+      "color": 0,
+      "tile": {
+        "image": "birock00",
+        "every": 3,
+        "jitter": 0.2
+      }
+    },
+    {
+      "type": "dodecahedron",
+      "size": [5.804, 3.178, 4.892],
+      "at": [-2.101, 2.84, -1.494],
+      "turn": [112.38, 11.259, -31.772],
+      "color": 0,
+      "tile": {
+        "image": "birock00",
+        "every": 3,
+        "jitter": 0.2
+      }
+    },
+    {
+      "type": "dodecahedron",
+      "size": [6.134, 3.875, 5.169],
+      "at": [1.957, 2.117, -1.402],
+      "turn": [147.062, 33.873, 0.254],
+      "color": 0,
+      "tile": {
+        "image": "birock00",
+        "every": 3,
+        "jitter": 0.2
+      }
+    },
+    {
+      "type": "dodecahedron",
+      "size": [6.73, 3.822, 5.672],
+      "at": [2.25, 2.559, 1.522],
+      "turn": [13.335, -1.885, -36.758],
+      "color": 0,
+      "tile": {
+        "image": "birock00",
+        "every": 3,
+        "jitter": 0.2
+      }
+    }
+  ],
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [13.29, 12.47]
+  },
+  "height": 6.89,
+  "solid": {
+    "pieces": [
+      {
+        "type": "dodecahedron",
+        "size": [8.957, 6.197, 7.645],
+        "at": [0, 2.863, 0],
+        "turn": [59.037, -6.74, -6.764]
+      },
+      {
+        "type": "dodecahedron",
+        "size": [5.804, 3.178, 4.892],
+        "at": [-2.101, 2.84, -1.494],
+        "turn": [112.38, 11.259, -31.772]
+      },
+      {
+        "type": "dodecahedron",
+        "size": [6.134, 3.875, 5.169],
+        "at": [1.957, 2.117, -1.402],
+        "turn": [147.062, 33.873, 0.254]
+      },
+      {
+        "type": "dodecahedron",
+        "size": [6.73, 3.822, 5.672],
+        "at": [2.25, 2.559, 1.522],
+        "turn": [13.335, -1.885, -36.758]
+      }
+    ]
+  }
+}

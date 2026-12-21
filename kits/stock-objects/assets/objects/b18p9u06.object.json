@@ -1,0 +1,52 @@
+{
+  "palette": [
+    {
+      "color": "#8a929c",
+      "param": true,
+      "name": "stone"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [3.747, 2.52, 3.286],
+      "at": [0, 0.906, 0],
+      "turn": [138.445, 0, 0],
+      "color": 0,
+      "tile": {
+        "image": "birock00",
+        "every": 3,
+        "jitter": 0.2
+      }
+    },
+    {
+      "type": "sphere",
+      "size": [1.895, 1.005, 2.074],
+      "at": [0.728, 0.4, 0.408],
+      "turn": [100.018, 0, 0],
+      "color": 0
+    }
+  ],
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "circle": 2.49
+  },
+  "height": 2.17,
+  "solid": {
+    "pieces": [
+      {
+        "type": "sphere",
+        "size": [3.747, 2.52, 3.286],
+        "at": [0, 0.906, 0],
+        "turn": [138.445, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [1.895, 1.005, 2.074],
+        "at": [0.728, 0.4, 0.408],
+        "turn": [100.018, 0, 0]
+      }
+    ]
+  }
+}

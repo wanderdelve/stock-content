@@ -1,0 +1,66 @@
+{
+  "palette": [
+    {
+      "color": "#ece8e0",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#ffffff",
+      "param": true,
+      "name": "leaves"
+    },
+    {
+      "color": "#c8ac80",
+      "param": true,
+      "name": "cut wood"
+    },
+    {
+      "color": "#7a6448",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [7.05, 13.3, 7.53],
+      "at": [0.4, 5.2, 0.2],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAf8e9f-Emf8fMf-Ejf8fbf-Dxf8fqf_DXf8f6f_DIf8gJgADAf8gYgAC6f8gngAC3", "ABf0fhf9B0fpfSf8BJfefIf7AU", "ABf7fhf2B0f6fSfpBJf5fIfcAU", "ABgEfhf_B0gTfSgBBJgifIgDAU", "ABf7fhgGB0f5fSgVBJf3fIglAU", "ABf9ghgLA8f9gqgLAhf9gygLAE", "ABgHghgKA2gHgygLAdgHhCgLAE", "ABgJgif9A2gKgxf-AegKhAf-AE", "ABf8gif1A6f8gof1Agf8gtf1AE", "ABfygif8Azfxgxf7AcfwhBf7AE", "ABfygigDAzfxgngEAcfwgtgEAE", "ABf8f2f_BHgdgEgJAp", "ABf8gAf_BFgRgVgiAn"],
+      "bark": "sycamore"
+    },
+    {
+      "type": "tubes",
+      "size": [3.1, 0.8, 3.1],
+      "at": [0, 8.6, 0.2],
+      "turn": [0, 0, 0],
+      "color": 3,
+      "tubes": ["AAgAf8gACbgAgEgACb"]
+    }
+  ],
+  "lowBlocking": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [8, 8.2]
+  },
+  "height": 11.85,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [0.4, 5.2, 0.2],
+        "turn": [0, 0, 0],
+        "tubes": ["AAf8e9f-Emf8fMf-Ejf8fbf-Dxf8fqf_DXf8f6f_DIf8gJgADAf8gYgAC6f8gngAC3", "ABf0fhf9B0fpfSf8BJfefIf7AU", "ABf7fhf2B0f6fSfpBJf5fIfcAU", "ABgEfhf_B0gTfSgBBJgifIgDAU", "ABf7fhgGB0f5fSgVBJf3fIglAU", "ABf9ghgLA8f9gqgLAhf9gygLAE", "ABgHghgKA2gHgygLAdgHhCgLAE", "ABgJgif9A2gKgxf-AegKhAf-AE", "ABf8gif1A6f8gof1Agf8gtf1AE", "ABfygif8Azfxgxf7AcfwhBf7AE", "ABfygigDAzfxgngEAcfwgtgEAE", "ABf8f2f_BHgdgEgJAp", "ABf8gAf_BFgRgVgiAn"]
+      },
+      {
+        "type": "tubes",
+        "at": [0, 8.6, 0.2],
+        "turn": [0, 0, 0],
+        "tubes": ["AAgAf8gACbgAgEgACb"]
+      }
+    ],
+    "lowBlocking": true
+  }
+}

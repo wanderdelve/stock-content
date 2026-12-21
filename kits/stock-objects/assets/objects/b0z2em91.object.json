@@ -1,0 +1,73 @@
+{
+  "palette": [
+    {
+      "color": "#e6e2dc",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#c9ad78",
+      "param": true,
+      "name": "cut wood"
+    },
+    {
+      "color": "#a8865a",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [13.11, 4.92, 13.14],
+      "at": [-0.2, 1.7, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAgCfrgAFzgCgDgBFegCgXgAFI", "AAgUgFf6B6gpf5fzBog-ftfsA3", "AAgGgFgSBrgLf5goBbgRftg_Aw", "AAfwgFgFB7fbf5gMBpfIftgRA3", "AAfxgFf6B3fcf5fyBlfBftfpA2", "AAgDgFftB5gDf5fXBngEftfBA2"],
+      "bark": "ridged",
+      "sides": 8
+    },
+    {
+      "type": "cylinder",
+      "size": [6.067, 0.12, 6.067],
+      "at": [0, 4.063, 0],
+      "turn": [324.918, 0, 5.945],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [2.97, 0.12, 2.97],
+      "at": [0, 4.123, 0],
+      "turn": [324.918, 0, 5.945],
+      "color": 2
+    }
+  ],
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "circle": 7.65
+  },
+  "height": 4.44,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [-0.2, 1.7, 0],
+        "turn": [0, 0, 0],
+        "tubes": ["AAgCfrgAFzgCgDgBFegCgXgAFI", "AAgUgFf6B6gpf5fzBog-ftfsA3", "AAgGgFgSBrgLf5goBbgRftg_Aw", "AAfwgFgFB7fbf5gMBpfIftgRA3", "AAfxgFf6B3fcf5fyBlfBftfpA2", "AAgDgFftB5gDf5fXBngEftfBA2"],
+        "sides": 8
+      },
+      {
+        "type": "cylinder",
+        "size": [6.067, 0.12, 6.067],
+        "at": [0, 4.063, 0],
+        "turn": [324.918, 0, 5.945]
+      },
+      {
+        "type": "cylinder",
+        "size": [2.97, 0.12, 2.97],
+        "at": [0, 4.123, 0],
+        "turn": [324.918, 0, 5.945]
+      }
+    ]
+  }
+}

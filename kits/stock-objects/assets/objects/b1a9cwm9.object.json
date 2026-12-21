@@ -1,0 +1,93 @@
+{
+  "palette": [
+    {
+      "color": "#8c949c",
+      "param": true,
+      "name": "stone"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "dodecahedron",
+      "size": [8.414, 5.878, 8.094],
+      "at": [0, 2.802, 0],
+      "turn": [314.315, 13.835, 0.143],
+      "color": 0,
+      "tile": {
+        "image": "birock00",
+        "every": 3,
+        "jitter": 0.2
+      }
+    },
+    {
+      "type": "dodecahedron",
+      "size": [6.385, 4.252, 6.1],
+      "at": [1.061, 2.313, 1.495],
+      "turn": [124.406, 17.64, 11.388],
+      "color": 0,
+      "tile": {
+        "image": "birock00",
+        "every": 3,
+        "jitter": 0.2
+      }
+    },
+    {
+      "type": "dodecahedron",
+      "size": [6.287, 3.911, 6.007],
+      "at": [1.251, 1.984, 1.191],
+      "turn": [62.985, -2.678, 9.965],
+      "color": 0,
+      "tile": {
+        "image": "birock00",
+        "every": 3,
+        "jitter": 0.2
+      }
+    },
+    {
+      "type": "dodecahedron",
+      "size": [5.093, 2.927, 4.866],
+      "at": [1.09, 2.07, -1.465],
+      "turn": [318.424, -15.274, 29.198],
+      "color": 0,
+      "tile": {
+        "image": "birock00",
+        "every": 3,
+        "jitter": 0.2
+      }
+    }
+  ],
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "circle": 6.35
+  },
+  "height": 6.63,
+  "solid": {
+    "pieces": [
+      {
+        "type": "dodecahedron",
+        "size": [8.414, 5.878, 8.094],
+        "at": [0, 2.802, 0],
+        "turn": [314.315, 13.835, 0.143]
+      },
+      {
+        "type": "dodecahedron",
+        "size": [6.385, 4.252, 6.1],
+        "at": [1.061, 2.313, 1.495],
+        "turn": [124.406, 17.64, 11.388]
+      },
+      {
+        "type": "dodecahedron",
+        "size": [6.287, 3.911, 6.007],
+        "at": [1.251, 1.984, 1.191],
+        "turn": [62.985, -2.678, 9.965]
+      },
+      {
+        "type": "dodecahedron",
+        "size": [5.093, 2.927, 4.866],
+        "at": [1.09, 2.07, -1.465],
+        "turn": [318.424, -15.274, 29.198]
+      }
+    ]
+  }
+}

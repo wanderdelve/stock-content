@@ -1,0 +1,66 @@
+{
+  "palette": [
+    {
+      "color": "#e4d8cc",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#ffffff",
+      "param": true,
+      "name": "leaves"
+    },
+    {
+      "color": "#c8ac80",
+      "param": true,
+      "name": "cut wood"
+    },
+    {
+      "color": "#7a6448",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [7.08, 10.9, 6.54],
+      "at": [0.6, 4, -0.3],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAf6fJgDEnf6fYgDEif6fjgDD5f6fvgDDff6f6gDDOf6gFgDDDf6gQgDC7f6gcgDC1", "ABgBftgAB0gQfef7BJgffUf1AU", "ABgAftgIB0gKfegSBJgUfUgcAU", "ABfzftgHB0fpfegNBJfefUgTAU", "ABf2ftf8B0fwfefyBJfpfUfoAU", "ABf5gWgPAsf5ghgQAYf5gtgRAE", "ABgDgWgMAsgDgdgLAYgCgkgLAE", "ABgEgWgFAzgFgmgFAcgFg2gFAE", "ABgEgWf6A-gEgdf6AigEgjf6AE", "ABf5gWf1Ayf5gef2Acf5gmf2AE", "ABfvgWf8A5fvgjf8Affugwf7AE", "ABfugWgDApfsglgDAWfrgzgDAE", "ABfzgWgLAtf0gegKAZf0glgKAE", "ABf6gOgDBCghgrgBAm", "ABf6f7gDBIgHgHfhAp"],
+      "bark": "cloudpine"
+    },
+    {
+      "type": "tubes",
+      "size": [3.08, 0.8, 3.08],
+      "at": [0, 6.2, 0],
+      "turn": [0, 0, 0],
+      "color": 3,
+      "tubes": ["AAgAf8gACagAgEgACa"]
+    }
+  ],
+  "lowBlocking": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "circle": 4.22
+  },
+  "height": 9.45,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [0.6, 4, -0.3],
+        "turn": [0, 0, 0],
+        "tubes": ["AAf6fJgDEnf6fYgDEif6fjgDD5f6fvgDDff6f6gDDOf6gFgDDDf6gQgDC7f6gcgDC1", "ABgBftgAB0gQfef7BJgffUf1AU", "ABgAftgIB0gKfegSBJgUfUgcAU", "ABfzftgHB0fpfegNBJfefUgTAU", "ABf2ftf8B0fwfefyBJfpfUfoAU", "ABgEgWgFAzgFgmgFAcgFg2gFAE", "ABgEgWf6A-gEgdf6AigEgjf6AE", "ABf5gWf1Ayf5gef2Acf5gmf2AE", "ABfvgWf8A5fvgjf8Affugwf7AE", "ABf6gOgDBCghgrgBAm", "ABf6f7gDBIgHgHfhAp"]
+      },
+      {
+        "type": "tubes",
+        "at": [0, 6.2, 0],
+        "turn": [0, 0, 0],
+        "tubes": ["AAgAf8gACagAgEgACa"]
+      }
+    ],
+    "lowBlocking": true
+  }
+}

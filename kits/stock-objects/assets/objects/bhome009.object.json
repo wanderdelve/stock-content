@@ -1,0 +1,48 @@
+{
+  "palette": [
+    {
+      "color": "#8a3a30",
+      "param": true,
+      "name": "field"
+    },
+    {
+      "color": "#d8b860",
+      "param": true,
+      "name": "border"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [6.4, 0.1, 4.4],
+      "at": [0, 0.05, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [5.6, 0.12, 3.6],
+      "at": [0, 0.06, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [3, 0.14, 1.4],
+      "at": [0, 0.07, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 3.88
+  },
+  "height": 0.14,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

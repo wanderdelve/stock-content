@@ -1,0 +1,88 @@
+{
+  "palette": [
+    {
+      "color": "#2a3a6a",
+      "param": true,
+      "name": "cloth"
+    },
+    {
+      "color": "#c8a860",
+      "param": true,
+      "name": "border"
+    },
+    {
+      "color": "#5c4630",
+      "param": true,
+      "name": "wood"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [0.25, 5.8, 0.25],
+      "at": [0, 11.1, 0],
+      "turn": [0, 0, 90],
+      "color": 2
+    },
+    {
+      "type": "cylinder",
+      "size": [0.4, 0.4, 0.4],
+      "at": [-2.9, 11.1, 0],
+      "turn": [0, 0, 0],
+      "color": 2
+    },
+    {
+      "type": "cylinder",
+      "size": [0.4, 0.4, 0.4],
+      "at": [2.9, 11.1, 0],
+      "turn": [0, 0, 0],
+      "color": 2
+    },
+    {
+      "type": "box",
+      "size": [5, 10, 0.1],
+      "at": [0, 6, -0.1],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [4.2, 9.2, 0.1],
+      "at": [0, 6, -0.05],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [3.8, 8.8, 0.1],
+      "at": [0, 6, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [2, 2.4, 0.1],
+      "at": [0, 7.4, 0.05],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [0.4, 3.4, 0.1],
+      "at": [0, 4.3, 0.05],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 2.5
+  },
+  "height": 11.3,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

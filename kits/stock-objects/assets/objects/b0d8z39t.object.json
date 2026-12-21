@@ -1,0 +1,54 @@
+{
+  "palette": [
+    {
+      "color": "#4a4030",
+      "param": true,
+      "name": "mud"
+    },
+    {
+      "color": "#6a7a38",
+      "param": true,
+      "name": "bog"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [4.052, 1.11, 4.518],
+      "at": [0, 0, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [2.742, 0.3, 3.656],
+      "at": [0, 0.659, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "blocksSight": false,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [4.05, 4.52]
+  },
+  "height": 0.81,
+  "solid": {
+    "pieces": [
+      {
+        "type": "sphere",
+        "size": [4.052, 1.11, 4.518],
+        "at": [0, 0, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [2.742, 0.3, 3.656],
+        "at": [0, 0.659, 0],
+        "turn": [0, 0, 0]
+      }
+    ],
+    "blocksSight": false
+  }
+}

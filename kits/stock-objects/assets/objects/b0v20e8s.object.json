@@ -1,0 +1,47 @@
+{
+  "palette": [
+    {
+      "color": "#e8e0c8",
+      "param": true,
+      "name": "pages"
+    },
+    {
+      "color": "#5a2a20",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [1.8, 0.1, 1.2],
+      "at": [0, 0.025, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [0.85, 0.1, 1.1],
+      "at": [-0.45, 0.1, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.85, 0.1, 1.1],
+      "at": [0.45, 0.1, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 1.08
+  },
+  "height": 0.15,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "palette": [
+    {
+      "color": "#5c4630",
+      "param": true,
+      "name": "wood"
+    },
+    {
+      "color": "#b8a878",
+      "param": true,
+      "name": "rope"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [1.4, 30, 1.4],
+      "at": [14.1, 5.1, 0],
+      "turn": [0, 0, 110],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.2, 10.249, 0.2],
+      "at": [27.5, 5.1, 0],
+      "turn": [0, 180, 5.599],
+      "color": 1
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 28.44
+  },
+  "height": 10.89,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

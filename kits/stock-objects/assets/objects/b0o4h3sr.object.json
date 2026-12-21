@@ -1,0 +1,107 @@
+{
+  "palette": [
+    {
+      "color": "#5c4630",
+      "param": true,
+      "name": "wood"
+    },
+    {
+      "color": "#4a4a4e",
+      "param": true,
+      "name": "iron"
+    },
+    {
+      "color": "#b8a878",
+      "param": true,
+      "name": "rope"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [5, 1, 5],
+      "at": [0, 0.5, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [1, 13, 1],
+      "at": [0, 7.5, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.7, 13, 0.7],
+      "at": [3.6, 13.4, 0],
+      "turn": [0, 0, 115],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [1.2, 2, 1.6],
+      "at": [-1.4, 2, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 8, 0.1],
+      "at": [9.4, 12.2, 0],
+      "turn": [0, 0, 0],
+      "color": 2
+    },
+    {
+      "type": "box",
+      "size": [1.2, 0.8, 1.2],
+      "at": [9.4, 7.8, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    }
+  ],
+  "footprint": {
+    "rect": [5, 5]
+  },
+  "height": 16.46,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "size": [5, 1, 5],
+        "at": [0, 0.5, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [1, 13, 1],
+        "at": [0, 7.5, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.7, 13, 0.7],
+        "at": [3.6, 13.4, 0],
+        "turn": [0, 0, 115]
+      },
+      {
+        "type": "box",
+        "size": [1.2, 2, 1.6],
+        "at": [-1.4, 2, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.1, 8, 0.1],
+        "at": [9.4, 12.2, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [1.2, 0.8, 1.2],
+        "at": [9.4, 7.8, 0],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

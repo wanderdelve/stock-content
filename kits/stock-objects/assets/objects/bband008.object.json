@@ -1,0 +1,186 @@
+{
+  "palette": [
+    {
+      "color": "#7a5e40",
+      "param": true,
+      "name": "wood"
+    },
+    {
+      "color": "#4e3a28",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [1, 10, 1],
+      "at": [0, 2.2, 0],
+      "turn": [0, 0, 90],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.4, 6.5, 0.4],
+      "at": [-4, 2.2, 0],
+      "turn": [0, 45, 0],
+      "color": 1,
+      "taper": 0.2
+    },
+    {
+      "type": "cylinder",
+      "size": [0.4, 6.5, 0.4],
+      "at": [-4, 2.2, 0],
+      "turn": [0, -45, 0],
+      "color": 1,
+      "taper": 0.2
+    },
+    {
+      "type": "cylinder",
+      "size": [0.4, 6.5, 0.4],
+      "at": [-2, 2.2, 0],
+      "turn": [0, 45, 0],
+      "color": 1,
+      "taper": 0.2
+    },
+    {
+      "type": "cylinder",
+      "size": [0.4, 6.5, 0.4],
+      "at": [-2, 2.2, 0],
+      "turn": [0, -45, 0],
+      "color": 1,
+      "taper": 0.2
+    },
+    {
+      "type": "cylinder",
+      "size": [0.4, 6.5, 0.4],
+      "at": [0, 2.2, 0],
+      "turn": [0, 45, 0],
+      "color": 1,
+      "taper": 0.2
+    },
+    {
+      "type": "cylinder",
+      "size": [0.4, 6.5, 0.4],
+      "at": [0, 2.2, 0],
+      "turn": [0, -45, 0],
+      "color": 1,
+      "taper": 0.2
+    },
+    {
+      "type": "cylinder",
+      "size": [0.4, 6.5, 0.4],
+      "at": [2, 2.2, 0],
+      "turn": [0, 45, 0],
+      "color": 1,
+      "taper": 0.2
+    },
+    {
+      "type": "cylinder",
+      "size": [0.4, 6.5, 0.4],
+      "at": [2, 2.2, 0],
+      "turn": [0, -45, 0],
+      "color": 1,
+      "taper": 0.2
+    },
+    {
+      "type": "cylinder",
+      "size": [0.4, 6.5, 0.4],
+      "at": [4, 2.2, 0],
+      "turn": [0, 45, 0],
+      "color": 1,
+      "taper": 0.2
+    },
+    {
+      "type": "cylinder",
+      "size": [0.4, 6.5, 0.4],
+      "at": [4, 2.2, 0],
+      "turn": [0, -45, 0],
+      "color": 1,
+      "taper": 0.2
+    }
+  ],
+  "footprint": {
+    "rect": [10, 4.88]
+  },
+  "height": 4.64,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "size": [1, 10, 1],
+        "at": [0, 2.2, 0],
+        "turn": [0, 0, 90]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.4, 6.5, 0.4],
+        "at": [-4, 2.2, 0],
+        "turn": [0, 45, 0],
+        "taper": 0.2
+      },
+      {
+        "type": "cylinder",
+        "size": [0.4, 6.5, 0.4],
+        "at": [-4, 2.2, 0],
+        "turn": [0, -45, 0],
+        "taper": 0.2
+      },
+      {
+        "type": "cylinder",
+        "size": [0.4, 6.5, 0.4],
+        "at": [-2, 2.2, 0],
+        "turn": [0, 45, 0],
+        "taper": 0.2
+      },
+      {
+        "type": "cylinder",
+        "size": [0.4, 6.5, 0.4],
+        "at": [-2, 2.2, 0],
+        "turn": [0, -45, 0],
+        "taper": 0.2
+      },
+      {
+        "type": "cylinder",
+        "size": [0.4, 6.5, 0.4],
+        "at": [0, 2.2, 0],
+        "turn": [0, 45, 0],
+        "taper": 0.2
+      },
+      {
+        "type": "cylinder",
+        "size": [0.4, 6.5, 0.4],
+        "at": [0, 2.2, 0],
+        "turn": [0, -45, 0],
+        "taper": 0.2
+      },
+      {
+        "type": "cylinder",
+        "size": [0.4, 6.5, 0.4],
+        "at": [2, 2.2, 0],
+        "turn": [0, 45, 0],
+        "taper": 0.2
+      },
+      {
+        "type": "cylinder",
+        "size": [0.4, 6.5, 0.4],
+        "at": [2, 2.2, 0],
+        "turn": [0, -45, 0],
+        "taper": 0.2
+      },
+      {
+        "type": "cylinder",
+        "size": [0.4, 6.5, 0.4],
+        "at": [4, 2.2, 0],
+        "turn": [0, 45, 0],
+        "taper": 0.2
+      },
+      {
+        "type": "cylinder",
+        "size": [0.4, 6.5, 0.4],
+        "at": [4, 2.2, 0],
+        "turn": [0, -45, 0],
+        "taper": 0.2
+      }
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "palette": [
+    {
+      "color": "#8a4a7a",
+      "param": true,
+      "name": "potion"
+    },
+    {
+      "color": "#4a8a6a",
+      "param": true,
+      "name": "potion"
+    },
+    {
+      "color": "#c84a40",
+      "param": true,
+      "name": "potion"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [0.536, 0.536, 0.536],
+      "at": [-0.073, 0.268, -0.316],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.188, 0.322, 0.188],
+      "at": [-0.073, 0.616, -0.316],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.586, 0.586, 0.586],
+      "at": [0.362, 0.293, -0.075],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.205, 0.351, 0.205],
+      "at": [0.362, 0.673, -0.075],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 0.75
+  },
+  "height": 0.85,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

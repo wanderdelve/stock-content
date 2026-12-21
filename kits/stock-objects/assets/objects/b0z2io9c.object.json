@@ -1,0 +1,43 @@
+{
+  "palette": [
+    {
+      "color": "#a86a44",
+      "param": true,
+      "name": "clay"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [1.2, 1.2, 1.2],
+      "at": [0, 0.55, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.4, 0.6, 0.4],
+      "at": [0, 1.3, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.12, 0.7, 0.2],
+      "at": [0.55, 0.95, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 0.85
+  },
+  "height": 1.6,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

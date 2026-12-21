@@ -1,0 +1,95 @@
+{
+  "palette": [
+    {
+      "color": "#e6e2dc",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#d8a860",
+      "param": true,
+      "name": "fungus"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [8.1, 1.85, 1.91],
+      "at": [0, 0.7, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAfYgAgABGf2gBgBBOgUgBf_BQgogAgABS"],
+      "bark": "ridged",
+      "sides": 8
+    },
+    {
+      "type": "sphere",
+      "size": [1.2, 0.3, 1.1],
+      "at": [-2.4, 0.9, 0.75],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [1.2, 0.3, 1.1],
+      "at": [-1, 1.2, 0.75],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [1.2, 0.3, 1.1],
+      "at": [0.4, 0.9, 0.75],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [1.2, 0.3, 1.1],
+      "at": [2, 1.2, 0.75],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [9.78, 2.6]
+  },
+  "height": 1.63,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [0, 0.7, 0],
+        "turn": [0, 0, 0],
+        "tubes": ["AAfYgAgABGf2gBgBBOgUgBf_BQgogAgABS"],
+        "sides": 8
+      },
+      {
+        "type": "sphere",
+        "size": [1.2, 0.3, 1.1],
+        "at": [-2.4, 0.9, 0.75],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [1.2, 0.3, 1.1],
+        "at": [-1, 1.2, 0.75],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [1.2, 0.3, 1.1],
+        "at": [0.4, 0.9, 0.75],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [1.2, 0.3, 1.1],
+        "at": [2, 1.2, 0.75],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

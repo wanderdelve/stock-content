@@ -1,0 +1,96 @@
+{
+  "palette": [
+    {
+      "color": "#3a3c40",
+      "param": true,
+      "name": "iron"
+    },
+    {
+      "color": "#8a5a3a",
+      "param": true,
+      "name": "bands"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [3, 2, 3],
+      "at": [0, 1, 0],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "tile": {
+        "image": "bibrick0",
+        "every": 1,
+        "jitter": 0.15
+      }
+    },
+    {
+      "type": "cylinder",
+      "size": [2, 22, 2],
+      "at": [0, 13, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "taper": 0.8
+    },
+    {
+      "type": "cylinder",
+      "size": [2.1, 0.4, 2.1],
+      "at": [0, 8, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [1.9, 0.4, 1.9],
+      "at": [0, 15, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [2.2, 0.8, 2.2],
+      "at": [0, 24.2, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    }
+  ],
+  "footprint": {
+    "rect": [3, 3]
+  },
+  "height": 24.6,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "size": [3, 2, 3],
+        "at": [0, 1, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [2, 22, 2],
+        "at": [0, 13, 0],
+        "turn": [0, 0, 0],
+        "taper": 0.8
+      },
+      {
+        "type": "cylinder",
+        "size": [2.1, 0.4, 2.1],
+        "at": [0, 8, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [1.9, 0.4, 1.9],
+        "at": [0, 15, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [2.2, 0.8, 2.2],
+        "at": [0, 24.2, 0],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

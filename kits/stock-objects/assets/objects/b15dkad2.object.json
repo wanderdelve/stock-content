@@ -1,0 +1,81 @@
+{
+  "palette": [
+    {
+      "color": "#d8ccbc",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#eef8d8",
+      "param": true,
+      "name": "leaves"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [4.95, 42.4, 4.95],
+      "at": [0.5, 19.7, 0.5],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAf7csf7DIf7c7f7DIf9dff9CBf_eEf_B8gBeogBB2gDfMgDBxgEfwgEBsgGgVgGBngIg5gIBigKhdgKBdgLiCgLBYgNimgNBTgPjKgPBW", "ABgPjKgPBfgPjUgPAp"],
+      "bark": "palm"
+    },
+    {
+      "type": "cards",
+      "size": [29.02, 19.44, 31.15],
+      "at": [2.4, 43.1, 2.2],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "sheet": "palm",
+      "kinds": [
+        {
+          "cell": 0,
+          "size": [6, 6],
+          "pivot": "middle"
+        },
+        {
+          "cell": 1,
+          "size": [6, 6],
+          "pivot": "middle"
+        },
+        {
+          "cell": 2,
+          "size": [6, 6],
+          "pivot": "middle"
+        },
+        {
+          "cell": 3,
+          "size": [6, 6],
+          "pivot": "top"
+        }
+      ],
+      "crown": [-0.4, -5.3, -0.2],
+      "cards": ["EG35v8ptgZhEG35v869_ehMR30P5X-1yhMR30P5MuqJhEFH9QSf-QcnEFH9QSud3vnMNX3wuNPB6nMNX3wuCfKKnEAn4wjZdMgqEAn4wjtt3VqMDX1xnK91iqMDX1xn59ubqD538wdQOEhtD538wdgdnrtLzHzxH__N4tLzHzxH1fKHtD4H6QJM9oZiD4H6QJdt_giLrH7wf8thiiLrH7wfqdyiiD23_P4IOATsD23_P4WOPpsLpn8Pt0ehxsLpn8PtoOiPsD5X9PqAuQYkD5X9PqOuDvkLwH8PKvORvkLwH8PKh-WTkD-3-Pj3-cWkD-3-PjE-LykL-4DuuoNRjkL-4DuuU92ok", "ECX7Pa0NkdrECX7PaGNzfrMIX6uamt9drMIX6uaVdiZrEJX5P1md0rtEJX5P16tPhtMWXtPqX_J4tMWXtPqNPKHtT9YIQNX_EGwT9YIQNivP3wT8oMPs-_IK5T8oMPsJvH55b93uP5o_UAccAHuP5YvkANb-3uP3hfkAE"]
+    }
+  ],
+  "lowBlocking": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [4, 4]
+  },
+  "height": 52.82,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [0.5, 19.7, 0.5],
+        "turn": [0, 0, 0],
+        "tubes": ["AAf7csf7DIf7c7f7DIf9dff9CBf_eEf_B8gBeogBB2gDfMgDBxgEfwgEBsgGgVgGBngIg5gIBigKhdgKBdgLiCgLBYgNimgNBTgPjKgPBW", "ABgPjKgPBfgPjUgPAp"]
+      },
+      {
+        "type": "cards",
+        "size": [29.02, 19.44, 31.15],
+        "at": [2.4, 43.1, 2.2],
+        "turn": [0, 0, 0]
+      }
+    ],
+    "lowBlocking": true
+  }
+}

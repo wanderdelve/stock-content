@@ -1,0 +1,81 @@
+{
+  "palette": [
+    {
+      "color": "#b8b4ac",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#9cb4a4",
+      "param": true,
+      "name": "leaves"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [22.26, 17.9, 17.59],
+      "at": [1.4, 7.8, 0.2],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAfyemf-Ccfyeyf-Ccf1fCgABXf5fTgCBTf8fjgEBOgAf0gGBJf_gFgGBFf-gVgFBAf9gmgFA8f8g3gEA3f8hIgEAgf7hZgDAF", "ABf8figEAzgYfmgSAng1fogeAfhOfsgwAXhmf5g-AS", "AChmf3g-AHhjf5hIAE", "AChmf3g-AHhhf5g1AE", "AChmf3g-AHhvf5hEAE", "ABf_gCgGAuflgKgQAjfKgPgWAcetgSgTAVeRgXgXAQ", "ABf-gagFAlgJgefwAcgRgdfYAWgQgefAARgWgheoAN", "ABf9gsgFAggCgugaAYgFgxgwATgNg1hEAOgTg9hXAL", "ABf8hDgEAef2hGf6AXfvhFfwASfrhEflAOfmhHfaAL"],
+      "bark": "pale"
+    },
+    {
+      "type": "cards",
+      "size": [5.66, 6.06, 5.66],
+      "at": [11.6, 7.3, 6.4],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "sheet": "cloudpine",
+      "kinds": [
+        {
+          "cell": 0,
+          "size": [8, 8],
+          "pivot": "middle"
+        },
+        {
+          "cell": 1,
+          "size": [6, 6],
+          "pivot": "middle"
+        },
+        {
+          "cell": 2,
+          "size": [5, 5],
+          "pivot": "middle"
+        },
+        {
+          "cell": 3,
+          "size": [8, 8],
+          "pivot": "middle"
+        }
+      ],
+      "crown": [0, -0.1, 0],
+      "cards": ["EAIBQAh8jAAcAH_QA6EAAA"]
+    }
+  ],
+  "lowBlocking": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "rect": [23.56, 13.16]
+  },
+  "height": 16.75,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [1.4, 7.8, 0.2],
+        "turn": [0, 0, 0],
+        "tubes": ["AAfyemf-Ccfyeyf-Ccf1fCgABXf5fTgCBTf8fjgEBOgAf0gGBJf_gFgGBFf-gVgFBAf9gmgFA8f8g3gEA3f8hIgEAgf7hZgDAF", "ABf8figEAzgYfmgSAng1fogeAfhOfsgwAXhmf5g-AS"]
+      },
+      {
+        "type": "cards",
+        "size": [5.66, 6.06, 5.66],
+        "at": [11.6, 7.3, 6.4],
+        "turn": [0, 0, 0]
+      }
+    ],
+    "lowBlocking": true
+  }
+}

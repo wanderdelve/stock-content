@@ -1,0 +1,102 @@
+{
+  "palette": [
+    {
+      "color": "#8a4a7a",
+      "param": true,
+      "name": "potion"
+    },
+    {
+      "color": "#4a8a6a",
+      "param": true,
+      "name": "potion"
+    },
+    {
+      "color": "#c84a40",
+      "param": true,
+      "name": "potion"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [0.59, 0.59, 0.59],
+      "at": [0.258, 0.295, 0.06],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.207, 0.354, 0.207],
+      "at": [0.258, 0.679, 0.06],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.425, 0.425, 0.425],
+      "at": [-0.066, 0.212, 0.291],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.149, 0.255, 0.149],
+      "at": [-0.066, 0.489, 0.291],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.52, 0.52, 0.52],
+      "at": [-0.338, 0.26, -0.337],
+      "turn": [0, 0, 0],
+      "color": 2
+    },
+    {
+      "type": "cylinder",
+      "size": [0.182, 0.312, 0.182],
+      "at": [-0.338, 0.598, -0.337],
+      "turn": [0, 0, 0],
+      "color": 2
+    },
+    {
+      "type": "sphere",
+      "size": [0.381, 0.381, 0.381],
+      "at": [-0.233, 0.191, 0.267],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.133, 0.229, 0.133],
+      "at": [-0.233, 0.438, 0.267],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.482, 0.482, 0.482],
+      "at": [0.382, 0.241, -0.299],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.169, 0.289, 0.169],
+      "at": [0.382, 0.555, -0.299],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 0.84
+  },
+  "height": 0.86,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

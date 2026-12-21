@@ -1,0 +1,156 @@
+{
+  "palette": [
+    {
+      "color": "#4f7f8f",
+      "param": true,
+      "name": "water"
+    },
+    {
+      "color": "#eef3f2",
+      "param": true,
+      "name": "foam"
+    },
+    {
+      "color": "#6f6a62",
+      "param": true,
+      "name": "rock"
+    },
+    {
+      "color": "#1c1f21",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "flowingSurface",
+      "size": [15, 80, 26.8],
+      "at": [0, 40, -13.4],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "surface": "water",
+      "ripple": 0.4,
+      "over": {
+        "surface": "whitewater",
+        "color": 1,
+        "edges": 0.55,
+        "end": 0.7,
+        "fast": 0.45,
+        "sharp": 0.45,
+        "start": 0.4
+      },
+      "speed": 12,
+      "quicken": 4.279566366999692,
+      "strips": [
+        [
+          [0, 40, -13.4, 10],
+          [0, 38.8, -10.1, 10.6],
+          [0, 35, -6.7, 11.3],
+          [0, 28.8, -3.4, 11.9],
+          [0, 20, 0, 12.5],
+          [0, 8.8, 3.3, 13.1],
+          [0, -5, 6.7, 13.8],
+          [0, -21.3, 10, 14.4],
+          [0, -40, 13.4, 15]
+        ]
+      ]
+    },
+    {
+      "type": "box",
+      "size": [30, 22, 2],
+      "at": [0, 80, -28.433],
+      "turn": [0, 0, 0],
+      "color": 2
+    },
+    {
+      "type": "sphere",
+      "size": [13, 11, 1.2],
+      "at": [0, 80, -27.383],
+      "turn": [0, 0, 0],
+      "color": 3
+    },
+    {
+      "type": "flowingSurface",
+      "size": [15.7, 0.1, 19.8],
+      "at": [0, 0.2, 7.9],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "surface": "foam",
+      "ripple": 0.15,
+      "over": {
+        "surface": "water",
+        "color": 0,
+        "edges": 0.9,
+        "sharp": 0.3,
+        "end": 0.7
+      },
+      "speed": 8.94427190999916,
+      "quicken": 0.4,
+      "strips": [
+        [
+          [0, 0, -9.9, 14.3],
+          [0, 0, -8.4, 15],
+          [0, 0, -6.9, 15.4],
+          [0, 0, -5.3, 15.7],
+          [0, 0, -3.8, 15.7],
+          [0, 0, -2.3, 15.6],
+          [0, 0, -0.8, 15.3],
+          [0, 0, 0.7, 14.9],
+          [0, 0, 2.3, 14.2],
+          [0, 0, 3.8, 13.2],
+          [0, 0, 5.3, 11.9],
+          [0, 0, 6.8, 10.3],
+          [0, 0, 8.3, 7.9],
+          [0, 0, 9.9, 3.7]
+        ]
+      ]
+    },
+    {
+      "type": "cloud",
+      "size": [16.538, 12, 9.875],
+      "at": [0, 6, 2.938],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "puff": "soft",
+      "count": 54,
+      "cycle": 2.2,
+      "motion": "spread",
+      "sizes": [2.25, 6],
+      "opacity": 0.35
+    },
+    {
+      "type": "cloud",
+      "size": [18.112, 64, 21.875],
+      "at": [0, 32, 2],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "puff": "soft",
+      "count": 34,
+      "cycle": 8,
+      "motion": "rise",
+      "sizes": [7.5, 27],
+      "opacity": 0.16
+    }
+  ],
+  "blocksSight": false,
+  "footprint": {
+    "open": 1
+  },
+  "height": 91,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "size": [30, 22, 2],
+        "at": [0, 80, -28.433],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [13, 11, 1.2],
+        "at": [0, 80, -27.383],
+        "turn": [0, 0, 0]
+      }
+    ],
+    "blocksSight": false
+  }
+}

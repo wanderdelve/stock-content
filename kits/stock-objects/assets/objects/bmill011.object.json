@@ -1,0 +1,45 @@
+{
+  "palette": [
+    {
+      "color": "#d8b884",
+      "param": true,
+      "name": "sawdust"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cone",
+      "size": [6, 2, 6],
+      "at": [0, 1, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cone",
+      "size": [3.5, 1.4, 3.5],
+      "at": [2.2, 0.7, 1.2],
+      "turn": [0, 0, 0],
+      "color": 0
+    }
+  ],
+  "footprint": {
+    "rect": [7.9, 6]
+  },
+  "height": 2,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cone",
+        "size": [6, 2, 6],
+        "at": [0, 1, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cone",
+        "size": [3.5, 1.4, 3.5],
+        "at": [2.2, 0.7, 1.2],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

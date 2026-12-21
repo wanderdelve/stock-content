@@ -1,0 +1,41 @@
+{
+  "palette": [
+    {
+      "color": "#8a6a44",
+      "param": true,
+      "name": "wood"
+    },
+    {
+      "color": "#8a5a2a",
+      "param": true,
+      "name": "stew"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [1, 0.4, 1],
+      "at": [0, 0.2, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.8, 0.1, 0.8],
+      "at": [0, 0.39, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 0.71
+  },
+  "height": 0.44,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

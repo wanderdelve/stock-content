@@ -1,0 +1,146 @@
+{
+  "palette": [
+    {
+      "color": "#3a5a4a",
+      "param": true,
+      "name": "paint"
+    },
+    {
+      "color": "#c8b070",
+      "param": false
+    },
+    {
+      "color": "#34381c",
+      "param": false
+    },
+    {
+      "color": "#6c2c1e",
+      "param": false
+    },
+    {
+      "color": "#434d2c",
+      "param": false
+    },
+    {
+      "color": "#9a2b21",
+      "param": false
+    },
+    {
+      "color": "#8b574c",
+      "param": false
+    },
+    {
+      "color": "#787160",
+      "param": false
+    },
+    {
+      "color": "#7e8b7b",
+      "param": false
+    },
+    {
+      "color": "#968f89",
+      "param": false
+    },
+    {
+      "color": "#a79494",
+      "param": false
+    },
+    {
+      "color": "#a2a3a3",
+      "param": false
+    },
+    {
+      "color": "#9cb4c8",
+      "param": false
+    },
+    {
+      "color": "#afc0c8",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [2.1, 0.2, 0.2],
+      "at": [0, 4.45, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [2.1, 0.2, 0.2],
+      "at": [0, 6.35, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.2, 1.7, 0.2],
+      "at": [-0.95, 5.4, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.2, 1.7, 0.2],
+      "at": [0.95, 5.4, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [1.7, 0.1, 0.12],
+      "at": [0, 4.575, -0.04],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [1.7, 0.1, 0.12],
+      "at": [0, 6.225, -0.04],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [0.1, 1.6, 0.12],
+      "at": [-0.825, 5.4, -0.04],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [0.1, 1.6, 0.12],
+      "at": [0.825, 5.4, -0.04],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [1.6, 1.6, 0.1],
+      "at": [0, 5.4, -0.05],
+      "turn": [0, 0, 0],
+      "color": 2,
+      "decals": [
+        {
+          "image": "binau5rz",
+          "face": "0,0,1",
+          "at": [0.5, 0.5],
+          "size": [1.6, 1.6],
+          "turn": 0
+        }
+      ]
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "footprint": {
+    "open": 1.05
+  },
+  "height": 6.45,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

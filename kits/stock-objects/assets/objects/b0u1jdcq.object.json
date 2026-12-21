@@ -1,0 +1,43 @@
+{
+  "palette": [
+    {
+      "color": "#ffffff",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#ffc8a0",
+      "param": true,
+      "name": "leaves"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [4.01, 14.9, 3.27],
+      "at": [-0.2, 6, -0.6],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "tubes": ["AAgCe1gGBlgCfEgGBlgEfggGBKgEf8gHA4gFgZgHAwgHg1gHAo", "ABgIgrgIARgJg7gJAHgKhKgKAE", "ABgIgrgIANgIg3gJAHgJhEgKAE", "ABgFgKgHARgNgKgKANgUgJgNAK", "ABf_fLgHAhf2fFgLAWfte_gOAL", "ABgBfLgDAhf-fFf6AWf8e_fwAL"],
+      "bark": "charred"
+    }
+  ],
+  "lowBlocking": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "circle": 2.42
+  },
+  "height": 13.45,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [-0.2, 6, -0.6],
+        "turn": [0, 0, 0],
+        "tubes": ["AAgCe1gGBlgCfEgGBlgEfggGBKgEf8gHA4gFgZgHAwgHg1gHAo"]
+      }
+    ],
+    "lowBlocking": true
+  }
+}

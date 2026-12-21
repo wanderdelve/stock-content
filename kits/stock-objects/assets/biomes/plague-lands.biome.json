@@ -1,0 +1,233 @@
+{
+  "name": "plague lands",
+  "tags": [
+    "plague lands"
+  ],
+  "color": "#8a8a34",
+  "ground": {
+    "flat": {
+      "look": "sickGrass",
+      "patch": "sickDirt",
+      "share": 0.45
+    },
+    "slope": {
+      "look": "sickDirt",
+      "patch": "sickMud",
+      "share": 0.35
+    },
+    "steep": {
+      "look": "grayStone",
+      "patch": "sickDirt",
+      "share": 0.2
+    },
+    "shore": {
+      "look": "sickMud"
+    },
+    "bank": {
+      "look": "sickMud",
+      "patch": "gravel",
+      "share": 0.2
+    }
+  },
+  "water": {
+    "color": "#6c7a28",
+    "opacity": 0.94
+  },
+  "clutter": [
+    {
+      "kind": "stock-objects:clutter/sick grass",
+      "per": 0.5,
+      "patches": 0.55
+    },
+    {
+      "kind": "stock-objects:clutter/sick caps",
+      "per": 0.1,
+      "patches": 0.3
+    },
+    {
+      "kind": "stock-objects:clutter/twig",
+      "per": 0.1
+    },
+    {
+      "kind": "stock-objects:clutter/pebble",
+      "per": 0.1
+    },
+    {
+      "kind": "stock-objects:clutter/reeds",
+      "per": 1.4,
+      "patches": 0.6,
+      "water": {
+        "side": [
+          "in",
+          "out"
+        ],
+        "running": false,
+        "sea": false,
+        "edge": [
+          -1,
+          1
+        ]
+      }
+    },
+    {
+      "kind": "stock-objects:clutter/reeds",
+      "per": 0.5,
+      "patches": 0.35,
+      "water": {
+        "side": [
+          "in",
+          "out"
+        ],
+        "running": true,
+        "sea": false,
+        "edge": [
+          -1,
+          1
+        ]
+      }
+    },
+    {
+      "kind": "stock-objects:clutter/pebble",
+      "per": 1.5,
+      "water": {
+        "side": [
+          "out"
+        ],
+        "running": true,
+        "edge": [
+          null,
+          3
+        ]
+      }
+    },
+    {
+      "kind": "stock-objects:clutter/stone",
+      "per": 0.35,
+      "water": {
+        "side": [
+          "out"
+        ],
+        "running": true,
+        "edge": [
+          null,
+          3
+        ]
+      }
+    },
+    {
+      "kind": "stock-objects:clutter/pebble",
+      "per": 0.4,
+      "water": {
+        "side": [
+          "out"
+        ],
+        "running": false,
+        "edge": [
+          null,
+          3
+        ]
+      }
+    },
+    {
+      "kind": "stock-objects:clutter/pebble",
+      "per": 1.0,
+      "water": {
+        "side": [
+          "in"
+        ],
+        "running": true,
+        "sea": false,
+        "edge": [
+          -2,
+          null
+        ]
+      }
+    },
+    {
+      "kind": "stock-objects:clutter/stone",
+      "per": 0.3,
+      "water": {
+        "side": [
+          "in"
+        ],
+        "running": true,
+        "sea": false,
+        "edge": [
+          -2,
+          null
+        ]
+      }
+    },
+    {
+      "kind": "stock-objects:clutter/lily",
+      "per": 0.3,
+      "patches": 0.45,
+      "water": {
+        "side": [
+          "on"
+        ],
+        "running": false,
+        "sea": false,
+        "edge": [
+          -6,
+          -0.5
+        ]
+      }
+    },
+    {
+      "kind": "stock-objects:clutter/waterweed",
+      "per": 0.5,
+      "patches": 0.4,
+      "water": {
+        "side": [
+          "in"
+        ],
+        "running": false,
+        "sea": false,
+        "edge": [
+          null,
+          -1.5
+        ]
+      }
+    },
+    {
+      "kind": "stock-objects:clutter/sick caps",
+      "per": 0.3,
+      "patches": 0.4,
+      "water": {
+        "side": [
+          "out"
+        ],
+        "edge": [
+          null,
+          3
+        ]
+      }
+    },
+    {
+      "kind": "stock-objects:clutter/sick grass",
+      "per": 0.5,
+      "water": {
+        "side": [
+          "out"
+        ],
+        "edge": [
+          null,
+          3
+        ]
+      }
+    }
+  ],
+  "subBiomes": [
+    {
+      "id": 1,
+      "name": "sparse"
+    },
+    {
+      "id": 2,
+      "name": "rocky",
+      "groundAs": "rocky",
+      "clutterAs": "rocky"
+    }
+  ]
+}

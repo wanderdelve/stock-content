@@ -1,0 +1,78 @@
+{
+  "palette": [
+    {
+      "color": "#2a2420",
+      "param": true,
+      "name": "char"
+    },
+    {
+      "color": "#4a3a2c",
+      "param": true,
+      "name": "burnt wood"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [1.1, 7.5, 1.1],
+      "at": [0, 3.75, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "wedge",
+      "size": [1.1, 1.6, 1.1],
+      "at": [0, 8.3, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.9, 3.2, 0.9],
+      "at": [1.4, 6.6, 0],
+      "turn": [0, 0, -55],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [1.6, 0.4, 1.6],
+      "at": [0, 0, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "blocksSight": false,
+  "footprint": {
+    "rect": [5.94, 1.6]
+  },
+  "height": 9.1,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "size": [1.1, 7.5, 1.1],
+        "at": [0, 3.75, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "wedge",
+        "size": [1.1, 1.6, 1.1],
+        "at": [0, 8.3, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [0.9, 3.2, 0.9],
+        "at": [1.4, 6.6, 0],
+        "turn": [0, 0, -55]
+      },
+      {
+        "type": "sphere",
+        "size": [1.6, 0.4, 1.6],
+        "at": [0, 0, 0],
+        "turn": [0, 0, 0]
+      }
+    ],
+    "blocksSight": false
+  }
+}

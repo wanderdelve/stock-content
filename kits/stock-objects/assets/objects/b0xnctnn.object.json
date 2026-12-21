@@ -1,0 +1,96 @@
+{
+  "palette": [
+    {
+      "color": "#5c4630",
+      "param": true,
+      "name": "wood"
+    },
+    {
+      "color": "#8a6a44",
+      "param": true,
+      "name": "wood"
+    },
+    {
+      "color": "#4a4a4e",
+      "param": true,
+      "name": "iron"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [3.4, 0.6, 3.4],
+      "at": [0, 0.3, 0],
+      "turn": [0, 0, 0],
+      "color": 2
+    },
+    {
+      "type": "cylinder",
+      "size": [2.6, 3, 2.6],
+      "at": [0, 2.1, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "taper": 0.8
+    },
+    {
+      "type": "cylinder",
+      "size": [3.6, 0.6, 3.6],
+      "at": [0, 3.9, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.3, 9, 0.3],
+      "at": [0, 3.9, 0],
+      "turn": [0, 0, 90],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.3, 9, 0.3],
+      "at": [0, 3.9, 0],
+      "turn": [90, 0, 90],
+      "color": 1
+    }
+  ],
+  "footprint": {
+    "circle": 4.5
+  },
+  "height": 4.2,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "size": [3.4, 0.6, 3.4],
+        "at": [0, 0.3, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [2.6, 3, 2.6],
+        "at": [0, 2.1, 0],
+        "turn": [0, 0, 0],
+        "taper": 0.8
+      },
+      {
+        "type": "cylinder",
+        "size": [3.6, 0.6, 3.6],
+        "at": [0, 3.9, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.3, 9, 0.3],
+        "at": [0, 3.9, 0],
+        "turn": [0, 0, 90]
+      },
+      {
+        "type": "cylinder",
+        "size": [0.3, 9, 0.3],
+        "at": [0, 3.9, 0],
+        "turn": [90, 0, 90]
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "palette": [
+    {
+      "color": "#8a929c",
+      "param": true,
+      "name": "stone"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [0.401, 0.306, 0.514],
+      "at": [-0.773, 0.2, 1.744],
+      "turn": [81.789, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [1.226, 0.769, 1.047],
+      "at": [-0.217, 0.2, 0.468],
+      "turn": [81.844, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [1.118, 0.947, 1.411],
+      "at": [-0.034, 0.2, -0.924],
+      "turn": [59.086, 0, 0],
+      "color": 0
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "size": [0.9, 1.1],
+  "colorVary": 0.1,
+  "footprint": {
+    "open": 2.18
+  },
+  "height": 0.67,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

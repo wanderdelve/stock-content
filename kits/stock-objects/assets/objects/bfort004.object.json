@@ -1,0 +1,104 @@
+{
+  "palette": [
+    {
+      "color": "#c4ae86",
+      "param": true,
+      "name": "sacking"
+    },
+    {
+      "color": "#7a5e40",
+      "param": true,
+      "name": "post"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [0.4, 7, 0.4],
+      "at": [0, 3.5, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [1.6, 0.3, 1.6],
+      "at": [0, 0.15, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [1.6, 2.6, 1.6],
+      "at": [0, 4.5, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "taper": 0.8
+    },
+    {
+      "type": "cylinder",
+      "size": [0.5, 3.6, 0.5],
+      "at": [0, 5.2, 0],
+      "turn": [0, 0, 90],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [1.1, 1.2, 1.1],
+      "at": [0, 6.6, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [1.7, 0.25, 1.7],
+      "at": [0, 3.4, 0],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "footprint": {
+    "rect": [3.6, 1.7]
+  },
+  "height": 7.2,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "size": [0.4, 7, 0.4],
+        "at": [0, 3.5, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "box",
+        "size": [1.6, 0.3, 1.6],
+        "at": [0, 0.15, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [1.6, 2.6, 1.6],
+        "at": [0, 4.5, 0],
+        "turn": [0, 0, 0],
+        "taper": 0.8
+      },
+      {
+        "type": "cylinder",
+        "size": [0.5, 3.6, 0.5],
+        "at": [0, 5.2, 0],
+        "turn": [0, 0, 90]
+      },
+      {
+        "type": "sphere",
+        "size": [1.1, 1.2, 1.1],
+        "at": [0, 6.6, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "cylinder",
+        "size": [1.7, 0.25, 1.7],
+        "at": [0, 3.4, 0],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "palette": [
+    {
+      "color": "#a8926c",
+      "param": true,
+      "name": "sacks"
+    },
+    {
+      "color": "#9a7a50",
+      "param": true,
+      "name": "potatoes"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [2, 2.4, 1.6],
+      "at": [-0.8, 1.1, 0],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [1.8, 2.2, 1.5],
+      "at": [0.9, 1, 0.2],
+      "turn": [0, 0, 0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [1.2, 0.5, 1.2],
+      "at": [0, 0.2, 1.4],
+      "turn": [0, 0, 0],
+      "color": 1
+    }
+  ],
+  "footprint": {
+    "circle": 2.09
+  },
+  "height": 2.3,
+  "solid": {
+    "pieces": [
+      {
+        "type": "sphere",
+        "size": [2, 2.4, 1.6],
+        "at": [-0.8, 1.1, 0],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [1.8, 2.2, 1.5],
+        "at": [0.9, 1, 0.2],
+        "turn": [0, 0, 0]
+      },
+      {
+        "type": "sphere",
+        "size": [1.2, 0.5, 1.2],
+        "at": [0, 0.2, 1.4],
+        "turn": [0, 0, 0]
+      }
+    ]
+  }
+}
