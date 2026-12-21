@@ -1,6 +1,12 @@
 # License
 
-Stock gameplay is dedicated to the public domain under CC0 1.0 Universal. Anyone may copy, change and use it, for any purpose, without asking.
+Stock gameplay, but for its icons, is dedicated to the public domain under CC0 1.0 Universal. Anyone may copy, change and use it, for any purpose, without asking.
+
+## Icons
+
+The icons under `assets/icons/` are under the [Creative Commons Attribution 3.0](https://creativecommons.org/licenses/by/3.0/) license, but for one under CC0. `attributions.md` credits each icon's author.
+
+## CC0 1.0
 
 The CC0 1.0 legal code follows.
 
