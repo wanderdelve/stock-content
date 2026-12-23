@@ -43,12 +43,56 @@
     "offhand": "none"
   },
   "levelCurve": [
-    [10, 0.7],
-    [60, 0.7]
+    [1, 0.2513],
+    [2, 0.23226],
+    [3, 0.24302],
+    [4, 0.23265],
+    [5, 0.22713],
+    [6, 0.22875],
+    [7, 0.22452],
+    [8, 0.25324],
+    [9, 0.24953],
+    [10, 0.18254],
+    [12, 0.19449],
+    [14, 0.20481],
+    [15, 0.20734],
+    [16, 0.21264],
+    [18, 0.22177],
+    [20, 0.23256],
+    [25, 0.2684],
+    [30, 0.30514],
+    [35, 0.3435],
+    [40, 0.37705],
+    [45, 0.40809],
+    [50, 0.43701],
+    [55, 0.46654],
+    [60, 0.49176]
   ],
   "autoAttackCurve": [
-    [10, 0.8142857142857143],
-    [60, 0.8142857142857143]
+    [1, 2.26821],
+    [2, 2.45416],
+    [3, 2.34552],
+    [4, 2.45001],
+    [5, 2.50962],
+    [6, 2.49176],
+    [7, 2.53879],
+    [8, 2.2508],
+    [9, 2.28429],
+    [10, 3.12268],
+    [12, 2.93076],
+    [14, 2.78312],
+    [15, 2.74915],
+    [16, 2.68058],
+    [18, 2.57025],
+    [20, 2.451],
+    [25, 2.12366],
+    [30, 1.86796],
+    [35, 1.6594],
+    [40, 1.51175],
+    [45, 1.39675],
+    [50, 1.30432],
+    [55, 1.22177],
+    [60, 1.1591]
   ],
   "units": [
     {
@@ -523,6 +567,50 @@
     {
       "status": "sbarkhdr",
       "level": 18
+    },
+    {
+      "status": "slm10dru",
+      "level": 10
+    },
+    {
+      "status": "slm15dru",
+      "level": 15
+    },
+    {
+      "status": "slm20dru",
+      "level": 20
+    },
+    {
+      "status": "slm25dru",
+      "level": 25
+    },
+    {
+      "status": "slm30dru",
+      "level": 30
+    },
+    {
+      "status": "slm35dru",
+      "level": 35
+    },
+    {
+      "status": "slm40dru",
+      "level": 40
+    },
+    {
+      "status": "slm45dru",
+      "level": 45
+    },
+    {
+      "status": "slm50dru",
+      "level": 50
+    },
+    {
+      "status": "slm55dru",
+      "level": 55
+    },
+    {
+      "status": "slm60dru",
+      "level": 60
     }
   ],
   "mastery": {
@@ -541,7 +629,8 @@
           "type": "damage",
           "affects": "target",
           "amount": {
-            "attackPower": 0.35
+            "attackPower": 0.35,
+            "base": [47.49, 58.04]
           }
         },
         {
@@ -637,7 +726,8 @@
           "type": "damage",
           "affects": "target",
           "amount": {
-            "attackPower": 0.15
+            "attackPower": 0.15,
+            "base": [20.35, 24.87]
           }
         },
         {
@@ -724,7 +814,8 @@
           "affects": "target",
           "amount": {
             "perSpent": {
-              "attackPower": 0.12
+              "attackPower": 0.12,
+              "base": [16.28, 19.9]
             }
           }
         },
@@ -733,7 +824,8 @@
           "affects": "target",
           "amount": {
             "perSpent": {
-              "attackPower": 0.3
+              "attackPower": 0.3,
+              "base": [40.7, 49.75]
             }
           },
           "when": [
@@ -835,7 +927,8 @@
           "type": "damage",
           "affects": "target",
           "amount": {
-            "attackPower": 2.0
+            "attackPower": 2.0,
+            "base": [271.35, 331.65]
           },
           "when": [
             {
@@ -987,7 +1080,8 @@
           "affects": "enemies",
           "radius": 10,
           "amount": {
-            "attackPower": 0.7
+            "attackPower": 0.7,
+            "base": [94.97, 116.08]
           },
           "softCap": 6
         },
@@ -1356,7 +1450,8 @@
           "type": "damage",
           "affects": "target",
           "amount": {
-            "attackPower": 0.5
+            "attackPower": 0.5,
+            "base": [67.84, 82.91]
           },
           "school": "nature"
         }
@@ -1371,7 +1466,9 @@
         }
       ],
       "levelCurve": [
-        [10, 0.51],
+        [9, 0.51],
+        [10, 0.5967],
+        [12, 0.5138],
         [20, 0.529],
         [30, 0.603],
         [40, 0.609],
@@ -1450,7 +1547,9 @@
         }
       ],
       "levelCurve": [
-        [10, 0.51],
+        [9, 0.51],
+        [10, 0.5967],
+        [12, 0.5138],
         [20, 0.529],
         [30, 0.603],
         [40, 0.609],
@@ -1580,7 +1679,8 @@
           "type": "heal",
           "affects": "target",
           "amount": {
-            "spellPower": 0.882
+            "spellPower": 0.882,
+            "base": [62.51, 76.4]
           }
         }
       ],
@@ -1594,21 +1694,30 @@
       ],
       "cooldown": 6,
       "levelCurve": [
-        [1, 1.518],
-        [3, 1.521],
-        [5, 2.278],
-        [8, 2.62],
-        [10, 2.712],
-        [15, 3.394],
-        [20, 3.805],
-        [25, 3.878],
-        [30, 3.924],
-        [35, 4.338],
-        [40, 4.367],
-        [45, 5.108],
-        [50, 5.544],
-        [55, 6.6],
-        [60, 7.652]
+        [1, 0.42284],
+        [2, 0.49299],
+        [3, 0.50458],
+        [4, 0.70047],
+        [5, 0.91154],
+        [6, 1.00269],
+        [7, 1.12528],
+        [8, 1.09314],
+        [9, 1.17982],
+        [10, 1.28278],
+        [12, 1.31628],
+        [14, 1.69068],
+        [15, 1.80064],
+        [16, 1.97484],
+        [18, 2.34252],
+        [20, 2.5889],
+        [25, 2.56441],
+        [30, 2.51304],
+        [35, 2.67946],
+        [40, 2.63884],
+        [45, 3.03572],
+        [50, 3.25196],
+        [55, 3.81023],
+        [60, 4.38171]
       ],
       "tags": ["spell", "heal", "directHeal"],
       "icon": "healing",
@@ -2330,7 +2439,8 @@
           "type": "heal",
           "affects": "target",
           "amount": {
-            "spellPower": 1.764
+            "spellPower": 1.764,
+            "base": [125.02, 152.81]
           }
         }
       ],
@@ -2344,21 +2454,30 @@
         }
       ],
       "levelCurve": [
-        [1, 1.139],
-        [3, 1.141],
-        [5, 1.708],
-        [8, 1.964],
-        [10, 2.17],
-        [15, 2.773],
-        [20, 4.078],
-        [25, 4.165],
-        [30, 4.235],
-        [35, 4.702],
-        [40, 4.72],
-        [45, 5.461],
-        [50, 5.961],
-        [55, 7.135],
-        [60, 8.26]
+        [1, 0.31727],
+        [2, 0.36986],
+        [3, 0.37851],
+        [4, 0.5253],
+        [5, 0.68345],
+        [6, 0.75174],
+        [7, 0.84358],
+        [8, 0.81944],
+        [9, 0.91473],
+        [10, 0.83576],
+        [12, 0.85022],
+        [14, 1.07313],
+        [15, 1.14199],
+        [16, 1.322],
+        [18, 1.715],
+        [20, 2.02018],
+        [25, 1.9211],
+        [30, 1.79854],
+        [35, 1.81068],
+        [40, 1.68388],
+        [45, 1.83392],
+        [50, 1.88277],
+        [55, 2.07372],
+        [60, 2.25987]
       ],
       "tags": ["spell", "heal", "directHeal"],
       "icon": "heart-plus",
@@ -2440,21 +2559,30 @@
       ],
       "cooldown": 6,
       "levelCurve": [
-        [1, 1.518],
-        [3, 1.521],
-        [5, 2.278],
-        [8, 2.62],
-        [10, 2.712],
-        [15, 3.394],
-        [20, 3.805],
-        [25, 3.878],
-        [30, 3.924],
-        [35, 4.338],
-        [40, 4.367],
-        [45, 5.108],
-        [50, 5.544],
-        [55, 6.6],
-        [60, 7.652]
+        [1, 0.42284],
+        [2, 0.49299],
+        [3, 0.50458],
+        [4, 0.70047],
+        [5, 0.91154],
+        [6, 1.00269],
+        [7, 1.12528],
+        [8, 1.09314],
+        [9, 1.17982],
+        [10, 1.04451],
+        [12, 1.05247],
+        [14, 1.31798],
+        [15, 1.39773],
+        [16, 1.51468],
+        [18, 1.7558],
+        [20, 1.88494],
+        [25, 1.78873],
+        [30, 1.66646],
+        [35, 1.6705],
+        [40, 1.55795],
+        [45, 1.71537],
+        [50, 1.75106],
+        [55, 1.91823],
+        [60, 2.09353]
       ],
       "tags": ["spell", "heal"],
       "icon": "healing-shield",
@@ -2582,21 +2710,30 @@
         }
       ],
       "levelCurve": [
-        [1, 1.518],
-        [3, 1.521],
-        [5, 2.278],
-        [8, 2.62],
-        [10, 2.712],
-        [15, 3.394],
-        [20, 3.805],
-        [25, 3.878],
-        [30, 3.924],
-        [35, 4.338],
-        [40, 4.367],
-        [45, 5.108],
-        [50, 5.544],
-        [55, 6.6],
-        [60, 7.652]
+        [1, 0.42284],
+        [2, 0.49299],
+        [3, 0.50458],
+        [4, 0.70047],
+        [5, 0.91154],
+        [6, 1.00269],
+        [7, 1.12528],
+        [8, 1.09314],
+        [9, 1.17982],
+        [10, 1.04451],
+        [12, 1.05247],
+        [14, 1.31798],
+        [15, 1.39773],
+        [16, 1.51468],
+        [18, 1.7558],
+        [20, 1.88494],
+        [25, 1.78873],
+        [30, 1.66646],
+        [35, 1.6705],
+        [40, 1.55795],
+        [45, 1.71537],
+        [50, 1.75106],
+        [55, 1.91823],
+        [60, 2.09353]
       ],
       "tags": ["spell", "heal", "hot"],
       "icon": "regeneration",
@@ -2649,7 +2786,8 @@
           "type": "heal",
           "affects": "target",
           "amount": {
-            "spellPower": 0.6615
+            "spellPower": 0.6615,
+            "base": [46.88, 57.3]
           }
         },
         {
@@ -2674,21 +2812,30 @@
         }
       ],
       "levelCurve": [
-        [1, 1.518],
-        [3, 1.521],
-        [5, 2.278],
-        [8, 2.62],
-        [10, 2.712],
-        [15, 3.394],
-        [20, 3.805],
-        [25, 3.878],
-        [30, 3.924],
-        [35, 4.338],
-        [40, 4.367],
-        [45, 5.108],
-        [50, 5.544],
-        [55, 6.6],
-        [60, 7.652]
+        [1, 0.42284],
+        [2, 0.49299],
+        [3, 0.50458],
+        [4, 0.70047],
+        [5, 0.91154],
+        [6, 1.00269],
+        [7, 1.12528],
+        [8, 1.09314],
+        [9, 1.17982],
+        [10, 1.04451],
+        [12, 1.05247],
+        [14, 1.31798],
+        [15, 1.39773],
+        [16, 1.51468],
+        [18, 1.7558],
+        [20, 1.88494],
+        [25, 1.78873],
+        [30, 1.66646],
+        [35, 1.6705],
+        [40, 1.55795],
+        [45, 1.71537],
+        [50, 1.75106],
+        [55, 1.91823],
+        [60, 2.09353]
       ],
       "tags": ["spell", "heal", "directHeal"],
       "icon": "wheat",
@@ -2893,21 +3040,30 @@
       ],
       "cooldown": 30,
       "levelCurve": [
-        [1, 1.518],
-        [3, 1.521],
-        [5, 2.278],
-        [8, 2.62],
-        [10, 2.712],
-        [15, 3.394],
-        [20, 3.805],
-        [25, 3.878],
-        [30, 3.924],
-        [35, 4.338],
-        [40, 4.367],
-        [45, 5.108],
-        [50, 5.544],
-        [55, 6.6],
-        [60, 7.652]
+        [1, 0.42284],
+        [2, 0.49299],
+        [3, 0.50458],
+        [4, 0.70047],
+        [5, 0.91154],
+        [6, 1.00269],
+        [7, 1.12528],
+        [8, 1.09314],
+        [9, 1.17982],
+        [10, 1.04451],
+        [12, 1.05247],
+        [14, 1.31798],
+        [15, 1.39773],
+        [16, 1.51468],
+        [18, 1.7558],
+        [20, 1.88494],
+        [25, 1.78873],
+        [30, 1.66646],
+        [35, 1.6705],
+        [40, 1.55795],
+        [45, 1.71537],
+        [50, 1.75106],
+        [55, 1.91823],
+        [60, 2.09353]
       ],
       "tags": ["spell", "heal", "hot"],
       "icon": "holy-water",
@@ -2961,7 +3117,8 @@
           "type": "heal",
           "affects": "allies",
           "amount": {
-            "spellPower": 0.882
+            "spellPower": 0.882,
+            "base": [62.51, 76.4]
           },
           "around": "target",
           "radius": 40,
@@ -2979,21 +3136,30 @@
         }
       ],
       "levelCurve": [
-        [1, 1.518],
-        [3, 1.521],
-        [5, 2.278],
-        [8, 2.62],
-        [10, 2.712],
-        [15, 3.394],
-        [20, 3.805],
-        [25, 3.878],
-        [30, 3.924],
-        [35, 4.338],
-        [40, 4.367],
-        [45, 5.108],
-        [50, 5.544],
-        [55, 6.6],
-        [60, 7.652]
+        [1, 0.42284],
+        [2, 0.49299],
+        [3, 0.50458],
+        [4, 0.70047],
+        [5, 0.91154],
+        [6, 1.00269],
+        [7, 1.12528],
+        [8, 1.09314],
+        [9, 1.17982],
+        [10, 1.04451],
+        [12, 1.05247],
+        [14, 1.31798],
+        [15, 1.39773],
+        [16, 1.51468],
+        [18, 1.7558],
+        [20, 1.88494],
+        [25, 1.78873],
+        [30, 1.66646],
+        [35, 1.6705],
+        [40, 1.55795],
+        [45, 1.71537],
+        [50, 1.75106],
+        [55, 1.91823],
+        [60, 2.09353]
       ],
       "tags": ["spell", "heal", "directHeal"],
       "icon": "falling-leaf",
@@ -3169,7 +3335,8 @@
             "type": "heal",
             "affects": "self",
             "amount": {
-              "spellPower": 0.1764
+              "spellPower": 0.1764,
+              "base": [12.5, 15.28]
             }
           }
         }
@@ -3184,21 +3351,30 @@
       ],
       "cooldown": 120,
       "levelCurve": [
-        [1, 1.518],
-        [3, 1.521],
-        [5, 2.278],
-        [8, 2.62],
-        [10, 2.712],
-        [15, 3.394],
-        [20, 3.805],
-        [25, 3.878],
-        [30, 3.924],
-        [35, 4.338],
-        [40, 4.367],
-        [45, 5.108],
-        [50, 5.544],
-        [55, 6.6],
-        [60, 7.652]
+        [1, 0.42284],
+        [2, 0.49299],
+        [3, 0.50458],
+        [4, 0.70047],
+        [5, 0.91154],
+        [6, 1.00269],
+        [7, 1.12528],
+        [8, 1.09314],
+        [9, 1.17982],
+        [10, 1.04451],
+        [12, 1.05247],
+        [14, 1.31798],
+        [15, 1.39773],
+        [16, 1.51468],
+        [18, 1.7558],
+        [20, 1.88494],
+        [25, 1.78873],
+        [30, 1.66646],
+        [35, 1.6705],
+        [40, 1.55795],
+        [45, 1.71537],
+        [50, 1.75106],
+        [55, 1.91823],
+        [60, 2.09353]
       ],
       "tags": ["spell", "heal", "cooldown"],
       "icon": "flowers",
@@ -3387,7 +3563,8 @@
           "category": "bleed",
           "school": "physical",
           "amount": {
-            "attackPower": 0.2
+            "attackPower": 0.2,
+            "base": 30.15
           }
         },
         {
@@ -3412,7 +3589,8 @@
           "category": "bleed",
           "school": "physical",
           "amount": {
-            "attackPower": 0.12
+            "attackPower": 0.12,
+            "base": 18.09
           }
         }
       ],
@@ -3468,7 +3646,8 @@
           "does": "damage",
           "school": "physical",
           "amount": {
-            "attackPower": 0.17
+            "attackPower": 0.17,
+            "base": 25.628
           }
         }
       ],
@@ -3528,7 +3707,8 @@
           "category": "bleed",
           "school": "physical",
           "amount": {
-            "attackPower": 0.072
+            "attackPower": 0.072,
+            "base": 10.854
           }
         }
       ],
@@ -3562,7 +3742,8 @@
           "does": "damage",
           "school": "nature",
           "amount": {
-            "attackPower": 0.1
+            "attackPower": 0.1,
+            "base": 15.075
           }
         }
       ],
@@ -3581,7 +3762,8 @@
           "does": "damage",
           "school": "nature",
           "amount": {
-            "attackPower": 0.06
+            "attackPower": 0.06,
+            "base": 9.045
           },
           "softCap": 6
         },
@@ -3617,7 +3799,10 @@
       "kind": "hidden",
       "effects": [
         {
-          "type": "none"
+          "type": "stat",
+          "stat": "spellPower",
+          "fromStat": "agility",
+          "share": 1
         }
       ],
       "description": "Life."
@@ -3678,7 +3863,8 @@
               "type": "damage",
               "affects": "target",
               "amount": {
-                "attackPower": 0.35
+                "attackPower": 0.35,
+                "base": [47.49, 58.04]
               }
             },
             {
@@ -3883,7 +4069,8 @@
             "type": "damage",
             "affects": "target",
             "amount": {
-              "attackPower": 1.0
+              "attackPower": 1.0,
+              "base": [135.68, 165.83]
             },
             "when": [
               {
@@ -4151,7 +4338,8 @@
         {
           "type": "absorb",
           "amount": {
-            "spellPower": 1.1025
+            "spellPower": 1.1025,
+            "base": 86.822
           }
         }
       ],
@@ -4175,7 +4363,8 @@
           "every": 3,
           "does": "heal",
           "amount": {
-            "spellPower": 0.0529
+            "spellPower": 0.0529,
+            "base": 4.166
           },
           "when": [
             {
@@ -4189,7 +4378,8 @@
           "every": 3,
           "does": "heal",
           "amount": {
-            "spellPower": 0.2646
+            "spellPower": 0.2646,
+            "base": 20.837
           },
           "when": [
             {
@@ -4207,7 +4397,8 @@
           "every": 3,
           "does": "heal",
           "amount": {
-            "spellPower": 0.7938
+            "spellPower": 0.7938,
+            "base": 62.512
           },
           "when": [
             {
@@ -4288,7 +4479,8 @@
           "every": 2,
           "does": "heal",
           "amount": {
-            "spellPower": 0.3528
+            "spellPower": 0.3528,
+            "base": 27.783
           }
         }
       ],
@@ -4530,7 +4722,8 @@
         {
           "type": "absorb",
           "amount": {
-            "spellPower": 0.0882
+            "spellPower": 0.0882,
+            "base": 6.946
           }
         }
       ],
@@ -4723,7 +4916,8 @@
               "type": "heal",
               "affects": "allies",
               "amount": {
-                "spellPower": 0.6615
+                "spellPower": 0.6615,
+                "base": [46.88, 57.3]
               },
               "around": "target",
               "radius": 40,
@@ -4753,7 +4947,8 @@
                 "type": "heal",
                 "affects": "holder",
                 "amount": {
-                  "spellPower": 0.3307
+                  "spellPower": 0.3307,
+                  "base": [23.44, 28.65]
                 }
               },
               "threshold": 50
@@ -4851,7 +5046,8 @@
               "type": "heal",
               "affects": "allies",
               "amount": {
-                "spellPower": 0.2646
+                "spellPower": 0.2646,
+                "base": [18.75, 22.92]
               },
               "radius": 90
             }
@@ -4865,6 +5061,358 @@
         }
       ],
       "description": "Downpour."
+    },
+    {
+      "id": "slm10dru",
+      "name": "Life's Mend",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "modify",
+          "abilities": ["menddrux"],
+          "change": "healing",
+          "multiply": 0.8143,
+          "when": [
+            {
+              "status": "slifexdr",
+              "on": "self"
+            }
+          ]
+        },
+        {
+          "type": "modify",
+          "statuses": ["ssapwddr"],
+          "change": "absorb",
+          "multiply": 0.8143,
+          "when": [
+            {
+              "status": "slifexdr",
+              "on": "self"
+            }
+          ]
+        }
+      ],
+      "notes": "Stand-in: keeps Life's Mend and Sapwood at their size while Life's spell power counts its agility; Mend's own curve is Fang's. Steps every 5 levels, since a modify's multiplier can't follow the level."
+    },
+    {
+      "id": "slm15dru",
+      "name": "Life's Mend",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "modify",
+          "abilities": ["menddrux"],
+          "change": "healing",
+          "multiply": 0.9533,
+          "when": [
+            {
+              "status": "slifexdr",
+              "on": "self"
+            }
+          ]
+        },
+        {
+          "type": "modify",
+          "statuses": ["ssapwddr"],
+          "change": "absorb",
+          "multiply": 0.9533,
+          "when": [
+            {
+              "status": "slifexdr",
+              "on": "self"
+            }
+          ]
+        }
+      ],
+      "notes": "Stand-in: keeps Life's Mend and Sapwood at their size while Life's spell power counts its agility; Mend's own curve is Fang's. Steps every 5 levels, since a modify's multiplier can't follow the level."
+    },
+    {
+      "id": "slm20dru",
+      "name": "Life's Mend",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "modify",
+          "abilities": ["menddrux"],
+          "change": "healing",
+          "multiply": 0.938,
+          "when": [
+            {
+              "status": "slifexdr",
+              "on": "self"
+            }
+          ]
+        },
+        {
+          "type": "modify",
+          "statuses": ["ssapwddr"],
+          "change": "absorb",
+          "multiply": 0.938,
+          "when": [
+            {
+              "status": "slifexdr",
+              "on": "self"
+            }
+          ]
+        }
+      ],
+      "notes": "Stand-in: keeps Life's Mend and Sapwood at their size while Life's spell power counts its agility; Mend's own curve is Fang's. Steps every 5 levels, since a modify's multiplier can't follow the level."
+    },
+    {
+      "id": "slm25dru",
+      "name": "Life's Mend",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "modify",
+          "abilities": ["menddrux"],
+          "change": "healing",
+          "multiply": 0.958,
+          "when": [
+            {
+              "status": "slifexdr",
+              "on": "self"
+            }
+          ]
+        },
+        {
+          "type": "modify",
+          "statuses": ["ssapwddr"],
+          "change": "absorb",
+          "multiply": 0.958,
+          "when": [
+            {
+              "status": "slifexdr",
+              "on": "self"
+            }
+          ]
+        }
+      ],
+      "notes": "Stand-in: keeps Life's Mend and Sapwood at their size while Life's spell power counts its agility; Mend's own curve is Fang's. Steps every 5 levels, since a modify's multiplier can't follow the level."
+    },
+    {
+      "id": "slm30dru",
+      "name": "Life's Mend",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "modify",
+          "abilities": ["menddrux"],
+          "change": "healing",
+          "multiply": 0.9507,
+          "when": [
+            {
+              "status": "slifexdr",
+              "on": "self"
+            }
+          ]
+        },
+        {
+          "type": "modify",
+          "statuses": ["ssapwddr"],
+          "change": "absorb",
+          "multiply": 0.9507,
+          "when": [
+            {
+              "status": "slifexdr",
+              "on": "self"
+            }
+          ]
+        }
+      ],
+      "notes": "Stand-in: keeps Life's Mend and Sapwood at their size while Life's spell power counts its agility; Mend's own curve is Fang's. Steps every 5 levels, since a modify's multiplier can't follow the level."
+    },
+    {
+      "id": "slm35dru",
+      "name": "Life's Mend",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "modify",
+          "abilities": ["menddrux"],
+          "change": "healing",
+          "multiply": 0.9402,
+          "when": [
+            {
+              "status": "slifexdr",
+              "on": "self"
+            }
+          ]
+        },
+        {
+          "type": "modify",
+          "statuses": ["ssapwddr"],
+          "change": "absorb",
+          "multiply": 0.9402,
+          "when": [
+            {
+              "status": "slifexdr",
+              "on": "self"
+            }
+          ]
+        }
+      ],
+      "notes": "Stand-in: keeps Life's Mend and Sapwood at their size while Life's spell power counts its agility; Mend's own curve is Fang's. Steps every 5 levels, since a modify's multiplier can't follow the level."
+    },
+    {
+      "id": "slm40dru",
+      "name": "Life's Mend",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "modify",
+          "abilities": ["menddrux"],
+          "change": "healing",
+          "multiply": 0.947,
+          "when": [
+            {
+              "status": "slifexdr",
+              "on": "self"
+            }
+          ]
+        },
+        {
+          "type": "modify",
+          "statuses": ["ssapwddr"],
+          "change": "absorb",
+          "multiply": 0.947,
+          "when": [
+            {
+              "status": "slifexdr",
+              "on": "self"
+            }
+          ]
+        }
+      ],
+      "notes": "Stand-in: keeps Life's Mend and Sapwood at their size while Life's spell power counts its agility; Mend's own curve is Fang's. Steps every 5 levels, since a modify's multiplier can't follow the level."
+    },
+    {
+      "id": "slm45dru",
+      "name": "Life's Mend",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "modify",
+          "abilities": ["menddrux"],
+          "change": "healing",
+          "multiply": 0.9571,
+          "when": [
+            {
+              "status": "slifexdr",
+              "on": "self"
+            }
+          ]
+        },
+        {
+          "type": "modify",
+          "statuses": ["ssapwddr"],
+          "change": "absorb",
+          "multiply": 0.9571,
+          "when": [
+            {
+              "status": "slifexdr",
+              "on": "self"
+            }
+          ]
+        }
+      ],
+      "notes": "Stand-in: keeps Life's Mend and Sapwood at their size while Life's spell power counts its agility; Mend's own curve is Fang's. Steps every 5 levels, since a modify's multiplier can't follow the level."
+    },
+    {
+      "id": "slm50dru",
+      "name": "Life's Mend",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "modify",
+          "abilities": ["menddrux"],
+          "change": "healing",
+          "multiply": 0.9529,
+          "when": [
+            {
+              "status": "slifexdr",
+              "on": "self"
+            }
+          ]
+        },
+        {
+          "type": "modify",
+          "statuses": ["ssapwddr"],
+          "change": "absorb",
+          "multiply": 0.9529,
+          "when": [
+            {
+              "status": "slifexdr",
+              "on": "self"
+            }
+          ]
+        }
+      ],
+      "notes": "Stand-in: keeps Life's Mend and Sapwood at their size while Life's spell power counts its agility; Mend's own curve is Fang's. Steps every 5 levels, since a modify's multiplier can't follow the level."
+    },
+    {
+      "id": "slm55dru",
+      "name": "Life's Mend",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "modify",
+          "abilities": ["menddrux"],
+          "change": "healing",
+          "multiply": 0.935,
+          "when": [
+            {
+              "status": "slifexdr",
+              "on": "self"
+            }
+          ]
+        },
+        {
+          "type": "modify",
+          "statuses": ["ssapwddr"],
+          "change": "absorb",
+          "multiply": 0.935,
+          "when": [
+            {
+              "status": "slifexdr",
+              "on": "self"
+            }
+          ]
+        }
+      ],
+      "notes": "Stand-in: keeps Life's Mend and Sapwood at their size while Life's spell power counts its agility; Mend's own curve is Fang's. Steps every 5 levels, since a modify's multiplier can't follow the level."
+    },
+    {
+      "id": "slm60dru",
+      "name": "Life's Mend",
+      "kind": "hidden",
+      "effects": [
+        {
+          "type": "modify",
+          "abilities": ["menddrux"],
+          "change": "healing",
+          "multiply": 0.949,
+          "when": [
+            {
+              "status": "slifexdr",
+              "on": "self"
+            }
+          ]
+        },
+        {
+          "type": "modify",
+          "statuses": ["ssapwddr"],
+          "change": "absorb",
+          "multiply": 0.949,
+          "when": [
+            {
+              "status": "slifexdr",
+              "on": "self"
+            }
+          ]
+        }
+      ],
+      "notes": "Stand-in: keeps Life's Mend and Sapwood at their size while Life's spell power counts its agility; Mend's own curve is Fang's. Steps every 5 levels, since a modify's multiplier can't follow the level."
     }
   ],
   "notes": "Draft Druid from plans/classes-simple-four-druid.md, 2026-12-19. Fang's and Life's damage numbers come from the sims (druid_final10, full run 2026-12-20, masteries 2026-12-20); Life's heals are measured in the engine (dru_hsize.py); Pack Run, Sprint, Shake, Turtle Form and the shared utility are untuned drafts. Stand-ins carry notes, keyed to plans/classes-simple-four-format-gaps.md. Names haven't been through check-ip."
