@@ -1,49 +1,98 @@
 {
   "palette": [
     {
-      "color": "#5c4630",
+      "color": "#b8742f",
       "param": true,
       "name": "wood"
     },
     {
-      "color": "#4a4a4e",
-      "param": false
+      "color": "#aaa49c",
+      "param": true,
+      "name": "worn iron"
     }
   ],
   "pieces": [
     {
-      "type": "cylinder",
-      "size": [3.6, 0.3, 3.6],
-      "at": [0, 1.75, 0.4],
-      "turn": [0, 75, 0],
-      "color": 0
+      "type": "tubes",
+      "size": [3.702, 3.603, 1.103],
+      "at": [0.0, 1.8, 0.4],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAgRf_gAAOgQgGf-AOgMgLf9AOgGgOf8AOgAgQf8AOf6gOf8AOf0gLf9AOfwgGf-AOfvgAgAAOfwf5gCAOf0f0gDAOf6fxgEAOgAfvgEAOgGfxgEAOgMf0gDAOgQf5gCAOgRf_gAAO"],
+      "sides": 8
     },
     {
       "type": "cylinder",
       "size": [0.8, 0.6, 0.8],
-      "at": [0, 1.75, 0.4],
-      "turn": [0, 75, 0],
+      "at": [0.0, 1.75, 0.4],
+      "turn": [0.0, 75.0, 0.0],
       "color": 1
+    },
+    {
+      "type": "box",
+      "size": [0.18, 3.3, 0.14],
+      "at": [0.0, 1.75, 0.4],
+      "turn": [0.0, -15.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.18, 3.3, 0.14],
+      "at": [0.0, 1.75, 0.4],
+      "turn": [0.0, -15.0, 45.0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.18, 3.3, 0.14],
+      "at": [0.0, 1.75, 0.4],
+      "turn": [0.0, -15.0, 90.0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.18, 3.3, 0.14],
+      "at": [0.0, 1.75, 0.4],
+      "turn": [0.0, -15.0, 135.0],
+      "color": 0
     }
   ],
   "blocksSight": false,
   "footprint": {
-    "rect": [3.6, 2.02]
+    "rect": [3.7, 1.9]
   },
-  "height": 3.53,
+  "height": 3.6,
   "solid": {
     "pieces": [
       {
         "type": "cylinder",
-        "size": [3.6, 0.3, 3.6],
-        "at": [0, 1.75, 0.4],
-        "turn": [0, 75, 0]
+        "at": [0.0, 1.75, 0.4],
+        "turn": [0.0, 75.0, 0.0],
+        "size": [0.8, 0.6, 0.8]
       },
       {
-        "type": "cylinder",
-        "size": [0.8, 0.6, 0.8],
-        "at": [0, 1.75, 0.4],
-        "turn": [0, 75, 0]
+        "type": "box",
+        "at": [0.0, 1.75, 0.4],
+        "turn": [0.0, -15.0, 0.0],
+        "size": [0.18, 3.3, 0.14]
+      },
+      {
+        "type": "box",
+        "at": [0.0, 1.75, 0.4],
+        "turn": [0.0, -15.0, 45.0],
+        "size": [0.18, 3.3, 0.14]
+      },
+      {
+        "type": "box",
+        "at": [0.0, 1.75, 0.4],
+        "turn": [0.0, -15.0, 90.0],
+        "size": [0.18, 3.3, 0.14]
+      },
+      {
+        "type": "box",
+        "at": [0.0, 1.75, 0.4],
+        "turn": [0.0, -15.0, 135.0],
+        "size": [0.18, 3.3, 0.14]
       }
     ],
     "blocksSight": false

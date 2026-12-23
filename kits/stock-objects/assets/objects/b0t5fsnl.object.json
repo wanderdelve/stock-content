@@ -1,50 +1,73 @@
 {
   "palette": [
     {
-      "color": "#8a6a44",
+      "color": "#b49a68",
       "param": true,
-      "name": "wood"
+      "name": "weathered wood"
     },
     {
-      "color": "#e0e0d8",
+      "color": "#ddd6ae",
       "param": true,
-      "name": "paint"
+      "name": "cloth"
+    },
+    {
+      "color": "#a83228",
+      "param": true,
+      "name": "red paint"
     }
   ],
   "pieces": [
     {
       "type": "cylinder",
-      "size": [0.4, 4, 0.4],
-      "at": [0, 2, 0],
-      "turn": [0, 0, 0],
-      "color": 0
+      "size": [0.4, 3.4, 0.4],
+      "at": [0.0, 1.7, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tile": {
+        "image": "bigrain0",
+        "every": 1.0,
+        "jitter": 0.12
+      }
     },
     {
       "type": "box",
       "size": [0.45, 0.8, 0.45],
-      "at": [0, 3.4, 0],
-      "turn": [0, 0, 0],
+      "at": [0.0, 3.3, 0.0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 1
+    },
+    {
+      "type": "pyramid",
+      "size": [0.45, 0.3, 0.45],
+      "at": [0.0, 3.85, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
     }
   ],
   "blocksSight": false,
   "footprint": {
     "rect": [0.45, 0.45]
   },
-  "height": 4,
+  "height": 4.0,
   "solid": {
     "pieces": [
       {
         "type": "cylinder",
-        "size": [0.4, 4, 0.4],
-        "at": [0, 2, 0],
-        "turn": [0, 0, 0]
+        "at": [0.0, 1.7, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.4, 3.4, 0.4]
       },
       {
         "type": "box",
-        "size": [0.45, 0.8, 0.45],
-        "at": [0, 3.4, 0],
-        "turn": [0, 0, 0]
+        "at": [0.0, 3.3, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.45, 0.8, 0.45]
+      },
+      {
+        "type": "pyramid",
+        "at": [0.0, 3.85, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.45, 0.3, 0.45]
       }
     ],
     "blocksSight": false

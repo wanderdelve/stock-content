@@ -1,26 +1,60 @@
 {
   "palette": [
     {
-      "color": "#a89860",
+      "color": "#8c6c24",
       "param": true,
-      "name": "straw"
+      "name": "old straw"
+    },
+    {
+      "color": "#a07a48",
+      "param": true,
+      "name": "patch"
+    },
+    {
+      "color": "#dcb474",
+      "param": true,
+      "name": "canvas"
     }
   ],
   "pieces": [
     {
       "type": "sphere",
-      "size": [3.2, 0.5, 6],
-      "at": [0, 0.1, 0],
-      "turn": [0, 0, 0],
-      "color": 0
+      "size": [3.2, 0.5, 6.0],
+      "at": [0.0, 0.1, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tile": {
+        "image": "bithtch0",
+        "every": 0.6,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "box",
+      "size": [3.0, 0.1, 2.8],
+      "at": [0.1, 0.3, 1.2],
+      "turn": [8.0, 0.0, 0.0],
+      "color": 1,
+      "tile": {
+        "image": "biburlp0",
+        "every": 0.6,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "sphere",
+      "size": [1.4, 0.3, 0.8],
+      "at": [0.0, 0.22, -2.2],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
     }
   ],
-  "blocksSight": false,
   "walkThrough": true,
+  "blocksSight": false,
   "footprint": {
-    "open": 3.4
+    "open": 1.0
   },
-  "height": 0.35,
+  "height": 0.37,
   "solid": {
     "pieces": [],
     "walkThrough": true,

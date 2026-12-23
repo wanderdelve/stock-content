@@ -1,45 +1,103 @@
 {
   "palette": [
     {
-      "color": "#8a3a30",
+      "color": "#b04a38",
       "param": true,
-      "name": "field"
+      "name": "fabric"
     },
     {
-      "color": "#d8b860",
+      "color": "#c8a860",
       "param": true,
-      "name": "border"
+      "name": "rope"
+    },
+    {
+      "color": "#d8a830",
+      "param": true,
+      "name": "gold"
+    },
+    {
+      "color": "#ddd6ae",
+      "param": false
     }
   ],
   "pieces": [
     {
       "type": "box",
       "size": [6.4, 0.1, 4.4],
-      "at": [0, 0.05, 0],
-      "turn": [0, 0, 0],
+      "at": [0.0, 0.03, 0.0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 1
     },
     {
       "type": "box",
-      "size": [5.6, 0.12, 3.6],
-      "at": [0, 0.06, 0],
-      "turn": [0, 0, 0],
+      "size": [5.8, 0.1, 3.8],
+      "at": [0.0, 0.04, 0.0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 0
     },
     {
       "type": "box",
-      "size": [3, 0.14, 1.4],
-      "at": [0, 0.07, 0],
-      "turn": [0, 0, 0],
-      "color": 1
+      "size": [1.76, 0.1, 1.76],
+      "at": [0.0, 0.05, 0.0],
+      "turn": [45.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "box",
+      "size": [0.792, 0.1, 0.792],
+      "at": [0.0, 0.06, 0.0],
+      "turn": [45.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.5, 0.1, 0.5],
+      "at": [2.45, 0.05, 1.45],
+      "turn": [45.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "box",
+      "size": [0.5, 0.1, 0.5],
+      "at": [2.45, 0.05, -1.45],
+      "turn": [45.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "box",
+      "size": [0.5, 0.1, 0.5],
+      "at": [-2.45, 0.05, 1.45],
+      "turn": [45.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "box",
+      "size": [0.5, 0.1, 0.5],
+      "at": [-2.45, 0.05, -1.45],
+      "turn": [45.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "box",
+      "size": [0.3, 0.1, 4.2],
+      "at": [-3.35, 0.02, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "box",
+      "size": [0.3, 0.1, 4.2],
+      "at": [3.35, 0.02, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
     }
   ],
-  "blocksSight": false,
   "walkThrough": true,
+  "blocksSight": false,
   "footprint": {
-    "open": 3.88
+    "open": 1.0
   },
-  "height": 0.14,
+  "height": 0.11,
   "solid": {
     "pieces": [],
     "walkThrough": true,

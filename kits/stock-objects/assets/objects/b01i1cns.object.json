@@ -1,41 +1,70 @@
 {
   "palette": [
     {
-      "color": "#7a2a2a",
+      "color": "#a83228",
       "param": true,
-      "name": "shield"
+      "name": "red paint"
     },
     {
-      "color": "#a8acb0",
+      "color": "#b8bcc4",
       "param": true,
       "name": "steel"
     },
     {
-      "color": "#2a4a7a",
+      "color": "#3a5aa8",
       "param": true,
-      "name": "shield"
+      "name": "blue"
+    },
+    {
+      "color": "#4a4648",
+      "param": false
+    },
+    {
+      "color": "#d8a830",
+      "param": false
     }
   ],
   "pieces": [
     {
       "type": "cylinder",
-      "size": [2.991, 0.15, 2.991],
-      "at": [-0.648, 0.125, -0.418],
-      "turn": [0, 0, 0],
-      "color": 0
+      "size": [2.99, 0.15, 2.99],
+      "at": [-0.65, 0.12, -0.42],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tile": {
+        "image": "biboard0",
+        "every": 0.5,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "tubes",
+      "size": [3.029, 0.13, 3.03],
+      "at": [-0.7, 0.2, -0.4],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3,
+      "tubes": ["AAgPgAgAAGgOgAgFAGgLgAgKAGgGgAgNAGgBgAgOAGf7gAgNAGf2gAgKAGfzgAgFAGfygAgAAGfzgAf6AGf2gAf2AGf7gAfyAGgAgAfxAGgGgAfyAGgLgAf2AGgOgAf6AGgPgAgAAG"],
+      "sides": 8
+    },
+    {
+      "type": "box",
+      "size": [2.691, 0.16, 0.3],
+      "at": [-0.65, 0.13, -0.42],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4
     },
     {
       "type": "sphere",
       "size": [0.5, 0.3, 0.5],
-      "at": [-0.648, 0.2, -0.418],
-      "turn": [0, 0, 0],
+      "at": [-0.65, 0.2, -0.42],
+      "turn": [0.0, 0.0, 0.0],
       "color": 1
     }
   ],
-  "blocksSight": false,
   "walkThrough": true,
+  "blocksSight": false,
   "footprint": {
-    "open": 2.87
+    "open": 1.0
   },
   "height": 0.35,
   "solid": {

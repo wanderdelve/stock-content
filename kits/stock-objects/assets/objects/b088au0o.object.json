@@ -1,47 +1,119 @@
 {
   "palette": [
     {
-      "color": "#c8a848",
+      "color": "#d8a830",
       "param": true,
       "name": "gold"
+    },
+    {
+      "color": "#b07a30",
+      "param": true,
+      "name": "bronze"
+    },
+    {
+      "color": "#a83228",
+      "param": true,
+      "name": "red paint"
+    },
+    {
+      "color": "#d8862a",
+      "param": false
+    },
+    {
+      "color": "#c88a48",
+      "param": false
     }
   ],
   "pieces": [
     {
       "type": "cylinder",
-      "size": [0.8, 0.8, 0.8],
-      "at": [0, 0.4, 0],
-      "turn": [0, 0, 0],
-      "color": 0
+      "size": [1.1, 0.15, 1.1],
+      "at": [0.0, 0.07, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
     },
     {
       "type": "cylinder",
-      "size": [2, 0.5, 2],
-      "at": [0, 1.05, 0],
-      "turn": [0, 0, 0],
+      "size": [0.6, 0.65, 0.6],
+      "at": [0.0, 0.45, 0.0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 0,
       "taper": 0.7
+    },
+    {
+      "type": "cylinder",
+      "size": [2.0, 0.5, 2.0],
+      "at": [0.0, 1.05, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "taper": 1.4
+    },
+    {
+      "type": "sphere",
+      "size": [0.5, 0.45, 0.5],
+      "at": [-0.35, 1.12, 0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "sphere",
+      "size": [0.45, 0.4, 0.45],
+      "at": [0.2, 1.12, -0.35],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "sphere",
+      "size": [0.8, 0.35, 0.5],
+      "at": [0.3, 1.12, 0.3],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4
     }
   ],
   "blocksSight": false,
   "footprint": {
-    "rect": [2, 2]
+    "rect": [2.0, 2.0]
   },
-  "height": 1.3,
+  "height": 1.35,
   "solid": {
     "pieces": [
       {
         "type": "cylinder",
-        "size": [0.8, 0.8, 0.8],
-        "at": [0, 0.4, 0],
-        "turn": [0, 0, 0]
+        "at": [0.0, 0.07, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [1.1, 0.15, 1.1]
       },
       {
         "type": "cylinder",
-        "size": [2, 0.5, 2],
-        "at": [0, 1.05, 0],
-        "turn": [0, 0, 0],
+        "at": [0.0, 0.45, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.6, 0.65, 0.6],
         "taper": 0.7
+      },
+      {
+        "type": "cylinder",
+        "at": [0.0, 1.05, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [2.0, 0.5, 2.0],
+        "taper": 1.4
+      },
+      {
+        "type": "sphere",
+        "at": [-0.35, 1.12, 0.1],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.5, 0.45, 0.5]
+      },
+      {
+        "type": "sphere",
+        "at": [0.2, 1.12, -0.35],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.45, 0.4, 0.45]
+      },
+      {
+        "type": "sphere",
+        "at": [0.3, 1.12, 0.3],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.8, 0.35, 0.5]
       }
     ],
     "blocksSight": false

@@ -1,38 +1,99 @@
 {
   "palette": [
     {
-      "color": "#8a6a44",
+      "color": "#b8742f",
       "param": true,
       "name": "wood"
     },
     {
-      "color": "#8a5a2a",
+      "color": "#8a5530",
       "param": true,
-      "name": "stew"
+      "name": "leather"
+    },
+    {
+      "color": "#d8862a",
+      "param": true,
+      "name": "gourd"
+    },
+    {
+      "color": "#b05a48",
+      "param": false
+    },
+    {
+      "color": "#c9ad78",
+      "param": false
     }
   ],
   "pieces": [
     {
       "type": "cylinder",
-      "size": [1, 0.4, 1],
-      "at": [0, 0.2, 0],
-      "turn": [0, 0, 0],
+      "size": [0.7, 0.36, 0.7],
+      "at": [0.0, 0.18, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "taper": 1.43,
+      "tile": {
+        "image": "bigrain0",
+        "every": 0.4,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "cylinder",
+      "size": [1.0, 0.1, 1.0],
+      "at": [0.0, 0.36, 0.0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 0
     },
     {
       "type": "cylinder",
-      "size": [0.8, 0.1, 0.8],
-      "at": [0, 0.39, 0],
-      "turn": [0, 0, 0],
+      "size": [0.84, 0.1, 0.84],
+      "at": [0.0, 0.37, 0.0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.14, 0.1, 0.14],
+      "at": [0.23, 0.42, 0.097],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "sphere",
+      "size": [0.14, 0.1, 0.14],
+      "at": [-0.104, 0.42, 0.227],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "sphere",
+      "size": [0.14, 0.1, 0.14],
+      "at": [-0.224, 0.42, -0.111],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "sphere",
+      "size": [0.14, 0.1, 0.14],
+      "at": [0.117, 0.42, -0.221],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 0.8, 0.1],
+      "at": [0.25, 0.43, 0.08],
+      "turn": [20.0, 0.0, 96.0],
+      "color": 4
     }
   ],
-  "blocksSight": false,
   "walkThrough": true,
+  "blocksSight": false,
   "footprint": {
-    "open": 0.71
+    "open": 1.0
   },
-  "height": 0.44,
+  "height": 0.52,
   "solid": {
     "pieces": [],
     "walkThrough": true,

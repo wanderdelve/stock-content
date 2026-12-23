@@ -1,37 +1,57 @@
 {
   "palette": [
     {
-      "color": "#a85a4a",
+      "color": "#b05a48",
       "param": true,
       "name": "meat"
     },
     {
+      "color": "#c88a48",
+      "param": true,
+      "name": "food"
+    },
+    {
       "color": "#e0d8c0",
-      "param": false
+      "param": true,
+      "name": "bone"
     }
   ],
   "pieces": [
     {
       "type": "sphere",
-      "size": [1.2, 0.8, 0.9],
-      "at": [0, 0.35, 0],
-      "turn": [0, 0, 0],
+      "size": [1.2, 0.78, 0.9],
+      "at": [0.0, 0.39, 0.0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 0
     },
     {
-      "type": "cylinder",
-      "size": [0.2, 0.6, 0.2],
-      "at": [0.6, 0.6, 0],
-      "turn": [0, 0, 0],
+      "type": "sphere",
+      "size": [0.9, 0.4, 0.7],
+      "at": [-0.1, 0.62, 0.0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.2, 0.55, 0.2],
+      "at": [0.65, 0.55, 0.0],
+      "turn": [0.0, 0.0, 125.0],
+      "color": 2
+    },
+    {
+      "type": "sphere",
+      "size": [0.3, 0.26, 0.3],
+      "at": [0.88, 0.75, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
     }
   ],
-  "blocksSight": false,
   "walkThrough": true,
+  "blocksSight": false,
   "footprint": {
-    "open": 0.75
+    "open": 1.0
   },
-  "height": 0.9,
+  "height": 0.88,
   "solid": {
     "pieces": [],
     "walkThrough": true,

@@ -1,12 +1,12 @@
 {
   "palette": [
     {
-      "color": "#5aa890",
+      "color": "#3e6a5c",
       "param": true,
-      "name": "glass"
+      "name": "teal"
     },
     {
-      "color": "#b8a878",
+      "color": "#c8a860",
       "param": true,
       "name": "rope"
     }
@@ -15,38 +15,47 @@
     {
       "type": "sphere",
       "size": [0.96, 0.96, 0.96],
-      "at": [0, 0.48, 0],
-      "turn": [0, 0, 0],
+      "at": [0.0, 0.48, 0.0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 0
     },
     {
       "type": "sphere",
       "size": [0.8, 0.8, 0.8],
       "at": [0.8, 0.4, 0.3],
-      "turn": [0, 0, 0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 0
     },
     {
       "type": "sphere",
       "size": [0.72, 0.72, 0.72],
       "at": [-0.7, 0.36, 0.4],
-      "turn": [0, 0, 0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 0
     },
     {
       "type": "sphere",
       "size": [0.8, 0.8, 0.8],
       "at": [0.1, 0.4, -0.8],
-      "turn": [0, 0, 0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 0
+    },
+    {
+      "type": "tubes",
+      "size": [2.365, 1.065, 2.065],
+      "at": [0.1, 0.5, -0.2],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAgEgAgCADgEgAgEADgCgAgFADgBgAgHADf_gAgHADf9gAgHADf8gAgFADf6gAgEADf6gAgCADf6gAgAADf8gAf_ADf9gAf9ADf_gAf9ADgBgAf9ADgCgAf_ADgEgAgAADgEgAgCAD", "AAgEgAgCADgEgCgCADgCgDgCADgBgEgCADf_gFgCADf9gEgCADf8gDgCADf6gCgCADf6gAgCADf6f-gCADf8f8gCADf9f7gCADf_f7gCADgBf7gCADgCf8gCADgEf-gCADgEgAgCAD", "AAgLf_gFADgLf_gHADgKf_gIADgJf_gJADgHf_gJADgFf_gJADgEf_gIADgDf_gHADgDf_gFADgDf_gDADgEf_gCADgFf_gBADgHf_gBADgJf_gBADgKf_gCADgLf_gDADgLf_gFAD", "AAgLf_gFADgLgBgFADgKgCgFADgJgDgFADgHgDgFADgFgDgFADgEgCgFADgDgBgFADgDf_gFADgDf9gFADgEf8gFADgFf7gFADgHf7gFADgJf7gFADgKf8gFADgLf9gFADgLf_gFAD", "AAf8f_gGADf7f_gHADf7f_gJADf5f_gJADf4f_gKADf3f_gJADf1f_gJADf1f_gHADf0f_gGADf1f_gFADf1f_gDADf3f_gDADf4f_gCADf5f_gDADf7f_gDADf7f_gFADf8f_gGAD", "AAf8f_gGADf7gAgGADf7gBgGADf5gCgGADf4gCgGADf3gCgGADf1gBgGADf1gAgGADf0f_gGADf1f9gGADf1f8gGADf3f7gGADf4f7gGADf5f7gGADf7f8gGADf7f9gGADf8f_gGAD", "AAgEf_f6ADgEf_f8ADgDf_f9ADgCf_f-ADgAf_f-ADf-f_f-ADf9f_f9ADf8f_f8ADf8f_f6ADf8f_f4ADf9f_f3ADf-f_f2ADgAf_f2ADgCf_f2ADgDf_f3ADgEf_f4ADgEf_f6AD", "AAgEf_f6ADgEgBf6ADgDgCf6ADgCgDf6ADgAgDf6ADf-gDf6ADf9gCf6ADf8gBf6ADf8f_f6ADf8f9f6ADf9f8f6ADf-f7f6ADgAf7f6ADgCf7f6ADgDf8f6ADgEf9f6ADgEf_f6AD"],
+      "sides": 8
     }
   ],
-  "blocksSight": false,
   "walkThrough": true,
+  "blocksSight": false,
   "footprint": {
-    "open": 1.39
+    "open": 1.0
   },
-  "height": 0.96,
+  "height": 1.03,
   "solid": {
     "pieces": [],
     "walkThrough": true,

@@ -1,14 +1,19 @@
 {
   "palette": [
     {
-      "color": "#4a4a4e",
+      "color": "#4a4648",
       "param": true,
       "name": "iron"
     },
     {
-      "color": "#8a6a44",
+      "color": "#b8742f",
       "param": true,
       "name": "wood"
+    },
+    {
+      "color": "#5a1a10",
+      "param": true,
+      "name": "coals"
     },
     {
       "color": "#c22a08",
@@ -19,10 +24,6 @@
       "param": false
     },
     {
-      "color": "#fff2b0",
-      "param": false
-    },
-    {
       "color": "#ffc23a",
       "param": false
     }
@@ -30,24 +31,46 @@
   "pieces": [
     {
       "type": "box",
-      "size": [0.3, 0.8, 0.1],
-      "at": [0, 4.8, 0],
-      "turn": [0, 0, 0],
+      "size": [0.35, 0.9, 0.12],
+      "at": [0.0, 4.8, 0.0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 0
     },
     {
       "type": "cylinder",
       "size": [0.2, 1.8, 0.2],
-      "at": [0, 5, 0.4],
-      "turn": [90, 0, 15],
+      "at": [0.0, 5.0, 0.4],
+      "turn": [90.0, 0.0, 165.0],
       "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.4, 0.4, 0.4],
+      "at": [0.0, 5.75, 0.6],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "taper": 1.3
+    },
+    {
+      "type": "cylinder",
+      "size": [0.32, 0.2, 0.32],
+      "at": [0.0, 5.95, 0.62],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 0.5, 0.1],
+      "at": [0.0, 4.9, 0.2],
+      "turn": [90.0, 0.0, 90.0],
+      "color": 0
     },
     {
       "type": "flowingSurface",
       "size": [0.64, 0.87, 0.64],
-      "at": [0, 6.15, 0.65],
-      "turn": [0, 0, 0],
-      "color": 2,
+      "at": [0.0, 6.15, 0.65],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3,
       "surface": "flame",
       "ramp": 3,
       "dissolve": {
@@ -57,15 +80,15 @@
       "sway": {
         "reach": 0.05
       },
-      "speed": 0.8516129032258065,
+      "speed": 0.85,
       "tubes": ["AAgCf8gBAKgCf9gBAMgCf_gBAKgCgAgAAGgBgBgAAFgBgCgAADgBgEgAAA", "AAgBf8gCAKgBf9gCAMgBf-gCAKgBf_gBAGgAgAgBAFgAgBgBADgAgCgBAA", "AAf_f8gCAKf_f9gCAMf_f-gBAKf_f_gBAGf_gAgBAFf_gBgBADf_gCgBAA", "AAf-f8gBAKf-f9gAAMf-f-gAAKf-f_gAAGf_gAgAAFf_gBgAADf_gCgAAA", "AAf-f8f-AKf_f9f-AMf_f-f_AKf_gAf_AGf_gBf_AFf_gCf_ADf_gDf_AA", "AAgBf8f-AKgAf9f-AMgAf_f-AKgAgAf-AGgAgBf_AFgAgDf_ADgAgEf_AA", "AAgCf8f_AKgCf9f_AMgBf-f_AKgBf_f_AGgBgAf_AFgBgCf_ADgBgDf_AA"]
     },
     {
       "type": "flowingSurface",
       "size": [0.42, 1.07, 0.42],
-      "at": [0, 6.25, 0.65],
-      "turn": [0, 0, 0],
-      "color": 3,
+      "at": [0.0, 6.25, 0.65],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4,
       "surface": "flame",
       "ramp": 5,
       "dissolve": {
@@ -75,14 +98,14 @@
       "sway": {
         "reach": 0.05
       },
-      "speed": 0.8516129032258065,
+      "speed": 0.85,
       "tubes": ["AAgBf7gBAKgBf9gBALgBf-gBAKgBgAgBAGgBgBgBAFgBgDgBADgBgFgBAA", "AAgAf7gBAKgAf9gBALgAf-gBAKgAgAgBAGgAgCgBAFgAgDgBADgAgFgBAA", "AAf_f7gBAKf_f9gBALf_f-gAAKf_gAgAAGf_gBgAAFf_gDgAADf_gFgAAA", "AAf_f7f_AKgAf8f_ALgAf-f_AKgAf_f_AGgAgBf_AFgAgCf_ADgAgEf_AA", "AAgAf7f_AKgAf8f_ALgAf-f_AKgAf_f_AGgAgBf_AFgAgCf_ADgBgEf_AA"]
     },
     {
       "type": "flowingSurface",
       "size": [0.24, 1.2, 0.22],
-      "at": [0, 6.35, 0.65],
-      "turn": [0, 0, 0],
+      "at": [0.0, 6.35, 0.65],
+      "turn": [0.0, 0.0, 0.0],
       "color": 5,
       "surface": "flame",
       "ramp": 4,
@@ -93,12 +116,10 @@
       "sway": {
         "reach": 0.05
       },
-      "speed": 0.8516129032258065,
+      "speed": 0.85,
       "tubes": ["AAgAf6gAAJgAf8gAAKgAf-gAAIgAgAgAAFgAgCgAAEgBgEgAACgBgGgAAA", "AAgAf6gAAJgAf8gAAKgAf-gAAIgAgAgAAFgAgCgAAEf_gEgAACf_gGgAAA", "AAgAf6gAAJgAf8gAAKgAf-gAAIgAf_gAAFgAgBgAAEgAgDf_ACgAgFf_AA"]
     }
   ],
-  "blocksSight": false,
-  "walkThrough": true,
   "light": {
     "color": "#ff9447",
     "motion": "flicker",
@@ -106,8 +127,10 @@
     "strength": 1.1,
     "at": [0, 6.3, 0.65]
   },
+  "walkThrough": true,
+  "blocksSight": false,
   "footprint": {
-    "open": 0.74
+    "open": 1.0
   },
   "height": 6.95,
   "solid": {

@@ -2,94 +2,31 @@
   "palette": [
     {
       "color": "#a89868",
-      "param": true,
-      "name": "twigs"
+      "param": false
+    },
+    {
+      "color": "#7a6a50",
+      "param": false
     }
   ],
   "pieces": [
     {
-      "type": "cylinder",
-      "size": [0.1, 1.21, 0.1],
-      "at": [-0.319, 1.258, 0.373],
-      "turn": [275.07, 0, 87.871],
-      "color": 0
+      "type": "tubes",
+      "size": [2.187, 2.286, 2.386],
+      "at": [0.0, 1.1, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAgEgGgGAEgBgJgFAEf9gKgCAEf6gIf_AEf5gFf8AEf5gBf6AEf5f9f5AEf8f5f6AEgAf4f8AEgDf4f_AEgGf5gCAEgIf8gFAEgHgAgGAE", "AAgHf6gDAEgIf9gGAEgIgBgJAEgFgFgJAEgCgIgHAEf-gJgEAEf7gKgBAEf4gJf-AEf3gFf6AEf4gBf4AEf7f9f4AEf9f5f4AEgBf2f6AE", "AAgIf9gIAEgGgBgJAEgEgDgJAEgBgGgIAEf-gIgIAEf7gJgGAEf5gJgDAEf4gIf_AEf4gFf8AEf5gDf6AEf6gAf4AEf7f9f2AEf-f6f2AE", "AAgLgAf9AEgLf9gBAEgIf7gEAEgEf6gGAEgAf6gIAEf8f6gJAEf4f9gHAEf2gAgEAEf2gDgBAEf3gFf9AEf5gHf5AEf-gIf4AEgCgGf4AE", "AAf9gGgJAEf-gJgFAEf_gLgAAEgBgLf7AEgCgHf3AEgDgCf2AEgDf9f2AEgDf4f5AEgCf1f-AEgAf2gDAEf-f5gHAEf9f8gLAEf8gCgLAE", "AAf4gGgEAEf7gHgEAEf-gIgEAEgCgJgEAEgFgJgDAEgIgHgCAEgKgEgAAEgJgBf_AEgJf-f9AEgHf7f8AEgFf4f7AEgCf3f7AEf-f3f8AE", "AAgAgHgHAEgBgKgEAEgDgLgBAEgFgKf9AEgFgHf6AEgFgDf4AEgEgAf3AEgDf8f2AEgBf5f4AEf_f3f7AEf9f3f_AEf8f4gCAEf7f5gGAE", "AAgJgBgCAEgHgCgGAEgEgCgKAEf_gCgKAEf7gBgHAEf4gBgFAEf2gAgAAEf3f_f8AEf7f_f5AEf_f_f3AEgDf_f3AEgIf_f5AEgJgAf9AE", "AAf9f-gJAEf5gAgJAEf3gDgHAEf2gFgDAEf3gGf_AEf5gGf7AEf8gGf4AEf_gGf2AEgDgDf1AEgGgBf3AEgIf-f6AEgJf8f9AEgJf6gBAE", "AAgJf8gEAEgIf-gHAEgFf_gJAEgCgBgJAEf_gCgJAEf8gEgIAEf5gFgHAEf3gGgEAEf3gFgAAEf4gEf9AEf5gDf6AEf7gBf4AEf9gAf2AE", "AAgBf-gKAEgDf8gJAEgFf6gHAEgHf4gFAEgIf3gBAEgHf4f-AEgGf5f7AEgFf7f4AEgDf9f2AEgBgAf1AEf_gCf0AEf8gFf2AEf7gHf4AE"],
+      "sides": 8
     },
     {
-      "type": "cylinder",
-      "size": [0.1, 1.906, 0.1],
-      "at": [-0.338, 1.094, 0.326],
-      "turn": [214.871, 0, 1.681],
-      "color": 0
-    },
-    {
-      "type": "cylinder",
-      "size": [0.1, 1.798, 0.1],
-      "at": [-0.328, 1.142, 0.246],
-      "turn": [83.171, 0, 88.4],
-      "color": 0
-    },
-    {
-      "type": "cylinder",
-      "size": [0.1, 1.809, 0.1],
-      "at": [-0.116, 1.011, -0.328],
-      "turn": [210.117, 0, 51.816],
-      "color": 0
-    },
-    {
-      "type": "cylinder",
-      "size": [0.1, 1.94, 0.1],
-      "at": [-0.522, 1.286, -0.172],
-      "turn": [312.62, 0, 0.757],
-      "color": 0
-    },
-    {
-      "type": "cylinder",
-      "size": [0.1, 1.391, 0.1],
-      "at": [-0.116, 1.163, -0.638],
-      "turn": [93.105, 0, 89.444],
-      "color": 0
-    },
-    {
-      "type": "cylinder",
-      "size": [0.1, 1.577, 0.1],
-      "at": [-0.569, 1.308, -0.256],
-      "turn": [144.58, 0, 14.908],
-      "color": 0
-    },
-    {
-      "type": "cylinder",
-      "size": [0.1, 1.29, 0.1],
-      "at": [0.008, 1.074, 0.038],
-      "turn": [295.221, 0, 10.716],
-      "color": 0
-    },
-    {
-      "type": "cylinder",
-      "size": [0.1, 1.85, 0.1],
-      "at": [-0.266, 1.241, -0.199],
-      "turn": [147.217, 0, 32.94],
-      "color": 0
-    },
-    {
-      "type": "cylinder",
-      "size": [0.1, 1.381, 0.1],
-      "at": [-0.263, 1.093, 0.092],
-      "turn": [81.417, 0, 29.558],
-      "color": 0
-    },
-    {
-      "type": "cylinder",
-      "size": [0.1, 1.937, 0.1],
-      "at": [0.691, 1.249, 0.028],
-      "turn": [34.812, 0, 19.597],
-      "color": 0
-    },
-    {
-      "type": "cylinder",
-      "size": [0.1, 1.777, 0.1],
-      "at": [0.242, 1.141, 0.511],
-      "turn": [55.316, 0, 39.216],
-      "color": 0
+      "type": "tubes",
+      "size": [1.208, 1.308, 1.308],
+      "at": [0.0, 1.1, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAf7gBgDAFf7f_gCAFf8f9gCAFf-f7gBAFgAf6gAAFgCf7f_AFgEf9f-AFgFf_f-AFgFgBf-AFgEgEf-AFgDgFf_AFgAgGgAAFf-gFgBAF", "AAgCgBgFAFgBgDgFAFgAgEgEAFf_gFgDAFf-gFgCAFf9gGgAAFf9gFf-AFf9gEf9AFf9gCf8AFf-gBf7AFf-gAf7AFf_f-f7AFgAf8f7AF", "AAf9f_f8AFf7f9f-AFf8f8gBAFf9f9gDAFf_f-gFAFgCgAgGAFgEgCgFAFgEgDgCAFgEgEgAAFgDgEf9AFgBgDf7AFf_gBf7AFf9f_f8AF", "AAgEf8gBAFgDf7f_AFgCf8f9AFgAf9f8AFf_f-f7AFf9gAf7AFf8gCf8AFf8gDf9AFf8gEf_AFf9gEgBAFf-gFgDAFf_gEgEAFgBgDgFAF", "AAf9gDf8AFf_gDf7AFgBgCf6AFgDgBf7AFgEgAf9AFgFf_f-AFgGf_gAAFgFf-gCAFgEf-gEAFgBf-gFAFgAf_gFAFf-f_gFAFf8gAgEAF"],
+      "sides": 8
     }
   ],
   "blocksSight": false,
@@ -97,9 +34,9 @@
   "size": [0.9, 1.1],
   "colorVary": 0.1,
   "footprint": {
-    "open": 1.35
+    "open": 1.0
   },
-  "height": 2.26,
+  "height": 2.24,
   "solid": {
     "pieces": [],
     "walkThrough": true,

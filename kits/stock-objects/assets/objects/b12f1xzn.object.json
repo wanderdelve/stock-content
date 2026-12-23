@@ -2,70 +2,155 @@
   "palette": [
     {
       "color": "#8a8c90",
-      "param": true,
-      "name": "steel"
+      "param": false
     },
     {
       "color": "#8a6a44",
-      "param": true,
-      "name": "wood"
+      "param": false
     },
     {
       "color": "#7a2a2a",
+      "param": false
+    },
+    {
+      "color": "#8a5530",
       "param": true,
-      "name": "shield"
+      "name": "leather"
+    },
+    {
+      "color": "#aaa49c",
+      "param": true,
+      "name": "worn iron"
+    },
+    {
+      "color": "#ddd6ae",
+      "param": true,
+      "name": "cloth"
     }
   ],
   "pieces": [
     {
       "type": "cylinder",
-      "size": [0.16, 5, 0.16],
-      "at": [-0.057, 5.682, -0.195],
-      "turn": [0, 0, 35],
-      "color": 1
-    },
-    {
-      "type": "cone",
-      "size": [0.32, 0.9, 0.32],
-      "at": [-1.749, 8.098, -0.195],
-      "turn": [0, 0, 35],
-      "color": 0
+      "size": [0.16, 5.0, 0.16],
+      "at": [0.0, 5.68, -0.2],
+      "turn": [0.0, 0.0, 35.0],
+      "color": 1,
+      "tile": {
+        "image": "bigrain0",
+        "every": 0.6,
+        "jitter": 0.12
+      }
     },
     {
       "type": "cylinder",
-      "size": [0.16, 5, 0.16],
-      "at": [0.057, 5.682, -0.195],
-      "turn": [0, 0, -35],
-      "color": 1
+      "size": [0.2, 0.3, 0.2],
+      "at": [-1.319, 7.564, -0.2],
+      "turn": [0.0, 0.0, 35.0],
+      "color": 3
     },
     {
-      "type": "cone",
-      "size": [0.32, 0.9, 0.32],
-      "at": [1.749, 8.098, -0.195],
-      "turn": [0, 0, -35],
+      "type": "cylinder",
+      "size": [0.18, 0.25, 0.18],
+      "at": [-1.463, 7.769, -0.2],
+      "turn": [0.0, 0.0, 35.0],
       "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.32, 0.9, 0.1],
+      "at": [-1.778, 8.219, -0.2],
+      "turn": [0.0, 0.0, 35.0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.1, 0.7, 0.12],
+      "at": [-1.778, 8.219, -0.2],
+      "turn": [0.0, 0.0, 35.0],
+      "color": 4
+    },
+    {
+      "type": "cylinder",
+      "size": [0.16, 5.0, 0.16],
+      "at": [0.0, 5.68, -0.2],
+      "turn": [0.0, 0.0, -35.0],
+      "color": 1,
+      "tile": {
+        "image": "bigrain0",
+        "every": 0.6,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "cylinder",
+      "size": [0.2, 0.3, 0.2],
+      "at": [1.319, 7.564, -0.2],
+      "turn": [0.0, 0.0, -35.0],
+      "color": 3
+    },
+    {
+      "type": "cylinder",
+      "size": [0.18, 0.25, 0.18],
+      "at": [1.463, 7.769, -0.2],
+      "turn": [0.0, 0.0, -35.0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.32, 0.9, 0.1],
+      "at": [1.778, 8.219, -0.2],
+      "turn": [0.0, 0.0, -35.0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.1, 0.7, 0.12],
+      "at": [1.778, 8.219, -0.2],
+      "turn": [0.0, 0.0, -35.0],
+      "color": 4
     },
     {
       "type": "cylinder",
       "size": [2.4, 0.2, 2.4],
-      "at": [0, 5.4, 0.055],
-      "turn": [0, 90, 0],
-      "color": 2
+      "at": [0.0, 5.4, 0.06],
+      "turn": [0.0, 90.0, 0.0],
+      "color": 2,
+      "tile": {
+        "image": "biplank0",
+        "every": 0.4,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "box",
+      "size": [2.1, 0.4, 0.1],
+      "at": [0.0, 5.4, 0.18],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 5
+    },
+    {
+      "type": "tubes",
+      "size": [2.55, 2.552, 0.152],
+      "at": [0.0, 5.4, 0.2],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAgMgAgAAHgLgFgAAHgIgIgAAHgFgLgAAHgAgMgAAHf7gLgAAHf4gIgAAHf1gFgAAHf0gAgAAHf1f7gAAHf4f4gAAHf7f1gAAHgAf0gAAHgFf1gAAHgIf4gAAHgLf7gAAHgMgAgAAH"],
+      "sides": 8
     },
     {
       "type": "sphere",
-      "size": [0.6, 0.6, 0.3],
-      "at": [0, 5.4, 0.205],
-      "turn": [0, 0, 0],
+      "size": [0.6, 0.6, 0.35],
+      "at": [0.0, 5.4, 0.2],
+      "turn": [0.0, 0.0, 0.0],
       "color": 0
     }
   ],
-  "blocksSight": false,
   "walkThrough": true,
+  "blocksSight": false,
   "footprint": {
-    "open": 1.58
+    "open": 1.0
   },
-  "height": 8.56,
+  "height": 8.68,
   "solid": {
     "pieces": [],
     "walkThrough": true,

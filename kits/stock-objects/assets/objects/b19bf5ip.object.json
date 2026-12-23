@@ -1,44 +1,45 @@
 {
   "palette": [
     {
-      "color": "#5a5650",
+      "color": "#9a948c",
       "param": true,
       "name": "ash"
     },
     {
-      "color": "#3a3734",
-      "param": false
+      "color": "#4a3c32",
+      "param": true,
+      "name": "char"
     }
   ],
   "pieces": [
     {
       "type": "sphere",
-      "size": [1.317, 0.316, 1.299],
-      "at": [-0.501, 0.05, -0.816],
-      "turn": [0, 0, 0],
+      "size": [1.509, 0.336, 1.309],
+      "at": [0.439, 0.05, 0.721],
+      "turn": [74.9, 0.0, 0.0],
       "color": 0
     },
     {
       "type": "sphere",
-      "size": [1.208, 0.343, 1.438],
-      "at": [-0.442, 0.05, -1.023],
-      "turn": [0, 0, 0],
+      "size": [1.272, 0.345, 1.425],
+      "at": [-0.373, 0.05, -0.863],
+      "turn": [149.108, 0.0, 0.0],
       "color": 1
     },
     {
       "type": "sphere",
-      "size": [1.834, 0.251, 1.005],
-      "at": [0.146, 0.05, -0.273],
-      "turn": [0, 0, 0],
+      "size": [1.135, 0.284, 1.764],
+      "at": [0.859, 0.05, 0.381],
+      "turn": [133.413, 0.0, 0.0],
       "color": 0
     }
   ],
-  "blocksSight": false,
-  "walkThrough": true,
   "size": [0.9, 1.1],
   "colorVary": 0.1,
+  "walkThrough": true,
+  "blocksSight": false,
   "footprint": {
-    "open": 2.03
+    "open": 1.0
   },
   "height": 0.22,
   "solid": {

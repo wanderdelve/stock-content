@@ -1,78 +1,92 @@
 {
   "palette": [
     {
-      "color": "#b8c090",
+      "color": "#bcc48e",
       "param": true,
       "name": "sac"
     },
     {
-      "color": "#6a7a40",
+      "color": "#5f8a3a",
       "param": true,
-      "name": "veins"
+      "name": "leaves"
+    },
+    {
+      "color": "#dcd8cc",
+      "param": true,
+      "name": "silk"
     }
   ],
   "pieces": [
     {
       "type": "sphere",
-      "size": [2.8, 2.2, 2.8],
-      "at": [0, 1, 0],
-      "turn": [0, 0, 0],
+      "size": [2.8, 2.1, 2.8],
+      "at": [0.0, 1.0, 0.0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 0
     },
     {
       "type": "sphere",
       "size": [1.8, 1.4, 1.8],
       "at": [1.6, 0.6, 0.6],
-      "turn": [0, 0, 0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 0
     },
     {
       "type": "sphere",
       "size": [1.4, 1.1, 1.4],
       "at": [-1.4, 0.5, 0.8],
-      "turn": [0, 0, 0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 0
     },
     {
+      "type": "tubes",
+      "size": [2.728, 1.689, 2.828],
+      "at": [-0.1, 1.0, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAgJf4gCAGgMf8gFAGgNgAgHAGgMgEgIAGgKgIgIAG", "AAgBf4gIAGgAf8gMAGf-gAgOAGf9gEgNAGf9gIgLAG", "AAf6f4gDAGf1f8gDAGfzgAgCAGfzgEgAAGf1gIf_AG", "AAf8f4f6AGf7f8f1AGf7gAfzAGf8gEfzAGf-gIf1AG", "AAgGf4f6AGgJf8f3AGgLgAf2AGgMgEf4AGgLgIf6AG"],
+      "sides": 8
+    },
+    {
       "type": "cone",
-      "size": [3.6, 0.4, 3.6],
-      "at": [0, 0.2, 0],
-      "turn": [0, 0, 0],
-      "color": 1
+      "size": [3.8, 0.4, 3.8],
+      "at": [0.0, 0.2, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
     }
   ],
-  "blocksSight": false,
   "size": [0.9, 1.1],
   "colorVary": 0.1,
+  "blocksSight": false,
   "footprint": {
-    "rect": [5, 3.6]
+    "rect": [5.0, 3.8]
   },
-  "height": 2.1,
+  "height": 2.05,
   "solid": {
     "pieces": [
       {
         "type": "sphere",
-        "size": [2.8, 2.2, 2.8],
-        "at": [0, 1, 0],
-        "turn": [0, 0, 0]
+        "at": [0.0, 1.0, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [2.8, 2.1, 2.8]
       },
       {
         "type": "sphere",
-        "size": [1.8, 1.4, 1.8],
         "at": [1.6, 0.6, 0.6],
-        "turn": [0, 0, 0]
+        "turn": [0.0, 0.0, 0.0],
+        "size": [1.8, 1.4, 1.8]
       },
       {
         "type": "sphere",
-        "size": [1.4, 1.1, 1.4],
         "at": [-1.4, 0.5, 0.8],
-        "turn": [0, 0, 0]
+        "turn": [0.0, 0.0, 0.0],
+        "size": [1.4, 1.1, 1.4]
       },
       {
         "type": "cone",
-        "size": [3.6, 0.4, 3.6],
-        "at": [0, 0.2, 0],
-        "turn": [0, 0, 0]
+        "at": [0.0, 0.2, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [3.8, 0.4, 3.8]
       }
     ],
     "blocksSight": false

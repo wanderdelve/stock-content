@@ -1,53 +1,108 @@
 {
   "palette": [
     {
-      "color": "#5a4430",
+      "color": "#7a5a3a",
       "param": true,
-      "name": "earth"
+      "name": "soil"
     },
     {
-      "color": "#1e1a14",
+      "color": "#7a828c",
       "param": true,
-      "name": "hole"
+      "name": "rock"
+    },
+    {
+      "color": "#2e261e",
+      "param": false
+    },
+    {
+      "color": "#7a5430",
+      "param": true,
+      "name": "bark"
     }
   ],
   "pieces": [
     {
       "type": "sphere",
-      "size": [6, 2.4, 5],
-      "at": [0, 0.3, 0],
-      "turn": [0, 0, 0],
+      "size": [6.0, 2.4, 5.0],
+      "at": [0.0, 0.3, 0.0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 0
     },
     {
-      "type": "cylinder",
-      "size": [1.8, 4, 1.8],
-      "at": [0.6, 0.7, 1.6],
-      "turn": [90, 20, 90],
-      "color": 1,
-      "cut": true
+      "type": "sphere",
+      "size": [1.9, 1.4, 0.6],
+      "at": [0.6, 0.62, 2.05],
+      "turn": [0.0, -25.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "sphere",
+      "size": [2.4, 0.4, 1.6],
+      "at": [0.6, 0.15, 2.7],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.8, 0.5, 0.6],
+      "at": [-1.2, 0.35, 2.0],
+      "turn": [30.0, 10.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.6, 0.4, 0.5],
+      "at": [2.0, 0.3, 1.8],
+      "turn": [70.0, 0.0, 10.0],
+      "color": 1
+    },
+    {
+      "type": "tubes",
+      "size": [4.051, 0.457, 0.657],
+      "at": [0.4, 1.2, 1.2],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3,
+      "tubes": ["AAfsgAgCAMf2gAgAAMgAgBgAAMgKgBf-AMgUf_f-AM"],
+      "sides": 8
     }
   ],
   "size": [0.9, 1.1],
   "colorVary": 0.1,
   "footprint": {
-    "rect": [6, 5]
+    "rect": [6.0, 7.0]
   },
   "height": 1.5,
   "solid": {
     "pieces": [
       {
         "type": "sphere",
-        "size": [6, 2.4, 5],
-        "at": [0, 0.3, 0],
-        "turn": [0, 0, 0]
+        "at": [0.0, 0.3, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [6.0, 2.4, 5.0]
       },
       {
-        "type": "cylinder",
-        "size": [1.8, 4, 1.8],
-        "at": [0.6, 0.7, 1.6],
-        "turn": [90, 20, 90],
-        "cut": true
+        "type": "sphere",
+        "at": [0.6, 0.62, 2.05],
+        "turn": [0.0, -25.0, 0.0],
+        "size": [1.9, 1.4, 0.6]
+      },
+      {
+        "type": "sphere",
+        "at": [0.6, 0.15, 2.7],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [2.4, 0.4, 1.6]
+      },
+      {
+        "type": "dodecahedron",
+        "at": [-1.2, 0.35, 2.0],
+        "turn": [30.0, 10.0, 0.0],
+        "size": [0.8, 0.5, 0.6]
+      },
+      {
+        "type": "dodecahedron",
+        "at": [2.0, 0.3, 1.8],
+        "turn": [70.0, 0.0, 10.0],
+        "size": [0.6, 0.4, 0.5]
       }
     ]
   }

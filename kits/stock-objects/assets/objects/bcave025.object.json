@@ -1,154 +1,187 @@
 {
   "palette": [
     {
-      "color": "#7a6040",
+      "color": "#7a5430",
       "param": true,
-      "name": "sticks"
+      "name": "bark"
     },
     {
-      "color": "#e8e0cc",
+      "color": "#e2d8b8",
       "param": true,
-      "name": "eggs"
+      "name": "shell"
+    },
+    {
+      "color": "#a08060",
+      "param": true,
+      "name": "fur"
+    },
+    {
+      "color": "#b49a68",
+      "param": false
     }
   ],
   "pieces": [
     {
       "type": "cylinder",
-      "size": [0.25, 3.6, 0.25],
-      "at": [0, 0.35, 0],
-      "turn": [0, 0, 95],
-      "color": 0
+      "size": [3.0, 0.4, 3.0],
+      "at": [0.0, 0.2, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "taper": 1.1
+    },
+    {
+      "type": "tubes",
+      "size": [3.616, 0.716, 3.516],
+      "at": [0.0, 0.4, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAgQf-gAAKgOf_gKAKgFf_gOAKf8f-gNAKfzf-gKAKfvf-gAAKf0f_f4AKf7f_fyAKgFf-fwAKgNf-f3AKgOf-gAAKgMf_gJAKgFf_gQAK", "AAgIgBgPAKf9gAgQAKf2gAgKAKfxgAgCAKfxgBf4AKf5gBfyAKgCgAfyAKgLgAf1AKgRgAf9AKgNgBgHAKgHgBgNAKf9gAgQAKf0gAgMAK", "AAf2gCgOAKfygCgFAKfygCf8AKf2gDfzAKgAgCfwAKgIgCf1AKgOgCf7AKgQgCgFAKgJgDgNAKgAgCgOAKf3gCgNAKfwgCgFAKfygCf7AK", "AAfwf_f-AKf2f_f2AKf-f_fxAKgIf-fxAKgNf-f5AKgOf_gCAKgMf_gMAKgDf_gQAKf5f-gNAKfzf-gHAKfvf_f9AKf1f_f1AKf-f_fyAK", "AAf8gBfyAKgFgAfyAKgOgAf2AKgQgAgAAKgLgBgIAKgFgBgPAKf7gAgQAKf0gAgJAKfygAgAAKfzgBf2AKf7gBfwAKgFgAfyAKgMgAf3AK", "AAgKgCf2AKgQgCf-AKgPgDgIAKgHgDgNAKf-gCgOAKf0gCgMAKfwgCgDAKfzgDf6AKf5gDfzAKgDgCfvAKgLgCf1AKgOgCf-AKgOgDgHAK"],
+      "sides": 8
     },
     {
       "type": "cylinder",
-      "size": [0.25, 3.6, 0.25],
-      "at": [0, 0.35, 0],
-      "turn": [30, 0, 95],
-      "color": 0
+      "size": [2.4, 0.1, 2.4],
+      "at": [0.0, 0.42, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
     },
     {
       "type": "cylinder",
-      "size": [0.25, 3.6, 0.25],
-      "at": [0, 0.35, 0],
-      "turn": [60, 0, 95],
-      "color": 0
+      "size": [0.18, 3.6, 0.18],
+      "at": [0.0, 0.5, 0.0],
+      "turn": [10.0, 0.0, 90.0],
+      "color": 3
     },
     {
       "type": "cylinder",
-      "size": [0.25, 3.6, 0.25],
-      "at": [0, 0.35, 0],
-      "turn": [90, 0, 95],
-      "color": 0
+      "size": [0.18, 3.6, 0.18],
+      "at": [0.0, 0.5, 0.0],
+      "turn": [55.0, 0.0, 94.474],
+      "color": 3
     },
     {
       "type": "cylinder",
-      "size": [0.25, 3.6, 0.25],
-      "at": [0, 0.35, 0],
-      "turn": [120, 0, 95],
-      "color": 0
+      "size": [0.18, 3.6, 0.18],
+      "at": [0.0, 0.5, 0.0],
+      "turn": [100.0, 0.0, 84.038],
+      "color": 3
     },
     {
       "type": "cylinder",
-      "size": [0.25, 3.6, 0.25],
-      "at": [0, 0.35, 0],
-      "turn": [150, 0, 95],
-      "color": 0
-    },
-    {
-      "type": "cylinder",
-      "size": [3.2, 0.5, 3.2],
-      "at": [0, 0.25, 0],
-      "turn": [0, 0, 0],
-      "color": 0
+      "size": [0.18, 3.6, 0.18],
+      "at": [0.0, 0.5, 0.0],
+      "turn": [145.0, 0.0, 93.471],
+      "color": 3
     },
     {
       "type": "sphere",
       "size": [0.6, 0.8, 0.6],
-      "at": [0, 0.6, 0],
-      "turn": [0, 0, 0],
+      "at": [0.0, 0.6, 0.0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 1
     },
     {
       "type": "sphere",
       "size": [0.6, 0.8, 0.6],
       "at": [0.5, 0.55, 0.3],
-      "turn": [0, 0, 20],
+      "turn": [0.0, 0.0, 20.0],
       "color": 1
     },
     {
       "type": "sphere",
       "size": [0.6, 0.8, 0.6],
       "at": [-0.4, 0.55, 0.4],
-      "turn": [0, 0, -20],
+      "turn": [0.0, 0.0, -20.0],
       "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.12, 0.1, 0.1],
+      "at": [0.12, 0.75, 0.29],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.12, 0.1, 0.1],
+      "at": [0.66, 0.68, 0.58],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
     }
   ],
   "blocksSight": false,
   "footprint": {
-    "rect": [3.61, 3.61]
+    "rect": [3.62, 3.62]
   },
   "height": 1.03,
   "solid": {
     "pieces": [
       {
         "type": "cylinder",
-        "size": [0.25, 3.6, 0.25],
-        "at": [0, 0.35, 0],
-        "turn": [0, 0, 95]
+        "at": [0.0, 0.2, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [3.0, 0.4, 3.0],
+        "taper": 1.1
       },
       {
         "type": "cylinder",
-        "size": [0.25, 3.6, 0.25],
-        "at": [0, 0.35, 0],
-        "turn": [30, 0, 95]
+        "at": [0.0, 0.42, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [2.4, 0.1, 2.4]
       },
       {
         "type": "cylinder",
-        "size": [0.25, 3.6, 0.25],
-        "at": [0, 0.35, 0],
-        "turn": [60, 0, 95]
+        "at": [0.0, 0.5, 0.0],
+        "turn": [10.0, 0.0, 90.0],
+        "size": [0.18, 3.6, 0.18]
       },
       {
         "type": "cylinder",
-        "size": [0.25, 3.6, 0.25],
-        "at": [0, 0.35, 0],
-        "turn": [90, 0, 95]
+        "at": [0.0, 0.5, 0.0],
+        "turn": [55.0, 0.0, 94.474],
+        "size": [0.18, 3.6, 0.18]
       },
       {
         "type": "cylinder",
-        "size": [0.25, 3.6, 0.25],
-        "at": [0, 0.35, 0],
-        "turn": [120, 0, 95]
+        "at": [0.0, 0.5, 0.0],
+        "turn": [100.0, 0.0, 84.038],
+        "size": [0.18, 3.6, 0.18]
       },
       {
         "type": "cylinder",
-        "size": [0.25, 3.6, 0.25],
-        "at": [0, 0.35, 0],
-        "turn": [150, 0, 95]
-      },
-      {
-        "type": "cylinder",
-        "size": [3.2, 0.5, 3.2],
-        "at": [0, 0.25, 0],
-        "turn": [0, 0, 0]
+        "at": [0.0, 0.5, 0.0],
+        "turn": [145.0, 0.0, 93.471],
+        "size": [0.18, 3.6, 0.18]
       },
       {
         "type": "sphere",
-        "size": [0.6, 0.8, 0.6],
-        "at": [0, 0.6, 0],
-        "turn": [0, 0, 0]
+        "at": [0.0, 0.6, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.6, 0.8, 0.6]
       },
       {
         "type": "sphere",
-        "size": [0.6, 0.8, 0.6],
         "at": [0.5, 0.55, 0.3],
-        "turn": [0, 0, 20]
+        "turn": [0.0, 0.0, 20.0],
+        "size": [0.6, 0.8, 0.6]
       },
       {
         "type": "sphere",
-        "size": [0.6, 0.8, 0.6],
         "at": [-0.4, 0.55, 0.4],
-        "turn": [0, 0, -20]
+        "turn": [0.0, 0.0, -20.0],
+        "size": [0.6, 0.8, 0.6]
+      },
+      {
+        "type": "sphere",
+        "at": [0.12, 0.75, 0.29],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.12, 0.1, 0.1]
+      },
+      {
+        "type": "sphere",
+        "at": [0.66, 0.68, 0.58],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.12, 0.1, 0.1]
       }
     ],
     "blocksSight": false

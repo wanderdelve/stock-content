@@ -1,92 +1,176 @@
 {
   "palette": [
     {
-      "color": "#4a4a4e",
+      "color": "#b07a30",
+      "param": true,
+      "name": "bronze"
+    },
+    {
+      "color": "#d8a830",
+      "param": true,
+      "name": "gold"
+    },
+    {
+      "color": "#ddd6ae",
+      "param": true,
+      "name": "cloth"
+    },
+    {
+      "color": "#4a4648",
       "param": false
     },
     {
-      "color": "#e8e0c8",
+      "color": "#ffc23a",
       "param": false
-    },
-    {
-      "color": "#ffd27a",
-      "param": false
-    },
-    {
-      "color": "#ffc23a"
-    },
-    {
-      "color": "#fff2b0"
     }
   ],
   "pieces": [
     {
       "type": "cylinder",
-      "size": [0.1, 2.4, 0.1],
-      "at": [0, 10.2, 0],
-      "turn": [0, 0, 0],
+      "size": [0.4, 0.1, 0.4],
+      "at": [0.0, 11.35, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 2.3, 0.1],
+      "at": [0.0, 10.2, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "tubes",
+      "size": [3.248, 0.508, 3.252],
+      "at": [0.0, 9.1, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAgBgAgAAFgBgBgAAFgBgBgAAFgBgBgAAFgAgCgAAFf_gBgAAFf_gBgAAFf_gBgAAFf_gAgAAFf_f_gAAFf_f_gAAFf_f_gAAFgAf-gAAFgBf_gAAFgBf_gAAFgBf_gAAFgBgAgAAF", "AAgQgAgAAHgOgAgGAHgLgAgLAHgGgAgOAHgAgAgQAHf6gAgOAHf1gAgLAHfygAgGAHfxgAgAAHfygAf6AHf1gAf1AHf6gAfyAHgAgAfxAHgGgAfyAHgLgAf1AHgOgAf6AHgQgAgAAH"],
+      "sides": 8
+    },
+    {
+      "type": "sphere",
+      "size": [0.45, 0.4, 0.45],
+      "at": [0.0, 9.07, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [3.1, 0.1, 0.1],
+      "at": [0.0, 9.07, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [3.1, 0.1, 0.1],
+      "at": [0.0, 9.07, 0.0],
+      "turn": [60.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [3.1, 0.1, 0.1],
+      "at": [0.0, 9.07, 0.0],
+      "turn": [120.0, 0.0, 0.0],
       "color": 0
     },
     {
       "type": "cylinder",
-      "size": [3.2, 0.15, 3.2],
-      "at": [0, 9.075, 0],
-      "turn": [0, 0, 0],
-      "color": 0
-    },
-    {
-      "type": "cylinder",
-      "size": [0.2, 0.5, 0.2],
-      "at": [1.5, 9.4, 0],
-      "turn": [0, 0, 0],
+      "size": [0.32, 0.12, 0.32],
+      "at": [1.5, 9.17, 0.0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 1
     },
     {
       "type": "cylinder",
-      "size": [0.2, 0.5, 0.2],
+      "size": [0.2, 0.46, 0.2],
+      "at": [1.5, 9.4, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "cylinder",
+      "size": [0.32, 0.12, 0.32],
+      "at": [0.75, 9.17, 1.299],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.2, 0.46, 0.2],
       "at": [0.75, 9.4, 1.299],
-      "turn": [0, 0, 0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "cylinder",
+      "size": [0.32, 0.12, 0.32],
+      "at": [-0.75, 9.17, 1.299],
+      "turn": [0.0, 0.0, 0.0],
       "color": 1
     },
     {
       "type": "cylinder",
-      "size": [0.2, 0.5, 0.2],
+      "size": [0.2, 0.46, 0.2],
       "at": [-0.75, 9.4, 1.299],
-      "turn": [0, 0, 0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "cylinder",
+      "size": [0.32, 0.12, 0.32],
+      "at": [-1.5, 9.17, 0.0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 1
     },
     {
       "type": "cylinder",
-      "size": [0.2, 0.5, 0.2],
-      "at": [-1.5, 9.4, 0],
-      "turn": [0, 0, 0],
+      "size": [0.2, 0.46, 0.2],
+      "at": [-1.5, 9.4, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "cylinder",
+      "size": [0.32, 0.12, 0.32],
+      "at": [-0.75, 9.17, -1.299],
+      "turn": [0.0, 0.0, 0.0],
       "color": 1
     },
     {
       "type": "cylinder",
-      "size": [0.2, 0.5, 0.2],
+      "size": [0.2, 0.46, 0.2],
       "at": [-0.75, 9.4, -1.299],
-      "turn": [0, 0, 0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "cylinder",
+      "size": [0.32, 0.12, 0.32],
+      "at": [0.75, 9.17, -1.299],
+      "turn": [0.0, 0.0, 0.0],
       "color": 1
     },
     {
       "type": "cylinder",
-      "size": [0.2, 0.5, 0.2],
+      "size": [0.2, 0.46, 0.2],
       "at": [0.75, 9.4, -1.299],
-      "turn": [0, 0, 0],
-      "color": 1
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
     },
     {
       "type": "flowingSurface",
       "size": [3.16, 0.37, 2.76],
-      "at": [0, 9.8, 0],
-      "turn": [0, 0, 0],
-      "color": 3,
+      "at": [0.0, 9.8, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4,
       "surface": "flame",
       "ramp": 4,
       "dissolve": {
-        "end": 0.5,
-        "edges": 0.6
+        "end": 0.55,
+        "edges": 0.7
       },
       "sway": {
         "reach": 0.03
@@ -95,8 +179,6 @@
       "tubes": ["AAgPf_gAAHgPf_gAAIgPgAgAAEgPgBgAADgPgCgAAA", "AAgPf_gAAFgPf_gAAGgPgAgAADgPgAgAACgPgBgAAA", "AAgPf_gAAFgPf_gAAFgPgAgAADgPgAgAACgPgAgAAA", "AAgIf_gNAHgHf_gNAIgHgAgNAEgHgBgNADgHgCgNAA", "AAgHf_gNAFgHf_gNAGgHgAgNADgHgAgNACgHgBgNAA", "AAgHf_gNAFgHf_gNAFgHgAgNADgHgAgNACgHgAgNAA", "AAf5f_gNAHf4f_gNAIf4gAgNAEf4gBgNADf4gCgNAA", "AAf4f_gNAFf4f_gNAGf4gAgNADf4gAgNACf4gBgNAA", "AAf5f_gNAFf5f_gNAFf5gAgNADf5gAgNACf5gAgNAA", "AAfxf_gAAHfxf_gAAIfxgAgAAEfxgBgAADfxgCgAAA", "AAfxf_gAAFfxf_gAAGfxgAgAADfxgAgAACfxgBgAAA", "AAfxf_gAAFfxf_gAAFfxgAgAADfxgAgAACfxgAgAAA", "AAf5f_fzAHf5f_fzAIf5gAfzAEf5gBfzADf5gCfzAA", "AAf4f_fzAFf4f_fzAGf4gAfzADf4gAfzACf4gBfzAA", "AAf5f_fzAFf5f_fzAFf5gAfzADf5gAfzACf5gAfzAA", "AAgIf_fzAHgIf_fzAIgIgAfzAEgIgBfzADgIgCfzAA", "AAgHf_fzAFgHf_fzAGgHgAfzADgHgAfzACgHgBfzAA", "AAgIf_fzAFgIf_fzAFgIgAfzADgIgAfzACgIgAfzAA"]
     }
   ],
-  "blocksSight": false,
-  "walkThrough": true,
   "light": {
     "color": "#ffad5c",
     "motion": "flicker",
@@ -111,8 +193,10 @@
       [0.75, 9.8, -1.3]
     ]
   },
+  "walkThrough": true,
+  "blocksSight": false,
   "footprint": {
-    "open": 1
+    "open": 1.0
   },
   "height": 11.4,
   "solid": {

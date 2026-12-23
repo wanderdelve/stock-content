@@ -2,100 +2,82 @@
   "palette": [
     {
       "color": "#b89a48",
-      "param": true,
-      "name": "brass"
-    },
-    {
-      "color": "#f0d8a0",
-      "param": true,
-      "name": "glass"
-    },
-    {
-      "color": "#ffb060",
       "param": false
     },
     {
-      "color": "#ffc23a"
+      "color": "#f0d8a0",
+      "param": false
     },
     {
-      "color": "#fff2b0"
+      "color": "#ffc23a",
+      "param": false
     }
   ],
   "pieces": [
     {
       "type": "box",
-      "size": [0.4, 1, 0.12],
-      "at": [0, 5.3, -0.57],
-      "turn": [0, 0, 0],
+      "size": [0.4, 1.0, 0.12],
+      "at": [0.0, 5.3, -0.57],
+      "turn": [0.0, 0.0, 0.0],
       "color": 0
     },
     {
-      "type": "box",
-      "size": [0.12, 0.12, 0.9],
-      "at": [0, 5.66, -0.12],
-      "turn": [0, 0, 0],
+      "type": "sphere",
+      "size": [0.4, 0.3, 0.12],
+      "at": [0.0, 5.85, -0.57],
+      "turn": [0.0, 0.0, 0.0],
       "color": 0
     },
     {
-      "type": "cylinder",
-      "size": [0.12, 0.3, 0.12],
-      "at": [0, 5.45, 0.33],
-      "turn": [0, 0, 0],
-      "color": 0
+      "type": "tubes",
+      "size": [0.13, 0.503, 0.738],
+      "at": [0.0, 5.5, -0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAgAgCf8AGgAgCf_AGgAf-gDAF"],
+      "sides": 8
     },
     {
       "type": "cylinder",
       "size": [0.6, 0.15, 0.6],
-      "at": [0, 5.225, 0.33],
-      "turn": [0, 0, 0],
+      "at": [0.0, 5.22, 0.33],
+      "turn": [0.0, 0.0, 0.0],
       "color": 0
     },
     {
-      "type": "cylinder",
-      "size": [0.1, 0.7, 0.1],
-      "at": [0.16793786053180504, 5.65, 0.497937860531805],
-      "turn": [0, 0, 0],
+      "type": "sphere",
+      "size": [0.36, 0.25, 0.36],
+      "at": [0.0, 5.38, 0.33],
+      "turn": [0.0, 0.0, 0.0],
       "color": 0
     },
     {
-      "type": "cylinder",
-      "size": [0.1, 0.7, 0.1],
-      "at": [-0.167937860531805, 5.65, 0.49793786053180505],
-      "turn": [0, 0, 0],
-      "color": 0
-    },
-    {
-      "type": "cylinder",
-      "size": [0.1, 0.7, 0.1],
-      "at": [-0.16793786053180507, 5.65, 0.162062139468195],
-      "turn": [0, 0, 0],
-      "color": 0
-    },
-    {
-      "type": "cylinder",
-      "size": [0.1, 0.7, 0.1],
-      "at": [0.16793786053180498, 5.65, 0.16206213946819495],
-      "turn": [0, 0, 0],
-      "color": 0
+      "type": "tubes",
+      "size": [0.487, 0.724, 0.487],
+      "at": [0.0, 5.7, 0.3],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAgCf8gCAEgCgAgCAEgCgDgCAE", "AAf-f8gCAEf-gAgCAEf-gDgCAE", "AAf-f8f_AEf-gAf-AEf-gDf_AE", "AAgCf8f_AEgCgAf-AEgCgDf_AE"],
+      "sides": 8
     },
     {
       "type": "cone",
       "size": [0.6, 0.3, 0.6],
-      "at": [0, 6.15, 0.33],
-      "turn": [0, 0, 0],
-      "color": 0
+      "at": [0.0, 6.15, 0.33],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
     },
     {
       "type": "flowingSurface",
       "size": [0.2, 0.45, 0.27],
-      "at": [0, 5.6, 0.3],
-      "turn": [0, 0, 0],
-      "color": 3,
+      "at": [0.0, 5.6, 0.3],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
       "surface": "flame",
       "ramp": 4,
       "dissolve": {
-        "end": 0.5,
-        "edges": 0.6
+        "end": 0.55,
+        "edges": 0.7
       },
       "sway": {
         "reach": 0.03
@@ -104,8 +86,6 @@
       "tubes": ["AAgAf-gAAHgAf_gAAIgAgAgAAEgAgAgAADgAgBgAAA", "AAgAf-gAAFgAf_gAAGgAf_gAADgAgAgAACgAgAgAAA", "AAgAf-gBAFgAf-gBAGgAf_gAADgAf_gAACgAgAgAAA", "AAgAf-gAAIgAf_gAAKgAgAgAAFgAgBgAADgAgCgAAA", "AAgAf-gBAGgAf_gAAHgAf_gAAEgAgAgAACgAgBgAAA", "AAgAf-gBAGgAf_gBAHgAf_gBAEgAgAgAACgAgAgBAA"]
     }
   ],
-  "blocksSight": false,
-  "walkThrough": true,
   "light": {
     "color": "#ffb86b",
     "motion": "steady",
@@ -113,8 +93,10 @@
     "strength": 1,
     "at": [0, 5.5, 0.33]
   },
+  "walkThrough": true,
+  "blocksSight": false,
   "footprint": {
-    "open": 0.7
+    "open": 1.0
   },
   "height": 6.3,
   "solid": {

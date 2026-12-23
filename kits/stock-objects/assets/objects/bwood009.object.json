@@ -1,76 +1,119 @@
 {
   "palette": [
     {
-      "color": "#5a4430",
+      "color": "#7a5430",
       "param": true,
       "name": "bark"
     },
     {
-      "color": "#2e241a",
+      "color": "#5f8a3a",
       "param": true,
-      "name": "hollow"
+      "name": "leaves"
     },
     {
-      "color": "#5f7f3a",
+      "color": "#c9ad78",
       "param": true,
-      "name": "moss"
+      "name": "pale wood"
+    },
+    {
+      "color": "#a8c46a",
+      "param": false
     }
   ],
   "pieces": [
     {
       "type": "cylinder",
-      "size": [3.6, 12, 3.6],
-      "at": [0, 1.7, 0],
-      "turn": [0, 0, 90],
+      "size": [3.6, 12.0, 3.6],
+      "at": [0.0, 1.7, 0.0],
+      "turn": [0.0, 0.0, 90.0],
       "color": 0,
       "tile": {
-        "image": "bithtch0",
-        "every": 2,
-        "jitter": 0.2
+        "image": "bigrain0",
+        "every": 2.0,
+        "jitter": 0.12
       }
     },
     {
       "type": "cylinder",
-      "size": [2.6, 13, 2.6],
-      "at": [0, 1.8, 0],
-      "turn": [0, 0, 90],
-      "color": 1,
+      "size": [3.7, 0.3, 3.7],
+      "at": [-5.9, 1.7, 0.0],
+      "turn": [0.0, 0.0, 90.0],
+      "color": 2
+    },
+    {
+      "type": "cylinder",
+      "size": [3.7, 0.3, 3.7],
+      "at": [5.9, 1.7, 0.0],
+      "turn": [0.0, 0.0, 90.0],
+      "color": 2
+    },
+    {
+      "type": "cylinder",
+      "size": [2.6, 13.0, 2.6],
+      "at": [0.0, 1.8, 0.0],
+      "turn": [0.0, 0.0, 90.0],
+      "color": 0,
       "cut": true
     },
     {
       "type": "sphere",
-      "size": [5, 0.8, 2.4],
-      "at": [-1.5, 3.3, 0],
-      "turn": [0, 0, 0],
-      "color": 2
+      "size": [5.0, 0.8, 2.4],
+      "at": [-1.5, 3.3, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [2.2, 0.6, 1.6],
+      "at": [3.0, 3.3, 0.3],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
     }
   ],
   "size": [0.9, 1.1],
   "colorVary": 0.1,
   "footprint": {
-    "rect": [12, 3.6]
+    "rect": [12.1, 3.7]
   },
   "height": 3.7,
   "solid": {
     "pieces": [
       {
         "type": "cylinder",
-        "size": [3.6, 12, 3.6],
-        "at": [0, 1.7, 0],
-        "turn": [0, 0, 90]
+        "at": [0.0, 1.7, 0.0],
+        "turn": [0.0, 0.0, 90.0],
+        "size": [3.6, 12.0, 3.6]
       },
       {
         "type": "cylinder",
-        "size": [2.6, 13, 2.6],
-        "at": [0, 1.8, 0],
-        "turn": [0, 0, 90],
+        "at": [-5.9, 1.7, 0.0],
+        "turn": [0.0, 0.0, 90.0],
+        "size": [3.7, 0.3, 3.7]
+      },
+      {
+        "type": "cylinder",
+        "at": [5.9, 1.7, 0.0],
+        "turn": [0.0, 0.0, 90.0],
+        "size": [3.7, 0.3, 3.7]
+      },
+      {
+        "type": "cylinder",
+        "at": [0.0, 1.8, 0.0],
+        "turn": [0.0, 0.0, 90.0],
+        "size": [2.6, 13.0, 2.6],
         "cut": true
       },
       {
         "type": "sphere",
-        "size": [5, 0.8, 2.4],
-        "at": [-1.5, 3.3, 0],
-        "turn": [0, 0, 0]
+        "at": [-1.5, 3.3, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [5.0, 0.8, 2.4]
+      },
+      {
+        "type": "sphere",
+        "at": [3.0, 3.3, 0.3],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [2.2, 0.6, 1.6]
       }
     ]
   }

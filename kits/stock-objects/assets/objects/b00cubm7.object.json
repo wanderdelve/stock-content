@@ -1,52 +1,68 @@
 {
   "palette": [
     {
-      "color": "#4a4a4e",
+      "color": "#aaa49c",
       "param": true,
-      "name": "iron"
+      "name": "worn iron"
     },
     {
-      "color": "#8a6a44",
+      "color": "#b8742f",
       "param": true,
       "name": "wood"
+    },
+    {
+      "color": "#b8bcc4",
+      "param": true,
+      "name": "steel"
+    },
+    {
+      "color": "#4a4648",
+      "param": false
     }
   ],
   "pieces": [
     {
       "type": "cylinder",
-      "size": [0.1, 2.4, 0.1],
-      "at": [0, 0.1, -0.2],
-      "turn": [0, 0, 90],
+      "size": [0.12, 2.4, 0.12],
+      "at": [0.0, 0.08, -0.2],
+      "turn": [0.0, 0.0, 90.0],
       "color": 0
     },
     {
       "type": "cylinder",
-      "size": [0.1, 2.4, 0.1],
-      "at": [0, 0.1, 0.1],
-      "turn": [10, 0, 90],
+      "size": [0.12, 2.4, 0.12],
+      "at": [0.0, 0.08, 0.1],
+      "turn": [10.0, 0.0, 90.0],
       "color": 0
     },
     {
+      "type": "sphere",
+      "size": [0.25, 0.2, 0.25],
+      "at": [0.05, 0.1, -0.05],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
       "type": "cylinder",
-      "size": [0.16, 1.8, 0.16],
-      "at": [0, 0.1, 0.7],
-      "turn": [0, 0, 90],
+      "size": [0.18, 1.8, 0.18],
+      "at": [0.0, 0.1, 0.7],
+      "turn": [0.0, 0.0, 90.0],
       "color": 1
     },
     {
       "type": "box",
-      "size": [0.5, 0.3, 0.3],
-      "at": [0.9, 0.15, 0.7],
-      "turn": [0, 0, 0],
-      "color": 0
+      "size": [0.5, 0.32, 0.32],
+      "at": [0.9, 0.16, 0.7],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
     }
   ],
-  "blocksSight": false,
   "walkThrough": true,
+  "blocksSight": false,
   "footprint": {
-    "open": 1.43
+    "open": 1.0
   },
-  "height": 0.3,
+  "height": 0.32,
   "solid": {
     "pieces": [],
     "walkThrough": true,

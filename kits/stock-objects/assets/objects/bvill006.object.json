@@ -1,26 +1,43 @@
 {
   "palette": [
     {
-      "color": "#b8a47c",
+      "color": "#dcb474",
       "param": true,
-      "name": "cloth"
+      "name": "canvas"
+    },
+    {
+      "color": "#c8a860",
+      "param": true,
+      "name": "rope"
     }
   ],
   "pieces": [
     {
       "type": "sphere",
-      "size": [1.6, 2, 1.4],
-      "at": [0, 1, 0],
-      "turn": [0, 0, 0],
-      "color": 0
+      "size": [1.6, 2.0, 1.4],
+      "at": [0.0, 1.0, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tile": {
+        "image": "biburlp0",
+        "every": 1.0,
+        "jitter": 0.12
+      }
     },
     {
       "type": "cylinder",
       "size": [0.5, 0.45, 0.5],
-      "at": [0, 2.05, 0],
-      "turn": [0, 0, 0],
+      "at": [0.0, 2.05, 0.0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 0,
       "taper": 0.6
+    },
+    {
+      "type": "cylinder",
+      "size": [0.42, 0.12, 0.42],
+      "at": [0.0, 1.95, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
     }
   ],
   "footprint": {
@@ -31,16 +48,22 @@
     "pieces": [
       {
         "type": "sphere",
-        "size": [1.6, 2, 1.4],
-        "at": [0, 1, 0],
-        "turn": [0, 0, 0]
+        "at": [0.0, 1.0, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [1.6, 2.0, 1.4]
       },
       {
         "type": "cylinder",
+        "at": [0.0, 2.05, 0.0],
+        "turn": [0.0, 0.0, 0.0],
         "size": [0.5, 0.45, 0.5],
-        "at": [0, 2.05, 0],
-        "turn": [0, 0, 0],
         "taper": 0.6
+      },
+      {
+        "type": "cylinder",
+        "at": [0.0, 1.95, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.42, 0.12, 0.42]
       }
     ]
   }

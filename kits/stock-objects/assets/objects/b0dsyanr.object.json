@@ -2,51 +2,94 @@
   "palette": [
     {
       "color": "#4a4030",
-      "param": true,
-      "name": "mud"
+      "param": false
     },
     {
       "color": "#6a7a38",
+      "param": false
+    },
+    {
+      "color": "#24414f",
       "param": true,
-      "name": "bog"
+      "name": "water"
+    },
+    {
+      "color": "#6a7e34",
+      "param": true,
+      "name": "moss"
     }
   ],
   "pieces": [
     {
       "type": "sphere",
-      "size": [4.903, 0.811, 5.821],
-      "at": [0, 0, 0],
-      "turn": [0, 0, 0],
+      "size": [4.9, 0.81, 5.82],
+      "at": [0.0, 0.0, 0.0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 0
     },
     {
       "type": "sphere",
-      "size": [3.143, 0.3, 3.825],
-      "at": [0, 0.621, 0],
-      "turn": [0, 0, 0],
+      "size": [2.94, 0.3, 3.201],
+      "at": [0.0, 0.325, 0.0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [1.715, 0.3, 1.455],
+      "at": [0.98, 0.203, 1.455],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [1.47, 0.1, 1.47],
+      "at": [-0.959, 0.04, 2.883],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "tubes",
+      "size": [0.637, 0.538, 0.637],
+      "at": [0.6, 0.4, -1.7],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3,
+      "tubes": ["AAgAf-gAAEgDgDgAAC", "AAgAf-gAAEgBgDgDAC", "AAgAf-gAAEf9gDgBAC", "AAgAf-gAAEf9gDf-AC", "AAgAf-gAAEgBgDf9AC"],
+      "sides": 8
     }
   ],
   "blocksSight": false,
   "size": [0.9, 1.1],
   "colorVary": 0.1,
   "footprint": {
-    "rect": [4.9, 5.82]
+    "rect": [4.9, 7.24]
   },
-  "height": 0.77,
+  "height": 0.67,
   "solid": {
     "pieces": [
       {
         "type": "sphere",
-        "size": [4.903, 0.811, 5.821],
-        "at": [0, 0, 0],
-        "turn": [0, 0, 0]
+        "at": [0.0, 0.0, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [4.9, 0.81, 5.82]
       },
       {
         "type": "sphere",
-        "size": [3.143, 0.3, 3.825],
-        "at": [0, 0.621, 0],
-        "turn": [0, 0, 0]
+        "at": [0.0, 0.325, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [2.94, 0.3, 3.201]
+      },
+      {
+        "type": "sphere",
+        "at": [0.98, 0.203, 1.455],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [1.715, 0.3, 1.455]
+      },
+      {
+        "type": "cylinder",
+        "at": [-0.959, 0.04, 2.883],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [1.47, 0.1, 1.47]
       }
     ],
     "blocksSight": false

@@ -1,13 +1,14 @@
 {
   "palette": [
     {
-      "color": "#2a2624",
+      "color": "#4a3c32",
       "param": true,
-      "name": "wood"
+      "name": "char"
     },
     {
-      "color": "#4a443e",
-      "param": false
+      "color": "#9a948c",
+      "param": true,
+      "name": "ash"
     },
     {
       "color": "#1c1817",
@@ -62,36 +63,84 @@
     {
       "type": "box",
       "size": [1.68, 0.14, 0.18],
-      "at": [0, 4.43, 0],
-      "turn": [0, 0, 0],
-      "color": 0
+      "at": [0.0, 4.43, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tile": {
+        "image": "bigrain0",
+        "every": 1.0,
+        "jitter": 0.12
+      }
     },
     {
       "type": "box",
       "size": [1.68, 0.14, 0.18],
-      "at": [0, 6.37, 0],
-      "turn": [0, 0, 0],
-      "color": 0
+      "at": [0.0, 6.37, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tile": {
+        "image": "bigrain0",
+        "every": 1.0,
+        "jitter": 0.12
+      }
     },
     {
       "type": "box",
       "size": [0.14, 1.8, 0.18],
-      "at": [-0.77, 5.4, 0],
-      "turn": [0, 0, 0],
-      "color": 0
+      "at": [-0.77, 5.4, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tile": {
+        "image": "bigrain0",
+        "every": 1.0,
+        "jitter": 0.12
+      }
     },
     {
       "type": "box",
       "size": [0.14, 1.8, 0.18],
-      "at": [0.77, 5.4, 0],
-      "turn": [0, 0, 0],
+      "at": [0.77, 5.4, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tile": {
+        "image": "bigrain0",
+        "every": 1.0,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 1.54, 0.1],
+      "at": [0.0, 4.43, 0.09],
+      "turn": [0.0, 0.0, 90.0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 1.54, 0.1],
+      "at": [0.0, 6.37, 0.09],
+      "turn": [0.0, 0.0, 90.0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 1.94, 0.1],
+      "at": [-0.77, 5.4, 0.09],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 1.94, 0.1],
+      "at": [0.77, 5.4, 0.09],
+      "turn": [0.0, 0.0, 0.0],
       "color": 0
     },
     {
       "type": "box",
       "size": [1.4, 1.8, 0.1],
-      "at": [0, 5.4, -0.04],
-      "turn": [0, 0, 0],
+      "at": [0.0, 5.4, -0.04],
+      "turn": [0.0, 0.0, 0.0],
       "color": 2,
       "decals": [
         {
@@ -104,10 +153,10 @@
       ]
     }
   ],
-  "blocksSight": false,
   "walkThrough": true,
+  "blocksSight": false,
   "footprint": {
-    "open": 0.84
+    "open": 1.0
   },
   "height": 6.44,
   "solid": {

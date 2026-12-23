@@ -1,61 +1,28 @@
 {
   "palette": [
     {
-      "color": "#b8a878",
+      "color": "#c8a860",
       "param": true,
       "name": "rope"
     }
   ],
   "pieces": [
     {
-      "type": "cylinder",
-      "size": [2.2, 0.25, 2.2],
-      "at": [0, 0.125, 0],
-      "turn": [0, 0, 0],
-      "color": 0
-    },
-    {
-      "type": "cylinder",
-      "size": [2.05, 0.25, 2.05],
-      "at": [0, 0.345, 0],
-      "turn": [0, 0, 0],
-      "color": 0
-    },
-    {
-      "type": "cylinder",
-      "size": [1.9, 0.25, 1.9],
-      "at": [0, 0.565, 0],
-      "turn": [0, 0, 0],
-      "color": 0
-    },
-    {
-      "type": "cylinder",
-      "size": [1.75, 0.25, 1.75],
-      "at": [0, 0.785, 0],
-      "turn": [0, 0, 0],
-      "color": 0
-    },
-    {
-      "type": "cylinder",
-      "size": [1.6, 0.25, 1.6],
-      "at": [0, 1.005, 0],
-      "turn": [0, 0, 0],
-      "color": 0
-    },
-    {
-      "type": "cylinder",
-      "size": [1.45, 0.25, 1.45],
-      "at": [0, 1.225, 0],
-      "turn": [0, 0, 0],
-      "color": 0
+      "type": "tubes",
+      "size": [2.125, 1.408, 2.23],
+      "at": [0.0, 0.7, -0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAgDf7f2APgCf7f4APgGf7f6APgJf7f9APgJf7gBAPgIf7gFAPgGf7gIAPgCf7gKAPf-f7gKAPf6f8gIAPf4f8gFAPf3f8gBAPf4f8f9APf6f8f6APf-f8f4APgCf8f4APgGf8f6APgIf9f9APgJf9gBAPgIf9gFAPgFf9gIAPgCf9gJAPf-f9gJAPf7f9gIAPf4f-gFAPf4f-gBAPf4f-f9APf7f-f6APf-f-f5APgCf-f5APgFf-f7APgHf-f-APgIf_gBAPgHf_gFAPgFf_gHAPgCf_gJAPf-f_gJAPf7f_gHAPf5f_gEAPf4gAgBAPf5gAf-APf7gAf7APf-gAf6APgCgAf6APgFgAf7APgHgAf-APgHgAgBAPgHgBgEAPgFgBgHAPgCgBgIAPf-gBgIAPf7gBgHAPf5gBgEAPf5gBgBAPf6gCf-APf8gCf7APf-gCf6APgCgCf6APgEgCf8APgGgCf-APgHgCgBAPgGgCgEAPgEgDgGAPgBgDgIAPf-gDgIAPf8gDgGAPf6gDgEAPf5gDgBAPf6gDf-APf8gDf8APf_gEf7APgBgEf7APgEgEf8APgGgEf-APgGgEgBAPgGgEgEAPgEgEgGAPgBgFgHAPf_gFgHAPf8gFgGAPf7gFgEAPf6gFgBAPf7gFf-APf8gFf8APf_gFf7APgBgGf7AP"],
+      "sides": 8
     }
   ],
-  "blocksSight": false,
   "walkThrough": true,
+  "blocksSight": false,
   "footprint": {
-    "open": 1.56
+    "open": 1.0
   },
-  "height": 1.35,
+  "height": 1.4,
   "solid": {
     "pieces": [],
     "walkThrough": true,

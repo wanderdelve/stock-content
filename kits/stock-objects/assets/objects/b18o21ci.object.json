@@ -1,80 +1,87 @@
 {
   "palette": [
     {
-      "color": "#8a6a44",
+      "color": "#9a4a1e",
       "param": true,
-      "name": "wood"
+      "name": "red wood"
     },
     {
-      "color": "#4a4a4e",
+      "color": "#7fa8b8",
       "param": true,
-      "name": "iron"
+      "name": "clear water"
     },
     {
-      "color": "#3a5a6a",
+      "color": "#aaa49c",
       "param": true,
-      "name": "water"
+      "name": "worn iron"
     }
   ],
   "pieces": [
     {
       "type": "cylinder",
       "size": [2.6, 1.8, 2.6],
-      "at": [0, 0.9, 0],
-      "turn": [0, 0, 0],
-      "color": 0
+      "at": [0.0, 0.9, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tile": {
+        "image": "bigrain0",
+        "every": 1.5,
+        "jitter": 0.12
+      }
     },
     {
       "type": "cylinder",
-      "size": [2.7, 0.15, 2.7],
-      "at": [0, 0.375, 0],
-      "turn": [0, 0, 0],
-      "color": 1
+      "size": [2.2, 0.5, 2.2],
+      "at": [0.0, 1.7, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "cut": true
     },
     {
       "type": "cylinder",
-      "size": [2.7, 0.15, 2.7],
-      "at": [0, 1.475, 0],
-      "turn": [0, 0, 0],
-      "color": 1
+      "size": [2.7, 0.2, 2.7],
+      "at": [0.0, 0.38, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
     },
     {
       "type": "cylinder",
-      "size": [2.3, 0.1, 2.3],
-      "at": [0, 1.8, 0],
-      "turn": [0, 0, 0],
+      "size": [2.7, 0.2, 2.7],
+      "at": [0.0, 1.48, 0.0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 2
     }
   ],
   "footprint": {
     "rect": [2.7, 2.7]
   },
-  "height": 1.85,
+  "height": 1.8,
   "solid": {
     "pieces": [
       {
         "type": "cylinder",
-        "size": [2.6, 1.8, 2.6],
-        "at": [0, 0.9, 0],
-        "turn": [0, 0, 0]
+        "at": [0.0, 0.9, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [2.6, 1.8, 2.6]
       },
       {
         "type": "cylinder",
-        "size": [2.7, 0.15, 2.7],
-        "at": [0, 0.375, 0],
-        "turn": [0, 0, 0]
+        "at": [0.0, 1.7, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [2.2, 0.5, 2.2],
+        "cut": true
       },
       {
         "type": "cylinder",
-        "size": [2.7, 0.15, 2.7],
-        "at": [0, 1.475, 0],
-        "turn": [0, 0, 0]
+        "at": [0.0, 0.38, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [2.7, 0.2, 2.7]
       },
       {
         "type": "cylinder",
-        "size": [2.3, 0.1, 2.3],
-        "at": [0, 1.8, 0],
-        "turn": [0, 0, 0]
+        "at": [0.0, 1.48, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [2.7, 0.2, 2.7]
       }
     ]
   }

@@ -1,36 +1,65 @@
 {
   "palette": [
     {
-      "color": "#c8a848",
+      "color": "#d8a830",
       "param": true,
       "name": "gold"
+    },
+    {
+      "color": "#b07a30",
+      "param": true,
+      "name": "bronze"
+    },
+    {
+      "color": "#ffe070",
+      "param": true,
+      "name": "glow"
     }
   ],
   "pieces": [
     {
       "type": "cylinder",
       "size": [0.1, 3.5, 0.1],
-      "at": [0, 8.75, 0],
-      "turn": [0, 0, 0],
+      "at": [0.0, 8.75, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.3, 0.12, 0.3],
+      "at": [0.0, 7.45, 0.0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 0
     },
     {
       "type": "sphere",
-      "size": [1, 0.9, 1],
-      "at": [0, 6.6, 0],
-      "turn": [0, 0, 0],
+      "size": [1.0, 0.8, 1.0],
+      "at": [0.0, 6.55, 0.0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 0
     },
     {
+      "type": "cylinder",
+      "size": [1.02, 0.15, 1.02],
+      "at": [0.0, 6.9, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
       "type": "cone",
-      "size": [0.7, 0.5, 0.7],
-      "at": [0, 7.15, 0],
-      "turn": [0, 0, 0],
+      "size": [0.8, 0.5, 0.8],
+      "at": [0.0, 7.18, 0.0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.25, 0.25, 0.25],
+      "at": [0.0, 6.12, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
     }
   ],
-  "blocksSight": false,
-  "walkThrough": true,
   "light": {
     "color": "#ff9447",
     "motion": "flicker",
@@ -38,8 +67,10 @@
     "strength": 0.6,
     "at": [0, 6.9, 0]
   },
+  "walkThrough": true,
+  "blocksSight": false,
   "footprint": {
-    "open": 0.71
+    "open": 1.0
   },
   "height": 10.5,
   "solid": {

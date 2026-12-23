@@ -1,122 +1,94 @@
 {
   "palette": [
     {
-      "color": "#b8a878",
+      "color": "#c8a860",
       "param": true,
       "name": "rope"
     },
     {
-      "color": "#5c4630",
+      "color": "#6b4220",
       "param": true,
-      "name": "wood"
+      "name": "dark wood"
+    },
+    {
+      "color": "#4a3c32",
+      "param": true,
+      "name": "char"
     }
   ],
   "pieces": [
     {
       "type": "box",
-      "size": [13, 0.5, 0.6],
-      "at": [0, 0.25, 0],
-      "turn": [0, 0, 0],
+      "size": [13.0, 0.5, 0.6],
+      "at": [0.0, 0.25, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tile": {
+        "image": "bigrain0",
+        "every": 1.0,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "tubes",
+      "size": [7.194, 20.836, 20.141],
+      "at": [0.0, 11.7, -10.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "tubes": ["AAfdeYhkAJf2hnecAJ", "AAfveYhkAJf7hnecAJ", "AAgAeYhkAJgAhnecAJ", "AAgSeYhkAJgFhnecAJ", "AAgjeYhkAJgLhnecAJ"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [6.4, 17.008, 16.408],
+      "at": [0.0, 12.1, -10.5],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAfgeshSAFggeshSAF", "AAfjfEg6AFgdfEg6AF", "AAfmfcgjAFgafcgjAF", "AAfof0gMAFgYf0gMAF", "AAfrgMf1AFgVgMf1AF", "AAfugkfdAFgSgkfdAF", "AAfxg8fGAFgPg8fGAF", "AAf0hVevAFgMhVevAF"],
+      "sides": 8
+    },
+    {
+      "type": "cylinder",
+      "size": [0.5, 0.2, 0.5],
+      "at": [-3.5, 1.0, 0.0],
+      "turn": [0.0, 90.0, 0.0],
       "color": 1
     },
     {
-      "type": "box",
-      "size": [0.2, 29.787, 0.2],
-      "at": [-3.5, 11.25, -10],
-      "turn": [0, -42.93, -9.663],
-      "color": 0
+      "type": "cylinder",
+      "size": [0.5, 0.2, 0.5],
+      "at": [-1.75, 1.0, 0.0],
+      "turn": [0.0, 90.0, 0.0],
+      "color": 1
     },
     {
-      "type": "box",
-      "size": [0.2, 29.47, 0.2],
-      "at": [-1.75, 11.25, -10],
-      "turn": [0, -42.93, -4.866],
-      "color": 0
+      "type": "cylinder",
+      "size": [0.5, 0.2, 0.5],
+      "at": [0.0, 1.0, 0.0],
+      "turn": [0.0, 90.0, 0.0],
+      "color": 1
     },
     {
-      "type": "box",
-      "size": [0.2, 29.364, 0.2],
-      "at": [0, 11.25, -10],
-      "turn": [0, -42.93, 0],
-      "color": 0
+      "type": "cylinder",
+      "size": [0.5, 0.2, 0.5],
+      "at": [1.75, 1.0, 0.0],
+      "turn": [0.0, 90.0, 0.0],
+      "color": 1
     },
     {
-      "type": "box",
-      "size": [0.2, 29.47, 0.2],
-      "at": [1.75, 11.25, -10],
-      "turn": [0, -42.93, 4.866],
-      "color": 0
-    },
-    {
-      "type": "box",
-      "size": [0.2, 29.787, 0.2],
-      "at": [3.5, 11.25, -10],
-      "turn": [0, -42.93, 9.663],
-      "color": 0
-    },
-    {
-      "type": "box",
-      "size": [10.864, 0.1, 0.1],
-      "at": [0, 2.55, -2.273],
-      "turn": [0, 0, 0],
-      "color": 0
-    },
-    {
-      "type": "box",
-      "size": [9.727, 0.1, 0.1],
-      "at": [0, 5.05, -4.545],
-      "turn": [0, 0, 0],
-      "color": 0
-    },
-    {
-      "type": "box",
-      "size": [8.591, 0.1, 0.1],
-      "at": [0, 7.55, -6.818],
-      "turn": [0, 0, 0],
-      "color": 0
-    },
-    {
-      "type": "box",
-      "size": [7.455, 0.1, 0.1],
-      "at": [0, 10.05, -9.091],
-      "turn": [0, 0, 0],
-      "color": 0
-    },
-    {
-      "type": "box",
-      "size": [6.318, 0.1, 0.1],
-      "at": [0, 12.55, -11.364],
-      "turn": [0, 0, 0],
-      "color": 0
-    },
-    {
-      "type": "box",
-      "size": [5.182, 0.1, 0.1],
-      "at": [0, 15.05, -13.636],
-      "turn": [0, 0, 0],
-      "color": 0
-    },
-    {
-      "type": "box",
-      "size": [4.045, 0.1, 0.1],
-      "at": [0, 17.55, -15.909],
-      "turn": [0, 0, 0],
-      "color": 0
-    },
-    {
-      "type": "box",
-      "size": [2.909, 0.1, 0.1],
-      "at": [0, 20.05, -18.182],
-      "turn": [0, 0, 0],
-      "color": 0
+      "type": "cylinder",
+      "size": [0.5, 0.2, 0.5],
+      "at": [3.5, 1.0, 0.0],
+      "turn": [0.0, 90.0, 0.0],
+      "color": 1
     }
   ],
-  "blocksSight": false,
   "walkThrough": true,
+  "blocksSight": false,
   "footprint": {
-    "open": 20.11
+    "open": 1.0
   },
-  "height": 22.08,
+  "height": 22.12,
   "solid": {
     "pieces": [],
     "walkThrough": true,

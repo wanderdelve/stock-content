@@ -2,50 +2,79 @@
   "palette": [
     {
       "color": "#4a7a48",
-      "param": true,
-      "name": "cactus"
+      "param": false
     },
     {
       "color": "#d85060",
+      "param": false
+    },
+    {
+      "color": "#d8a830",
       "param": true,
-      "name": "flowers"
+      "name": "gold"
+    },
+    {
+      "color": "#3a6438",
+      "param": false
     }
   ],
   "pieces": [
     {
       "type": "sphere",
-      "size": [1.254, 1.379, 1.254],
-      "at": [-0.261, 0.564, -1.01],
-      "turn": [0, 0, 0],
+      "size": [1.25, 1.38, 1.25],
+      "at": [-0.26, 0.56, -1.01],
+      "turn": [0.0, 0.0, 0.0],
       "color": 0
     },
     {
       "type": "sphere",
-      "size": [0.376, 0.188, 0.376],
-      "at": [-0.261, 1.254, -1.01],
-      "turn": [0, 0, 0],
+      "size": [0.4, 0.188, 0.4],
+      "at": [-0.26, 1.25, -1.01],
+      "turn": [0.0, 0.0, 0.0],
       "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.15, 0.125, 0.15],
+      "at": [-0.26, 1.3, -1.01],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "tubes",
+      "size": [1.408, 1.098, 1.308],
+      "at": [-0.3, 0.7, -1.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3,
+      "tubes": ["AAgGf7gAAFgGf8gAAFgHf-gAAFgGgAgAAFgGgCgAAFgFgEgAAFgDgFgAAFgBgFgAAF", "AAgFf7gCAFgGf8gDAFgGf-gDAFgGgAgDAFgFgCgDAFgEgEgCAFgDgFgBAFgBgFgAAF", "AAgDf7gEAFgDf8gFAFgEf-gFAFgDgAgFAFgDgCgFAFgDgEgEAFgCgFgCAFgBgFgBAF", "AAgAf7gFAFgAf8gGAFgAf-gGAFgAgAgGAFgAgCgFAFgAgEgEAFgAgFgDAFgAgFgBAF", "AAf-f7gEAFf9f8gFAFf9f-gFAFf9gAgFAFf-gCgFAFf-gEgEAFf_gFgCAFgAgFgBAF", "AAf8f7gCAFf7f8gDAFf7f-gDAFf7gAgDAFf8gCgDAFf9gEgCAFf-gFgBAFf_gFgAAF", "AAf7f7gAAFf6f8gAAFf6f-gAAFf6gAgAAFf7gCgAAFf8gEgAAFf-gFgAAFf_gFgAAF", "AAf8f7f9AFf7f8f9AFf7f-f9AFf7gAf9AFf8gCf9AFf9gEf-AFf-gFf_AFf_gFf_AF", "AAf-f7f7AFf9f8f7AFf9f-f6AFf9gAf7AFf-gCf7AFf-gEf8AFf_gFf-AFgAgFf_AF", "AAgAf7f7AFgAf8f6AFgAf-f6AFgAgAf6AFgAgCf7AFgAgEf8AFgAgFf9AFgAgFf_AF", "AAgDf7f7AFgDf8f7AFgEf-f6AFgDgAf7AFgDgCf7AFgDgEf8AFgCgFf-AFgBgFf_AF", "AAgFf7f9AFgGf8f9AFgGf-f9AFgGgAf9AFgFgCf9AFgEgEf-AFgDgFf_AFgBgFf_AF"],
+      "sides": 8
     }
   ],
   "size": [0.9, 1.1],
   "colorVary": 0.1,
   "footprint": {
-    "rect": [1.78, 3.27]
+    "rect": [1.91, 3.31]
   },
-  "height": 1.35,
+  "height": 1.36,
   "solid": {
     "pieces": [
       {
         "type": "sphere",
-        "size": [1.254, 1.379, 1.254],
-        "at": [-0.261, 0.564, -1.01],
-        "turn": [0, 0, 0]
+        "at": [-0.26, 0.56, -1.01],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [1.25, 1.38, 1.25]
       },
       {
         "type": "sphere",
-        "size": [0.376, 0.188, 0.376],
-        "at": [-0.261, 1.254, -1.01],
-        "turn": [0, 0, 0]
+        "at": [-0.26, 1.25, -1.01],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.4, 0.188, 0.4]
+      },
+      {
+        "type": "sphere",
+        "at": [-0.26, 1.3, -1.01],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.15, 0.125, 0.15]
       }
     ]
   }

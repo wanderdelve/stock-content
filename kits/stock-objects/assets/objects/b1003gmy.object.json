@@ -2,39 +2,47 @@
   "palette": [
     {
       "color": "#4f7f8f",
-      "param": true,
-      "name": "water"
+      "name": "water",
+      "param": true
     },
     {
       "color": "#eef3f2",
-      "param": true,
-      "name": "foam"
+      "name": "foam",
+      "param": true
     },
     {
       "color": "#6f6a62",
+      "name": "rock",
+      "param": true
+    },
+    {
+      "color": "#55514b",
+      "param": false
+    },
+    {
+      "color": "#6a7e34",
       "param": true,
-      "name": "rock"
+      "name": "moss"
     }
   ],
   "pieces": [
     {
       "type": "flowingSurface",
-      "size": [13.1, 30, 9.6],
-      "at": [0, 15, -4.8],
-      "turn": [0, 0, 0],
+      "size": [13.1, 30.0, 9.6],
+      "at": [0.0, 15.0, -4.8],
+      "turn": [0.0, 0.0, 0.0],
       "color": 0,
-      "surface": "water",
-      "ripple": 0.22,
       "over": {
-        "surface": "whitewater",
         "color": 1,
         "edges": 0.55,
         "end": 0.7,
         "fast": 0.45,
-        "sharp": 0.45
+        "sharp": 0.45,
+        "surface": "whitewater"
       },
-      "speed": 6,
       "quicken": 4.016632088371218,
+      "ripple": 0.22,
+      "speed": 6,
       "strips": [
         [
           [0, 15, -3.4, 10.5],
@@ -58,73 +66,189 @@
           [0, -8, 2.3, 9.6],
           [0, -15, 3.4, 9.8]
         ]
-      ]
-    },
-    {
-      "type": "box",
-      "size": [14.7, 2, 4],
-      "at": [0, 29, -10.216],
-      "turn": [0, 0, 0],
-      "color": 2
+      ],
+      "surface": "water"
     },
     {
       "type": "flowingSurface",
       "size": [15.6, 0.1, 15.6],
-      "at": [0, 0.2, 0],
-      "turn": [0, 0, 0],
+      "at": [0.0, 0.2, 0.0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 1,
-      "surface": "foam",
       "over": {
-        "surface": "water",
         "color": 0,
         "edges": 0.9,
-        "sharp": 0.3
+        "sharp": 0.3,
+        "surface": "water"
       },
       "patch": {
-        "radius": 7.8,
         "out": 2.1908902300206647,
+        "radius": 7.8,
         "swirl": 0.4
-      }
+      },
+      "surface": "foam"
     },
     {
       "type": "cloud",
       "size": [15.6, 4.5, 12.48],
-      "at": [0, 2.25, 0],
-      "turn": [0, 0, 0],
+      "at": [0.0, 2.25, 0.0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 1,
-      "puff": "soft",
       "count": 34,
       "cycle": 2.2,
       "motion": "spread",
-      "sizes": [1.575, 4.2],
-      "opacity": 0.35
+      "opacity": 0.35,
+      "puff": "soft",
+      "sizes": [1.575, 4.2]
     },
     {
       "type": "cloud",
-      "size": [20.28, 24, 15.6],
-      "at": [0, 12, 2],
-      "turn": [0, 0, 0],
+      "size": [20.28, 24.0, 15.6],
+      "at": [0.0, 12.0, 2.0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 1,
-      "puff": "soft",
       "count": 17,
       "cycle": 8,
       "motion": "rise",
-      "sizes": [5.25, 15],
-      "opacity": 0.16
+      "opacity": 0.16,
+      "puff": "soft",
+      "sizes": [5.25, 15]
+    },
+    {
+      "type": "box",
+      "size": [14.7, 2.0, 4.0],
+      "at": [0.0, 29.0, -10.216],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "tile": {
+        "image": "birock00",
+        "every": 2.4499999999999997,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "dodecahedron",
+      "size": [3.12, 2.184, 2.808],
+      "at": [7.158, 0.624, 1.918],
+      "turn": [15.0, 0.0, 0.0],
+      "color": 3,
+      "tile": {
+        "image": "birock00",
+        "every": 2.0,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "sphere",
+      "size": [1.872, 0.25, 1.716],
+      "at": [7.158, 1.654, 1.918],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "dodecahedron",
+      "size": [2.34, 1.638, 2.106],
+      "at": [-7.158, 0.468, 1.918],
+      "turn": [165.0, 0.0, 0.0],
+      "color": 3,
+      "tile": {
+        "image": "birock00",
+        "every": 2.0,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "dodecahedron",
+      "size": [2.652, 1.856, 2.387],
+      "at": [-6.963, 0.53, -2.534],
+      "turn": [200.0, 0.0, 0.0],
+      "color": 3,
+      "tile": {
+        "image": "birock00",
+        "every": 2.0,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "dodecahedron",
+      "size": [1.872, 1.31, 1.685],
+      "at": [6.963, 0.374, -2.534],
+      "turn": [340.0, 0.0, 0.0],
+      "color": 3,
+      "tile": {
+        "image": "birock00",
+        "every": 2.0,
+        "jitter": 0.12
+      }
     }
   ],
   "blocksSight": false,
   "footprint": {
-    "open": 1
+    "outlines": [
+      [
+        [5.29, 0.97],
+        [8.3, 0.16],
+        [9.03, 2.87],
+        [6.01, 3.68]
+      ],
+      [
+        [-8.56, 2.63],
+        [-8.02, 0.6],
+        [-5.76, 1.2],
+        [-6.3, 3.24]
+      ],
+      [
+        [-8.62, -3.2],
+        [-6.13, -4.11],
+        [-5.31, -1.87],
+        [-7.8, -0.96]
+      ],
+      [
+        [5.8, -2.06],
+        [6.37, -3.65],
+        [8.13, -3.01],
+        [7.55, -1.42]
+      ]
+    ]
   },
-  "height": 30,
+  "height": 30.0,
   "solid": {
     "pieces": [
       {
         "type": "box",
-        "size": [14.7, 2, 4],
-        "at": [0, 29, -10.216],
-        "turn": [0, 0, 0]
+        "at": [0.0, 29.0, -10.216],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [14.7, 2.0, 4.0]
+      },
+      {
+        "type": "dodecahedron",
+        "at": [7.158, 0.624, 1.918],
+        "turn": [15.0, 0.0, 0.0],
+        "size": [3.12, 2.184, 2.808]
+      },
+      {
+        "type": "sphere",
+        "at": [7.158, 1.654, 1.918],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [1.872, 0.25, 1.716]
+      },
+      {
+        "type": "dodecahedron",
+        "at": [-7.158, 0.468, 1.918],
+        "turn": [165.0, 0.0, 0.0],
+        "size": [2.34, 1.638, 2.106]
+      },
+      {
+        "type": "dodecahedron",
+        "at": [-6.963, 0.53, -2.534],
+        "turn": [200.0, 0.0, 0.0],
+        "size": [2.652, 1.856, 2.387]
+      },
+      {
+        "type": "dodecahedron",
+        "at": [6.963, 0.374, -2.534],
+        "turn": [340.0, 0.0, 0.0],
+        "size": [1.872, 1.31, 1.685]
       }
     ],
     "blocksSight": false

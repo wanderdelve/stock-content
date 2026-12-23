@@ -1,47 +1,55 @@
 {
   "palette": [
     {
-      "color": "#4a4a4e",
+      "color": "#aaa49c",
       "param": true,
-      "name": "iron"
+      "name": "worn iron"
     }
   ],
   "pieces": [
     {
-      "type": "box",
-      "size": [0.8, 0.1, 0.2],
-      "at": [0.5, 0.05, 0],
-      "turn": [0, 0, 0],
-      "color": 0
+      "type": "tubes",
+      "size": [0.594, 0.13, 0.73],
+      "at": [0.6, 0.1, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAf9gAf-AGf_gAf9AGgBgAf-AGgCgAgAAGgBgAgCAGf_gAgDAGf9gAgCAG"],
+      "sides": 8
     },
     {
-      "type": "box",
-      "size": [0.8, 0.1, 0.2],
-      "at": [0, 0.05, 0.5],
-      "turn": [-90, 0, 0],
-      "color": 0
+      "type": "tubes",
+      "size": [0.73, 0.13, 0.594],
+      "at": [0.0, 0.1, -0.6],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAf-gAgDAGf9gAgBAGf-gAf_AGgAgAf-AGgCgAf_AGgDgAgBAGgCgAgDAG"],
+      "sides": 8
     },
     {
-      "type": "box",
-      "size": [0.8, 0.1, 0.2],
-      "at": [-0.5, 0.05, 0],
-      "turn": [-180, 0, 0],
-      "color": 0
+      "type": "tubes",
+      "size": [0.594, 0.13, 0.73],
+      "at": [-0.6, 0.1, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAgDgAgCAGgBgAgDAGf_gAgCAGf-gAgAAGf_gAf-AGgBgAf9AGgDgAf-AG"],
+      "sides": 8
     },
     {
-      "type": "box",
-      "size": [0.8, 0.1, 0.2],
-      "at": [0, 0.05, -0.5],
-      "turn": [-270, 0, 0],
-      "color": 0
+      "type": "tubes",
+      "size": [0.73, 0.13, 0.594],
+      "at": [0.0, 0.1, 0.6],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAgCgAf9AGgDgAf_AGgCgAgBAGgAgAgCAGf-gAgBAGf9gAf_AGf-gAf9AG"],
+      "sides": 8
     }
   ],
-  "blocksSight": false,
   "walkThrough": true,
+  "blocksSight": false,
   "footprint": {
-    "open": 0.91
+    "open": 1.0
   },
-  "height": 0.1,
+  "height": 0.17,
   "solid": {
     "pieces": [],
     "walkThrough": true,

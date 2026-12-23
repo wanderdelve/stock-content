@@ -2,37 +2,36 @@
   "palette": [
     {
       "color": "#4f7f8f",
-      "param": true,
-      "name": "water"
+      "name": "water",
+      "param": true
     },
     {
       "color": "#eef3f2",
-      "param": true,
-      "name": "foam"
+      "name": "foam",
+      "param": true
     },
     {
       "color": "#6f6a62",
-      "param": true,
-      "name": "rock"
+      "name": "rock",
+      "param": true
     }
   ],
   "pieces": [
     {
       "type": "flowingSurface",
       "size": [9.6, 0.1, 23.8],
-      "at": [0, 0.7, 0],
-      "turn": [0, 0, 0],
+      "at": [0.0, 0.7, 0.0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 0,
-      "surface": "water",
-      "ripple": 0.5,
       "over": {
-        "surface": "whitewater",
         "color": 1,
-        "edges": 0.4,
         "cover": 0.2,
+        "edges": 0.4,
         "end": 0.4,
-        "sharp": 0.6
+        "sharp": 0.6,
+        "surface": "whitewater"
       },
+      "ripple": 0.5,
       "speed": 10,
       "strips": [
         [
@@ -43,12 +42,13 @@
           [0, 0, 7.2, 9.3],
           [0, 0, 11.9, 9.6]
         ]
-      ]
+      ],
+      "surface": "water"
     }
   ],
   "blocksSight": false,
   "footprint": {
-    "open": 1
+    "open": 1.0
   },
   "height": 0.75,
   "solid": {

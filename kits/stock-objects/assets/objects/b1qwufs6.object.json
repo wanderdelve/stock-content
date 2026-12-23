@@ -1,50 +1,103 @@
 {
   "palette": [
     {
-      "color": "#5c4630",
+      "color": "#6b4220",
       "param": true,
-      "name": "wood"
+      "name": "dark wood"
     },
     {
       "color": "#70c8f0",
+      "param": false
+    },
+    {
+      "color": "#8a5530",
       "param": true,
-      "name": "glow"
+      "name": "leather"
+    },
+    {
+      "color": "#e8d8ff",
+      "param": false
+    },
+    {
+      "color": "#b07a30",
+      "param": true,
+      "name": "bronze"
     }
   ],
   "pieces": [
     {
-      "type": "cylinder",
-      "size": [0.2, 7, 0.2],
-      "at": [0, 3.5, 0],
-      "turn": [0, 0, 3],
-      "color": 0
+      "type": "tubes",
+      "size": [0.427, 7.014, 0.238],
+      "at": [0.1, 3.5, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAf_fdgAALf_fkgAALgAfrgAALf_fygAAKf_f5gAAKgAgAgAAKgAgHgAAKgBgOgAAKgBgVgAAJgAgcgAAJgBgjgAAJ"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [0.287, 1.271, 0.287],
+      "at": [0.1, 4.2, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "tubes": ["AAgBf6gAAEgAf7gBAEf_f7gBAEf_f8gAAEgAf9f_AEgBf-gAAEgAf-gBAEf_f_gBAEf_gAgAAEf_gBf_AEgAgBf_AEgBgCgAAEgAgDgBAEf_gEgAAEf_gFf_AEgAgFf_AEgBgGgAAE"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [0.705, 0.676, 0.703],
+      "at": [0.3, 7.2, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAf_f9gAAGgDgAgAAFgBgDgAAE", "AAf_f9gAAGf9gAf9AFf-gDf-AE", "AAf_f9gAAGf9gAgDAFf-gDgCAE"],
+      "sides": 8
     },
     {
       "type": "sphere",
-      "size": [0.7, 0.7, 0.7],
-      "at": [0.2, 7.2, 0],
-      "turn": [0, 0, 0],
+      "size": [0.6, 0.6, 0.6],
+      "at": [0.2, 7.2, 0.0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.3, 0.3, 0.3],
+      "at": [0.2, 7.2, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "cylinder",
+      "size": [0.24, 0.2, 0.24],
+      "at": [0.0, 0.1, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4
     }
   ],
   "blocksSight": false,
   "footprint": {
-    "rect": [1.1, 0.7]
+    "rect": [1.0, 0.6]
   },
-  "height": 7.55,
+  "height": 7.54,
   "solid": {
     "pieces": [
       {
-        "type": "cylinder",
-        "size": [0.2, 7, 0.2],
-        "at": [0, 3.5, 0],
-        "turn": [0, 0, 3]
+        "type": "sphere",
+        "at": [0.2, 7.2, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.6, 0.6, 0.6]
       },
       {
         "type": "sphere",
-        "size": [0.7, 0.7, 0.7],
-        "at": [0.2, 7.2, 0],
-        "turn": [0, 0, 0]
+        "at": [0.2, 7.2, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.3, 0.3, 0.3]
+      },
+      {
+        "type": "cylinder",
+        "at": [0.0, 0.1, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.24, 0.2, 0.24]
       }
     ],
     "blocksSight": false

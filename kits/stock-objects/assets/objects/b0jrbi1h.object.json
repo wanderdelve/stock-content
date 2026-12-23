@@ -2,41 +2,41 @@
   "palette": [
     {
       "color": "#4f7f8f",
-      "param": true,
-      "name": "water"
+      "name": "water",
+      "param": true
     },
     {
       "color": "#eef3f2",
-      "param": true,
-      "name": "foam"
+      "name": "foam",
+      "param": true
     },
     {
       "color": "#6f6a62",
-      "param": true,
-      "name": "rock"
+      "name": "rock",
+      "param": true
     }
   ],
   "pieces": [
     {
       "type": "cloud",
-      "size": [32, 36, 24],
-      "at": [0, 18, 0],
-      "turn": [0, 0, 0],
+      "size": [32.0, 36.0, 24.0],
+      "at": [0.0, 18.0, 0.0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 1,
-      "puff": "soft",
       "count": 32,
       "cycle": 9,
       "motion": "rise",
-      "sizes": [10, 24],
-      "opacity": 0.15
+      "opacity": 0.15,
+      "puff": "soft",
+      "sizes": [10, 24]
     }
   ],
   "blocksSight": false,
   "walkThrough": true,
   "footprint": {
-    "open": 1
+    "open": 1.0
   },
-  "height": 36,
+  "height": 36.0,
   "solid": {
     "pieces": [],
     "walkThrough": true,

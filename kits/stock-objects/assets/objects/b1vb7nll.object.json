@@ -2,101 +2,31 @@
   "palette": [
     {
       "color": "#7a6a50",
+      "param": false
+    },
+    {
+      "color": "#7a5430",
       "param": true,
-      "name": "twigs"
+      "name": "bark"
     }
   ],
   "pieces": [
     {
-      "type": "cylinder",
-      "size": [0.1, 1.709, 0.1],
-      "at": [-0.403, 1.392, 0.081],
-      "turn": [61.807, 0, 44.863],
-      "color": 0
+      "type": "tubes",
+      "size": [3.235, 2.663, 3.233],
+      "at": [0.2, 1.4, 0.3],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAf5f5f9AFf5f6f9AFf4f7f9AEf4f7f9AEf4f8f9ADf3f9f8ACf3f-f8AC", "AAf1f-f-AFf0f_f9AFfzgAf8AEfzgBf8AEfygCf7ADfxgDf6ACfwgFf6AC", "AAf9fzf9AIf7f2f9AHf5f5f9AGf3f7f-AFf1f-f-AEfygAf-ADfwgCf-AC", "AAf6f7f6AFf6f8f6AFf6f9f5AEf6f-f4AEf6f_f4ADf6gAf4ACf5gBf3AC", "AAf1gDf3AFf1gEf3AFf0gFf3AEfzgGf2AEfzgHf2ADfygIf2ACfygJf1AC", "AAf9fzf9AIf8f3f7AHf6f7f6AGf4f_f5AFf1gDf3AEfzgGf2ADfxgKf0AC", "AAf9f8f6AFf8f-f5AFf8f_f5AEf7gAf5AEf7gCf4ADf6gDf4ACf6gEf4AC", "AAf8gFf2AFf7gGf1AFf7gHf0AEf7gIfzAEf6gIfyADf6gJfxACf5gKfwAC", "AAf-fzf8AIf9f4f7AHf9f8f6AGf8gBf4AFf8gFf2AEf7gJf0ADf7gNfxAC", "AAgCf7f6AFgCf8f5AFgCf9f5AEgCf-f4AEgCf_f4ADgCgAf3ACgDgCf3AC", "AAgGgCf2AFgGgDf2AFgHgEf2AEgIgFf2AEgJgGf2ADgJgHf2ACgKgIf2AC", "AAf_fzf8AIgAf3f7AHgCf7f6AGgEf-f4AFgGgCf2AEgIgFf0ADgKgIfyAC", "AAgEf8f8AFgEf9f8AFgFf-f8AEgFf_f8AEgGgAf8ADgGgBf8ACgGgCf8AC", "AAgJgDf6AFgKgEf6AFgLgFf6AEgLgHf5AEgMgIf5ADgMgJf5ACgNgKf5AC", "AAf_fzf9AIgBf3f8AHgEf8f8AGgGf_f7AFgJgDf6AEgNgHf6ADgQgKf5AC", "AAgCf8gBAFgCf9gCAFgCf_gCAEgCgAgDAEgCgBgEADgCgDgEACgCgEgFAC", "AAgFgEgFAFgGgFgGAFgHgGgHAEgHgHgIAEgIgIgJADgIgJgKACgJgKgLAC", "AAf_fzf-AIgAf4f_AHgCf8gBAGgEgAgDAFgFgEgFAEgIgHgIADgKgLgKAC", "AAf-f8gDAFf-f9gDAFf_f-gEAEf_f_gFAEgAgAgGADgAgAgGACgAgBgHAC", "AAf-gFgIAFf-gGgJAFf-gGgKAEf-gHgLAEf-gIgLADf-gIgMACf-gJgNAC", "AAf-fzf-AIf-f4gAAHf-f8gDAGf-gBgFAFf-gFgIAEf-gJgLADf-gNgPAC", "AAf8f8gDAFf8f9gEAFf8f-gEAEf8f-gFAEf9f_gFADf9gAgGACf9gBgHAC", "AAf6gEgJAFf6gGgKAFf7gHgKAEf7gIgLAEf7gJgMADf7gLgMACf7gMgNAC", "AAf-fzf-AIf9f4gAAHf8f8gDAGf7gAgGAFf6gEgJAEf5gIgMADf4gMgQAC"],
+      "sides": 8
     },
     {
       "type": "cylinder",
-      "size": [0.1, 2.459, 0.1],
-      "at": [0.472, 1.225, -0.053],
-      "turn": [155.791, 0, 49.654],
-      "color": 0
-    },
-    {
-      "type": "cylinder",
-      "size": [0.1, 2.504, 0.1],
-      "at": [0.145, 1.213, 0.394],
-      "turn": [127.911, 0, 37.238],
-      "color": 0
-    },
-    {
-      "type": "cylinder",
-      "size": [0.12, 3.246, 0.12],
-      "at": [0.128, 1.085, -0.047],
-      "turn": [242.311, 0, 13.83],
-      "color": 0
-    },
-    {
-      "type": "cylinder",
-      "size": [0.1, 1.866, 0.1],
-      "at": [0.323, 1.08, -0.155],
-      "turn": [349.157, 0, 45.726],
-      "color": 0
-    },
-    {
-      "type": "cylinder",
-      "size": [0.1, 2.939, 0.1],
-      "at": [-0.349, 1.002, -0.096],
-      "turn": [275.212, 0, 26.385],
-      "color": 0
-    },
-    {
-      "type": "cylinder",
-      "size": [0.106, 2.892, 0.106],
-      "at": [0.289, 1.445, -0.078],
-      "turn": [275.896, 0, 25.426],
-      "color": 0
-    },
-    {
-      "type": "cylinder",
-      "size": [0.136, 2.699, 0.136],
-      "at": [0.346, 1.421, -0.327],
-      "turn": [63.347, 0, 42.879],
-      "color": 0
-    },
-    {
-      "type": "cylinder",
-      "size": [0.1, 2.358, 0.1],
-      "at": [0.306, 0.951, -0.152],
-      "turn": [202.208, 0, 17.679],
-      "color": 0
-    },
-    {
-      "type": "cylinder",
-      "size": [0.135, 2.057, 0.135],
-      "at": [0.099, 0.951, 0.057],
-      "turn": [69.986, 0, 27.277],
-      "color": 0
-    },
-    {
-      "type": "cylinder",
-      "size": [0.112, 2.568, 0.112],
-      "at": [0.212, 0.919, 0.393],
-      "turn": [66.11, 0, 44.71],
-      "color": 0
-    },
-    {
-      "type": "cylinder",
-      "size": [0.1, 2.192, 0.1],
-      "at": [0.09, 1.438, -0.03],
-      "turn": [255.108, 0, 47.479],
-      "color": 0
-    },
-    {
-      "type": "cylinder",
-      "size": [0.134, 3.139, 0.134],
-      "at": [-0.267, 0.984, 0.272],
-      "turn": [116.907, 0, 13.424],
-      "color": 0
+      "size": [0.4, 0.3, 0.4],
+      "at": [0.0, 0.15, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "taper": 0.6
     }
   ],
   "blocksSight": false,
@@ -104,9 +34,9 @@
   "size": [0.9, 1.1],
   "colorVary": 0.1,
   "footprint": {
-    "open": 1.43
+    "open": 1.0
   },
-  "height": 2.77,
+  "height": 2.73,
   "solid": {
     "pieces": [],
     "walkThrough": true,

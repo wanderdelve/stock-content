@@ -2,39 +2,38 @@
   "palette": [
     {
       "color": "#4f7f8f",
-      "param": true,
-      "name": "water"
+      "name": "water",
+      "param": true
     },
     {
       "color": "#eef3f2",
-      "param": true,
-      "name": "foam"
+      "name": "foam",
+      "param": true
     },
     {
       "color": "#6f6a62",
-      "param": true,
-      "name": "rock"
+      "name": "rock",
+      "param": true
     }
   ],
   "pieces": [
     {
       "type": "flowingSurface",
-      "size": [103.7, 80, 13.4],
-      "at": [0, 40, -6.7],
-      "turn": [0, 0, 0],
+      "size": [103.7, 80.0, 13.4],
+      "at": [0.0, 40.0, -6.7],
+      "turn": [0.0, 0.0, 0.0],
       "color": 0,
-      "surface": "water",
-      "ripple": 0.3,
       "over": {
-        "surface": "whitewater",
         "color": 1,
         "edges": 0.55,
         "end": 0.7,
         "fast": 0.45,
-        "sharp": 0.45
+        "sharp": 0.45,
+        "surface": "whitewater"
       },
-      "speed": 6,
       "quicken": 6.559132733999384,
+      "ripple": 0.3,
+      "speed": 6,
       "strips": [
         [
           [0, 40, -6.7, 96],
@@ -47,32 +46,25 @@
           [0, -21.3, 5, 102.7],
           [0, -40, 6.7, 103.7]
         ]
-      ]
-    },
-    {
-      "type": "box",
-      "size": [100.8, 2, 4],
-      "at": [0, 79, -15.416],
-      "turn": [0, 0, 0],
-      "color": 2
+      ],
+      "surface": "water"
     },
     {
       "type": "flowingSurface",
-      "size": [100.8, 0.1, 40],
-      "at": [0, 0.2, 18],
-      "turn": [0, 0, 0],
+      "size": [100.8, 0.1, 40.0],
+      "at": [0.0, 0.2, 18.0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 1,
-      "surface": "foam",
-      "ripple": 0.15,
       "over": {
-        "surface": "water",
         "color": 0,
         "edges": 0.9,
+        "end": 0.7,
         "sharp": 0.3,
-        "end": 0.7
+        "surface": "water"
       },
-      "speed": 8.94427190999916,
       "quicken": 0.4,
+      "ripple": 0.15,
+      "speed": 8.94427190999916,
       "strips": [
         [
           [0, 0, -20, 91.6],
@@ -90,47 +82,60 @@
           [0, 0, 16.9, 50.5],
           [0, 0, 20, 23.6]
         ]
-      ]
+      ],
+      "surface": "foam"
     },
     {
       "type": "cloud",
-      "size": [105.84, 12, 15],
-      "at": [0, 6, 5.5],
-      "turn": [0, 0, 0],
+      "size": [105.84, 12.0, 15.0],
+      "at": [0.0, 6.0, 5.5],
+      "turn": [0.0, 0.0, 0.0],
       "color": 1,
-      "puff": "soft",
       "count": 80,
       "cycle": 2.2,
       "motion": "spread",
-      "sizes": [14.4, 32],
-      "opacity": 0.35
+      "opacity": 0.35,
+      "puff": "soft",
+      "sizes": [14.4, 32]
     },
     {
       "type": "cloud",
-      "size": [115.92, 64, 27],
-      "at": [0, 32, 2],
-      "turn": [0, 0, 0],
+      "size": [115.92, 64.0, 27.0],
+      "at": [0.0, 32.0, 2.0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 1,
-      "puff": "soft",
       "count": 46,
       "cycle": 8,
       "motion": "rise",
-      "sizes": [32, 64],
-      "opacity": 0.16
+      "opacity": 0.16,
+      "puff": "soft",
+      "sizes": [32, 64]
+    },
+    {
+      "type": "box",
+      "size": [100.8, 2.0, 4.0],
+      "at": [0.0, 79.0, -15.416],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "tile": {
+        "image": "birock00",
+        "every": 5.0,
+        "jitter": 0.12
+      }
     }
   ],
   "blocksSight": false,
   "footprint": {
-    "open": 1
+    "open": 1.0
   },
-  "height": 80,
+  "height": 80.0,
   "solid": {
     "pieces": [
       {
         "type": "box",
-        "size": [100.8, 2, 4],
-        "at": [0, 79, -15.416],
-        "turn": [0, 0, 0]
+        "at": [0.0, 79.0, -15.416],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [100.8, 2.0, 4.0]
       }
     ],
     "blocksSight": false

@@ -1,36 +1,70 @@
 {
   "palette": [
     {
-      "color": "#5c4630",
+      "color": "#6b4220",
       "param": true,
-      "name": "wood"
+      "name": "dark wood"
     },
     {
-      "color": "#b8a878",
+      "color": "#c8a860",
       "param": true,
       "name": "rope"
+    },
+    {
+      "color": "#4a4648",
+      "param": true,
+      "name": "iron"
     }
   ],
   "pieces": [
     {
       "type": "cylinder",
-      "size": [1.4, 30, 1.4],
-      "at": [14.1, 5.1, 0],
-      "turn": [0, 0, 110],
-      "color": 0
+      "size": [1.4, 30.0, 1.4],
+      "at": [14.1, 5.1, 0.0],
+      "turn": [0.0, 0.0, 110.0],
+      "color": 0,
+      "taper": 0.6,
+      "tile": {
+        "image": "bigrain0",
+        "every": 2.0,
+        "jitter": 0.12
+      }
     },
     {
-      "type": "box",
-      "size": [0.2, 10.249, 0.2],
-      "at": [27.5, 5.1, 0],
-      "turn": [0, 180, 5.599],
-      "color": 1
+      "type": "cylinder",
+      "size": [1.44, 0.3, 1.44],
+      "at": [23.97, 8.691, 0.0],
+      "turn": [0.0, 0.0, 110.0],
+      "color": 2
+    },
+    {
+      "type": "cylinder",
+      "size": [1.36, 0.3, 1.36],
+      "at": [18.33, 6.639, 0.0],
+      "turn": [0.0, 0.0, 110.0],
+      "color": 2
+    },
+    {
+      "type": "cylinder",
+      "size": [1.26, 0.3, 1.26],
+      "at": [11.28, 4.074, 0.0],
+      "turn": [0.0, 0.0, 110.0],
+      "color": 2
+    },
+    {
+      "type": "tubes",
+      "size": [1.016, 10.117, 0.216],
+      "at": [27.6, 5.1, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAgEgzgAAKgAf_gAAKf8fOgAAK"],
+      "sides": 8
     }
   ],
-  "blocksSight": false,
   "walkThrough": true,
+  "blocksSight": false,
   "footprint": {
-    "open": 28.44
+    "open": 1.0
   },
   "height": 10.89,
   "solid": {

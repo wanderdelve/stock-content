@@ -1,38 +1,78 @@
 {
   "palette": [
     {
-      "color": "#6a5a3c",
+      "color": "#a07a48",
       "param": true,
-      "name": "blanket"
+      "name": "patch"
     },
     {
-      "color": "#8a3a30",
+      "color": "#b04a38",
       "param": true,
-      "name": "roll"
+      "name": "fabric"
+    },
+    {
+      "color": "#a08060",
+      "param": true,
+      "name": "fur"
+    },
+    {
+      "color": "#8a5530",
+      "param": false
     }
   ],
   "pieces": [
     {
       "type": "box",
       "size": [2.6, 0.25, 5.5],
-      "at": [0, 0.13, 0.4],
-      "turn": [0, 0, 0],
-      "color": 0
+      "at": [0.0, 0.13, 0.4],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tile": {
+        "image": "biburlp0",
+        "every": 0.6,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "box",
+      "size": [2.4, 0.1, 2.4],
+      "at": [0.05, 0.28, 1.6],
+      "turn": [4.0, 0.0, 0.0],
+      "color": 2
     },
     {
       "type": "cylinder",
       "size": [1.1, 2.6, 1.1],
-      "at": [0, 0.55, -2.5],
-      "turn": [0, 0, 90],
-      "color": 1
+      "at": [0.0, 0.55, -2.5],
+      "turn": [0.0, 0.0, 90.0],
+      "color": 1,
+      "tile": {
+        "image": "biburlp0",
+        "every": 0.5,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "cylinder",
+      "size": [1.14, 0.15, 1.14],
+      "at": [-0.7, 0.55, -2.5],
+      "turn": [0.0, 0.0, 90.0],
+      "color": 3
+    },
+    {
+      "type": "cylinder",
+      "size": [1.14, 0.15, 1.14],
+      "at": [0.7, 0.55, -2.5],
+      "turn": [0.0, 0.0, 90.0],
+      "color": 3
     }
   ],
-  "blocksSight": false,
   "walkThrough": true,
+  "blocksSight": false,
   "footprint": {
-    "open": 3.41
+    "open": 1.0
   },
-  "height": 1.1,
+  "height": 1.12,
   "solid": {
     "pieces": [],
     "walkThrough": true,

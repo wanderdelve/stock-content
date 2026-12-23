@@ -1,37 +1,67 @@
 {
   "palette": [
     {
-      "color": "#b8884a",
+      "color": "#c88a48",
       "param": true,
-      "name": "crust"
+      "name": "food"
     },
     {
-      "color": "#8a3a4a",
-      "param": false
+      "color": "#b02448",
+      "param": true,
+      "name": "berry"
     }
   ],
   "pieces": [
     {
       "type": "cylinder",
       "size": [1.3, 0.3, 1.3],
-      "at": [0, 0.15, 0],
-      "turn": [0, 0, 0],
-      "color": 0
+      "at": [0.0, 0.15, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "taper": 1.1
     },
     {
       "type": "cylinder",
-      "size": [1, 0.1, 1],
-      "at": [0, 0.315, 0],
-      "turn": [0, 0, 0],
+      "size": [1.05, 0.1, 1.05],
+      "at": [0.0, 0.31, 0.0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 1
+    },
+    {
+      "type": "box",
+      "size": [1.05, 0.1, 0.12],
+      "at": [0.0, 0.35, -0.25],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [1.05, 0.1, 0.12],
+      "at": [0.0, 0.35, 0.25],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [1.05, 0.1, 0.12],
+      "at": [-0.25, 0.35, 0.0],
+      "turn": [90.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [1.05, 0.1, 0.12],
+      "at": [0.25, 0.35, 0.0],
+      "turn": [90.0, 0.0, 0.0],
+      "color": 0
     }
   ],
-  "blocksSight": false,
   "walkThrough": true,
+  "blocksSight": false,
   "footprint": {
-    "open": 0.92
+    "open": 1.0
   },
-  "height": 0.37,
+  "height": 0.4,
   "solid": {
     "pieces": [],
     "walkThrough": true,

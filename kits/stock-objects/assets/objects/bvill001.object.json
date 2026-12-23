@@ -1,93 +1,103 @@
 {
   "palette": [
     {
-      "color": "#8a6a44",
+      "color": "#9a4a1e",
       "param": true,
-      "name": "wood"
+      "name": "red wood"
     },
     {
-      "color": "#4a4a4e",
+      "color": "#aaa49c",
       "param": true,
-      "name": "hoops"
+      "name": "worn iron"
+    },
+    {
+      "color": "#d88a36",
+      "param": true,
+      "name": "light wood"
     }
   ],
   "pieces": [
     {
       "type": "cylinder",
-      "size": [2, 3, 2],
-      "at": [0, 1.5, 0],
-      "turn": [0, 0, 0],
+      "size": [2.0, 3.0, 2.0],
+      "at": [0.0, 1.5, 0.0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 0,
       "tile": {
-        "image": "biplank0",
+        "image": "bigrain0",
         "every": 0.8,
-        "jitter": 0.15
+        "jitter": 0.12
       }
     },
     {
       "type": "cylinder",
-      "size": [2.2, 1.6, 2.2],
-      "at": [0, 1.5, 0],
-      "turn": [0, 0, 0],
-      "color": 0
+      "size": [2.2, 1.59, 2.2],
+      "at": [0.0, 1.5, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tile": {
+        "image": "bigrain0",
+        "every": 0.8,
+        "jitter": 0.12
+      }
     },
     {
       "type": "cylinder",
-      "size": [2.08, 0.15, 2.08],
-      "at": [0, 0.45, 0],
-      "turn": [0, 0, 0],
+      "size": [2.1, 0.18, 2.1],
+      "at": [0.0, 0.45, 0.0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 1
     },
     {
       "type": "cylinder",
-      "size": [2.08, 0.15, 2.08],
-      "at": [0, 2.55, 0],
-      "turn": [0, 0, 0],
+      "size": [2.1, 0.18, 2.1],
+      "at": [0.0, 2.55, 0.0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 1
     },
     {
       "type": "cylinder",
-      "size": [2.25, 0.15, 2.25],
-      "at": [0, 1.5, 0],
-      "turn": [0, 0, 0],
-      "color": 1
+      "size": [1.8, 0.1, 1.8],
+      "at": [0.0, 3.01, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
     }
   ],
   "footprint": {
-    "rect": [2.25, 2.25]
+    "rect": [2.2, 2.2]
   },
-  "height": 3,
+  "height": 3.06,
   "solid": {
     "pieces": [
       {
         "type": "cylinder",
-        "size": [2, 3, 2],
-        "at": [0, 1.5, 0],
-        "turn": [0, 0, 0]
+        "at": [0.0, 1.5, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [2.0, 3.0, 2.0]
       },
       {
         "type": "cylinder",
-        "size": [2.2, 1.6, 2.2],
-        "at": [0, 1.5, 0],
-        "turn": [0, 0, 0]
+        "at": [0.0, 1.5, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [2.2, 1.59, 2.2]
       },
       {
         "type": "cylinder",
-        "size": [2.08, 0.15, 2.08],
-        "at": [0, 0.45, 0],
-        "turn": [0, 0, 0]
+        "at": [0.0, 0.45, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [2.1, 0.18, 2.1]
       },
       {
         "type": "cylinder",
-        "size": [2.08, 0.15, 2.08],
-        "at": [0, 2.55, 0],
-        "turn": [0, 0, 0]
+        "at": [0.0, 2.55, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [2.1, 0.18, 2.1]
       },
       {
         "type": "cylinder",
-        "size": [2.25, 0.15, 2.25],
-        "at": [0, 1.5, 0],
-        "turn": [0, 0, 0]
+        "at": [0.0, 3.01, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [1.8, 0.1, 1.8]
       }
     ]
   }

@@ -1,31 +1,98 @@
 {
   "palette": [
     {
-      "color": "#5a4430",
+      "color": "#7a5430",
       "param": true,
       "name": "bark"
+    },
+    {
+      "color": "#c9ad78",
+      "param": true,
+      "name": "pale wood"
+    },
+    {
+      "color": "#d88a36",
+      "param": true,
+      "name": "light wood"
     }
   ],
   "pieces": [
     {
       "type": "cylinder",
-      "size": [1.2, 5, 1.2],
-      "at": [0, 0.6, 0],
-      "turn": [0, 0, 90],
-      "color": 0
+      "size": [1.2, 5.0, 1.2],
+      "at": [0.0, 0.6, 0.0],
+      "turn": [0.0, 0.0, 90.0],
+      "color": 0,
+      "tile": {
+        "image": "bigrain0",
+        "every": 1.0,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "cylinder",
+      "size": [1.1, 0.1, 1.1],
+      "at": [-2.5, 0.6, 0.0],
+      "turn": [0.0, 0.0, 90.0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [1.1, 0.1, 1.1],
+      "at": [2.5, 0.6, 0.0],
+      "turn": [0.0, 0.0, 90.0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.5, 0.11, 0.5],
+      "at": [2.51, 0.6, 0.0],
+      "turn": [0.0, 0.0, 90.0],
+      "color": 2
+    },
+    {
+      "type": "wedge",
+      "size": [0.5, 0.35, 0.6],
+      "at": [1.6, 0.17, 0.55],
+      "turn": [90.0, 0.0, 0.0],
+      "color": 1
     }
   ],
   "footprint": {
-    "rect": [5, 1.2]
+    "rect": [5.13, 1.6]
   },
   "height": 1.2,
   "solid": {
     "pieces": [
       {
         "type": "cylinder",
-        "size": [1.2, 5, 1.2],
-        "at": [0, 0.6, 0],
-        "turn": [0, 0, 90]
+        "at": [0.0, 0.6, 0.0],
+        "turn": [0.0, 0.0, 90.0],
+        "size": [1.2, 5.0, 1.2]
+      },
+      {
+        "type": "cylinder",
+        "at": [-2.5, 0.6, 0.0],
+        "turn": [0.0, 0.0, 90.0],
+        "size": [1.1, 0.1, 1.1]
+      },
+      {
+        "type": "cylinder",
+        "at": [2.5, 0.6, 0.0],
+        "turn": [0.0, 0.0, 90.0],
+        "size": [1.1, 0.1, 1.1]
+      },
+      {
+        "type": "cylinder",
+        "at": [2.51, 0.6, 0.0],
+        "turn": [0.0, 0.0, 90.0],
+        "size": [0.5, 0.11, 0.5]
+      },
+      {
+        "type": "wedge",
+        "at": [1.6, 0.17, 0.55],
+        "turn": [90.0, 0.0, 0.0],
+        "size": [0.5, 0.35, 0.6]
       }
     ]
   }

@@ -1,89 +1,179 @@
 {
   "palette": [
     {
-      "color": "#7c7a74",
+      "color": "#7a828c",
       "param": true,
-      "name": "stone"
+      "name": "rock"
     },
     {
       "color": "#70c8f0",
+      "param": false
+    },
+    {
+      "color": "#7c8794",
       "param": true,
-      "name": "glow"
+      "name": "stone"
     }
   ],
   "pieces": [
     {
       "type": "cylinder",
-      "size": [3, 0.1, 3],
-      "at": [0, 0.02, 0],
-      "turn": [0, 0, 0],
+      "size": [3.0, 0.1, 3.0],
+      "at": [0.0, 0.02, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "tile": {
+        "image": "bistone0",
+        "every": 1.0,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "tubes",
+      "size": [2.708, 0.108, 2.708],
+      "at": [0.0, 0.1, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAgNgAgAAFgNgAgDAFgLgAgGAFgJgAgJAFgHgAgLAFgDgAgNAFgAgAgNAFf9gAgNAFf6gAgLAFf3gAgJAFf1gAgGAFfzgAgDAFfzgAgAAFfzgAf9AFf1gAf6AFf3gAf3AFf5gAf1AFf9gAfzAFgAgAfzAFgDgAfzAFgHgAf1AFgJgAf3AFgLgAf5AFgNgAf9AFgNgAgAAF"],
+      "sides": 8
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.837, 0.7, 0.621],
+      "at": [-0.762, 2.609, 0.589],
+      "turn": [23.539, -4.083, 0.0],
+      "color": 0,
+      "tile": {
+        "image": "birock00",
+        "every": 1.0,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "sphere",
+      "size": [0.335, 0.1, 0.248],
+      "at": [-0.762, 2.009, 0.589],
+      "turn": [0.0, 0.0, 0.0],
       "color": 1
     },
     {
-      "type": "sphere",
-      "size": [0.837, 0.7, 0.621],
-      "at": [-0.762, 2.609, 0.589],
-      "turn": [23.539, 0, 0],
-      "color": 0
-    },
-    {
-      "type": "sphere",
+      "type": "dodecahedron",
       "size": [0.876, 0.813, 0.616],
       "at": [-0.594, 4.696, 0.558],
-      "turn": [100.618, 0, 0],
-      "color": 0
+      "turn": [100.618, -4.188, 0.0],
+      "color": 0,
+      "tile": {
+        "image": "birock00",
+        "every": 1.0,
+        "jitter": 0.12
+      }
     },
     {
       "type": "sphere",
+      "size": [0.35, 0.1, 0.246],
+      "at": [-0.594, 4.039, 0.558],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "dodecahedron",
       "size": [0.699, 0.827, 1.121],
       "at": [0.642, 2.484, 0.442],
-      "turn": [7.756, 0, 0],
-      "color": 0
+      "turn": [7.756, 1.936, 0.0],
+      "color": 0,
+      "tile": {
+        "image": "birock00",
+        "every": 1.0,
+        "jitter": 0.12
+      }
     },
     {
       "type": "sphere",
+      "size": [0.28, 0.1, 0.448],
+      "at": [0.642, 1.821, 0.442],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "dodecahedron",
       "size": [1.15, 0.897, 1.01],
       "at": [-0.569, 3.175, 0.759],
-      "turn": [82.185, 0, 0],
-      "color": 0
+      "turn": [82.185, -6.462, 0.0],
+      "color": 0,
+      "tile": {
+        "image": "birock00",
+        "every": 1.0,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "sphere",
+      "size": [0.46, 0.1, 0.404],
+      "at": [-0.569, 2.476, 0.759],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
     }
   ],
   "blocksSight": false,
   "footprint": {
-    "rect": [3, 3]
+    "rect": [3.0, 3.0]
   },
-  "height": 5.1,
+  "height": 5.12,
   "solid": {
     "pieces": [
       {
         "type": "cylinder",
-        "size": [3, 0.1, 3],
-        "at": [0, 0.02, 0],
-        "turn": [0, 0, 0]
+        "at": [0.0, 0.02, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [3.0, 0.1, 3.0]
       },
       {
-        "type": "sphere",
-        "size": [0.837, 0.7, 0.621],
+        "type": "dodecahedron",
         "at": [-0.762, 2.609, 0.589],
-        "turn": [23.539, 0, 0]
+        "turn": [23.539, -4.083, 0.0],
+        "size": [0.837, 0.7, 0.621]
       },
       {
         "type": "sphere",
-        "size": [0.876, 0.813, 0.616],
+        "at": [-0.762, 2.009, 0.589],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.335, 0.1, 0.248]
+      },
+      {
+        "type": "dodecahedron",
         "at": [-0.594, 4.696, 0.558],
-        "turn": [100.618, 0, 0]
+        "turn": [100.618, -4.188, 0.0],
+        "size": [0.876, 0.813, 0.616]
       },
       {
         "type": "sphere",
-        "size": [0.699, 0.827, 1.121],
+        "at": [-0.594, 4.039, 0.558],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.35, 0.1, 0.246]
+      },
+      {
+        "type": "dodecahedron",
         "at": [0.642, 2.484, 0.442],
-        "turn": [7.756, 0, 0]
+        "turn": [7.756, 1.936, 0.0],
+        "size": [0.699, 0.827, 1.121]
       },
       {
         "type": "sphere",
-        "size": [1.15, 0.897, 1.01],
+        "at": [0.642, 1.821, 0.442],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.28, 0.1, 0.448]
+      },
+      {
+        "type": "dodecahedron",
         "at": [-0.569, 3.175, 0.759],
-        "turn": [82.185, 0, 0]
+        "turn": [82.185, -6.462, 0.0],
+        "size": [1.15, 0.897, 1.01]
+      },
+      {
+        "type": "sphere",
+        "at": [-0.569, 2.476, 0.759],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.46, 0.1, 0.404]
       }
     ],
     "blocksSight": false

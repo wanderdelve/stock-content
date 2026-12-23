@@ -1,40 +1,60 @@
 {
   "palette": [
     {
-      "color": "#e8e0c8",
+      "color": "#ddd6ae",
       "param": true,
-      "name": "wax"
+      "name": "cloth"
     },
     {
-      "color": "#ffd27a",
+      "color": "#4a3c32",
+      "param": true,
+      "name": "char"
+    },
+    {
+      "color": "#ffc23a",
       "param": false
-    },
-    {
-      "color": "#ffc23a"
-    },
-    {
-      "color": "#fff2b0"
     }
   ],
   "pieces": [
     {
       "type": "cylinder",
-      "size": [0.2, 0.8, 0.2],
-      "at": [0, 0.4, 0],
-      "turn": [0, 0, 0],
+      "size": [0.36, 0.1, 0.36],
+      "at": [0.0, 0.05, 0.0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.2, 0.8, 0.2],
+      "at": [0.0, 0.4, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.24, 0.12, 0.24],
+      "at": [0.0, 0.76, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 0.1, 0.1],
+      "at": [0.0, 0.84, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
     },
     {
       "type": "flowingSurface",
       "size": [0.16, 0.3, 0.16],
-      "at": [0, 1, 0],
-      "turn": [0, 0, 0],
+      "at": [0.0, 1.0, 0.0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 2,
       "surface": "flame",
       "ramp": 3,
       "dissolve": {
-        "end": 0.5,
-        "edges": 0.6
+        "end": 0.55,
+        "edges": 0.7
       },
       "sway": {
         "reach": 0.03
@@ -43,8 +63,6 @@
       "tubes": ["AAgAf-gAAHgAf_gAAIgAgAgAAEgAgAgAADgAgBgAAA", "AAgAf-gAAFgAf_gAAGgAf_gAADgAgAgAACgAgAgAAA", "AAgAf-gAAFgAf_gAAFgAf_gAADgAgAgAACgAgAgAAA"]
     }
   ],
-  "blocksSight": false,
-  "walkThrough": true,
   "light": {
     "color": "#ffad5c",
     "motion": "flicker",
@@ -52,8 +70,10 @@
     "strength": 0.9,
     "at": [0, 0.9, 0]
   },
+  "walkThrough": true,
+  "blocksSight": false,
   "footprint": {
-    "open": 0.14
+    "open": 1.0
   },
   "height": 1.15,
   "solid": {

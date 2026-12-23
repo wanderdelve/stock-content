@@ -1,40 +1,28 @@
 {
   "palette": [
     {
-      "color": "#b8a878",
+      "color": "#c8a860",
       "param": true,
       "name": "rope"
     }
   ],
   "pieces": [
     {
-      "type": "cylinder",
-      "size": [2.2, 0.25, 2.2],
-      "at": [0, 0.125, 0],
-      "turn": [0, 0, 0],
-      "color": 0
-    },
-    {
-      "type": "cylinder",
-      "size": [2.05, 0.25, 2.05],
-      "at": [0, 0.345, 0],
-      "turn": [0, 0, 0],
-      "color": 0
-    },
-    {
-      "type": "cylinder",
-      "size": [1.9, 0.25, 1.9],
-      "at": [0, 0.565, 0],
-      "turn": [0, 0, 0],
-      "color": 0
+      "type": "tubes",
+      "size": [2.546, 0.725, 2.122],
+      "at": [0.2, 0.4, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAgMf-gEAPgHf-gBAPgGf-gFAPgDf-gIAPf_f-gJAPf7f-gJAPf4f-gHAPf1f-gDAPf1f-f_APf2f-f7APf5f-f4APf9f_f3APgBf_f3APgEf_f5APgGf_f9APgHf_gBAPgGf_gFAPgDf_gHAPf_f_gJAPf7f_gIAPf4gAgGAPf2gAgDAPf1gAf_APf2gAf8APf5gAf5APf9gAf3APgBgAf4APgEgAf6APgGgAf9APgGgAgBAPgFgBgEAPgDgBgHAPf_gBgIAPf7gBgIAPf4gBgGAPf2gBgDAPf2gBf_APf3gBf8APf5gBf5APf9gCf4APgAgCf4APgEgCf6APgFgCf9APgGgCgBAP"],
+      "sides": 8
     }
   ],
-  "blocksSight": false,
   "walkThrough": true,
+  "blocksSight": false,
   "footprint": {
-    "open": 1.56
+    "open": 1.0
   },
-  "height": 0.69,
+  "height": 0.76,
   "solid": {
     "pieces": [],
     "walkThrough": true,

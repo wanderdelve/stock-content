@@ -1,50 +1,79 @@
 {
   "palette": [
     {
-      "color": "#a88a58",
+      "color": "#b8963c",
       "param": true,
-      "name": "wicker"
+      "name": "straw"
     },
     {
-      "color": "#b8884a",
+      "color": "#c88a48",
       "param": true,
-      "name": "crust"
+      "name": "food"
+    },
+    {
+      "color": "#ddd6ae",
+      "param": true,
+      "name": "cloth"
+    },
+    {
+      "color": "#8c6c24",
+      "param": false
     }
   ],
   "pieces": [
     {
       "type": "cylinder",
-      "size": [1.8, 0.7, 1.8],
-      "at": [0, 0.35, 0],
-      "turn": [0, 0, 0],
-      "color": 0
+      "size": [1.4, 0.5, 1.4],
+      "at": [0.0, 0.25, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "taper": 1.25,
+      "tile": {
+        "image": "bithtch0",
+        "every": 0.4,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "cylinder",
+      "size": [1.85, 0.14, 1.85],
+      "at": [0.0, 0.52, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "box",
+      "size": [1.0, 0.1, 1.0],
+      "at": [0.2, 0.56, 0.1],
+      "turn": [30.0, 4.0, 6.0],
+      "color": 2
     },
     {
       "type": "sphere",
       "size": [0.8, 0.4, 0.4],
       "at": [-0.4, 0.7, 0.2],
-      "turn": [-36, 0, 0],
+      "turn": [-36.0, 0.0, 0.0],
       "color": 1
     },
     {
       "type": "sphere",
       "size": [0.8, 0.4, 0.4],
       "at": [0.3, 0.7, -0.2],
-      "turn": [27, 0, 0],
+      "turn": [27.0, 0.0, 0.0],
       "color": 1
     },
     {
       "type": "sphere",
       "size": [0.8, 0.4, 0.4],
-      "at": [0, 0.7, 0.4],
-      "turn": [0, 0, 0],
+      "at": [0.0, 0.7, 0.4],
+      "turn": [0.0, 0.0, 0.0],
       "color": 1
     }
   ],
-  "blocksSight": false,
   "walkThrough": true,
+  "blocksSight": false,
   "footprint": {
-    "open": 1.27
+    "open": 1.0
   },
   "height": 0.9,
   "solid": {

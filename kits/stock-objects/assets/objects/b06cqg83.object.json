@@ -1,33 +1,66 @@
 {
   "palette": [
     {
-      "color": "#c8a878",
+      "color": "#c9ad78",
       "param": true,
-      "name": "shavings"
+      "name": "pale wood"
+    },
+    {
+      "color": "#d88a36",
+      "param": true,
+      "name": "light wood"
     }
   ],
   "pieces": [
     {
       "type": "sphere",
-      "size": [2.4, 0.3, 2],
-      "at": [0, 0.05, 0],
-      "turn": [0, 0, 0],
+      "size": [2.4, 0.3, 2.0],
+      "at": [0.0, 0.05, 0.0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 0
     },
     {
       "type": "sphere",
-      "size": [1.2, 0.2, 1],
+      "size": [1.2, 0.2, 1.0],
       "at": [0.8, 0.05, 0.6],
-      "turn": [0, 0, 0],
-      "color": 0
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.12, 0.4, 0.12],
+      "at": [0.553, 0.17, 0.195],
+      "turn": [0.0, 0.0, 90.0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.12, 0.4, 0.12],
+      "at": [-0.234, 0.17, 0.461],
+      "turn": [50.0, 0.0, 90.0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.12, 0.4, 0.12],
+      "at": [-0.553, 0.17, -0.195],
+      "turn": [100.0, 0.0, 90.0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.12, 0.4, 0.12],
+      "at": [0.234, 0.17, -0.461],
+      "turn": [150.0, 0.0, 90.0],
+      "color": 1
     }
   ],
-  "blocksSight": false,
   "walkThrough": true,
+  "blocksSight": false,
   "footprint": {
-    "open": 1.78
+    "open": 1.0
   },
-  "height": 0.2,
+  "height": 0.23,
   "solid": {
     "pieces": [],
     "walkThrough": true,

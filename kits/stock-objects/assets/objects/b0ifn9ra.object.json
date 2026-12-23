@@ -2,78 +2,121 @@
   "palette": [
     {
       "color": "#8a6a44",
-      "param": true,
-      "name": "wood"
+      "param": false
     },
     {
       "color": "#ece4d0",
       "param": false
     },
     {
-      "color": "#ffb060",
+      "color": "#4a4a4e",
       "param": false
     },
     {
-      "color": "#ffc23a"
+      "color": "#b89a48",
+      "param": false
     },
     {
-      "color": "#fff2b0"
+      "color": "#ffc23a",
+      "param": false
     }
   ],
   "pieces": [
     {
       "type": "box",
       "size": [2.8, 0.15, 0.7],
-      "at": [0, 5.075, 0],
-      "turn": [0, 0, 0],
-      "color": 0
+      "at": [0.0, 5.08, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tile": {
+        "image": "bigrain0",
+        "every": 0.8,
+        "jitter": 0.12
+      }
     },
     {
-      "type": "box",
-      "size": [0.1, 0.5, 0.5],
-      "at": [-1.2, 4.75, -0.1],
-      "turn": [0, 0, 0],
-      "color": 0
+      "type": "tubes",
+      "size": [2.487, 0.543, 0.543],
+      "at": [0.0, 4.7, -0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "tubes": ["AAf0gDf-AEf0gCf-AEf0gBf-AEf0gAf_AEf0f_f_AEf0f_gAAEf0f-gBAEf0f-gCAEf0f-gDAE", "AAgMgDf-AEgMgCf-AEgMgBf-AEgMgAf_AEgMf_f_AEgMf_gAAEgMf-gBAEgMf-gCAEgMf-gDAE"],
+      "sides": 8
     },
     {
-      "type": "box",
-      "size": [0.1, 0.5, 0.5],
-      "at": [1.2, 4.75, -0.1],
-      "turn": [0, 0, 0],
-      "color": 0
+      "type": "cylinder",
+      "size": [0.36, 0.1, 0.36],
+      "at": [-0.9, 5.2, 0.05],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
     },
     {
       "type": "cylinder",
       "size": [0.2, 0.5, 0.2],
       "at": [-0.9, 5.4, 0.05],
-      "turn": [0, 0, 0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.1, 0.18, 0.1],
+      "at": [-0.82, 5.5, 0.13],
+      "turn": [0.0, 0.0, 0.0],
       "color": 1
     },
     {
       "type": "cylinder",
+      "size": [0.36, 0.1, 0.36],
+      "at": [0.0, 5.2, 0.05],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "cylinder",
       "size": [0.2, 0.7, 0.2],
-      "at": [0, 5.5, 0.05],
-      "turn": [0, 0, 0],
+      "at": [0.0, 5.5, 0.05],
+      "turn": [0.0, 0.0, 0.0],
       "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.1, 0.18, 0.1],
+      "at": [0.08, 5.64, 0.13],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.36, 0.1, 0.36],
+      "at": [0.9, 5.2, 0.05],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
     },
     {
       "type": "cylinder",
       "size": [0.2, 0.4, 0.2],
       "at": [0.9, 5.35, 0.05],
-      "turn": [0, 0, 0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.1, 0.18, 0.1],
+      "at": [0.98, 5.43, 0.13],
+      "turn": [0.0, 0.0, 0.0],
       "color": 1
     },
     {
       "type": "flowingSurface",
       "size": [1.98, 0.7, 0.27],
-      "at": [0, 5.8, 0.1],
-      "turn": [0, 0, 0],
-      "color": 3,
+      "at": [0.0, 5.8, 0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4,
       "surface": "flame",
       "ramp": 4,
       "dissolve": {
-        "end": 0.5,
-        "edges": 0.6
+        "end": 0.55,
+        "edges": 0.7
       },
       "sway": {
         "reach": 0.03
@@ -82,8 +125,6 @@
       "tubes": ["AAf3f-gAAHf3f_f_AJf3gAf_AFf3gBf_ADf3gCf_AA", "AAf3f-f_AGf3f_f_AGf3gAf_ADf3gAf_ACf3gBf_AA", "AAf3f-gAAFf3f_gAAGf3gAgAADf3gAgAACf3gBgAAA", "AAgAgAgAAHgAgBgAAJgAgCgAAFgAgDgAADgAgEgAAA", "AAgAgAgAAGgAgBgAAGgAgCgAADgAgCgAACgAgDgAAA", "AAgAgAgAAFgAgBgAAGgAgCgAADgAgCgAACgAgDgAAA", "AAgJf9gAAHgJf-gAAJgJf_gAAFgJgAgAADgJgBgAAA", "AAgJf9f_AGgJf-f_AGgJf_f_ADgJf_f_ACgJgAf_AA", "AAgJf9gAAFgJf-gAAGgJf_gAADgJf_gAACgJgAgAAA"]
     }
   ],
-  "blocksSight": false,
-  "walkThrough": true,
   "light": {
     "color": "#ffad5c",
     "motion": "flicker",
@@ -95,8 +136,10 @@
       [0.9, 5.7, 0.05]
     ]
   },
+  "walkThrough": true,
+  "blocksSight": false,
   "footprint": {
-    "open": 1.44
+    "open": 1.0
   },
   "height": 6.15,
   "solid": {

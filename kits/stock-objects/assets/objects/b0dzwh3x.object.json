@@ -1,26 +1,66 @@
 {
   "palette": [
     {
-      "color": "#a84a3a",
+      "color": "#b04a38",
       "param": true,
-      "name": "cloth"
+      "name": "fabric"
+    },
+    {
+      "color": "#d8a830",
+      "param": true,
+      "name": "gold"
     }
   ],
   "pieces": [
     {
       "type": "sphere",
-      "size": [2, 0.5, 2],
-      "at": [0, 0.2, 0],
-      "turn": [0, 0, 0],
+      "size": [2.0, 0.45, 2.0],
+      "at": [0.0, 0.22, 0.0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.3, 0.12, 0.3],
+      "at": [0.0, 0.42, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.2, 0.2, 0.2],
+      "at": [0.72, 0.18, 0.72],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.2, 0.2, 0.2],
+      "at": [-0.72, 0.18, 0.72],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.2, 0.2, 0.2],
+      "at": [0.72, 0.18, -0.72],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.2, 0.2, 0.2],
+      "at": [-0.72, 0.18, -0.72],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
     }
   ],
-  "blocksSight": false,
   "walkThrough": true,
+  "blocksSight": false,
   "footprint": {
-    "open": 1.41
+    "open": 1.0
   },
-  "height": 0.45,
+  "height": 0.48,
   "solid": {
     "pieces": [],
     "walkThrough": true,

@@ -2,29 +2,100 @@
   "palette": [
     {
       "color": "#a8d0e8",
-      "param": true,
-      "name": "ice"
+      "param": false
     },
     {
       "color": "#e8eef4",
-      "param": true,
-      "name": "snow"
+      "param": false
+    },
+    {
+      "color": "#d8ecf8",
+      "param": false
+    },
+    {
+      "color": "#6a98b8",
+      "param": false
     }
   ],
   "pieces": [
     {
       "type": "sphere",
-      "size": [9, 0.2, 7],
-      "at": [0, 0.02, 0],
-      "turn": [0, 0, 0],
+      "size": [9.0, 0.2, 7.0],
+      "at": [0.0, 0.02, 0.0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 1
     },
     {
       "type": "cylinder",
-      "size": [7, 0.1, 7],
-      "at": [0, 0.125, 0],
-      "turn": [0, 0, 0],
+      "size": [7.0, 0.1, 7.0],
+      "at": [0.0, 0.12, 0.0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [2.2, 0.1, 1.4],
+      "at": [-1.4, 0.13, 0.8],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "sphere",
+      "size": [1.6, 0.1, 1.1],
+      "at": [1.6, 0.13, -1.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "sphere",
+      "size": [1.4, 0.3, 0.9],
+      "at": [3.289, 0.02, 1.197],
+      "turn": [-20.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [1.4, 0.3, 0.9],
+      "at": [0.906, 0.02, 3.381],
+      "turn": [-75.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [1.4, 0.3, 0.9],
+      "at": [-2.681, 0.02, 2.25],
+      "turn": [-140.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [1.4, 0.3, 0.9],
+      "at": [-3.289, 0.02, -1.197],
+      "turn": [-200.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [1.4, 0.3, 0.9],
+      "at": [-1.197, 0.02, -3.289],
+      "turn": [-250.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [1.4, 0.3, 0.9],
+      "at": [2.25, 0.02, -2.681],
+      "turn": [-310.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "tubes",
+      "size": [5.024, 0.165, 4.016],
+      "at": [0.1, 0.1, 0.5],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3,
+      "tubes": ["AAfngAf1ADfzgBf5ADf_gAf-ADgMgBf8ADgZgAgCAD", "AAf_gAf-ADgCgBgJADgAgAgUAD", "AAfzgBf5ADfvgAfsAD"],
+      "sides": 8
     }
   ],
   "blocksSight": false,
@@ -32,7 +103,7 @@
   "size": [0.9, 1.1],
   "colorVary": 0.1,
   "footprint": {
-    "open": 5.7
+    "open": 1.0
   },
   "height": 0.18,
   "solid": {

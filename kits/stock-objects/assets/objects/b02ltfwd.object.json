@@ -9,92 +9,55 @@
     {
       "type": "box",
       "size": [0.5, 0.5, 0.15],
-      "at": [-1.6, 5.65, -0.212],
-      "turn": [0, 0, 0],
-      "color": 0
+      "at": [-1.6, 5.65, -0.21],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tile": {
+        "image": "bigrain0",
+        "every": 0.4,
+        "jitter": 0.12
+      }
     },
     {
-      "type": "box",
-      "size": [0.22, 0.34, 0.1],
-      "at": [-1.6, 5.47, 0.088],
-      "turn": [0, 0, 0],
-      "color": 0
-    },
-    {
-      "type": "box",
-      "size": [0.1, 0.34, 0.22],
-      "at": [-1.6, 5.17, 0.088],
-      "turn": [0, 0, 0],
-      "color": 0
-    },
-    {
-      "type": "box",
-      "size": [0.22, 0.34, 0.1],
-      "at": [-1.6, 4.87, 0.088],
-      "turn": [0, 0, 0],
-      "color": 0
-    },
-    {
-      "type": "box",
-      "size": [0.1, 0.34, 0.22],
-      "at": [-1.6, 4.57, 0.088],
-      "turn": [0, 0, 0],
-      "color": 0
-    },
-    {
-      "type": "box",
-      "size": [0.5, 0.2, 0.4],
-      "at": [-1.6, 4.3, 0.088],
-      "turn": [0, 0, 0],
+      "type": "sphere",
+      "size": [0.22, 0.22, 0.2],
+      "at": [-1.6, 5.65, -0.08],
+      "turn": [0.0, 0.0, 0.0],
       "color": 0
     },
     {
       "type": "box",
       "size": [0.5, 0.5, 0.15],
-      "at": [1.6, 5.65, -0.212],
-      "turn": [0, 0, 0],
+      "at": [1.6, 5.65, -0.21],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tile": {
+        "image": "bigrain0",
+        "every": 0.4,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "sphere",
+      "size": [0.22, 0.22, 0.2],
+      "at": [1.6, 5.65, -0.08],
+      "turn": [0.0, 0.0, 0.0],
       "color": 0
     },
     {
-      "type": "box",
-      "size": [0.22, 0.34, 0.1],
-      "at": [1.6, 5.47, 0.088],
-      "turn": [0, 0, 0],
-      "color": 0
-    },
-    {
-      "type": "box",
-      "size": [0.1, 0.34, 0.22],
-      "at": [1.6, 5.17, 0.088],
-      "turn": [0, 0, 0],
-      "color": 0
-    },
-    {
-      "type": "box",
-      "size": [0.22, 0.34, 0.1],
-      "at": [1.6, 4.87, 0.088],
-      "turn": [0, 0, 0],
-      "color": 0
-    },
-    {
-      "type": "box",
-      "size": [0.1, 0.34, 0.22],
-      "at": [1.6, 4.57, 0.088],
-      "turn": [0, 0, 0],
-      "color": 0
-    },
-    {
-      "type": "box",
-      "size": [0.5, 0.2, 0.4],
-      "at": [1.6, 4.3, 0.088],
-      "turn": [0, 0, 0],
-      "color": 0
+      "type": "tubes",
+      "size": [3.73, 1.396, 0.511],
+      "at": [0.0, 5.0, 0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAfwgHgAAEfwgGgBAEfwgGgBAEfwgFgBAEfwgEgBAEfwgEgAAEfwgEf_AEfwgFf_AEfwgGf_AEfwgGf_AEfwgHgAAE", "AAfwgEgAAFfxgEgAAFfxgDgAAFfxgCgAAFfxgBgAAFfwgAgAAFfvgBgAAFfvgCgAAFfvgDgAAFfvgEgAAFfwgEgAAF", "AAfwgBgAAFfwgBgBAFfwgAgBAFfwf-gBAFfwf-gBAFfwf9gAAFfwf-f_AFfwf-f_AFfwgAf_AFfwgBf_AFfwgBgAAF", "AAfwf-gAAFfxf-gAAFfxf9gAAFfxf7gAAFfxf6gAAFfwf6gAAFfvf6gAAFfvf7gAAFfvf9gAAFfvf-gAAFfwf-gAAF", "AAfxf6gCAGfyf6gBAGfyf6gAAGfyf6f_AGfyf6f_AGfxf6f-AGfwf6f-AGfvf6f-AGfuf6f_AGfuf6f_AGfuf6gAAGfuf6gBAGfvf6gCAG", "AAgQgHgAAEgQgGgBAEgQgGgBAEgQgFgBAEgQgEgBAEgQgEgAAEgQgEf_AEgQgFf_AEgQgGf_AEgQgGf_AEgQgHgAAE", "AAgQgEgAAFgRgEgAAFgRgDgAAFgRgCgAAFgRgBgAAFgQgAgAAFgPgBgAAFgPgCgAAFgPgDgAAFgPgEgAAFgQgEgAAF", "AAgQgBgAAFgQgBgBAFgQgAgBAFgQf-gBAFgQf-gBAFgQf9gAAFgQf-f_AFgQf-f_AFgQgAf_AFgQgBf_AFgQgBgAAF", "AAgQf-gAAFgRf-gAAFgRf9gAAFgRf7gAAFgRf6gAAFgQf6gAAFgPf6gAAFgPf7gAAFgPf9gAAFgPf-gAAFgQf-gAAF", "AAgRf6gCAGgSf6gBAGgSf6gAAGgSf6f_AGgSf6f_AGgRf6f-AGgQf6f-AGgPf6f-AGgOf6f_AGgOf6f_AGgOf6gAAGgOf6gBAGgPf6gCAG"],
+      "sides": 8
     }
   ],
-  "blocksSight": false,
   "walkThrough": true,
+  "blocksSight": false,
   "footprint": {
-    "open": 1.87
+    "open": 1.0
   },
   "height": 5.9,
   "solid": {

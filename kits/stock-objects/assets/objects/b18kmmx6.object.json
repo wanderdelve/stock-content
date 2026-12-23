@@ -1,63 +1,85 @@
 {
   "palette": [
     {
-      "color": "#e0d4b0",
+      "color": "#cdb894",
       "param": true,
-      "name": "ivory"
+      "name": "antler"
+    },
+    {
+      "color": "#e0d8c0",
+      "param": true,
+      "name": "bone"
+    },
+    {
+      "color": "#2a2a36",
+      "param": true,
+      "name": "stitching"
     }
   ],
   "pieces": [
     {
-      "type": "cylinder",
-      "size": [1, 12, 1],
-      "at": [-3.6, 5, 0],
-      "turn": [0, 0, -22],
-      "color": 0,
-      "taper": 0.2
-    },
-    {
-      "type": "cylinder",
-      "size": [1, 12, 1],
-      "at": [3.6, 5, 0],
-      "turn": [0, 0, 22],
-      "color": 0,
-      "taper": 0.2
+      "type": "dodecahedron",
+      "size": [4.2, 1.6, 3.0],
+      "at": [0.0, 0.4, 0.0],
+      "turn": [10.0, 0.0, 0.0],
+      "color": 1
     },
     {
       "type": "sphere",
-      "size": [4, 1.2, 3],
-      "at": [0, 0.3, 0],
-      "turn": [0, 0, 0],
-      "color": 0
+      "size": [1.2, 0.8, 0.6],
+      "at": [-0.8, 0.9, 1.2],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "sphere",
+      "size": [1.2, 0.8, 0.6],
+      "at": [0.8, 0.9, 1.2],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "tubes",
+      "size": [12.59, 10.653, 1.149],
+      "at": [0.0, 5.5, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAf0fPgAAyfifcf_AqfSfvf-AifHgEf9AafDgcf8ASfGg1f7AK", "AAgMfPgAAygefcf_Aqgufvf-Aig5gEf9Aag9gcf8ASg6g1f7AK"],
+      "sides": 8
     }
   ],
   "size": [0.9, 1.1],
   "colorVary": 0.1,
   "footprint": {
-    "rect": [12.62, 3]
+    "rect": [11.96, 3.68]
   },
-  "height": 10.75,
+  "height": 10.83,
   "solid": {
     "pieces": [
       {
-        "type": "cylinder",
-        "size": [1, 12, 1],
-        "at": [-3.6, 5, 0],
-        "turn": [0, 0, -22],
-        "taper": 0.2
-      },
-      {
-        "type": "cylinder",
-        "size": [1, 12, 1],
-        "at": [3.6, 5, 0],
-        "turn": [0, 0, 22],
-        "taper": 0.2
+        "type": "dodecahedron",
+        "at": [0.0, 0.4, 0.0],
+        "turn": [10.0, 0.0, 0.0],
+        "size": [4.2, 1.6, 3.0]
       },
       {
         "type": "sphere",
-        "size": [4, 1.2, 3],
-        "at": [0, 0.3, 0],
-        "turn": [0, 0, 0]
+        "at": [-0.8, 0.9, 1.2],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [1.2, 0.8, 0.6]
+      },
+      {
+        "type": "sphere",
+        "at": [0.8, 0.9, 1.2],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [1.2, 0.8, 0.6]
+      },
+      {
+        "type": "tubes",
+        "at": [0.0, 5.5, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "tubes": ["AAf0fPgAAyfifcf_AqfSfvf-AifHgEf9AafDgcf8ASfGg1f7AK", "AAgMfPgAAygefcf_Aqgufvf-Aig5gEf9Aag9gcf8ASg6g1f7AK"],
+        "sides": 8
       }
     ]
   }
