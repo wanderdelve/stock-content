@@ -134,7 +134,12 @@
       "role": "damage",
       "status": "sfangxdr",
       "description": "A wolf-shaped melee fighter: build points with claws, spend them on bites and bleeds.",
-      "abilities": ["scratdru", "tearxdru", "bitexdru", "lungedru", "bleeddru", "spinxdru", "frenzdru", "drinkdru", "scentdru", "packxdru", "redmndru", "wolffdru", "packrdru", "sprindru", "shakedru"]
+      "abilities": ["scratdru", "tearxdru", "bitexdru", "lungedru", "bleeddru", "spinxdru", "frenzdru", "drinkdru", "scentdru", "packxdru", "redmndru", "wolffdru", "packrdru", "sprindru", "shakedru"],
+      "mastery": {
+        "name": "Wild Heart",
+        "status": "smastxdr",
+        "description": "Your bleeds do more damage. It grows with mastery."
+      }
     },
     {
       "id": "life",
@@ -142,7 +147,66 @@
       "role": "healer",
       "status": "slifexdr",
       "description": "A healer of shields, heals over time and big slow mends, who fights alone with a few nature spells.",
-      "abilities": ["brambldr", "dmenddru", "barksdru", "revivdru", "ggrowdru", "harvsdru", "landwdru", "quickdru", "srainddr", "fleafdru", "galexdru", "hoakxdru", "ogrowdru", "egreedru"]
+      "abilities": ["brambldr", "dmenddru", "barksdru", "revivdru", "ggrowdru", "harvsdru", "landwdru", "quickdru", "srainddr", "fleafdru", "galexdru", "hoakxdru", "ogrowdru", "egreedru"],
+      "mastery": {
+        "name": "Wild Heart",
+        "status": "smlifedr",
+        "description": "Your heals are stronger on an ally for each of your Bark Shield and Green Growth on them. It grows with mastery."
+      },
+      "primaryStat": "intellect",
+      "levelCurve": [
+        [10, 0.96258],
+        [11, 0.96138],
+        [12, 0.95229],
+        [13, 0.95136],
+        [14, 0.94329],
+        [15, 0.93519],
+        [16, 0.93466],
+        [17, 0.92756],
+        [18, 0.92083],
+        [19, 0.915],
+        [20, 0.90894],
+        [21, 0.90256],
+        [22, 0.89767],
+        [23, 0.89177],
+        [24, 0.88218],
+        [25, 0.87681],
+        [26, 0.87306],
+        [27, 0.86326],
+        [28, 0.85542],
+        [29, 0.85248],
+        [30, 0.84379],
+        [31, 0.83787],
+        [32, 0.83153],
+        [33, 0.82388],
+        [34, 0.81272],
+        [35, 0.80915],
+        [36, 0.80413],
+        [37, 0.79424],
+        [38, 0.78653],
+        [39, 0.78012],
+        [40, 0.77322],
+        [41, 0.76488],
+        [42, 0.76045],
+        [43, 0.75453],
+        [44, 0.74445],
+        [45, 0.73661],
+        [46, 0.72735],
+        [47, 0.72213],
+        [48, 0.71543],
+        [49, 0.71085],
+        [50, 0.70084],
+        [51, 0.69575],
+        [52, 0.68656],
+        [53, 0.67952],
+        [54, 0.67461],
+        [55, 0.66908],
+        [56, 0.66132],
+        [57, 0.65737],
+        [58, 0.65045],
+        [59, 0.6421],
+        [60, 0.63427]
+      ]
     }
   ],
   "talents": {
@@ -218,6 +282,10 @@
         "grants": [
           {
             "status": "tsapwddr",
+            "spec": "life"
+          },
+          {
+            "removes": "barksdru",
             "spec": "life"
           }
         ],
@@ -420,6 +488,10 @@
           {
             "status": "townwddr",
             "spec": "fang"
+          },
+          {
+            "removes": "bleeddru",
+            "spec": "fang"
           }
         ],
         "specializations": {
@@ -458,6 +530,10 @@
         "grants": [
           {
             "status": "twfalldr",
+            "spec": "life"
+          },
+          {
+            "removes": "harvsdru",
             "spec": "life"
           }
         ],
@@ -499,6 +575,10 @@
         "grants": [
           {
             "status": "thuntodr",
+            "spec": "fang"
+          },
+          {
+            "removes": "frenzdru",
             "spec": "fang"
           }
         ],
@@ -569,55 +649,10 @@
       "level": 18
     },
     {
-      "status": "slm10dru",
+      "status": "slmlvdru",
       "level": 10
-    },
-    {
-      "status": "slm15dru",
-      "level": 15
-    },
-    {
-      "status": "slm20dru",
-      "level": 20
-    },
-    {
-      "status": "slm25dru",
-      "level": 25
-    },
-    {
-      "status": "slm30dru",
-      "level": 30
-    },
-    {
-      "status": "slm35dru",
-      "level": 35
-    },
-    {
-      "status": "slm40dru",
-      "level": 40
-    },
-    {
-      "status": "slm45dru",
-      "level": 45
-    },
-    {
-      "status": "slm50dru",
-      "level": 50
-    },
-    {
-      "status": "slm55dru",
-      "level": 55
-    },
-    {
-      "status": "slm60dru",
-      "level": 60
     }
   ],
-  "mastery": {
-    "name": "Wild Heart",
-    "description": "Fang's bleeds do more damage. Life's heals are stronger on an ally for each of your Bark Shield and Green Growth on them.",
-    "status": "smastxdr"
-  },
   "abilities": [
     {
       "id": "scratdru",
@@ -1083,7 +1118,7 @@
             "attackPower": 0.7,
             "base": [94.97, 116.08]
           },
-          "softCap": 6
+          "softCap": 5
         },
         {
           "type": "resource",
@@ -1141,8 +1176,7 @@
           "volume": 0.06,
           "pitchVariation": 0.05
         }
-      ],
-      "notes": "Area damage: softCap 6 stands in for the rule that area hits past 5 shrink by the square root of 5 over the count (format gap 2); tuning ran packs of up to 4, so the tuned numbers hold."
+      ]
     },
     {
       "id": "frenzdru",
@@ -1438,7 +1472,7 @@
           "pitchVariation": 0.05
         }
       ],
-      "notes": "Bite spills to 4 more near the target, and Bleed Out spreads to 4 more, as tuned. Wants softCap past 5 (format gap 2)."
+      "notes": "Bite spills to 4 more near the target, and Bleed Out spreads to 4 more, as tuned."
     },
     {
       "id": "briarxdr",
@@ -1450,8 +1484,8 @@
           "type": "damage",
           "affects": "target",
           "amount": {
-            "attackPower": 0.5,
-            "base": [67.84, 82.91]
+            "base": [35.439, 43.311],
+            "spellPower": 0.5
           },
           "school": "nature"
         }
@@ -1466,14 +1500,66 @@
         }
       ],
       "levelCurve": [
-        [9, 0.51],
-        [10, 0.5967],
-        [12, 0.5138],
-        [20, 0.529],
-        [30, 0.603],
-        [40, 0.609],
-        [50, 0.613],
-        [60, 0.584]
+        [1, 0.92966],
+        [2, 0.92609],
+        [3, 0.92831],
+        [4, 0.92482],
+        [5, 0.92702],
+        [6, 0.92918],
+        [7, 0.9313],
+        [8, 0.9279],
+        [9, 0.93],
+        [10, 0.88796],
+        [11, 0.81703],
+        [12, 0.74978],
+        [13, 0.74455],
+        [14, 0.73958],
+        [15, 0.73656],
+        [16, 0.73198],
+        [17, 0.72764],
+        [18, 0.7235],
+        [19, 0.71816],
+        [20, 0.71448],
+        [21, 0.71963],
+        [22, 0.72225],
+        [23, 0.7274],
+        [24, 0.73019],
+        [25, 0.73533],
+        [26, 0.73829],
+        [27, 0.74342],
+        [28, 0.74653],
+        [29, 0.74974],
+        [30, 0.75489],
+        [31, 0.74893],
+        [32, 0.7441],
+        [33, 0.74103],
+        [34, 0.73802],
+        [35, 0.73222],
+        [36, 0.72808],
+        [37, 0.72538],
+        [38, 0.72151],
+        [39, 0.71724],
+        [40, 0.71371],
+        [41, 0.71109],
+        [42, 0.70659],
+        [43, 0.70323],
+        [44, 0.70084],
+        [45, 0.69767],
+        [46, 0.69539],
+        [47, 0.69166],
+        [48, 0.68881],
+        [49, 0.68542],
+        [50, 0.6834],
+        [51, 0.67632],
+        [52, 0.67078],
+        [53, 0.66479],
+        [54, 0.65845],
+        [55, 0.65205],
+        [56, 0.64644],
+        [57, 0.64018],
+        [58, 0.63446],
+        [59, 0.62948],
+        [60, 0.62424]
       ],
       "castTime": 2.0,
       "icon": "thorny-vine",
@@ -1523,7 +1609,7 @@
           "pitchVariation": 0.05
         }
       ],
-      "notes": "Life's damage spells use attack power, as the sims tuned them; the class has agility and intellect both as primary stats."
+      "notes": "It goes by spell power, sized so it hits as hard as it did by attack power: before 10 in agility gear, and for Life in intellect gear."
     },
     {
       "id": "nettlxdr",
@@ -1608,7 +1694,7 @@
           "radius": 8,
           "max": 5,
           "status": "sbrambdr",
-          "softCap": 6
+          "softCap": 5
         }
       ],
       "tags": ["spell"],
@@ -1622,12 +1708,57 @@
       ],
       "cooldown": 15,
       "levelCurve": [
-        [10, 0.51],
-        [20, 0.529],
-        [30, 0.603],
-        [40, 0.609],
-        [50, 0.613],
-        [60, 0.584]
+        [10, 0.75894],
+        [11, 0.75324],
+        [12, 0.74978],
+        [13, 0.74455],
+        [14, 0.73958],
+        [15, 0.73656],
+        [16, 0.73198],
+        [17, 0.72764],
+        [18, 0.7235],
+        [19, 0.71816],
+        [20, 0.71448],
+        [21, 0.71963],
+        [22, 0.72225],
+        [23, 0.7274],
+        [24, 0.73019],
+        [25, 0.73533],
+        [26, 0.73829],
+        [27, 0.74342],
+        [28, 0.74653],
+        [29, 0.74974],
+        [30, 0.75489],
+        [31, 0.74893],
+        [32, 0.7441],
+        [33, 0.74103],
+        [34, 0.73802],
+        [35, 0.73222],
+        [36, 0.72808],
+        [37, 0.72538],
+        [38, 0.72151],
+        [39, 0.71724],
+        [40, 0.71371],
+        [41, 0.71109],
+        [42, 0.70659],
+        [43, 0.70323],
+        [44, 0.70084],
+        [45, 0.69767],
+        [46, 0.69539],
+        [47, 0.69166],
+        [48, 0.68881],
+        [49, 0.68542],
+        [50, 0.6834],
+        [51, 0.67632],
+        [52, 0.67078],
+        [53, 0.66479],
+        [54, 0.65845],
+        [55, 0.65205],
+        [56, 0.64644],
+        [57, 0.64018],
+        [58, 0.63446],
+        [59, 0.62948],
+        [60, 0.62424]
       ],
       "icon": "high-grass",
       "description": "Brambles burst up around your target, slowing and hurting it and up to 4 near it for 8 s.",
@@ -1666,7 +1797,7 @@
           "pitchVariation": 0.05
         }
       ],
-      "notes": "Stand-in for a patch of ground: a status on up to 5 enemies around the target, as the sims tuned it. softCap 6 stands in for the rule that area hits past 5 shrink by the square root of 5 over the count (format gap 2); tuning ran packs of up to 4, so the tuned numbers hold. With its 5-enemy limit the cap doesn't bite yet. Replaces Nettle for Life from 10 (pitch, to keep Life at 7 buttons).",
+      "notes": "Stand-in for a patch of ground: a status on up to 5 enemies around the target, as the sims tuned it. Replaces Nettle for Life from 10 (pitch, to keep Life at 7 buttons).",
       "replaces": "nettlxdr"
     },
     {
@@ -2774,7 +2905,7 @@
         }
       ],
       "description": "Heals an ally over 15 s: slowly while they're near full health, and up to three times as fast when they're badly hurt.",
-      "notes": "Stand-in (format gap 1): three periodic heals banded by the holder's health, a fifth above 75%, normal from 35 to 75%, three times under 35%. It doesn't hold a fixed pool, so it can heal more in all than written. Sized in the engine on this record (dru_hsize.py): Mend heals 20% of a same-level tank, Deep Mend 40% (30% before 20), as the heal model has them; heals over time and shields share the curve."
+      "notes": "Three periodic heals banded by the holder's health: a fifth above 75%, normal from 35 to 75%, three times under 35%. byMissingHealth grows in a straight line, which can't make this shape, so the bands stay. It holds no fixed pool, so it can heal more in all than written. Sized in the engine on this record (dru_hsize.py): Mend heals 20% of a same-level tank, Deep Mend 40% (30% before 20), as the heal model has them; heals over time and shields share the curve."
     },
     {
       "id": "harvsdru",
@@ -3509,23 +3640,22 @@
           "type": "stat",
           "stat": "damageDone",
           "categories": ["bleed"],
-          "mastery": 3.5,
-          "when": [
-            {
-              "status": "sfangxdr",
-              "on": "self"
-            }
-          ]
-        },
+          "mastery": 3.5
+        }
+      ],
+      "description": "Your bleeds do more damage, by mastery.",
+      "notes": "The name is the user's (2026-12-19)."
+    },
+    {
+      "id": "smlifedr",
+      "name": "Wild Heart",
+      "kind": "hidden",
+      "effects": [
         {
           "type": "stat",
           "stat": "healingDone",
           "mastery": 1.5,
           "when": [
-            {
-              "status": "slifexdr",
-              "on": "self"
-            },
             {
               "status": "sbarksdr",
               "on": "target"
@@ -3538,18 +3668,13 @@
           "mastery": 1.5,
           "when": [
             {
-              "status": "slifexdr",
-              "on": "self"
-            },
-            {
               "status": "sggrowdr",
               "on": "target"
             }
           ]
         }
       ],
-      "description": "Wild Heart.",
-      "notes": "Fang: bleeds do more damage, by mastery. Life: heals are stronger on an ally for each of Bark Shield and Green Growth on them, by mastery. One class-wide status, each part gated on its spec's status. The name is the user's (2026-12-19)."
+      "description": "Your heals are stronger on an ally for each of your Bark Shield and Green Growth on them, by mastery."
     },
     {
       "id": "steardru",
@@ -3762,10 +3887,10 @@
           "does": "damage",
           "school": "nature",
           "amount": {
-            "attackPower": 0.06,
-            "base": 9.045
+            "base": 4.725,
+            "spellPower": 0.06
           },
-          "softCap": 6
+          "softCap": 5
         },
         {
           "type": "stat",
@@ -3799,10 +3924,7 @@
       "kind": "hidden",
       "effects": [
         {
-          "type": "stat",
-          "stat": "spellPower",
-          "fromStat": "agility",
-          "share": 1
+          "type": "none"
         }
       ],
       "description": "Life."
@@ -3848,7 +3970,7 @@
       "duration": 15,
       "icon": "sun-radiations",
       "description": "Finishers hit harder and reach more enemies.",
-      "notes": "Bite spills to up to 9 more near the target, softCap 5 on the spill so 6 in all share it, and Bleed Out spreads to 4 more, a bleed on each. softCap 6 stands in for the rule that area hits past 5 shrink by the square root of 5 over the count (format gap 2); tuning ran packs of up to 4, so the tuned numbers hold."
+      "notes": "Bite spills to up to 9 more near the target, softCap 5 on the spill so 6 in all share it, and Bleed Out spreads to 4 more, a bleed on each."
     },
     {
       "id": "tdscradr",
@@ -4054,8 +4176,7 @@
           ]
         }
       ],
-      "description": "Bite leaves a weaker Bleed Out by itself.",
-      "notes": "The plan takes the Bleed Out button away; a talent can't yet (format gap 4), so the button stays."
+      "description": "Bite leaves a weaker Bleed Out by itself."
     },
     {
       "id": "tleadwdr",
@@ -4134,7 +4255,7 @@
         }
       ],
       "description": "Call the Pack also starts Frenzy for 40 s, and your bleeds hurt the pack's prey more.",
-      "notes": "The plan takes the Frenzy button away; a talent can't yet (format gap 4), so the button stays. The bleed bonus is Claude's pitch, sized in the sims to land within 3 of its tier."
+      "notes": "The bleed bonus is Claude's pitch, sized in the sims to land within 3 of its tier."
     },
     {
       "id": "srootsdr",
@@ -4422,7 +4543,7 @@
         "duration": "status",
         "opacity": 0.4
       },
-      "notes": "Format gap 1 stand-in: see Green Growth's notes."
+      "notes": "See Green Growth's notes."
     },
     {
       "id": "slandwdr",
@@ -4711,7 +4832,6 @@
           ]
         }
       ],
-      "notes": "The plan takes the Bark Shield button away; a talent can't yet (format gap 4), so the button stays.",
       "description": "Sapwood."
     },
     {
@@ -4966,7 +5086,7 @@
           ]
         }
       ],
-      "notes": "Stand-in: a fixed heal of 7.5% of a tank, half of Harvest's, then Green Growth ends (see Harvest's notes). The plan takes the Harvest button away; a talent can't yet (format gap 4), so the button stays.",
+      "notes": "Stand-in: a fixed heal of 7.5% of a tank, half of Harvest's, then Green Growth ends (see Harvest's notes).",
       "description": "Windfall."
     },
     {
@@ -5063,7 +5183,7 @@
       "description": "Downpour."
     },
     {
-      "id": "slm10dru",
+      "id": "slmlvdru",
       "name": "Life's Mend",
       "kind": "hidden",
       "effects": [
@@ -5071,349 +5191,53 @@
           "type": "modify",
           "abilities": ["menddrux"],
           "change": "healing",
-          "multiply": 0.8143,
           "when": [
             {
               "status": "slifexdr",
               "on": "self"
             }
+          ],
+          "multiplyByLevel": [
+            [10, 0.8143],
+            [15, 0.77627],
+            [20, 0.72814],
+            [25, 0.69756],
+            [30, 0.66317],
+            [35, 0.62351],
+            [40, 0.59047],
+            [45, 0.56514],
+            [50, 0.53852],
+            [55, 0.50351],
+            [60, 0.47784]
           ]
         },
         {
           "type": "modify",
           "statuses": ["ssapwddr"],
           "change": "absorb",
-          "multiply": 0.8143,
           "when": [
             {
               "status": "slifexdr",
               "on": "self"
             }
+          ],
+          "multiplyByLevel": [
+            [10, 0.8143],
+            [15, 0.77627],
+            [20, 0.72814],
+            [25, 0.69756],
+            [30, 0.66317],
+            [35, 0.62351],
+            [40, 0.59047],
+            [45, 0.56514],
+            [50, 0.53852],
+            [55, 0.50351],
+            [60, 0.47784]
           ]
         }
       ],
-      "notes": "Stand-in: keeps Life's Mend and Sapwood at their size while Life's spell power counts its agility; Mend's own curve is Fang's. Steps every 5 levels, since a modify's multiplier can't follow the level."
-    },
-    {
-      "id": "slm15dru",
-      "name": "Life's Mend",
-      "kind": "hidden",
-      "effects": [
-        {
-          "type": "modify",
-          "abilities": ["menddrux"],
-          "change": "healing",
-          "multiply": 0.9533,
-          "when": [
-            {
-              "status": "slifexdr",
-              "on": "self"
-            }
-          ]
-        },
-        {
-          "type": "modify",
-          "statuses": ["ssapwddr"],
-          "change": "absorb",
-          "multiply": 0.9533,
-          "when": [
-            {
-              "status": "slifexdr",
-              "on": "self"
-            }
-          ]
-        }
-      ],
-      "notes": "Stand-in: keeps Life's Mend and Sapwood at their size while Life's spell power counts its agility; Mend's own curve is Fang's. Steps every 5 levels, since a modify's multiplier can't follow the level."
-    },
-    {
-      "id": "slm20dru",
-      "name": "Life's Mend",
-      "kind": "hidden",
-      "effects": [
-        {
-          "type": "modify",
-          "abilities": ["menddrux"],
-          "change": "healing",
-          "multiply": 0.938,
-          "when": [
-            {
-              "status": "slifexdr",
-              "on": "self"
-            }
-          ]
-        },
-        {
-          "type": "modify",
-          "statuses": ["ssapwddr"],
-          "change": "absorb",
-          "multiply": 0.938,
-          "when": [
-            {
-              "status": "slifexdr",
-              "on": "self"
-            }
-          ]
-        }
-      ],
-      "notes": "Stand-in: keeps Life's Mend and Sapwood at their size while Life's spell power counts its agility; Mend's own curve is Fang's. Steps every 5 levels, since a modify's multiplier can't follow the level."
-    },
-    {
-      "id": "slm25dru",
-      "name": "Life's Mend",
-      "kind": "hidden",
-      "effects": [
-        {
-          "type": "modify",
-          "abilities": ["menddrux"],
-          "change": "healing",
-          "multiply": 0.958,
-          "when": [
-            {
-              "status": "slifexdr",
-              "on": "self"
-            }
-          ]
-        },
-        {
-          "type": "modify",
-          "statuses": ["ssapwddr"],
-          "change": "absorb",
-          "multiply": 0.958,
-          "when": [
-            {
-              "status": "slifexdr",
-              "on": "self"
-            }
-          ]
-        }
-      ],
-      "notes": "Stand-in: keeps Life's Mend and Sapwood at their size while Life's spell power counts its agility; Mend's own curve is Fang's. Steps every 5 levels, since a modify's multiplier can't follow the level."
-    },
-    {
-      "id": "slm30dru",
-      "name": "Life's Mend",
-      "kind": "hidden",
-      "effects": [
-        {
-          "type": "modify",
-          "abilities": ["menddrux"],
-          "change": "healing",
-          "multiply": 0.9507,
-          "when": [
-            {
-              "status": "slifexdr",
-              "on": "self"
-            }
-          ]
-        },
-        {
-          "type": "modify",
-          "statuses": ["ssapwddr"],
-          "change": "absorb",
-          "multiply": 0.9507,
-          "when": [
-            {
-              "status": "slifexdr",
-              "on": "self"
-            }
-          ]
-        }
-      ],
-      "notes": "Stand-in: keeps Life's Mend and Sapwood at their size while Life's spell power counts its agility; Mend's own curve is Fang's. Steps every 5 levels, since a modify's multiplier can't follow the level."
-    },
-    {
-      "id": "slm35dru",
-      "name": "Life's Mend",
-      "kind": "hidden",
-      "effects": [
-        {
-          "type": "modify",
-          "abilities": ["menddrux"],
-          "change": "healing",
-          "multiply": 0.9402,
-          "when": [
-            {
-              "status": "slifexdr",
-              "on": "self"
-            }
-          ]
-        },
-        {
-          "type": "modify",
-          "statuses": ["ssapwddr"],
-          "change": "absorb",
-          "multiply": 0.9402,
-          "when": [
-            {
-              "status": "slifexdr",
-              "on": "self"
-            }
-          ]
-        }
-      ],
-      "notes": "Stand-in: keeps Life's Mend and Sapwood at their size while Life's spell power counts its agility; Mend's own curve is Fang's. Steps every 5 levels, since a modify's multiplier can't follow the level."
-    },
-    {
-      "id": "slm40dru",
-      "name": "Life's Mend",
-      "kind": "hidden",
-      "effects": [
-        {
-          "type": "modify",
-          "abilities": ["menddrux"],
-          "change": "healing",
-          "multiply": 0.947,
-          "when": [
-            {
-              "status": "slifexdr",
-              "on": "self"
-            }
-          ]
-        },
-        {
-          "type": "modify",
-          "statuses": ["ssapwddr"],
-          "change": "absorb",
-          "multiply": 0.947,
-          "when": [
-            {
-              "status": "slifexdr",
-              "on": "self"
-            }
-          ]
-        }
-      ],
-      "notes": "Stand-in: keeps Life's Mend and Sapwood at their size while Life's spell power counts its agility; Mend's own curve is Fang's. Steps every 5 levels, since a modify's multiplier can't follow the level."
-    },
-    {
-      "id": "slm45dru",
-      "name": "Life's Mend",
-      "kind": "hidden",
-      "effects": [
-        {
-          "type": "modify",
-          "abilities": ["menddrux"],
-          "change": "healing",
-          "multiply": 0.9571,
-          "when": [
-            {
-              "status": "slifexdr",
-              "on": "self"
-            }
-          ]
-        },
-        {
-          "type": "modify",
-          "statuses": ["ssapwddr"],
-          "change": "absorb",
-          "multiply": 0.9571,
-          "when": [
-            {
-              "status": "slifexdr",
-              "on": "self"
-            }
-          ]
-        }
-      ],
-      "notes": "Stand-in: keeps Life's Mend and Sapwood at their size while Life's spell power counts its agility; Mend's own curve is Fang's. Steps every 5 levels, since a modify's multiplier can't follow the level."
-    },
-    {
-      "id": "slm50dru",
-      "name": "Life's Mend",
-      "kind": "hidden",
-      "effects": [
-        {
-          "type": "modify",
-          "abilities": ["menddrux"],
-          "change": "healing",
-          "multiply": 0.9529,
-          "when": [
-            {
-              "status": "slifexdr",
-              "on": "self"
-            }
-          ]
-        },
-        {
-          "type": "modify",
-          "statuses": ["ssapwddr"],
-          "change": "absorb",
-          "multiply": 0.9529,
-          "when": [
-            {
-              "status": "slifexdr",
-              "on": "self"
-            }
-          ]
-        }
-      ],
-      "notes": "Stand-in: keeps Life's Mend and Sapwood at their size while Life's spell power counts its agility; Mend's own curve is Fang's. Steps every 5 levels, since a modify's multiplier can't follow the level."
-    },
-    {
-      "id": "slm55dru",
-      "name": "Life's Mend",
-      "kind": "hidden",
-      "effects": [
-        {
-          "type": "modify",
-          "abilities": ["menddrux"],
-          "change": "healing",
-          "multiply": 0.935,
-          "when": [
-            {
-              "status": "slifexdr",
-              "on": "self"
-            }
-          ]
-        },
-        {
-          "type": "modify",
-          "statuses": ["ssapwddr"],
-          "change": "absorb",
-          "multiply": 0.935,
-          "when": [
-            {
-              "status": "slifexdr",
-              "on": "self"
-            }
-          ]
-        }
-      ],
-      "notes": "Stand-in: keeps Life's Mend and Sapwood at their size while Life's spell power counts its agility; Mend's own curve is Fang's. Steps every 5 levels, since a modify's multiplier can't follow the level."
-    },
-    {
-      "id": "slm60dru",
-      "name": "Life's Mend",
-      "kind": "hidden",
-      "effects": [
-        {
-          "type": "modify",
-          "abilities": ["menddrux"],
-          "change": "healing",
-          "multiply": 0.949,
-          "when": [
-            {
-              "status": "slifexdr",
-              "on": "self"
-            }
-          ]
-        },
-        {
-          "type": "modify",
-          "statuses": ["ssapwddr"],
-          "change": "absorb",
-          "multiply": 0.949,
-          "when": [
-            {
-              "status": "slifexdr",
-              "on": "self"
-            }
-          ]
-        }
-      ],
-      "notes": "Stand-in: keeps Life's Mend and Sapwood at their size while Life's spell power counts its agility; Mend's own curve is Fang's. Steps every 5 levels, since a modify's multiplier can't follow the level."
+      "notes": "Stand-in: keeps Life's Mend and Sapwood at their size, since Mend's own curve is Fang's. It follows the level."
     }
   ],
-  "notes": "Draft Druid from plans/classes-simple-four-druid.md, 2026-12-19. Fang's and Life's damage numbers come from the sims (druid_final10, full run 2026-12-20, masteries 2026-12-20); Life's heals are measured in the engine (dru_hsize.py); Pack Run, Sprint, Shake, Turtle Form and the shared utility are untuned drafts. Stand-ins carry notes, keyed to plans/classes-simple-four-format-gaps.md. Names haven't been through check-ip."
+  "notes": "Draft Druid from plans/classes-simple-four-druid.md, 2026-12-19. Fang's and Life's damage numbers come from the sims (druid_final10, full run 2026-12-20, masteries 2026-12-20); Life's heals are measured in the engine (dru_hsize.py); Pack Run, Sprint, Shake, Turtle Form and the shared utility are untuned drafts. Stand-ins carry notes, keyed to plans/classes-simple-four-format-gaps.md. Names haven't been through check-ip. Life uses intellect: its level curve keeps its heals as tuned in worn gear, now that its spell power is its intellect and its weapon's."
 }
