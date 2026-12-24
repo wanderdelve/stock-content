@@ -1,0 +1,171 @@
+{
+  "palette": [
+    {
+      "color": "#b49a68",
+      "param": true,
+      "name": "weathered wood"
+    },
+    {
+      "color": "#c9ad78",
+      "param": true,
+      "name": "pale wood"
+    },
+    {
+      "color": "#c8a860",
+      "param": true,
+      "name": "rope"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [0.45, 2.0, 0.4],
+      "at": [-1.55, 1.0, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tile": {
+        "image": "bigrain0",
+        "every": 1.5,
+        "jitter": 0.12
+      },
+      "repeat": "each"
+    },
+    {
+      "type": "box",
+      "size": [0.45, 1.0, 0.4],
+      "at": [-1.55, 2.5, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "repeat": "end"
+    },
+    {
+      "type": "pyramid",
+      "size": [0.5, 0.3, 0.45],
+      "at": [-1.55, 3.15, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "repeat": "end"
+    },
+    {
+      "type": "tubes",
+      "size": [0.83, 0.624, 0.73],
+      "at": [-1.6, 1.0, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "tubes": ["AAgEf-gAAGgDf-gCAGgBf_gDAGf-f_gCAGf9f_gAAGf-f_f-AGgBgAf9AGgDgAf-AGgEgAgAAGgDgBgCAGgBgBgDAGf-gBgCAGf9gBgAAGf-gCf-AGgAgCf9AGgDgCf-AGgEgDgAAG"],
+      "sides": 8,
+      "repeat": "each"
+    },
+    {
+      "type": "box",
+      "size": [0.45, 2.0, 0.4],
+      "at": [1.55, 1.0, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tile": {
+        "image": "bigrain0",
+        "every": 1.5,
+        "jitter": 0.12
+      },
+      "repeat": "each"
+    },
+    {
+      "type": "box",
+      "size": [0.45, 1.0, 0.4],
+      "at": [1.55, 2.5, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "repeat": "end"
+    },
+    {
+      "type": "pyramid",
+      "size": [0.5, 0.3, 0.45],
+      "at": [1.55, 3.15, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "repeat": "end"
+    },
+    {
+      "type": "tubes",
+      "size": [0.83, 0.624, 0.73],
+      "at": [1.6, 1.0, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "tubes": ["AAgDf-gAAGgCf-gCAGf_f_gDAGf9f_gCAGf8f_gAAGf9f_f-AGf_gAf9AGgCgAf-AGgDgAgAAGgCgBgCAGf_gBgDAGf9gBgCAGf8gBgAAGf9gCf-AGf_gCf9AGgCgCf-AGgDgDgAAG"],
+      "sides": 8,
+      "repeat": "each"
+    },
+    {
+      "type": "cylinder",
+      "size": [0.4, 3.5, 0.4],
+      "at": [0.0, 1.0, 0.0],
+      "turn": [0.0, 0.0, 93.0],
+      "color": 1,
+      "repeat": "each"
+    }
+  ],
+  "step": [0.0, 2.0, 0.0],
+  "ladder": {
+    "foot": [0.0, 0.0, 2.5],
+    "top": [0.0, 0.0, -2.0]
+  },
+  "blocksSight": false,
+  "footprint": {
+    "rect": [3.93, 0.73]
+  },
+  "height": 3.3,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "at": [-1.55, 1.0, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.45, 2.0, 0.4],
+        "repeat": "each"
+      },
+      {
+        "type": "box",
+        "at": [-1.55, 2.5, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.45, 1.0, 0.4],
+        "repeat": "end"
+      },
+      {
+        "type": "pyramid",
+        "at": [-1.55, 3.15, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.5, 0.3, 0.45],
+        "repeat": "end"
+      },
+      {
+        "type": "box",
+        "at": [1.55, 1.0, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.45, 2.0, 0.4],
+        "repeat": "each"
+      },
+      {
+        "type": "box",
+        "at": [1.55, 2.5, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.45, 1.0, 0.4],
+        "repeat": "end"
+      },
+      {
+        "type": "pyramid",
+        "at": [1.55, 3.15, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.5, 0.3, 0.45],
+        "repeat": "end"
+      },
+      {
+        "type": "cylinder",
+        "at": [0.0, 1.0, 0.0],
+        "turn": [0.0, 0.0, 93.0],
+        "size": [0.4, 3.5, 0.4],
+        "repeat": "each"
+      }
+    ],
+    "blocksSight": false
+  }
+}
