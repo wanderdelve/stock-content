@@ -20,11 +20,19 @@
     }
   },
   "floor": {
-    "color": "#8e98a2",
+    "color": "#6a645c",
     "tile": {
-      "image": "bistone0",
-      "every": 6.0,
+      "image": "bicobbl0",
+      "every": 5.0,
       "jitter": 0.12
+    }
+  },
+  "ceiling": {
+    "color": "#565d66",
+    "tile": {
+      "image": "birock00",
+      "every": 6.0,
+      "jitter": 0.15
     }
   },
   "roof": {

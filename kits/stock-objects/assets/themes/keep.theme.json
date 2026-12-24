@@ -20,11 +20,15 @@
     }
   },
   "floor": {
-    "color": "#8e98a2",
+    "preset": "flagstones",
+    "color": "#7d7468"
+  },
+  "ceiling": {
+    "color": "#6b4c30",
     "tile": {
-      "image": "bistone0",
-      "every": 6.0,
-      "jitter": 0.12
+      "image": "biacros0",
+      "every": 3.0,
+      "jitter": 0.15
     }
   },
   "roof": {
