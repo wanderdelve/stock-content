@@ -2,18 +2,81 @@
   "id": "dungeon",
   "name": "Dungeon",
   "walls": {
-    "outside": "dirtyStone",
-    "inside": "dirtyStone"
+    "outside": {
+      "color": "#6e7782",
+      "tile": {
+        "image": "bistone0",
+        "every": 4.0,
+        "jitter": 0.18
+      }
+    },
+    "inside": {
+      "color": "#6e7782",
+      "tile": {
+        "image": "bistone0",
+        "every": 4.0,
+        "jitter": 0.18
+      }
+    }
   },
-  "floor": "flagstones",
-  "roof": "roughRock",
-  "stairs": "dirtyStone",
-  "ramp": "dirtyStone",
-  "foundation": "roughRock",
+  "floor": {
+    "color": "#8e98a2",
+    "tile": {
+      "image": "bistone0",
+      "every": 6.0,
+      "jitter": 0.12
+    }
+  },
+  "roof": {
+    "color": "#7a828c",
+    "tile": {
+      "image": "birock00",
+      "every": 6.0,
+      "jitter": 0.15
+    }
+  },
+  "stairs": {
+    "color": "#6e7782",
+    "tile": {
+      "image": "bistone0",
+      "every": 4.0,
+      "jitter": 0.18
+    }
+  },
+  "ramp": {
+    "color": "#6e7782",
+    "tile": {
+      "image": "bistone0",
+      "every": 4.0,
+      "jitter": 0.18
+    }
+  },
+  "foundation": {
+    "color": "#7a828c",
+    "tile": {
+      "image": "birock00",
+      "every": 6.0,
+      "jitter": 0.15
+    }
+  },
   "trim": {
-    "surface": "roughRock",
+    "surface": {
+      "color": "#7a828c",
+      "tile": {
+        "image": "birock00",
+        "every": 6.0,
+        "jitter": 0.15
+      }
+    },
     "corners": true,
-    "base": "roughRock"
+    "base": {
+      "color": "#7a828c",
+      "tile": {
+        "image": "birock00",
+        "every": 6.0,
+        "jitter": 0.15
+      }
+    }
   },
   "door": "round-arch",
   "window": "plain",

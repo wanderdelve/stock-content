@@ -2,16 +2,72 @@
   "id": "ruin",
   "name": "Ruin",
   "walls": {
-    "outside": "dirtyStone",
-    "inside": "dirtyStone"
+    "outside": {
+      "color": "#6e7782",
+      "tile": {
+        "image": "bistone0",
+        "every": 4.0,
+        "jitter": 0.18
+      }
+    },
+    "inside": {
+      "color": "#6e7782",
+      "tile": {
+        "image": "bistone0",
+        "every": 4.0,
+        "jitter": 0.18
+      }
+    }
   },
-  "floor": "cobblestone",
-  "roof": "roughRock",
-  "stairs": "dirtyStone",
-  "ramp": "dirtyStone",
-  "foundation": "roughRock",
+  "floor": {
+    "color": "#7c8794",
+    "tile": {
+      "image": "bicobbl0",
+      "every": 4.0,
+      "jitter": 0.12
+    }
+  },
+  "roof": {
+    "color": "#7a828c",
+    "tile": {
+      "image": "birock00",
+      "every": 6.0,
+      "jitter": 0.15
+    }
+  },
+  "stairs": {
+    "color": "#6e7782",
+    "tile": {
+      "image": "bistone0",
+      "every": 4.0,
+      "jitter": 0.18
+    }
+  },
+  "ramp": {
+    "color": "#6e7782",
+    "tile": {
+      "image": "bistone0",
+      "every": 4.0,
+      "jitter": 0.18
+    }
+  },
+  "foundation": {
+    "color": "#7a828c",
+    "tile": {
+      "image": "birock00",
+      "every": 6.0,
+      "jitter": 0.15
+    }
+  },
   "trim": {
-    "surface": "roughRock",
+    "surface": {
+      "color": "#7a828c",
+      "tile": {
+        "image": "birock00",
+        "every": 6.0,
+        "jitter": 0.15
+      }
+    },
     "corners": true
   },
   "door": "ruined",

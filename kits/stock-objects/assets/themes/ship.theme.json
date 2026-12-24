@@ -4,17 +4,70 @@
   "walls": {
     "outside": {
       "color": "#4a3424",
-      "preset": "floorboards"
+      "tile": {
+        "image": "biplank0",
+        "every": 4.0,
+        "jitter": 0.15
+      }
     },
-    "inside": "woodgrain"
+    "inside": {
+      "color": "#b8742f",
+      "tile": {
+        "image": "bigrain0",
+        "every": 2.5,
+        "jitter": 0.15
+      }
+    }
   },
-  "floor": "floorboards",
-  "roof": "floorboards",
-  "stairs": "woodgrain",
-  "ramp": "woodgrain",
-  "foundation": "stoneBlocks",
+  "floor": {
+    "color": "#b49a68",
+    "tile": {
+      "image": "biplank0",
+      "every": 4.0,
+      "jitter": 0.15
+    }
+  },
+  "roof": {
+    "color": "#b49a68",
+    "tile": {
+      "image": "biplank0",
+      "every": 4.0,
+      "jitter": 0.15
+    }
+  },
+  "stairs": {
+    "color": "#d88a36",
+    "tile": {
+      "image": "bigrain0",
+      "every": 2.5,
+      "jitter": 0.15
+    }
+  },
+  "ramp": {
+    "color": "#b8742f",
+    "tile": {
+      "image": "bigrain0",
+      "every": 2.5,
+      "jitter": 0.15
+    }
+  },
+  "foundation": {
+    "color": "#7c8794",
+    "tile": {
+      "image": "biblock0",
+      "every": 4.0,
+      "jitter": 0.12
+    }
+  },
   "trim": {
-    "surface": "woodgrain"
+    "surface": {
+      "color": "#b8742f",
+      "tile": {
+        "image": "bigrain0",
+        "every": 2.5,
+        "jitter": 0.15
+      }
+    }
   },
   "door": "planked",
   "window": "shuttered",

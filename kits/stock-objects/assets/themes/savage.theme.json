@@ -3,31 +3,37 @@
   "name": "Savage",
   "walls": {
     "outside": {
-      "color": "#4e3a28",
+      "color": "#7a5430",
       "preset": "logs"
     },
     "inside": {
-      "color": "#3a2c22",
+      "color": "#6b4220",
       "preset": "logs"
     }
   },
   "floor": {
-    "color": "#6a5238",
+    "color": "#7a5a3a",
     "preset": "packedEarth"
   },
   "roof": {
-    "color": "#7a5236",
+    "color": "#8a6040",
     "preset": "plaster"
   },
-  "stairs": "logs",
-  "ramp": "packedEarth",
+  "stairs": {
+    "preset": "logs",
+    "color": "#7a5430"
+  },
+  "ramp": {
+    "preset": "packedEarth",
+    "color": "#7a5a3a"
+  },
   "foundation": {
-    "color": "#4e3a28",
+    "color": "#7a5430",
     "preset": "logs"
   },
   "trim": {
     "surface": {
-      "color": "#33261c",
+      "color": "#6b4220",
       "preset": "logs"
     },
     "corners": true,

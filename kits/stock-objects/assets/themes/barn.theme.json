@@ -2,16 +2,64 @@
   "id": "barn",
   "name": "Barn",
   "walls": {
-    "outside": "woodgrain",
-    "inside": "woodgrain"
+    "outside": {
+      "color": "#b49a68",
+      "tile": {
+        "image": "bigrain0",
+        "every": 2.5,
+        "jitter": 0.15
+      }
+    },
+    "inside": {
+      "color": "#b49a68",
+      "tile": {
+        "image": "bigrain0",
+        "every": 2.5,
+        "jitter": 0.15
+      }
+    }
   },
-  "floor": "packedEarth",
-  "roof": "shingles",
-  "stairs": "woodgrain",
-  "ramp": "packedEarth",
-  "foundation": "stoneBlocks",
+  "floor": {
+    "preset": "packedEarth",
+    "color": "#7a5a3a"
+  },
+  "roof": {
+    "color": "#9a3e26",
+    "tile": {
+      "image": "bishngl0",
+      "every": 3.0,
+      "jitter": 0.15
+    }
+  },
+  "stairs": {
+    "color": "#d88a36",
+    "tile": {
+      "image": "bigrain0",
+      "every": 2.5,
+      "jitter": 0.15
+    }
+  },
+  "ramp": {
+    "preset": "packedEarth",
+    "color": "#7a5a3a"
+  },
+  "foundation": {
+    "color": "#7c8794",
+    "tile": {
+      "image": "biblock0",
+      "every": 4.0,
+      "jitter": 0.12
+    }
+  },
   "trim": {
-    "surface": "woodgrain",
+    "surface": {
+      "color": "#b8742f",
+      "tile": {
+        "image": "bigrain0",
+        "every": 2.5,
+        "jitter": 0.15
+      }
+    },
     "corners": true,
     "beams": true
   },

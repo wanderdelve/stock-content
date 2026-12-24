@@ -3,35 +3,66 @@
   "name": "Burned brick",
   "walls": {
     "outside": {
-      "color": "#6e3e30",
-      "preset": "brick"
+      "color": "#7e4a38",
+      "tile": {
+        "image": "bibrick0",
+        "every": 3.0,
+        "jitter": 0.12
+      }
     },
     "inside": {
-      "color": "#4e4842",
+      "color": "#5e5650",
       "preset": "plaster"
     }
   },
   "floor": {
-    "color": "#4a4440",
-    "preset": "floorboards"
+    "color": "#5a524a",
+    "tile": {
+      "image": "biplank0",
+      "every": 4.0,
+      "jitter": 0.15
+    }
   },
   "roof": {
-    "color": "#3a3430",
-    "preset": "shingles"
+    "color": "#4a3c32",
+    "tile": {
+      "image": "bishngl0",
+      "every": 3.0,
+      "jitter": 0.15
+    }
   },
   "stairs": {
-    "color": "#2e2622",
-    "preset": "woodgrain"
+    "color": "#4a3c32",
+    "tile": {
+      "image": "bigrain0",
+      "every": 2.5,
+      "jitter": 0.15
+    }
   },
-  "ramp": "dirtyStone",
+  "ramp": {
+    "color": "#6e7782",
+    "tile": {
+      "image": "bistone0",
+      "every": 4.0,
+      "jitter": 0.18
+    }
+  },
   "foundation": {
-    "color": "#5a554e",
-    "preset": "stoneBlocks"
+    "color": "#6a645c",
+    "tile": {
+      "image": "biblock0",
+      "every": 4.0,
+      "jitter": 0.12
+    }
   },
   "trim": {
     "surface": {
-      "color": "#2e2622",
-      "preset": "woodgrain"
+      "color": "#4a3c32",
+      "tile": {
+        "image": "bigrain0",
+        "every": 2.5,
+        "jitter": 0.15
+      }
     },
     "corners": false,
     "beams": true

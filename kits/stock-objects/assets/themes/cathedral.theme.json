@@ -2,19 +2,66 @@
   "id": "cathedral",
   "name": "Cathedral",
   "walls": {
-    "outside": "stoneBlocks",
-    "inside": "stone"
+    "outside": {
+      "color": "#7c8794",
+      "tile": {
+        "image": "biblock0",
+        "every": 4.0,
+        "jitter": 0.12
+      }
+    },
+    "inside": {
+      "color": "#8e98a2",
+      "tile": {
+        "image": "bistone0",
+        "every": 4.0,
+        "jitter": 0.12
+      }
+    }
   },
-  "floor": "marble",
-  "roof": "slateTiles",
-  "stairs": "marble",
-  "ramp": "marble",
-  "foundation": "stoneBlocks",
+  "floor": {
+    "preset": "marble",
+    "color": "#dcd6c8"
+  },
+  "roof": {
+    "color": "#5e6670",
+    "tile": {
+      "image": "bishngl0",
+      "every": 3.0,
+      "jitter": 0.12
+    }
+  },
+  "stairs": {
+    "preset": "marble",
+    "color": "#dcd6c8"
+  },
+  "ramp": {
+    "preset": "marble",
+    "color": "#dcd6c8"
+  },
+  "foundation": {
+    "color": "#7c8794",
+    "tile": {
+      "image": "biblock0",
+      "every": 4.0,
+      "jitter": 0.12
+    }
+  },
   "trim": {
-    "surface": "marble",
+    "surface": {
+      "preset": "marble",
+      "color": "#dcd6c8"
+    },
     "corners": true,
     "sills": true,
-    "base": "stoneBlocks",
+    "base": {
+      "color": "#7c8794",
+      "tile": {
+        "image": "biblock0",
+        "every": 4.0,
+        "jitter": 0.12
+      }
+    },
     "inside": {
       "baseboard": true,
       "crown": true

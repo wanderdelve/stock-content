@@ -4,28 +4,61 @@
   "walls": {
     "outside": {
       "color": "#b0a066",
-      "preset": "thatch"
+      "tile": {
+        "image": "bithtch0",
+        "every": 4.0,
+        "jitter": 0.12
+      }
     },
     "inside": {
       "color": "#9a8a5a",
-      "preset": "thatch"
+      "tile": {
+        "image": "bithtch0",
+        "every": 4.0,
+        "jitter": 0.12
+      }
     }
   },
   "floor": {
     "color": "#a08060",
-    "preset": "floorboards"
+    "tile": {
+      "image": "biplank0",
+      "every": 4.0,
+      "jitter": 0.15
+    }
   },
   "roof": {
     "color": "#a89458",
-    "preset": "thatch"
+    "tile": {
+      "image": "bithtch0",
+      "every": 4.0,
+      "jitter": 0.12
+    }
   },
-  "stairs": "woodgrain",
-  "ramp": "packedEarth",
-  "foundation": "logs",
+  "stairs": {
+    "color": "#d88a36",
+    "tile": {
+      "image": "bigrain0",
+      "every": 2.5,
+      "jitter": 0.15
+    }
+  },
+  "ramp": {
+    "preset": "packedEarth",
+    "color": "#7a5a3a"
+  },
+  "foundation": {
+    "preset": "logs",
+    "color": "#7a5430"
+  },
   "trim": {
     "surface": {
       "color": "#8c7a4c",
-      "preset": "thatch"
+      "tile": {
+        "image": "bithtch0",
+        "every": 4.0,
+        "jitter": 0.12
+      }
     },
     "corners": true,
     "beams": false

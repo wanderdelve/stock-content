@@ -2,19 +2,50 @@
   "id": "temple",
   "name": "Temple",
   "walls": {
-    "outside": "marble",
-    "inside": "marble"
+    "outside": {
+      "preset": "marble",
+      "color": "#dcd6c8"
+    },
+    "inside": {
+      "preset": "marble",
+      "color": "#dcd6c8"
+    }
   },
-  "floor": "marble",
-  "roof": "clayTiles",
-  "stairs": "marble",
-  "ramp": "marble",
-  "foundation": "marble",
+  "floor": {
+    "preset": "marble",
+    "color": "#dcd6c8"
+  },
+  "roof": {
+    "color": "#9a3e26",
+    "tile": {
+      "image": "bishngl0",
+      "every": 3.0,
+      "jitter": 0.15
+    }
+  },
+  "stairs": {
+    "preset": "marble",
+    "color": "#dcd6c8"
+  },
+  "ramp": {
+    "preset": "marble",
+    "color": "#dcd6c8"
+  },
+  "foundation": {
+    "preset": "marble",
+    "color": "#dcd6c8"
+  },
   "trim": {
-    "surface": "marble",
+    "surface": {
+      "preset": "marble",
+      "color": "#dcd6c8"
+    },
     "corners": true,
     "beams": true,
-    "base": "marble",
+    "base": {
+      "preset": "marble",
+      "color": "#dcd6c8"
+    },
     "inside": {
       "baseboard": true,
       "crown": true

@@ -2,16 +2,64 @@
   "id": "yard",
   "name": "Open yard",
   "walls": {
-    "outside": "roughRock",
-    "inside": "roughRock"
+    "outside": {
+      "color": "#7a828c",
+      "tile": {
+        "image": "birock00",
+        "every": 6.0,
+        "jitter": 0.15
+      }
+    },
+    "inside": {
+      "color": "#7a828c",
+      "tile": {
+        "image": "birock00",
+        "every": 6.0,
+        "jitter": 0.15
+      }
+    }
   },
-  "floor": "packedEarth",
-  "roof": "shingles",
-  "stairs": "stone",
-  "ramp": "packedEarth",
-  "foundation": "stoneBlocks",
+  "floor": {
+    "preset": "packedEarth",
+    "color": "#7a5a3a"
+  },
+  "roof": {
+    "color": "#9a3e26",
+    "tile": {
+      "image": "bishngl0",
+      "every": 3.0,
+      "jitter": 0.15
+    }
+  },
+  "stairs": {
+    "color": "#8e98a2",
+    "tile": {
+      "image": "bistone0",
+      "every": 4.0,
+      "jitter": 0.12
+    }
+  },
+  "ramp": {
+    "preset": "packedEarth",
+    "color": "#7a5a3a"
+  },
+  "foundation": {
+    "color": "#7c8794",
+    "tile": {
+      "image": "biblock0",
+      "every": 4.0,
+      "jitter": 0.12
+    }
+  },
   "trim": {
-    "surface": "roughRock"
+    "surface": {
+      "color": "#7a828c",
+      "tile": {
+        "image": "birock00",
+        "every": 6.0,
+        "jitter": 0.15
+      }
+    }
   },
   "door": "frame",
   "window": "plain",

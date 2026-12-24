@@ -3,5 +3,8 @@
   "name": "Log-framed door",
   "frame": "square",
   "door": "plank",
-  "surface": "logs"
+  "surface": {
+    "preset": "logs",
+    "color": "#7a5430"
+  }
 }

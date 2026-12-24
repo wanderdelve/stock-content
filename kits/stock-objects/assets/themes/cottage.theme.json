@@ -5,17 +5,66 @@
     "outside": "plaster",
     "inside": "plaster"
   },
-  "floor": "floorboards",
-  "roof": "thatch",
-  "stairs": "woodgrain",
-  "ramp": "stone",
-  "foundation": "stoneBlocks",
+  "floor": {
+    "color": "#b49a68",
+    "tile": {
+      "image": "biplank0",
+      "every": 4.0,
+      "jitter": 0.15
+    }
+  },
+  "roof": {
+    "color": "#b8963c",
+    "tile": {
+      "image": "bithtch0",
+      "every": 4.0,
+      "jitter": 0.12
+    }
+  },
+  "stairs": {
+    "color": "#d88a36",
+    "tile": {
+      "image": "bigrain0",
+      "every": 2.5,
+      "jitter": 0.15
+    }
+  },
+  "ramp": {
+    "color": "#8e98a2",
+    "tile": {
+      "image": "bistone0",
+      "every": 4.0,
+      "jitter": 0.12
+    }
+  },
+  "foundation": {
+    "color": "#7c8794",
+    "tile": {
+      "image": "biblock0",
+      "every": 4.0,
+      "jitter": 0.12
+    }
+  },
   "trim": {
-    "surface": "woodgrain",
+    "surface": {
+      "color": "#b8742f",
+      "tile": {
+        "image": "bigrain0",
+        "every": 2.5,
+        "jitter": 0.15
+      }
+    },
     "corners": true,
     "beams": true,
     "sills": true,
-    "base": "stone",
+    "base": {
+      "color": "#8e98a2",
+      "tile": {
+        "image": "bistone0",
+        "every": 4.0,
+        "jitter": 0.12
+      }
+    },
     "inside": {
       "baseboard": true
     }

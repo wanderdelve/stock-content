@@ -2,16 +2,64 @@
   "id": "cabin",
   "name": "Log cabin",
   "walls": {
-    "outside": "logs",
-    "inside": "logs"
+    "outside": {
+      "preset": "logs",
+      "color": "#7a5430"
+    },
+    "inside": {
+      "preset": "logs",
+      "color": "#7a5430"
+    }
   },
-  "floor": "floorboards",
-  "roof": "shingles",
-  "stairs": "woodgrain",
-  "ramp": "stone",
-  "foundation": "stoneBlocks",
+  "floor": {
+    "color": "#b49a68",
+    "tile": {
+      "image": "biplank0",
+      "every": 4.0,
+      "jitter": 0.15
+    }
+  },
+  "roof": {
+    "color": "#9a3e26",
+    "tile": {
+      "image": "bishngl0",
+      "every": 3.0,
+      "jitter": 0.15
+    }
+  },
+  "stairs": {
+    "color": "#d88a36",
+    "tile": {
+      "image": "bigrain0",
+      "every": 2.5,
+      "jitter": 0.15
+    }
+  },
+  "ramp": {
+    "color": "#8e98a2",
+    "tile": {
+      "image": "bistone0",
+      "every": 4.0,
+      "jitter": 0.12
+    }
+  },
+  "foundation": {
+    "color": "#7c8794",
+    "tile": {
+      "image": "biblock0",
+      "every": 4.0,
+      "jitter": 0.12
+    }
+  },
   "trim": {
-    "surface": "woodgrain",
+    "surface": {
+      "color": "#b8742f",
+      "tile": {
+        "image": "bigrain0",
+        "every": 2.5,
+        "jitter": 0.15
+      }
+    },
     "corners": true
   },
   "door": "log-door",

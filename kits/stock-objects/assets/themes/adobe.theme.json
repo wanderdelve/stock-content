@@ -2,16 +2,57 @@
   "id": "adobe",
   "name": "Adobe",
   "walls": {
-    "outside": "sandstone",
+    "outside": {
+      "color": "#c8a878",
+      "tile": {
+        "image": "biblock0",
+        "every": 4.0,
+        "jitter": 0.12
+      }
+    },
     "inside": "plaster"
   },
-  "floor": "packedEarth",
-  "roof": "packedEarth",
-  "stairs": "sandstone",
-  "ramp": "sandstone",
-  "foundation": "sandstone",
+  "floor": {
+    "preset": "packedEarth",
+    "color": "#7a5a3a"
+  },
+  "roof": {
+    "preset": "packedEarth",
+    "color": "#7a5a3a"
+  },
+  "stairs": {
+    "color": "#c8a878",
+    "tile": {
+      "image": "biblock0",
+      "every": 4.0,
+      "jitter": 0.12
+    }
+  },
+  "ramp": {
+    "color": "#c8a878",
+    "tile": {
+      "image": "biblock0",
+      "every": 4.0,
+      "jitter": 0.12
+    }
+  },
+  "foundation": {
+    "color": "#c8a878",
+    "tile": {
+      "image": "biblock0",
+      "every": 4.0,
+      "jitter": 0.12
+    }
+  },
   "trim": {
-    "surface": "woodgrain",
+    "surface": {
+      "color": "#b8742f",
+      "tile": {
+        "image": "bigrain0",
+        "every": 2.5,
+        "jitter": 0.15
+      }
+    },
     "beams": true
   },
   "door": "round-door",
