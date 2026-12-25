@@ -1,0 +1,122 @@
+{
+  "id": "drowned",
+  "name": "Drowned temple",
+  "walls": {
+    "outside": {
+      "color": "#6e8a84",
+      "tile": {
+        "image": "biblock0",
+        "every": 4.0,
+        "jitter": 0.12
+      }
+    },
+    "inside": {
+      "color": "#5e7a74",
+      "tile": {
+        "image": "bistone0",
+        "every": 4.0,
+        "jitter": 0.18
+      }
+    }
+  },
+  "floor": {
+    "color": "#62746c",
+    "tile": {
+      "image": "bicobbl0",
+      "every": 5.0,
+      "jitter": 0.15
+    }
+  },
+  "ceiling": {
+    "color": "#4e6660",
+    "tile": {
+      "image": "bistone0",
+      "every": 4.0,
+      "jitter": 0.18
+    }
+  },
+  "roof": {
+    "color": "#6e8a84",
+    "tile": {
+      "image": "biblock0",
+      "every": 4.0,
+      "jitter": 0.12
+    }
+  },
+  "stairs": {
+    "color": "#62746c",
+    "tile": {
+      "image": "bicobbl0",
+      "every": 5.0,
+      "jitter": 0.15
+    }
+  },
+  "ramp": {
+    "color": "#62746c",
+    "tile": {
+      "image": "bicobbl0",
+      "every": 5.0,
+      "jitter": 0.15
+    }
+  },
+  "foundation": {
+    "color": "#6e8a84",
+    "tile": {
+      "image": "biblock0",
+      "every": 4.0,
+      "jitter": 0.12
+    }
+  },
+  "trim": {
+    "surface": {
+      "color": "#a8b4a0",
+      "tile": {
+        "image": "bistone0",
+        "every": 4.0,
+        "jitter": 0.12
+      }
+    },
+    "corners": true
+  },
+  "door": "round-arch",
+  "window": "round-leaded",
+  "light": "sconce",
+  "thickness": {
+    "wall": 2,
+    "floor": 1.5,
+    "roof": 1.5
+  },
+  "objects": {
+    "builtIn": [
+      "stock-objects:0p1ajfua",
+      "stock-objects:5v5jmzmu",
+      "stock-objects:budsvz3p",
+      "stock-objects:hrwapv0l",
+      "stock-objects:o2473dq0",
+      "stock-objects:rzbkr13q"
+    ],
+    "furnishing": [
+      "stock-objects:417hsrg8",
+      "stock-objects:9ukclpfu",
+      "stock-objects:a22x3jg5",
+      "stock-objects:i12s1q46",
+      "stock-objects:lbvt3jvv",
+      "stock-objects:qtc8y4i4",
+      "stock-objects:ukt1tuun"
+    ]
+  },
+  "scatter": {
+    "walls": {
+      "damp": 1.0,
+      "moss": 0.9,
+      "cracks": 0.6
+    },
+    "floors": {
+      "stains": 0.6,
+      "cracks": 0.5
+    },
+    "ceilings": {
+      "damp": 1.0
+    }
+  }
+}

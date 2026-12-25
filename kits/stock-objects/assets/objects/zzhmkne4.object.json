@@ -1,0 +1,203 @@
+{
+  "palette": [
+    {
+      "color": "#a83228",
+      "param": true,
+      "name": "red paint"
+    },
+    {
+      "color": "#3a5aa8",
+      "param": true,
+      "name": "blue"
+    },
+    {
+      "color": "#8a5530",
+      "param": true,
+      "name": "leather"
+    },
+    {
+      "color": "#6a7e34",
+      "param": false
+    },
+    {
+      "color": "#7a2e52",
+      "param": false
+    },
+    {
+      "color": "#3e6a5c",
+      "param": false
+    },
+    {
+      "color": "#ddd6ae",
+      "param": false
+    },
+    {
+      "color": "#2a2a36",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [6.086, 2.25, 5.039],
+      "at": [0.1, 0.6, -0.3],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAgFgEf7APf7gFf1AP", "AAf5f-fpANf2f_fzAN", "AAgRf8gPATgZf_gIAT", "AAfsgAf1ANf3gCf7AN", "AAgSf-f5ARgXgBgFAR", "AAgFgBfwARgRgAf2AR", "AAf-gEgNAPgDgEgWAP", "AAfjf9f7ANfvf-f_AN", "AAgLf9fpARgOf7fyAR"],
+      "sides": 4,
+      "aspect": 2.8
+    },
+    {
+      "type": "tubes",
+      "size": [5.827, 2.061, 4.087],
+      "at": [-0.1, 0.6, -0.2],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAgOf_f6ASgYgBfxAS", "AAf5gFgOAOgEgFgPAO", "AAflf7gOANfvf9gJAN"],
+      "sides": 4,
+      "aspect": 2.8
+    },
+    {
+      "type": "tubes",
+      "size": [6.261, 2.231, 5.479],
+      "at": [-0.1, 0.8, -0.2],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3,
+      "tubes": ["AAgTf_gFARgaf7f7AR", "AAgDgDgTAPgIgFgJAP", "AAfuf6gCAOfkf8f8AO", "AAf9f7fpAMgKf8fsAM", "AAgLf8gOAQgNf9gaAQ", "AAgNf_gKASgXgBgFAS"],
+      "sides": 4,
+      "aspect": 2.8
+    },
+    {
+      "type": "tubes",
+      "size": [5.254, 2.072, 4.243],
+      "at": [0.3, 0.5, -1.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4,
+      "tubes": ["AAfzgCgQAOfngBgOAO", "AAf-gCf_APgGgEf2AP", "AAgVf_gEAOgUf_gRAO", "AAfvf9fuAPf1f7f5AP"],
+      "sides": 4,
+      "aspect": 2.8
+    },
+    {
+      "type": "tubes",
+      "size": [3.931, 2.116, 4.726],
+      "at": [-0.5, 1.0, 0.4],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "tubes": ["AAfxgBf4ATf7gAf5AT", "AAgLgCgHASgNgEf6AS", "AAf_gBfsAPgAf_f6AP", "AAf_f-gIAPf3f9gAAP", "AAgBf9gOAPf3f8gOAP", "AAgBf9gRASgOf-gNAS", "AAf5f-f3ASfzf9fsAS"],
+      "sides": 4,
+      "aspect": 2.8
+    },
+    {
+      "type": "tubes",
+      "size": [3.761, 2.297, 5.37],
+      "at": [-0.2, 0.9, -0.5],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 5,
+      "tubes": ["AAf0f8gPASf2f-gZAS", "AAgNf_gWAMgGgAgLAM", "AAgDgDgPANf6gFgJAN", "AAgDf8foAOf9f6fzAO", "AAgGgDgHATgMgEf8AT"],
+      "sides": 4,
+      "aspect": 2.8
+    },
+    {
+      "type": "box",
+      "size": [1.8, 0.1, 1.2],
+      "at": [0.3, 1.75, -0.2],
+      "turn": [35.0, 8.0, -10.0],
+      "color": 2
+    },
+    {
+      "type": "box",
+      "size": [1.66, 0.14, 1.1],
+      "at": [0.322, 1.848, -0.199],
+      "turn": [35.0, 8.0, -10.0],
+      "color": 6
+    },
+    {
+      "type": "box",
+      "size": [0.1, 0.1, 1.1],
+      "at": [0.34, 1.926, -0.198],
+      "turn": [35.0, 8.0, -10.0],
+      "color": 7
+    },
+    {
+      "type": "box",
+      "size": [0.8, 0.1, 1.0],
+      "at": [3.0, 0.05, 0.8],
+      "turn": [20.0, 0.0, 0.0],
+      "color": 6
+    }
+  ],
+  "lowBlocking": true,
+  "footprint": {
+    "rect": [7.09, 6.99]
+  },
+  "height": 2.14,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [0.1, 0.6, -0.3],
+        "turn": [0.0, 0.0, 0.0],
+        "tubes": ["AAgRf8gPATgZf_gIAT"],
+        "sides": 4,
+        "aspect": 2.8
+      },
+      {
+        "type": "tubes",
+        "at": [-0.1, 0.6, -0.2],
+        "turn": [0.0, 0.0, 0.0],
+        "tubes": ["AAgOf_f6ASgYgBfxAS"],
+        "sides": 4,
+        "aspect": 2.8
+      },
+      {
+        "type": "tubes",
+        "at": [-0.1, 0.8, -0.2],
+        "turn": [0.0, 0.0, 0.0],
+        "tubes": ["AAgNf_gKASgXgBgFAS"],
+        "sides": 4,
+        "aspect": 2.8
+      },
+      {
+        "type": "tubes",
+        "at": [-0.5, 1.0, 0.4],
+        "turn": [0.0, 0.0, 0.0],
+        "tubes": ["AAfxgBf4ATf7gAf5AT", "AAgLgCgHASgNgEf6AS", "AAgBf9gRASgOf-gNAS", "AAf5f-f3ASfzf9fsAS"],
+        "sides": 4,
+        "aspect": 2.8
+      },
+      {
+        "type": "tubes",
+        "at": [-0.2, 0.9, -0.5],
+        "turn": [0.0, 0.0, 0.0],
+        "tubes": ["AAf0f8gPASf2f-gZAS", "AAgGgDgHATgMgEf8AT"],
+        "sides": 4,
+        "aspect": 2.8
+      },
+      {
+        "type": "box",
+        "at": [0.3, 1.75, -0.2],
+        "turn": [35.0, 8.0, -10.0],
+        "size": [1.8, 0.1, 1.2]
+      },
+      {
+        "type": "box",
+        "at": [0.322, 1.848, -0.199],
+        "turn": [35.0, 8.0, -10.0],
+        "size": [1.66, 0.14, 1.1]
+      },
+      {
+        "type": "box",
+        "at": [0.34, 1.926, -0.198],
+        "turn": [35.0, 8.0, -10.0],
+        "size": [0.1, 0.1, 1.1]
+      },
+      {
+        "type": "box",
+        "at": [3.0, 0.05, 0.8],
+        "turn": [20.0, 0.0, 0.0],
+        "size": [0.8, 0.1, 1.0]
+      }
+    ],
+    "lowBlocking": true
+  }
+}

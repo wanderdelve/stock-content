@@ -1,0 +1,82 @@
+{
+  "palette": [
+    {
+      "color": "#dcd8cc",
+      "param": true,
+      "name": "silk"
+    },
+    {
+      "color": "#ddd6ae",
+      "param": true,
+      "name": "cloth"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [8.0, 0.2, 3.2],
+      "at": [4.0, 0.3, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "repeat": "each"
+    },
+    {
+      "type": "tubes",
+      "size": [8.0, 0.62, 3.92],
+      "at": [4.0, 0.4, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAfYgAfvAYflgAfvAYfzf_fvAYgAf_fvAYgNf_fvAYgbgAfvAYgogAfvAY", "AAfYgAgRAYflgAgRAYfzf_gRAYgAf_gRAYgNf_gRAYgbgAgRAYgogAgRAY"],
+      "sides": 8,
+      "repeat": "each"
+    },
+    {
+      "type": "tubes",
+      "size": [8.059, 0.787, 4.39],
+      "at": [4.0, 3.6, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAfYgCfsASflgAfsASfzf_fsASgAf-fsASgNf_fsASgbgAfsASgogCfsAS", "AAfYgCgUASflgAgUASfzf_gUASgAf-gUASgNf_gUASgbgAgUASgogCgUAS"],
+      "sides": 8,
+      "repeat": "each"
+    },
+    {
+      "type": "tubes",
+      "size": [7.845, 3.467, 4.194],
+      "at": [3.9, 2.1, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAfafvfvAJfagRfsAJ", "AAfbfvfvAHgBgOfsAH", "AAgBgOfsAHgnfvfvAH", "AAfafvgRAJfagRgUAJ", "AAfbfvgRAHgBgOgUAH", "AAgBgOgUAHgnfvgRAH"],
+      "sides": 8,
+      "repeat": "each"
+    },
+    {
+      "type": "tubes",
+      "size": [8.0, 0.295, 3.425],
+      "at": [4.0, 0.5, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAfdf_fvAJffgAgAAJfdf_gRAJ", "AAfnf_fvAJfpgAgAAJfnf_gRAJ", "AAfxf_fvAJfzgAgAAJfxf_gRAJ", "AAf7f_fvAJf8gAgAAJf7f_gRAJ", "AAgFf_fvAJgHgAgAAJgFf_gRAJ", "AAgPf_fvAJgRgAgAAJgPf_gRAJ", "AAgZf_fvAJgbgAgAAJgZf_gRAJ", "AAgjf_fvAJglgAgAAJgjf_gRAJ", "AAfYgAf6AIgogAf6AI", "AAfYgAgGAIgogAgGAI"],
+      "sides": 8,
+      "repeat": "each"
+    }
+  ],
+  "step": [8.0, 0.0, 0.0],
+  "blocksSight": false,
+  "footprint": {
+    "rect": [16.52, 4.39]
+  },
+  "height": 3.99,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "at": [4.0, 0.3, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [8.0, 0.2, 3.2],
+        "repeat": "each"
+      }
+    ],
+    "blocksSight": false
+  }
+}

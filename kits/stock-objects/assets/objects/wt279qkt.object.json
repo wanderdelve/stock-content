@@ -1,0 +1,206 @@
+{
+  "palette": [
+    {
+      "color": "#b07a30",
+      "param": true,
+      "name": "bronze"
+    },
+    {
+      "color": "#d8a830",
+      "param": true,
+      "name": "gold"
+    },
+    {
+      "color": "#7c8794",
+      "param": true,
+      "name": "stone"
+    },
+    {
+      "color": "#9060d8",
+      "param": false
+    },
+    {
+      "color": "#e8d8ff",
+      "param": false
+    },
+    {
+      "color": "#c8a8ff",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [2.8, 0.35, 2.8],
+      "at": [0.0, 0.175, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "tile": {
+        "image": "biblock0",
+        "every": 2.0,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "dome",
+      "size": [2.1, 0.8, 2.1],
+      "at": [0.0, 0.75, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.42, 5.6, 0.42],
+      "at": [0.0, 3.6, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "taper": 0.8
+    },
+    {
+      "type": "cylinder",
+      "size": [0.75, 0.3, 0.75],
+      "at": [0.0, 1.3, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.6, 0.25, 0.6],
+      "at": [0.0, 3.8, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.9, 0.35, 0.9],
+      "at": [0.0, 6.35, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "taper": 1.5
+    },
+    {
+      "type": "tubes",
+      "size": [1.352, 1.417, 1.252],
+      "at": [0.0, 7.0, -0.2],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAgDf6gDAJgFf9gFAIgGgCgGAHgFgGgFAGgEgHgEAF", "AAf9f6gDAJf7f9gFAIf6gCgGAHf7gGgFAGf8gHgEAF", "AAgAf6f_AJgAf9f8AIgAgCf7AHgAgGf8AGgAgHf-AF"],
+      "sides": 8
+    },
+    {
+      "type": "cone",
+      "size": [1.0, 0.9, 1.0],
+      "at": [0.0, 7.15, 0.0],
+      "turn": [0.0, 0.0, 180.0],
+      "color": 3
+    },
+    {
+      "type": "cone",
+      "size": [1.0, 1.3, 1.0],
+      "at": [0.0, 8.25, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "sphere",
+      "size": [0.55, 0.9, 0.55],
+      "at": [0.0, 7.75, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "tubes",
+      "size": [2.205, 0.108, 2.208],
+      "at": [0.0, 7.6, 0.0],
+      "turn": [0.0, 12.0, 8.0],
+      "color": 3,
+      "tubes": ["AAgLgAgAAFgKgAgDAFgJgAgFAFgHgAgHAFgFgAgJAFgDgAgKAFgAgAgLAFf9gAgKAFf7gAgJAFf5gAgHAFf3gAgFAFf2gAgDAFf2gAgAAFf2gAf9AFf3gAf7AFf5gAf5AFf7gAf3AFf9gAf2AFgAgAf2AFgDgAf2AFgFgAf3AFgHgAf5AFgJgAf7AFgKgAf9AFgLgAgAAF"],
+      "sides": 8
+    },
+    {
+      "type": "cloud",
+      "size": [2.6, 2.6, 2.6],
+      "at": [0.0, 7.6, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 5,
+      "puff": "mote",
+      "count": 10,
+      "cycle": 8.0,
+      "motion": "swirl",
+      "sizes": [0.16, 0.07],
+      "opacity": 0.8,
+      "glow": 1.0
+    }
+  ],
+  "light": {
+    "color": "#a880ff",
+    "motion": "pulse",
+    "radius": 28.0,
+    "strength": 1.3,
+    "at": [0.0, 7.4, 0.0]
+  },
+  "footprint": {
+    "rect": [2.8, 2.8]
+  },
+  "height": 8.9,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "at": [0.0, 0.175, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [2.8, 0.35, 2.8]
+      },
+      {
+        "type": "dome",
+        "at": [0.0, 0.75, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [2.1, 0.8, 2.1]
+      },
+      {
+        "type": "cylinder",
+        "at": [0.0, 3.6, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.42, 5.6, 0.42],
+        "taper": 0.8
+      },
+      {
+        "type": "cylinder",
+        "at": [0.0, 1.3, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.75, 0.3, 0.75]
+      },
+      {
+        "type": "cylinder",
+        "at": [0.0, 3.8, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.6, 0.25, 0.6]
+      },
+      {
+        "type": "cylinder",
+        "at": [0.0, 6.35, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.9, 0.35, 0.9],
+        "taper": 1.5
+      },
+      {
+        "type": "cone",
+        "at": [0.0, 7.15, 0.0],
+        "turn": [0.0, 0.0, 180.0],
+        "size": [1.0, 0.9, 1.0]
+      },
+      {
+        "type": "cone",
+        "at": [0.0, 8.25, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [1.0, 1.3, 1.0]
+      },
+      {
+        "type": "sphere",
+        "at": [0.0, 7.75, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.55, 0.9, 0.55]
+      }
+    ]
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "palette": [
+    {
+      "color": "#5a4438",
+      "param": true,
+      "name": "rusty iron"
+    },
+    {
+      "color": "#aaa49c",
+      "param": true,
+      "name": "worn iron"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [8.0, 0.7, 0.4],
+      "at": [4.0, 0.65, -2.05],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "repeat": "each"
+    },
+    {
+      "type": "box",
+      "size": [8.0, 0.7, 0.4],
+      "at": [4.0, 0.65, 2.05],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "repeat": "each"
+    },
+    {
+      "type": "box",
+      "size": [8.0, 0.12, 3.8],
+      "at": [4.0, 0.9, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "repeat": "each"
+    },
+    {
+      "type": "tubes",
+      "size": [7.807, 0.407, 3.8],
+      "at": [4.0, 1.1, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAfbf_ftAJfbf_gTAJ", "AAfhf_ftAJfhf_gTAJ", "AAfnf_ftAJfnf_gTAJ", "AAftf_ftAJftf_gTAJ", "AAf0f_ftAJf0f_gTAJ", "AAf6f_ftAJf6f_gTAJ", "AAgAf_ftAJgAf_gTAJ", "AAgGf_ftAJgGf_gTAJ", "AAgMf_ftAJgMf_gTAJ", "AAgSf_ftAJgSf_gTAJ", "AAgZf_ftAJgZf_gTAJ", "AAgff_ftAJgff_gTAJ", "AAglf_ftAJglf_gTAJ"],
+      "sides": 4,
+      "aspect": 1.6,
+      "repeat": "each"
+    },
+    {
+      "type": "box",
+      "size": [0.7, 0.4, 4.6],
+      "at": [4.0, 0.2, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "repeat": "each"
+    },
+    {
+      "type": "box",
+      "size": [0.35, 3.4, 0.35],
+      "at": [0.2, 2.7, -2.05],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "repeat": "each"
+    },
+    {
+      "type": "box",
+      "size": [0.35, 3.4, 0.35],
+      "at": [8.2, 2.7, -2.05],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "repeat": "end"
+    },
+    {
+      "type": "box",
+      "size": [8.1, 0.25, 0.4],
+      "at": [4.2, 4.4, -2.05],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "repeat": "each"
+    },
+    {
+      "type": "box",
+      "size": [8.0, 0.16, 0.16],
+      "at": [4.2, 2.8, -2.05],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "repeat": "each"
+    },
+    {
+      "type": "box",
+      "size": [0.35, 3.4, 0.35],
+      "at": [0.2, 2.7, 2.05],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "repeat": "each"
+    },
+    {
+      "type": "box",
+      "size": [0.35, 3.4, 0.35],
+      "at": [8.2, 2.7, 2.05],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "repeat": "end"
+    },
+    {
+      "type": "box",
+      "size": [8.1, 0.25, 0.4],
+      "at": [4.2, 4.4, 2.05],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "repeat": "each"
+    },
+    {
+      "type": "box",
+      "size": [8.0, 0.16, 0.16],
+      "at": [4.2, 2.8, 2.05],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "repeat": "each"
+    }
+  ],
+  "step": [8.0, 0.0, 0.0],
+  "blocksSight": false,
+  "footprint": {
+    "rect": [16.75, 4.6]
+  },
+  "height": 4.53,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "at": [4.0, 0.65, -2.05],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [8.0, 0.7, 0.4],
+        "repeat": "each"
+      },
+      {
+        "type": "box",
+        "at": [4.0, 0.65, 2.05],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [8.0, 0.7, 0.4],
+        "repeat": "each"
+      },
+      {
+        "type": "box",
+        "at": [4.0, 0.9, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [8.0, 0.12, 3.8],
+        "repeat": "each"
+      },
+      {
+        "type": "box",
+        "at": [4.0, 0.2, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.7, 0.4, 4.6],
+        "repeat": "each"
+      },
+      {
+        "type": "box",
+        "at": [0.2, 2.7, -2.05],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.35, 3.4, 0.35],
+        "repeat": "each"
+      },
+      {
+        "type": "box",
+        "at": [8.2, 2.7, -2.05],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.35, 3.4, 0.35],
+        "repeat": "end"
+      },
+      {
+        "type": "box",
+        "at": [4.2, 4.4, -2.05],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [8.1, 0.25, 0.4],
+        "repeat": "each"
+      },
+      {
+        "type": "box",
+        "at": [4.2, 2.8, -2.05],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [8.0, 0.16, 0.16],
+        "repeat": "each"
+      },
+      {
+        "type": "box",
+        "at": [0.2, 2.7, 2.05],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.35, 3.4, 0.35],
+        "repeat": "each"
+      },
+      {
+        "type": "box",
+        "at": [8.2, 2.7, 2.05],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.35, 3.4, 0.35],
+        "repeat": "end"
+      },
+      {
+        "type": "box",
+        "at": [4.2, 4.4, 2.05],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [8.1, 0.25, 0.4],
+        "repeat": "each"
+      },
+      {
+        "type": "box",
+        "at": [4.2, 2.8, 2.05],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [8.0, 0.16, 0.16],
+        "repeat": "each"
+      }
+    ],
+    "blocksSight": false
+  }
+}

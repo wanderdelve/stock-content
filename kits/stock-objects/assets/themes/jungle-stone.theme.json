@@ -1,0 +1,123 @@
+{
+  "id": "jungle-stone",
+  "name": "Jungle stone",
+  "walls": {
+    "outside": {
+      "color": "#9a9a7c",
+      "tile": {
+        "image": "biblock0",
+        "every": 5.0,
+        "jitter": 0.12
+      }
+    },
+    "inside": {
+      "color": "#8a8a6e",
+      "tile": {
+        "image": "bistone0",
+        "every": 4.0,
+        "jitter": 0.18
+      }
+    }
+  },
+  "floor": {
+    "color": "#8e8a72",
+    "tile": {
+      "image": "biblock0",
+      "every": 5.0,
+      "jitter": 0.12
+    }
+  },
+  "ceiling": {
+    "color": "#7e7e66",
+    "tile": {
+      "image": "bistone0",
+      "every": 4.0,
+      "jitter": 0.18
+    }
+  },
+  "roof": {
+    "color": "#9a9a7c",
+    "tile": {
+      "image": "biblock0",
+      "every": 5.0,
+      "jitter": 0.12
+    }
+  },
+  "stairs": {
+    "color": "#8e8a72",
+    "tile": {
+      "image": "biblock0",
+      "every": 5.0,
+      "jitter": 0.12
+    }
+  },
+  "ramp": {
+    "color": "#8e8a72",
+    "tile": {
+      "image": "biblock0",
+      "every": 5.0,
+      "jitter": 0.12
+    }
+  },
+  "foundation": {
+    "color": "#9a9a7c",
+    "tile": {
+      "image": "biblock0",
+      "every": 5.0,
+      "jitter": 0.12
+    }
+  },
+  "trim": {
+    "surface": {
+      "color": "#b0ac8c",
+      "tile": {
+        "image": "bistone0",
+        "every": 4.0,
+        "jitter": 0.12
+      }
+    },
+    "corners": true
+  },
+  "door": "ruined",
+  "window": "plain",
+  "light": "brazier",
+  "thickness": {
+    "wall": 2.5,
+    "floor": 1.5,
+    "roof": 1.5
+  },
+  "objects": {
+    "builtIn": [
+      "stock-objects:fgp2oumz",
+      "stock-objects:npfkkns8"
+    ],
+    "furnishing": [
+      "stock-objects:2a75vkfo",
+      "stock-objects:474ccu4s",
+      "stock-objects:7kveu0yx",
+      "stock-objects:8c4c3vvp",
+      "stock-objects:b78selbq",
+      "stock-objects:dg8yvsn2",
+      "stock-objects:dvkx32eo",
+      "stock-objects:f9ci4g69",
+      "stock-objects:h8jcue1q",
+      "stock-objects:hdi0i452",
+      "stock-objects:hp4405fl"
+    ]
+  },
+  "scatter": {
+    "walls": {
+      "moss": 1.0,
+      "cracks": 0.8,
+      "fresco": 0.3
+    },
+    "floors": {
+      "cracks": 0.7,
+      "stains": 0.4
+    },
+    "ceilings": {
+      "damp": 0.5,
+      "cracks": 0.5
+    }
+  }
+}

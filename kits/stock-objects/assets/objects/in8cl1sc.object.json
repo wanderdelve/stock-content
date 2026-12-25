@@ -1,0 +1,408 @@
+{
+  "palette": [
+    {
+      "color": "#ffb030",
+      "param": true,
+      "name": "molten"
+    },
+    {
+      "color": "#4a3430",
+      "param": true,
+      "name": "crust"
+    },
+    {
+      "color": "#b0684a",
+      "param": true,
+      "name": "brick"
+    },
+    {
+      "color": "#7c8794",
+      "param": false
+    },
+    {
+      "color": "#aaa49c",
+      "param": false
+    },
+    {
+      "color": "#8e98a2",
+      "param": false
+    },
+    {
+      "color": "#ffe070",
+      "param": false
+    },
+    {
+      "color": "#ff8a2a",
+      "param": false
+    },
+    {
+      "color": "#ffb040",
+      "param": false
+    },
+    {
+      "color": "#6e6862",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [11.0, 1.0, 11.0],
+      "at": [0.0, 0.5, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3,
+      "tile": {
+        "image": "biblock0",
+        "every": 3.0,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "cylinder",
+      "size": [9.6, 9.0, 9.6],
+      "at": [0.0, 5.5, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "taper": 0.85,
+      "tile": {
+        "image": "bibrick0",
+        "every": 3.0,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "cylinder",
+      "size": [9.6, 0.7, 9.6],
+      "at": [0.0, 2.6, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "cylinder",
+      "size": [8.9, 0.7, 8.9],
+      "at": [0.0, 7.0, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "cylinder",
+      "size": [8.6, 0.6, 8.6],
+      "at": [0.0, 10.3, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 5
+    },
+    {
+      "type": "cylinder",
+      "size": [8.0, 1.6, 8.0],
+      "at": [0.0, 11.4, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "taper": 0.6,
+      "tile": {
+        "image": "bibrick0",
+        "every": 3.0,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "cylinder",
+      "size": [3.0, 2.0, 3.0],
+      "at": [0.0, 13.1, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "tile": {
+        "image": "bibrick0",
+        "every": 2.0,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "cylinder",
+      "size": [3.5, 0.45, 3.5],
+      "at": [0.0, 14.2, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "box",
+      "size": [3.0, 2.4, 3.2],
+      "at": [0.0, 2.7, 4.6],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "cut": true
+    },
+    {
+      "type": "cylinder",
+      "size": [3.0, 3.2, 3.0],
+      "at": [0.0, 3.9, 4.6],
+      "turn": [0.0, 90.0, 0.0],
+      "color": 0,
+      "cut": true
+    },
+    {
+      "type": "box",
+      "size": [3.0, 3.6, 0.2],
+      "at": [0.0, 3.2, 3.2],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 6
+    },
+    {
+      "type": "flowingSurface",
+      "size": [2.4, 0.1, 2.4],
+      "at": [0.0, 1.6, 4.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "surface": "lava",
+      "patch": {
+        "radius": 1.2,
+        "out": 0.1,
+        "swirl": 0.1
+      },
+      "over": {
+        "surface": "crust",
+        "color": 1,
+        "cover": 0.06,
+        "edges": 0.5,
+        "slow": 0.3,
+        "sharp": 0.7
+      }
+    },
+    {
+      "type": "flowingSurface",
+      "size": [2.686, 2.507, 0.73],
+      "at": [0.0, 2.8, 3.6],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 7,
+      "surface": "flame",
+      "dissolve": {
+        "end": 0.5,
+        "edges": 0.7
+      },
+      "sway": {
+        "reach": 0.25,
+        "speed": 2.0
+      },
+      "speed": 4.0,
+      "tubes": ["AAf2f0gAAjf3f_f_Acf7gMgAAF", "AAf9f0gAAjf_f_gAAcf-gMgAAF", "AAgDf0gAAjgEf_f_AcgCgMgAAF", "AAgKf0gAAjgHf_gAAcgFgMgAAF"]
+    },
+    {
+      "type": "box",
+      "size": [4.0, 0.5, 0.7],
+      "at": [0.0, 5.8, 4.4],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "box",
+      "size": [0.5, 4.6, 0.7],
+      "at": [-1.85, 3.5, 4.2],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "box",
+      "size": [0.5, 4.6, 0.7],
+      "at": [1.85, 3.5, 4.2],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "box",
+      "size": [2.6, 0.5, 1.0],
+      "at": [5.3, 2.3, 0.0],
+      "turn": [0.0, 0.0, -8.0],
+      "color": 4
+    },
+    {
+      "type": "flowingSurface",
+      "size": [2.2, 0.2, 0.6],
+      "at": [5.3, 2.6, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "surface": "lava",
+      "strips": [
+        [
+          [-1.0, 0.1, 0.0, 0.45],
+          [1.0, -0.15, 0.0, 0.45]
+        ]
+      ],
+      "speed": 1.0,
+      "over": {
+        "surface": "crust",
+        "color": 1,
+        "edges": 0.3,
+        "slow": 0.4,
+        "fast": 0.0,
+        "sharp": 0.7
+      }
+    },
+    {
+      "type": "flowingSurface",
+      "size": [0.688, 2.172, 0.36],
+      "at": [6.6, 1.4, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "surface": "lava",
+      "speed": 4.0,
+      "quicken": 2.0,
+      "tubes": ["AAf-gKgAASgBgCgAAOgCf1gAAM"]
+    },
+    {
+      "type": "flowingSurface",
+      "size": [1.8, 0.1, 1.8],
+      "at": [7.0, 0.12, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "surface": "lava",
+      "patch": {
+        "radius": 0.9,
+        "out": 0.1,
+        "swirl": 0.1
+      },
+      "over": {
+        "surface": "crust",
+        "color": 1,
+        "cover": 0.06,
+        "edges": 0.5,
+        "slow": 0.3,
+        "sharp": 0.7
+      }
+    },
+    {
+      "type": "cloud",
+      "size": [3.0, 4.0, 2.0],
+      "at": [0.0, 5.0, 5.5],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 8,
+      "puff": "ember",
+      "count": 10,
+      "cycle": 3.0,
+      "motion": "rise",
+      "sizes": [0.2, 0.08],
+      "opacity": 0.9,
+      "glow": 1.0
+    },
+    {
+      "type": "cloud",
+      "size": [3.5, 12.0, 3.5],
+      "at": [0.0, 20.0, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 9,
+      "puff": "soft",
+      "count": 14,
+      "cycle": 5.0,
+      "motion": "rise",
+      "sizes": [1.5, 6.0],
+      "opacity": 0.35
+    }
+  ],
+  "light": {
+    "color": "#ffa040",
+    "motion": "flicker",
+    "radius": 32.0,
+    "strength": 1.4,
+    "at": [0.0, 3.0, 6.0]
+  },
+  "footprint": {
+    "rect": [13.24, 11.0]
+  },
+  "height": 26.0,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "at": [0.0, 0.5, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [11.0, 1.0, 11.0]
+      },
+      {
+        "type": "cylinder",
+        "at": [0.0, 5.5, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [9.6, 9.0, 9.6],
+        "taper": 0.85
+      },
+      {
+        "type": "cylinder",
+        "at": [0.0, 2.6, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [9.6, 0.7, 9.6]
+      },
+      {
+        "type": "cylinder",
+        "at": [0.0, 7.0, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [8.9, 0.7, 8.9]
+      },
+      {
+        "type": "cylinder",
+        "at": [0.0, 10.3, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [8.6, 0.6, 8.6]
+      },
+      {
+        "type": "cylinder",
+        "at": [0.0, 11.4, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [8.0, 1.6, 8.0],
+        "taper": 0.6
+      },
+      {
+        "type": "cylinder",
+        "at": [0.0, 13.1, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [3.0, 2.0, 3.0]
+      },
+      {
+        "type": "cylinder",
+        "at": [0.0, 14.2, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [3.5, 0.45, 3.5]
+      },
+      {
+        "type": "box",
+        "at": [0.0, 2.7, 4.6],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [3.0, 2.4, 3.2],
+        "cut": true
+      },
+      {
+        "type": "cylinder",
+        "at": [0.0, 3.9, 4.6],
+        "turn": [0.0, 90.0, 0.0],
+        "size": [3.0, 3.2, 3.0],
+        "cut": true
+      },
+      {
+        "type": "box",
+        "at": [0.0, 3.2, 3.2],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [3.0, 3.6, 0.2]
+      },
+      {
+        "type": "box",
+        "at": [0.0, 5.8, 4.4],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [4.0, 0.5, 0.7]
+      },
+      {
+        "type": "box",
+        "at": [-1.85, 3.5, 4.2],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.5, 4.6, 0.7]
+      },
+      {
+        "type": "box",
+        "at": [1.85, 3.5, 4.2],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.5, 4.6, 0.7]
+      },
+      {
+        "type": "box",
+        "at": [5.3, 2.3, 0.0],
+        "turn": [0.0, 0.0, -8.0],
+        "size": [2.6, 0.5, 1.0]
+      }
+    ]
+  }
+}

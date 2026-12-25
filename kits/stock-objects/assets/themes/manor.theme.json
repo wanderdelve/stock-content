@@ -1,0 +1,115 @@
+{
+  "id": "manor",
+  "name": "Gothic manor",
+  "walls": {
+    "outside": {
+      "color": "#6e7782",
+      "tile": {
+        "image": "biblock0",
+        "every": 4.0,
+        "jitter": 0.12
+      }
+    },
+    "inside": {
+      "preset": "plaster",
+      "color": "#7a5a66"
+    }
+  },
+  "floor": {
+    "preset": "floorboards",
+    "color": "#9a4a1e"
+  },
+  "ceiling": {
+    "color": "#6b4220",
+    "tile": {
+      "image": "biacros0",
+      "every": 3.0,
+      "jitter": 0.15
+    }
+  },
+  "roof": {
+    "preset": "slateTiles"
+  },
+  "stairs": {
+    "preset": "floorboards",
+    "color": "#9a4a1e"
+  },
+  "ramp": {
+    "preset": "floorboards",
+    "color": "#9a4a1e"
+  },
+  "foundation": {
+    "color": "#6e7782",
+    "tile": {
+      "image": "biblock0",
+      "every": 4.0,
+      "jitter": 0.12
+    }
+  },
+  "trim": {
+    "surface": {
+      "color": "#6b4220",
+      "tile": {
+        "image": "bigrain0",
+        "every": 2.5,
+        "jitter": 0.15
+      }
+    },
+    "corners": true
+  },
+  "door": "pointed-door",
+  "window": "pointed-leaded",
+  "light": "chandelier",
+  "thickness": {
+    "wall": 2,
+    "floor": 1.5,
+    "roof": 1.5
+  },
+  "objects": {
+    "builtIn": [
+      "stock-objects:54rhp2g6",
+      "stock-objects:mlgbr1xa",
+      "stock-objects:753xvs2x"
+    ],
+    "furnishing": [
+      "stock-objects:241fbawr",
+      "stock-objects:667qswj9",
+      "stock-objects:8tl71wiw",
+      "stock-objects:9b9vzm9z",
+      "stock-objects:b5otm8zp",
+      "stock-objects:bc0d7k6q",
+      "stock-objects:edolg1oc",
+      "stock-objects:hc1srlyc",
+      "stock-objects:mxcyd7rn",
+      "stock-objects:twi3qcbw",
+      "stock-objects:uzffwq5c",
+      "stock-objects:x9o5m5oi",
+      "stock-objects:0i7vtut4",
+      "stock-objects:0lx2ljfw",
+      "stock-objects:4zg5tpk9",
+      "stock-objects:bzeend4i",
+      "stock-objects:f7cmrl56",
+      "stock-objects:qy8zeyw1",
+      "stock-objects:tm8o07xr",
+      "stock-objects:wt279qkt",
+      "stock-objects:wy816zbi",
+      "stock-objects:x2xuxals",
+      "stock-objects:xq04pyng",
+      "stock-objects:zzhmkne4"
+    ]
+  },
+  "scatter": {
+    "walls": {
+      "cobwebs": 0.9,
+      "damp": 0.5,
+      "cracks": 0.4
+    },
+    "floors": {
+      "stains": 0.5
+    },
+    "ceilings": {
+      "cobwebs": 1.0,
+      "cracks": 0.3
+    }
+  }
+}

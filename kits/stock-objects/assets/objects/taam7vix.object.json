@@ -1,0 +1,125 @@
+{
+  "palette": [
+    {
+      "color": "#7a2e52",
+      "param": true,
+      "name": "plum"
+    },
+    {
+      "color": "#3a5aa8",
+      "param": true,
+      "name": "blue"
+    },
+    {
+      "color": "#8a5530",
+      "param": true,
+      "name": "leather"
+    },
+    {
+      "color": "#efe4ff",
+      "param": false
+    },
+    {
+      "color": "#2a2a36",
+      "param": false
+    },
+    {
+      "color": "#6a7e34",
+      "param": false
+    },
+    {
+      "color": "#c8a8ff",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [2.215, 0.1, 1.515],
+      "at": [1.309, 5.019, 0.234],
+      "turn": [274.837, -5.903, -6.669],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [2.04, 0.14, 1.376],
+      "at": [1.32, 5.118, 0.244],
+      "turn": [274.837, -5.903, -6.669],
+      "color": 3
+    },
+    {
+      "type": "box",
+      "size": [0.12, 0.1, 1.399],
+      "at": [1.332, 5.217, 0.255],
+      "turn": [274.837, -5.903, -6.669],
+      "color": 4
+    },
+    {
+      "type": "box",
+      "size": [2.013, 0.1, 1.377],
+      "at": [-0.23, 5.895, 1.222],
+      "turn": [194.428, 3.404, -17.059],
+      "color": 5
+    },
+    {
+      "type": "box",
+      "size": [1.854, 0.14, 1.25],
+      "at": [-0.26, 5.99, 1.224],
+      "turn": [194.428, 3.404, -17.059],
+      "color": 3
+    },
+    {
+      "type": "box",
+      "size": [0.12, 0.1, 1.272],
+      "at": [-0.289, 6.086, 1.226],
+      "turn": [194.428, 3.404, -17.059],
+      "color": 4
+    },
+    {
+      "type": "box",
+      "size": [0.879, 0.24, 1.202],
+      "at": [-0.358, 7.09, -1.671],
+      "turn": [112.371, -7.296, 6.447],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.832, 0.16, 1.11],
+      "at": [-0.382, 7.097, -1.726],
+      "turn": [112.371, -7.296, 6.447],
+      "color": 3
+    },
+    {
+      "type": "cloud",
+      "size": [6.0, 5.0, 6.0],
+      "at": [0.0, 6.0, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 6,
+      "puff": "mote",
+      "count": 12,
+      "cycle": 8.0,
+      "motion": "wander",
+      "sizes": [0.16, 0.07],
+      "opacity": 0.8,
+      "glow": 1.0
+    }
+  ],
+  "light": {
+    "color": "#a880ff",
+    "motion": "steady",
+    "radius": 12.0,
+    "strength": 0.6,
+    "at": [0.0, 6.0, 0.0]
+  },
+  "walkThrough": true,
+  "blocksSight": false,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 8.5,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

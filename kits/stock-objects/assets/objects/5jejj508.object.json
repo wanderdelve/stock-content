@@ -1,0 +1,145 @@
+{
+  "palette": [
+    {
+      "color": "#c4e050",
+      "param": true,
+      "name": "ichor"
+    },
+    {
+      "color": "#e0a030",
+      "param": true,
+      "name": "resin"
+    },
+    {
+      "color": "#8a5e2c",
+      "param": true,
+      "name": "chitin"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [4.4, 0.3, 4.4],
+      "at": [0.0, 0.15, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "taper": 0.92
+    },
+    {
+      "type": "flowingSurface",
+      "size": [4.0, 0.1, 4.0],
+      "at": [0.0, 0.34, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "surface": "slime",
+      "ramp": 1,
+      "patch": {
+        "radius": 1.6,
+        "out": 0.05,
+        "swirl": 0.04
+      }
+    },
+    {
+      "type": "dome",
+      "size": [0.983, 0.644, 0.72],
+      "at": [2.094, 0.322, 0.159],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "dome",
+      "size": [0.909, 0.692, 0.748],
+      "at": [1.686, 0.346, 1.001],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "dome",
+      "size": [1.251, 0.812, 0.898],
+      "at": [0.564, 0.406, 1.721],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "dome",
+      "size": [1.424, 0.875, 1.077],
+      "at": [-0.79, 0.438, 1.653],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "dome",
+      "size": [1.207, 0.729, 0.942],
+      "at": [-1.713, 0.364, 0.856],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "dome",
+      "size": [0.963, 0.532, 0.762],
+      "at": [-1.958, 0.266, -0.144],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "dome",
+      "size": [1.371, 0.768, 0.976],
+      "at": [-1.49, 0.384, -1.35],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "dome",
+      "size": [1.017, 0.87, 0.92],
+      "at": [-0.444, 0.435, -1.803],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "dome",
+      "size": [1.34, 0.83, 1.094],
+      "at": [0.496, 0.415, -1.809],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "dome",
+      "size": [1.105, 0.534, 0.793],
+      "at": [1.696, 0.267, -1.092],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "cloud",
+      "size": [2.8, 2.0, 2.8],
+      "at": [0.0, 1.2, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "puff": "bubble",
+      "count": 8,
+      "cycle": 3.0,
+      "motion": "rise",
+      "sizes": [0.25, 0.4],
+      "opacity": 0.8,
+      "glow": 0.6
+    }
+  ],
+  "light": {
+    "color": "#c8e060",
+    "motion": "steady",
+    "radius": 20.0,
+    "strength": 1.0,
+    "at": [0.0, 1.0, 0.0]
+  },
+  "walkThrough": true,
+  "blocksSight": false,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 2.2,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

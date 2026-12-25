@@ -1,0 +1,92 @@
+{
+  "id": "foundry",
+  "name": "Foundry",
+  "walls": {
+    "outside": {
+      "preset": "brick",
+      "color": "#8a5444"
+    },
+    "inside": {
+      "preset": "rustyIronPlate"
+    }
+  },
+  "floor": {
+    "preset": "ironPlate"
+  },
+  "ceiling": {
+    "preset": "rustyIronPlate"
+  },
+  "roof": {
+    "preset": "slateTiles"
+  },
+  "stairs": {
+    "preset": "ironPlate"
+  },
+  "ramp": {
+    "preset": "ironPlate"
+  },
+  "foundation": {
+    "preset": "brick",
+    "color": "#8a5444"
+  },
+  "trim": {
+    "surface": {
+      "preset": "ironPlate"
+    },
+    "corners": true
+  },
+  "door": "iron-bound",
+  "window": "latticed",
+  "light": "brazier",
+  "thickness": {
+    "wall": 2,
+    "floor": 1.5,
+    "roof": 1.5
+  },
+  "objects": {
+    "builtIn": [
+      "stock-objects:0wdh97bm",
+      "stock-objects:65wy0m4e",
+      "stock-objects:a5qaj4ns",
+      "stock-objects:in8cl1sc",
+      "stock-objects:jfnz65eq",
+      "stock-objects:ss20yzql",
+      "stock-objects:yd7vgh9l"
+    ],
+    "furnishing": [
+      "stock-objects:59ryqyr5",
+      "stock-objects:5let9e9y",
+      "stock-objects:7daf06jx",
+      "stock-objects:7mitgf18",
+      "stock-objects:7n4tibo4",
+      "stock-objects:81nf57ur",
+      "stock-objects:9u3nfdfx",
+      "stock-objects:cux21evb",
+      "stock-objects:mz4vgf54",
+      "stock-objects:s3ptzrf5",
+      "stock-objects:tznc4bmm",
+      "stock-objects:02n6bd1m",
+      "stock-objects:2m7e6tyr",
+      "stock-objects:69j77yoc",
+      "stock-objects:7ryrvn7d",
+      "stock-objects:8wi5np33",
+      "stock-objects:eehgf7i5",
+      "stock-objects:lskrxgjd",
+      "stock-objects:q1vim9q8"
+    ]
+  },
+  "scatter": {
+    "walls": {
+      "soot": 1.0,
+      "cracks": 0.5,
+      "scrawl": 0.2
+    },
+    "floors": {
+      "stains": 0.9,
+      "scorch": 0.6
+    },
+    "ceilings": {
+      "soot": 1.0
+    }
+  }
+}

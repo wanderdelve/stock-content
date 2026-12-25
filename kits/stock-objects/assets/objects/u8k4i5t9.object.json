@@ -1,0 +1,262 @@
+{
+  "palette": [
+    {
+      "color": "#b49a68",
+      "param": true,
+      "name": "weathered wood"
+    },
+    {
+      "color": "#4a4648",
+      "param": true,
+      "name": "iron"
+    },
+    {
+      "color": "#ddd6ae",
+      "param": true,
+      "name": "cloth"
+    },
+    {
+      "color": "#b8742f",
+      "param": false
+    },
+    {
+      "color": "#c9ad78",
+      "param": false
+    },
+    {
+      "color": "#aaa49c",
+      "param": false
+    },
+    {
+      "color": "#c8a860",
+      "param": false
+    },
+    {
+      "color": "#b05a48",
+      "param": false
+    },
+    {
+      "color": "#e0d8c0",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [8.022, 7.82, 0.823],
+      "at": [0.0, 3.9, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAfcfZgAAmfdgBgAAkfdgngAAj", "AAgkfZgAAmgkgBgAAkgjgngAAj"],
+      "sides": 8,
+      "tile": {
+        "image": "bigrain0",
+        "every": 2.0,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "tubes",
+      "size": [8.253, 1.285, 1.086],
+      "at": [0.0, 7.8, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3,
+      "tubes": ["AAfXgBgAAggAf_gAAggpgBgAAg"],
+      "sides": 4,
+      "aspect": 1.2,
+      "tile": {
+        "image": "bigrain0",
+        "every": 2.0,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "tubes",
+      "size": [9.509, 7.916, 2.701],
+      "at": [0.0, 3.8, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4,
+      "tubes": ["AAfdfsgAAQfSfaf0AQ", "AAfdfsgAAQfSfagMAQ", "AAgjfsgAAQgufaf0AQ", "AAgjfsgAAQgufagMAQ", "AAfdgcgAANfogngAAN", "AAgjgcgAANgYgngAAN"],
+      "sides": 8
+    },
+    {
+      "type": "pyramid",
+      "size": [0.85, 0.5, 0.85],
+      "at": [-3.5, 8.2, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "pyramid",
+      "size": [0.85, 0.5, 0.85],
+      "at": [3.5, 8.2, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "tubes",
+      "size": [5.608, 2.608, 0.308],
+      "at": [0.3, 6.3, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAflgMgAAFfmgMgAAFfmgLgAAFfmgJgAAFfmgIgAAFflgHgAAFfkgIgAAFfkgJgAAFfkgLgAAFfkgMgAAFflgMgAAF", "AAflgIgAAFflgIgBAFflgHgBAFflgFgBAFflgEgBAFflgDgAAFflgEf_AFflgFf_AFflgHf_AFflgIf_AFflgIgAAF", "AAflgEgAAFfmgEgAAFfmgDgAAFfmgBgAAFfmgAgAAFflf_gAAFfkgAgAAFfkgBgAAFfkgDgAAFfkgEgAAFflgEgAAF", "AAflgAgAAFflgAgBAFflf_gBAFflf9gBAFflf8gBAFflf7gAAFflf8f_AFflf9f_AFflf_f_AFflgAf_AFflgAgAAF", "AAflf8gAAFfmf8gAAFfmf7gAAFfmf5gAAFfmf4gAAFflf3gAAFfkf4gAAFfkf5gAAFfkf7gAAFfkf8gAAFflf8gAAF", "AAfzgMgAAFf0gMgAAFf0gLgAAFf0gJgAAFf0gIgAAFfzgHgAAFfygIgAAFfygJgAAFfygLgAAFfygMgAAFfzgMgAAF", "AAfzgIgAAFfzgIgBAFfzgHgBAFfzgFgBAFfzgEgBAFfzgDgAAFfzgEf_AFfzgFf_AFfzgHf_AFfzgIf_AFfzgIgAAF", "AAfzgEgAAFf0gEgAAFf0gDgAAFf0gBgAAFf0gAgAAFfzf_gAAFfygAgAAFfygBgAAFfygDgAAFfygEgAAFfzgEgAAF", "AAgCgMgAAFgDgMgAAFgDgLgAAFgDgJgAAFgDgIgAAFgCgHgAAFgBgIgAAFgBgJgAAFgBgLgAAFgBgMgAAFgCgMgAAF", "AAgCgIgAAFgCgIgBAFgCgHgBAFgCgFgBAFgCgEgBAFgCgDgAAFgCgEf_AFgCgFf_AFgCgHf_AFgCgIf_AFgCgIgAAF", "AAgCgEgAAFgDgEgAAFgDgDgAAFgDgBgAAFgDgAgAAFgCf_gAAFgBgAgAAFgBgBgAAFgBgDgAAFgBgEgAAFgCgEgAAF", "AAgCgAgAAFgCgAgBAFgCf_gBAFgCf9gBAFgCf8gBAFgCf7gAAFgCf8f_AFgCf9f_AFgCf_f_AFgCgAf_AFgCgAgAAF", "AAgCf8gAAFgDf8gAAFgDf7gAAFgDf5gAAFgDf4gAAFgCf3gAAFgBf4gAAFgBf5gAAFgBf7gAAFgBf8gAAFgCf8gAAF", "AAgCf4gAAFgCf4gBAFgCf3gBAFgCf1gBAFgCf0gBAFgCfzgAAFgCf0f_AFgCf1f_AFgCf3f_AFgCf4f_AFgCf4gAAF", "AAgPgMgAAFgQgMgAAFgQgLgAAFgQgJgAAFgQgIgAAFgPgHgAAFgOgIgAAFgOgJgAAFgOgLgAAFgOgMgAAFgPgMgAAF", "AAgPgIgAAFgPgIgBAFgPgHgBAFgPgFgBAFgPgEgBAFgPgDgAAFgPgEf_AFgPgFf_AFgPgHf_AFgPgIf_AFgPgIgAAF", "AAgPgEgAAFgQgEgAAFgQgDgAAFgQgBgAAFgQgAgAAFgPf_gAAFgOgAgAAFgOgBgAAFgOgDgAAFgOgEgAAFgPgEgAAF", "AAgPgAgAAFgPgAgBAFgPf_gBAFgPf9gBAFgPf8gBAFgPf7gAAFgPf8f_AFgPf9f_AFgPf_f_AFgPgAf_AFgPgAgAAF", "AAgagMgAAFgbgMgAAFgbgLgAAFgbgJgAAFgbgIgAAFgagHgAAFgZgIgAAFgZgJgAAFgZgLgAAFgZgMgAAFgagMgAAF", "AAgagIgAAFgagIgBAFgagHgBAFgagFgBAFgagEgBAFgagDgAAFgagEf_AFgagFf_AFgagHf_AFgagIf_AFgagIgAAF", "AAgagEgAAFgbgEgAAFgbgDgAAFgbgBgAAFgbgAgAAFgaf_gAAFgZgAgAAFgZgBgAAFgZgDgAAFgZgEgAAFgagEgAAF"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [5.834, 2.174, 0.152],
+      "at": [0.5, 5.1, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 5,
+      "tubes": ["AAfjgDgAAHfjf9gAAHflf6gAAHfnf8gAAGfnf-gAAE", "AAfxgLgAAHfxgFgAAHfzgCgAAHf1gEgAAGf1gGgAAE", "AAgAf_gAAHgAf5gAAHgCf2gAAHgEf4gAAGgEf6gAAE", "AAgNgHgAAHgNgBgAAHgPf-gAAHgRgAgAAGgRgCgAAE", "AAgYgLgAAHgYgFgAAHgagCgAAHgcgEgAAGgcgGgAAE"],
+      "sides": 8
+    },
+    {
+      "type": "sphere",
+      "size": [1.4, 1.8, 1.2],
+      "at": [-0.75, 4.55, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "tile": {
+        "image": "biburlp0",
+        "every": 1.0,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "cylinder",
+      "size": [0.4, 0.3, 0.4],
+      "at": [-0.75, 5.45, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 6
+    },
+    {
+      "type": "sphere",
+      "size": [1.4, 1.6, 1.2],
+      "at": [2.05, 4.25, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "tile": {
+        "image": "biburlp0",
+        "every": 1.0,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "cylinder",
+      "size": [0.4, 0.3, 0.4],
+      "at": [2.05, 5.05, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 6
+    },
+    {
+      "type": "sphere",
+      "size": [0.9, 1.6, 0.8],
+      "at": [0.75, 3.45, 0.0],
+      "turn": [0.0, 0.0, 8.0],
+      "color": 7
+    },
+    {
+      "type": "sphere",
+      "size": [0.3, 0.5, 0.3],
+      "at": [0.65, 4.3, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 8
+    }
+  ],
+  "footprint": {
+    "outlines": [
+      [
+        [-4.77, -1.37],
+        [-4.43, -1.37],
+        [-3.11, -0.39],
+        [-3.11, 0.39],
+        [-4.43, 1.37],
+        [-4.77, 1.37]
+      ],
+      [
+        [-2.55, -0.05],
+        [-2.45, -0.15],
+        [-2.35, -0.15],
+        [-1.94, -0.06],
+        [-1.94, 0.06],
+        [-2.35, 0.15],
+        [-2.45, 0.15],
+        [-2.55, 0.05]
+      ],
+      [
+        [-1.45, -0.6],
+        [-0.05, -0.6],
+        [-0.05, 0.6],
+        [-1.45, 0.6]
+      ],
+      [
+        [1.35, -0.6],
+        [4.43, -1.37],
+        [4.77, -1.37],
+        [4.77, 1.37],
+        [4.43, 1.37],
+        [1.35, 0.6]
+      ],
+      [
+        [0.19, -0.4],
+        [1.31, -0.4],
+        [1.31, 0.4],
+        [0.19, 0.4]
+      ]
+    ]
+  },
+  "height": 8.45,
+  "solid": {
+    "pieces": [
+      {
+        "type": "pyramid",
+        "at": [-3.5, 8.2, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.85, 0.5, 0.85]
+      },
+      {
+        "type": "pyramid",
+        "at": [3.5, 8.2, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.85, 0.5, 0.85]
+      },
+      {
+        "type": "sphere",
+        "at": [-0.75, 4.55, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [1.4, 1.8, 1.2]
+      },
+      {
+        "type": "cylinder",
+        "at": [-0.75, 5.45, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.4, 0.3, 0.4]
+      },
+      {
+        "type": "sphere",
+        "at": [2.05, 4.25, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [1.4, 1.6, 1.2]
+      },
+      {
+        "type": "cylinder",
+        "at": [2.05, 5.05, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.4, 0.3, 0.4]
+      },
+      {
+        "type": "sphere",
+        "at": [0.75, 3.45, 0.0],
+        "turn": [0.0, 0.0, 8.0],
+        "size": [0.9, 1.6, 0.8]
+      },
+      {
+        "type": "sphere",
+        "at": [0.65, 4.3, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.3, 0.5, 0.3]
+      }
+    ]
+  }
+}

@@ -1,0 +1,323 @@
+{
+  "palette": [
+    {
+      "color": "#818c7a",
+      "param": true,
+      "name": "mossy stone"
+    },
+    {
+      "color": "#8e98a2",
+      "param": true,
+      "name": "light stone"
+    },
+    {
+      "color": "#a83228",
+      "param": true,
+      "name": "red paint"
+    },
+    {
+      "color": "#d8a830",
+      "param": false
+    },
+    {
+      "color": "#6a7e34",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [7.0, 0.8, 7.0],
+      "at": [0.0, 0.4, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tile": {
+        "image": "biblock0",
+        "every": 2.5,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "box",
+      "size": [6.0, 0.5, 6.0],
+      "at": [0.0, 1.05, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "tubes",
+      "size": [5.67, 6.42, 5.721],
+      "at": [-0.1, 4.5, -0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAgQfhgWAPgEfjgaAaf4fkgYAlfufmgQAwfqfngFA7frfpf6BGfyfqfxBQf8fqfsBQgGfrfsBQgPfrfyBQgUfsf7BQgUfsgFBQgPftgNBQgIftgSBQf_fugSBQf3fugPBQfyfugIBQfxfvgABQf0fvf5BQf6fwf0BQgBfwfzBQgBf1f2BOgBgFf3BIgBgTf8BCgBgbgEA8"],
+      "sides": 8,
+      "tile": {
+        "image": "bistone0",
+        "every": 2.0,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "box",
+      "size": [1.5, 0.9, 2.2],
+      "at": [0.0, 7.55, 1.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [1.2, 0.6, 1.0],
+      "at": [0.0, 7.45, 2.4],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [1.2, 0.4, 2.0],
+      "at": [0.0, 6.75, 1.3],
+      "turn": [0.0, 22.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [1.0, 0.2, 1.7],
+      "at": [0.0, 7.02, 1.45],
+      "turn": [0.0, 10.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "cone",
+      "size": [0.22, 0.55, 0.22],
+      "at": [-0.42, 6.95, 2.6],
+      "turn": [0.0, 0.0, 180.0],
+      "color": 1
+    },
+    {
+      "type": "cone",
+      "size": [0.22, 0.55, 0.22],
+      "at": [0.42, 6.95, 2.6],
+      "turn": [0.0, 0.0, 180.0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [0.3, 0.3, 0.3],
+      "at": [-0.76, 7.75, 1.4],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "box",
+      "size": [0.3, 0.3, 0.3],
+      "at": [0.76, 7.75, 1.4],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "box",
+      "size": [1.7, 0.3, 0.7],
+      "at": [0.0, 8.1, 1.3],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "pyramid",
+      "size": [0.75, 1.6, 0.3],
+      "at": [1.497, 6.599, 0.1],
+      "turn": [0.0, 0.0, -105.0],
+      "color": 2
+    },
+    {
+      "type": "pyramid",
+      "size": [0.75, 1.6, 0.3],
+      "at": [1.457, 7.53, 0.1],
+      "turn": [0.0, 0.0, -70.0],
+      "color": 1
+    },
+    {
+      "type": "pyramid",
+      "size": [0.75, 1.6, 0.3],
+      "at": [0.889, 8.27, 0.1],
+      "turn": [0.0, 0.0, -35.0],
+      "color": 2
+    },
+    {
+      "type": "pyramid",
+      "size": [0.75, 1.6, 0.3],
+      "at": [0.0, 8.55, 0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "pyramid",
+      "size": [0.75, 1.6, 0.3],
+      "at": [-0.889, 8.27, 0.1],
+      "turn": [0.0, 0.0, 35.0],
+      "color": 2
+    },
+    {
+      "type": "pyramid",
+      "size": [0.75, 1.6, 0.3],
+      "at": [-1.457, 7.53, 0.1],
+      "turn": [0.0, 0.0, 70.0],
+      "color": 1
+    },
+    {
+      "type": "pyramid",
+      "size": [0.75, 1.6, 0.3],
+      "at": [-1.497, 6.599, 0.1],
+      "turn": [0.0, 0.0, 105.0],
+      "color": 2
+    },
+    {
+      "type": "sphere",
+      "size": [2.0, 0.45, 1.4],
+      "at": [2.0, 1.3, 2.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "sphere",
+      "size": [1.6, 0.4, 1.8],
+      "at": [-2.0, 1.3, -1.9],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4
+    }
+  ],
+  "footprint": {
+    "rect": [7.0, 7.0]
+  },
+  "height": 9.35,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "at": [0.0, 0.4, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [7.0, 0.8, 7.0]
+      },
+      {
+        "type": "box",
+        "at": [0.0, 1.05, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [6.0, 0.5, 6.0]
+      },
+      {
+        "type": "tubes",
+        "at": [-0.1, 4.5, -0.1],
+        "turn": [0.0, 0.0, 0.0],
+        "tubes": ["AAgQfhgWAPgEfjgaAaf4fkgYAlfufmgQAwfqfngFA7frfpf6BGfyfqfxBQf8fqfsBQgGfrfsBQgPfrfyBQgUfsf7BQgUfsgFBQgPftgNBQgIftgSBQf_fugSBQf3fugPBQfyfugIBQfxfvgABQf0fvf5BQf6fwf0BQgBfwfzBQgBf1f2BOgBgFf3BIgBgTf8BCgBgbgEA8"],
+        "sides": 8
+      },
+      {
+        "type": "box",
+        "at": [0.0, 7.55, 1.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [1.5, 0.9, 2.2]
+      },
+      {
+        "type": "box",
+        "at": [0.0, 7.45, 2.4],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [1.2, 0.6, 1.0]
+      },
+      {
+        "type": "box",
+        "at": [0.0, 6.75, 1.3],
+        "turn": [0.0, 22.0, 0.0],
+        "size": [1.2, 0.4, 2.0]
+      },
+      {
+        "type": "box",
+        "at": [0.0, 7.02, 1.45],
+        "turn": [0.0, 10.0, 0.0],
+        "size": [1.0, 0.2, 1.7]
+      },
+      {
+        "type": "cone",
+        "at": [-0.42, 6.95, 2.6],
+        "turn": [0.0, 0.0, 180.0],
+        "size": [0.22, 0.55, 0.22]
+      },
+      {
+        "type": "cone",
+        "at": [0.42, 6.95, 2.6],
+        "turn": [0.0, 0.0, 180.0],
+        "size": [0.22, 0.55, 0.22]
+      },
+      {
+        "type": "box",
+        "at": [-0.76, 7.75, 1.4],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.3, 0.3, 0.3]
+      },
+      {
+        "type": "box",
+        "at": [0.76, 7.75, 1.4],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.3, 0.3, 0.3]
+      },
+      {
+        "type": "box",
+        "at": [0.0, 8.1, 1.3],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [1.7, 0.3, 0.7]
+      },
+      {
+        "type": "pyramid",
+        "at": [1.497, 6.599, 0.1],
+        "turn": [0.0, 0.0, -105.0],
+        "size": [0.75, 1.6, 0.3]
+      },
+      {
+        "type": "pyramid",
+        "at": [1.457, 7.53, 0.1],
+        "turn": [0.0, 0.0, -70.0],
+        "size": [0.75, 1.6, 0.3]
+      },
+      {
+        "type": "pyramid",
+        "at": [0.889, 8.27, 0.1],
+        "turn": [0.0, 0.0, -35.0],
+        "size": [0.75, 1.6, 0.3]
+      },
+      {
+        "type": "pyramid",
+        "at": [0.0, 8.55, 0.1],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.75, 1.6, 0.3]
+      },
+      {
+        "type": "pyramid",
+        "at": [-0.889, 8.27, 0.1],
+        "turn": [0.0, 0.0, 35.0],
+        "size": [0.75, 1.6, 0.3]
+      },
+      {
+        "type": "pyramid",
+        "at": [-1.457, 7.53, 0.1],
+        "turn": [0.0, 0.0, 70.0],
+        "size": [0.75, 1.6, 0.3]
+      },
+      {
+        "type": "pyramid",
+        "at": [-1.497, 6.599, 0.1],
+        "turn": [0.0, 0.0, 105.0],
+        "size": [0.75, 1.6, 0.3]
+      },
+      {
+        "type": "sphere",
+        "at": [2.0, 1.3, 2.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [2.0, 0.45, 1.4]
+      },
+      {
+        "type": "sphere",
+        "at": [-2.0, 1.3, -1.9],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [1.6, 0.4, 1.8]
+      }
+    ]
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "id": "basalt",
+  "name": "Basalt hall",
+  "walls": {
+    "outside": {
+      "color": "#7c7476",
+      "tile": {
+        "image": "biblock0",
+        "every": 5.0,
+        "jitter": 0.12
+      }
+    },
+    "inside": {
+      "color": "#766e70",
+      "tile": {
+        "image": "bistone0",
+        "every": 4.0,
+        "jitter": 0.18
+      }
+    }
+  },
+  "floor": {
+    "color": "#5e5452",
+    "tile": {
+      "image": "bicobbl0",
+      "every": 5.0,
+      "jitter": 0.12
+    }
+  },
+  "ceiling": {
+    "color": "#544c4c",
+    "tile": {
+      "image": "birock00",
+      "every": 6.0,
+      "jitter": 0.15
+    }
+  },
+  "roof": {
+    "color": "#7c7476",
+    "tile": {
+      "image": "birock00",
+      "every": 6.0,
+      "jitter": 0.15
+    }
+  },
+  "stairs": {
+    "color": "#5e5452",
+    "tile": {
+      "image": "bicobbl0",
+      "every": 5.0,
+      "jitter": 0.12
+    }
+  },
+  "ramp": {
+    "color": "#5e5452",
+    "tile": {
+      "image": "bicobbl0",
+      "every": 5.0,
+      "jitter": 0.12
+    }
+  },
+  "foundation": {
+    "color": "#7c7476",
+    "tile": {
+      "image": "biblock0",
+      "every": 5.0,
+      "jitter": 0.12
+    }
+  },
+  "trim": {
+    "surface": {
+      "color": "#8e98a2",
+      "tile": {
+        "image": "bistone0",
+        "every": 4.0,
+        "jitter": 0.12
+      }
+    },
+    "corners": true,
+    "base": {
+      "color": "#4a3430",
+      "tile": {
+        "image": "birock00",
+        "every": 6.0,
+        "jitter": 0.15
+      }
+    }
+  },
+  "door": "round-arch",
+  "window": "plain",
+  "light": "brazier",
+  "thickness": {
+    "wall": 3,
+    "floor": 1.5,
+    "roof": 1.5
+  },
+  "objects": {
+    "builtIn": [
+      "stock-objects:jfnz65eq",
+      "stock-objects:ss20yzql",
+      "stock-objects:yd7vgh9l",
+      "stock-objects:0wdh97bm",
+      "stock-objects:65wy0m4e",
+      "stock-objects:a5qaj4ns",
+      "stock-objects:in8cl1sc",
+      "stock-objects:noifhig9"
+    ],
+    "furnishing": [
+      "stock-objects:02n6bd1m",
+      "stock-objects:2m7e6tyr",
+      "stock-objects:69j77yoc",
+      "stock-objects:7ryrvn7d",
+      "stock-objects:8wi5np33",
+      "stock-objects:eehgf7i5",
+      "stock-objects:lskrxgjd",
+      "stock-objects:q1vim9q8",
+      "stock-objects:59ryqyr5",
+      "stock-objects:5let9e9y",
+      "stock-objects:7daf06jx",
+      "stock-objects:7mitgf18",
+      "stock-objects:7n4tibo4",
+      "stock-objects:81nf57ur",
+      "stock-objects:9u3nfdfx",
+      "stock-objects:cux21evb",
+      "stock-objects:mz4vgf54",
+      "stock-objects:s3ptzrf5",
+      "stock-objects:tznc4bmm",
+      "stock-objects:2oev99ys",
+      "stock-objects:2vs8arvt",
+      "stock-objects:61cldhgc",
+      "stock-objects:b66asu42",
+      "stock-objects:cktmnzor"
+    ]
+  },
+  "scatter": {
+    "walls": {
+      "cracks": 1.0,
+      "soot": 0.9
+    },
+    "floors": {
+      "cracks": 0.8,
+      "scorch": 0.6
+    },
+    "ceilings": {
+      "soot": 0.8,
+      "cracks": 0.4
+    }
+  }
+}

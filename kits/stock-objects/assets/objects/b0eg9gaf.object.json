@@ -1,0 +1,166 @@
+{
+  "palette": [
+    {
+      "color": "#7c8794",
+      "param": true,
+      "name": "stone"
+    },
+    {
+      "color": "#8e98a2",
+      "param": true,
+      "name": "light stone"
+    },
+    {
+      "color": "#e0d8c0",
+      "param": true,
+      "name": "bone"
+    },
+    {
+      "color": "#2a2a36",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [0.4, 7.6, 6.4],
+      "at": [0.2, 3.8, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tile": {
+        "image": "biblock0",
+        "every": 3.0,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "box",
+      "size": [2.2, 0.4, 7.0],
+      "at": [1.1, 7.8, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [1.9, 7.6, 0.5],
+      "at": [0.95, 3.8, -3.2],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tile": {
+        "image": "biblock0",
+        "every": 3.0,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "box",
+      "size": [1.9, 7.6, 0.5],
+      "at": [0.95, 3.8, 3.2],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tile": {
+        "image": "biblock0",
+        "every": 3.0,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "box",
+      "size": [2.0, 0.35, 6.4],
+      "at": [1.0, 0.17, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [2.0, 0.35, 6.4],
+      "at": [1.0, 2.62, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [2.0, 0.35, 6.4],
+      "at": [1.0, 5.07, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "tubes",
+      "size": [1.4, 5.893, 5.493],
+      "at": [1.2, 3.3, -0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "tubes": ["AAf5fkfnAQf7fkfnAJgEfkfnAJgGfkfnAR", "AAf5fkfqAQf7fkfqAJgDfkfqAJgFfkfqAR", "AAf5fkfuAQf7fkfuAJgDfkfuAJgFfkfuAR", "AAf5fkfyAQf7fkfyAJgDfkfyAJgFfkfyAR", "AAf5fkf2AQf7fkf2AJgEfkf2AJgGfkf2AR", "AAf5fkf5AQf7fkf5AJgDfkf5AJgFfkf5AR", "AAf5fkf9AQf7fkf9AJgEfkf9AJgGfkf9AR", "AAf5fkgBAQf7fkgBAJgFfkgBAJgHfkgBAR", "AAf5fkgFAQf7fkgFAJgFfkgFAJgHfkgFAR", "AAf5fkgJAQf7fkgJAJgEfkgJAJgGfkgJAR", "AAf5fkgMAQf7fkgMAJgFfkgMAJgHfkgMAR", "AAf5fkgQAQf7fkgQAJgEfkgQAJgGfkgQAR", "AAf5fkgUAQf7fkgUAJgEfkgUAJgGfkgUAR", "AAf5fkgYAQf7fkgYAJgEfkgYAJgGfkgYAR", "AAf5fnfoAQf7fnfoAJgFfnfoAJgHfnfoAR", "AAf5fnfsAQf7fnfsAJgDfnfsAJgFfnfsAR", "AAf5fnfwAQf7fnfwAJgDfnfwAJgFfnfwAR", "AAf5fnf0AQf7fnf0AJgEfnf0AJgGfnf0AR", "AAf5fnf4AQf7fnf4AJgFfnf4AJgHfnf4AR", "AAf5fnf7AQf7fnf7AJgFfnf7AJgHfnf7AR", "AAf5fnf_AQf7fnf_AJgEfnf_AJgGfnf_AR", "AAf5fngDAQf7fngDAJgDfngDAJgFfngDAR", "AAf5fngHAQf7fngHAJgFfngHAJgHfngHAR", "AAf5fngLAQf7fngLAJgEfngLAJgGfngLAR", "AAf5fngOAQf7fngOAJgDfngOAJgFfngOAR", "AAf5fngSAQf7fngSAJgEfngSAJgGfngSAR", "AAf5fngWAQf7fngWAJgEfngWAJgGfngWAR", "AAf5fngaAQf7fngaAJgEfngaAJgGfngaAR", "AAf5fqfnAQf7fqfnAJgEfqfnAJgGfqfnAR", "AAf5fqfqAQf7fqfqAJgDfqfqAJgFfqfqAR", "AAf5fqfuAQf7fqfuAJgDfqfuAJgFfqfuAR", "AAf5fqfyAQf7fqfyAJgEfqfyAJgGfqfyAR", "AAf5fqf2AQf7fqf2AJgEfqf2AJgGfqf2AR", "AAf5fqf5AQf7fqf5AJgFfqf5AJgHfqf5AR", "AAf5fqf9AQf7fqf9AJgEfqf9AJgGfqf9AR", "AAf5fqgBAQf7fqgBAJgEfqgBAJgGfqgBAR", "AAf5fqgFAQf7fqgFAJgFfqgFAJgHfqgFAR", "AAf5fqgJAQf7fqgJAJgFfqgJAJgHfqgJAR", "AAf5fqgMAQf7fqgMAJgEfqgMAJgGfqgMAR", "AAf5fqgQAQf7fqgQAJgDfqgQAJgFfqgQAR", "AAf5fqgUAQf7fqgUAJgEfqgUAJgGfqgUAR", "AAf5fqgYAQf7fqgYAJgEfqgYAJgGfqgYAR", "AAf5f9fnAQf7f9fnAJgEf9fnAJgGf9fnAR", "AAf5f9fqAQf7f9fqAJgEf9fqAJgGf9fqAR", "AAf5f9fuAQf7f9fuAJgDf9fuAJgFf9fuAR", "AAf5f9fyAQf7f9fyAJgFf9fyAJgHf9fyAR", "AAf5f9f2AQf7f9f2AJgEf9f2AJgGf9f2AR", "AAf5f9f5AQf7f9f5AJgEf9f5AJgGf9f5AR", "AAf5f9f9AQf7f9f9AJgDf9f9AJgFf9f9AR", "AAf5f9gBAQf7f9gBAJgEf9gBAJgGf9gBAR", "AAf5f9gFAQf7f9gFAJgEf9gFAJgGf9gFAR", "AAf5f9gJAQf7f9gJAJgEf9gJAJgGf9gJAR", "AAf5f9gMAQf7f9gMAJgFf9gMAJgHf9gMAR", "AAf5f9gQAQf7f9gQAJgFf9gQAJgHf9gQAR", "AAf5f9gUAQf7f9gUAJgEf9gUAJgGf9gUAR", "AAf5f9gYAQf7f9gYAJgDf9gYAJgFf9gYAR", "AAf5gAfoAQf7gAfoAJgEgAfoAJgGgAfoAR", "AAf5gAfsAQf7gAfsAJgDgAfsAJgFgAfsAR", "AAf5gAfwAQf7gAfwAJgEgAfwAJgGgAfwAR", "AAf5gAf0AQf7gAf0AJgEgAf0AJgGgAf0AR", "AAf5gAf4AQf7gAf4AJgFgAf4AJgHgAf4AR", "AAf5gAf7AQf7gAf7AJgFgAf7AJgHgAf7AR", "AAf5gAf_AQf7gAf_AJgDgAf_AJgFgAf_AR", "AAf5gAgDAQf7gAgDAJgEgAgDAJgGgAgDAR", "AAf5gAgHAQf7gAgHAJgFgAgHAJgHgAgHAR", "AAf5gAgLAQf7gAgLAJgEgAgLAJgGgAgLAR", "AAf5gAgOAQf7gAgOAJgFgAgOAJgHgAgOAR", "AAf5gAgSAQf7gAgSAJgDgAgSAJgFgAgSAR", "AAf5gAgWAQf7gAgWAJgEgAgWAJgGgAgWAR", "AAf5gAgaAQf7gAgaAJgEgAgaAJgGgAgaAR", "AAf5gDfnAQf7gDfnAJgEgDfnAJgGgDfnAR", "AAf5gDfqAQf7gDfqAJgEgDfqAJgGgDfqAR", "AAf5gDfuAQf7gDfuAJgEgDfuAJgGgDfuAR", "AAf5gDfyAQf7gDfyAJgFgDfyAJgHgDfyAR", "AAf5gDf2AQf7gDf2AJgEgDf2AJgGgDf2AR", "AAf5gDf5AQf7gDf5AJgFgDf5AJgHgDf5AR", "AAf5gDf9AQf7gDf9AJgEgDf9AJgGgDf9AR", "AAf5gDgBAQf7gDgBAJgEgDgBAJgGgDgBAR", "AAf5gDgFAQf7gDgFAJgEgDgFAJgGgDgFAR", "AAf5gDgJAQf7gDgJAJgEgDgJAJgGgDgJAR", "AAf5gDgMAQf7gDgMAJgEgDgMAJgGgDgMAR", "AAf5gDgQAQf7gDgQAJgEgDgQAJgGgDgQAR", "AAf5gDgUAQf7gDgUAJgEgDgUAJgGgDgUAR", "AAf5gDgYAQf7gDgYAJgEgDgYAJgGgDgYAR", "AAf5gVfnAQf7gVfnAJgDgVfnAJgFgVfnAR", "AAf5gVfqAQf7gVfqAJgEgVfqAJgGgVfqAR", "AAf5gVfuAQf7gVfuAJgFgVfuAJgHgVfuAR", "AAf5gVfyAQf7gVfyAJgEgVfyAJgGgVfyAR", "AAf5gVf2AQf7gVf2AJgEgVf2AJgGgVf2AR", "AAf5gVf5AQf7gVf5AJgEgVf5AJgGgVf5AR", "AAf5gVf9AQf7gVf9AJgDgVf9AJgFgVf9AR", "AAf5gVgBAQf7gVgBAJgDgVgBAJgFgVgBAR", "AAf5gVgFAQf7gVgFAJgEgVgFAJgGgVgFAR", "AAf5gVgJAQf7gVgJAJgEgVgJAJgGgVgJAR", "AAf5gVgMAQf7gVgMAJgFgVgMAJgHgVgMAR", "AAf5gVgQAQf7gVgQAJgEgVgQAJgGgVgQAR", "AAf5gVgUAQf7gVgUAJgDgVgUAJgFgVgUAR", "AAf5gVgYAQf7gVgYAJgEgVgYAJgGgVgYAR", "AAf5gYfoAQf7gYfoAJgFgYfoAJgHgYfoAR", "AAf5gYfsAQf7gYfsAJgEgYfsAJgGgYfsAR", "AAf5gYfwAQf7gYfwAJgEgYfwAJgGgYfwAR", "AAf5gYf0AQf7gYf0AJgFgYf0AJgHgYf0AR", "AAf5gYf4AQf7gYf4AJgEgYf4AJgGgYf4AR", "AAf5gYf7AQf7gYf7AJgDgYf7AJgFgYf7AR", "AAf5gYf_AQf7gYf_AJgEgYf_AJgGgYf_AR", "AAf5gYgDAQf7gYgDAJgDgYgDAJgFgYgDAR", "AAf5gYgHAQf7gYgHAJgEgYgHAJgGgYgHAR", "AAf5gYgLAQf7gYgLAJgFgYgLAJgHgYgLAR", "AAf5gYgOAQf7gYgOAJgDgYgOAJgFgYgOAR", "AAf5gYgSAQf7gYgSAJgFgYgSAJgHgYgSAR", "AAf5gYgWAQf7gYgWAJgEgYgWAJgGgYgWAR", "AAf5gYgaAQf7gYgaAJgEgYgaAJgGgYgaAR", "AAf5gbfnAQf7gbfnAJgEgbfnAJgGgbfnAR", "AAf5gbfqAQf7gbfqAJgEgbfqAJgGgbfqAR", "AAf5gbfuAQf7gbfuAJgEgbfuAJgGgbfuAR", "AAf5gbfyAQf7gbfyAJgEgbfyAJgGgbfyAR", "AAf5gbf2AQf7gbf2AJgEgbf2AJgGgbf2AR", "AAf5gbf5AQf7gbf5AJgEgbf5AJgGgbf5AR", "AAf5gbf9AQf7gbf9AJgEgbf9AJgGgbf9AR", "AAf5gbgBAQf7gbgBAJgEgbgBAJgGgbgBAR", "AAf5gbgFAQf7gbgFAJgEgbgFAJgGgbgFAR", "AAf5gbgJAQf7gbgJAJgDgbgJAJgFgbgJAR", "AAf5gbgMAQf7gbgMAJgEgbgMAJgGgbgMAR", "AAf5gbgQAQf7gbgQAJgEgbgQAJgGgbgQAR", "AAf5gbgUAQf7gbgUAJgEgbgUAJgGgbgUAR", "AAf5gbgYAQf7gbgYAJgFgbgYAJgHgbgYAR"],
+      "sides": 6
+    },
+    {
+      "type": "tubes",
+      "size": [1.092, 5.701, 5.601],
+      "at": [1.4, 4.2, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "tubes": ["AAf7fnfoAKf9fnfoAggAfnfoAlgDfnfoAegEfmfoAM", "AAf8fnfwAKf9fnfwAggAfnfwAlgDfnfwAegFfmfwAM", "AAf7fnf4AKf9fnf4AggAfnf4AlgDfnf4AegEfmf4AM", "AAf8fngAAKf9fngAAggAfngAAlgDfngAAegFfmgAAM", "AAf8fngIAKf9fngIAggAfngIAlgDfngIAegFfmgIAM", "AAf7fngPAKf9fngPAggAfngPAlgDfngPAegEfmgPAM", "AAf8fngYAKf9fngYAggAfngYAlgDfngYAegFfmgYAM", "AAf7f_foAKf9f_foAggAgAfoAlgDf_foAegEf-foAM", "AAf8f_fwAKf9f_fwAggAgAfwAlgDf_fwAegFf-fwAM", "AAf8f_f4AKf-f_f4AggBgAf4AlgEf_f4AegFf-f4AM", "AAf7f_gAAKf9f_gAAggAgAgAAlgDf_gAAegEf-gAAM", "AAf7f_gIAKf9f_gIAggAgAgIAlgDf_gIAegEf-gIAM", "AAf8f_gPAKf9f_gPAggAgAgPAlgDf_gPAegFf-gPAM", "AAf7f_gYAKf9f_gYAggAgAgYAlgDf_gYAegEf-gYAM", "AAf7gYfoAKf8gYfoAgf_gYfoAlgCgYfoAegEgXfoAM", "AAf7gYfwAKf9gYfwAggAgYfwAlgDgYfwAegEgXfwAM", "AAf8gYf4AKf9gYf4AggAgYf4AlgDgYf4AegFgXf4AM", "AAf7gYgAAKf8gYgAAgf_gYgAAlgCgYgAAegEgXgAAM", "AAf7gYgIAKf9gYgIAggAgYgIAlgDgYgIAegEgXgIAM", "AAf7gYgPAKf9gYgPAggAgYgPAlgDgYgPAegEgXgPAM", "AAf8gYgYAKf9gYgYAggAgYgYAlgDgYgYAegFgXgYAM"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [0.2, 5.085, 5.285],
+      "at": [1.7, 4.2, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3,
+      "tubes": ["AAf_fnfmAIgBfnfmAI", "AAf_fnfpAIgBfnfpAI", "AAgAfnfuAIgBfnfuAI", "AAgAfnfxAIgBfnfxAI", "AAgAfnf2AIgBfnf2AI", "AAgAfnf5AIgBfnf5AI", "AAgAfnf-AIgBfnf-AI", "AAgAfngBAIgBfngBAI", "AAgAfngGAIgBfngGAI", "AAgAfngJAIgBfngJAI", "AAf_fngOAIgBfngOAI", "AAf_fngRAIgBfngRAI", "AAgAfngWAIgBfngWAI", "AAgAfngZAIgBfngZAI", "AAf_gAfmAIgBgAfmAI", "AAf_gAfpAIgBgAfpAI", "AAgAgAfuAIgBgAfuAI", "AAgAgAfxAIgBgAfxAI", "AAgAgAf2AIgBgAf2AI", "AAgAgAf5AIgBgAf5AI", "AAf_gAf-AIgBgAf-AI", "AAf_gAgBAIgBgAgBAI", "AAf_gAgGAIgAgAgGAI", "AAf_gAgJAIgAgAgJAI", "AAgAgAgOAIgBgAgOAI", "AAgAgAgRAIgBgAgRAI", "AAf_gAgWAIgAgAgWAI", "AAf_gAgZAIgAgAgZAI", "AAf_gYfmAIgAgYfmAI", "AAf_gYfpAIgAgYfpAI", "AAf_gYfuAIgAgYfuAI", "AAf_gYfxAIgAgYfxAI", "AAgAgYf2AIgBgYf2AI", "AAgAgYf5AIgBgYf5AI", "AAf_gYf-AIgAgYf-AI", "AAf_gYgBAIgAgYgBAI", "AAf_gYgGAIgBgYgGAI", "AAf_gYgJAIgBgYgJAI", "AAgAgYgOAIgBgYgOAI", "AAgAgYgRAIgBgYgRAI", "AAgAgYgWAIgBgYgWAI", "AAgAgYgZAIgBgYgZAI"],
+      "sides": 6
+    }
+  ],
+  "footprint": {
+    "rect": [4.25, 6.9]
+  },
+  "height": 8.0,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "at": [0.2, 3.8, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.4, 7.6, 6.4]
+      },
+      {
+        "type": "box",
+        "at": [1.1, 7.8, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [2.2, 0.4, 7.0]
+      },
+      {
+        "type": "box",
+        "at": [0.95, 3.8, -3.2],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [1.9, 7.6, 0.5]
+      },
+      {
+        "type": "box",
+        "at": [0.95, 3.8, 3.2],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [1.9, 7.6, 0.5]
+      },
+      {
+        "type": "box",
+        "at": [1.0, 0.17, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [2.0, 0.35, 6.4]
+      },
+      {
+        "type": "box",
+        "at": [1.0, 2.62, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [2.0, 0.35, 6.4]
+      },
+      {
+        "type": "box",
+        "at": [1.0, 5.07, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [2.0, 0.35, 6.4]
+      }
+    ]
+  }
+}

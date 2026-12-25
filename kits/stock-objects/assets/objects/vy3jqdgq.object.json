@@ -1,0 +1,53 @@
+{
+  "palette": [
+    {
+      "color": "#6a7e34",
+      "param": true,
+      "name": "moss"
+    },
+    {
+      "color": "#7a828c",
+      "param": true,
+      "name": "rock"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "dodecahedron",
+      "size": [1.848, 0.792, 1.584],
+      "at": [0.0, 0.264, 0.0],
+      "turn": [207.575, 0.0, 0.0],
+      "color": 1,
+      "tile": {
+        "image": "birock00",
+        "every": 2.0,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "flowingSurface",
+      "size": [1.609, 4.098, 1.577],
+      "at": [0.0, 2.0, -0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "surface": "slime",
+      "speed": 0.3,
+      "sway": {
+        "reach": 0.54,
+        "speed": 0.35
+      },
+      "tubes": ["AAgGfsgBAcgGfzgBAZgFf5gBAWgDgAgAATgCgHf_AQgBgNf_ANgDgUgAAK", "AAgBfsgFAcgBfwgFAZgAf0gEAWgAf5gEATgBf9gEAQgDgBgFANgEgFgGAK", "AAf-fsgCAcf_fwgCAZgAf0gCAWgAf4gCATf_f8gBAQf9gAgAANf9gEf_AK", "AAf8fsf-Acf9fwf-AZf9f0f-AWf9f5f9ATf7f9f7AQf6gBf6ANf6gFf5AK", "AAgAfsgAAcgBfxgAAZgBf3gAAWgAf8gAATf-gBf_AQf8gGf-ANf7gMf9AK"]
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 4.05,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

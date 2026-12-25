@@ -1,0 +1,255 @@
+{
+  "palette": [
+    {
+      "color": "#9a5ab8",
+      "param": true,
+      "name": "violet"
+    },
+    {
+      "color": "#e0d8c0",
+      "param": true,
+      "name": "bone"
+    },
+    {
+      "color": "#7a5a3a",
+      "param": true,
+      "name": "soil"
+    },
+    {
+      "color": "#b8f4ea",
+      "param": false
+    },
+    {
+      "color": "#a8f0dc",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [6.6, 1.54, 5.94],
+      "at": [0.0, 0.0, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "tubes",
+      "size": [4.22, 14.26, 3.226],
+      "at": [0.5, 7.1, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAf7e5gACVf8fVgABnf7fxf-BhgBgNgABagGgpgABUgNhFgABN"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [5.446, 1.523, 5.729],
+      "at": [-0.1, 0.7, -0.4],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAgBgCgEA3gNf9gMAjgbf6gMAP", "AAgBgCgEA3gIf9gQAjgOf6gcAP", "AAgBgCgEA3f1f9gMAjfrf6gVAP", "AAgBgCgEA3f0f9f-Ajfmf6fxAP", "AAgBgCgEA3gBf9f2AjgGf6fkAP"],
+      "sides": 8
+    },
+    {
+      "type": "dome",
+      "size": [13.0, 3.64, 13.0],
+      "at": [1.8, 16.18, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [11.96, 0.12, 11.96],
+      "at": [1.8, 14.29, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "sphere",
+      "size": [0.996, 0.398, 0.996],
+      "at": [5.761, 17.106, 0.921],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [1.046, 0.418, 1.046],
+      "at": [3.521, 16.787, 4.339],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [1.262, 0.505, 1.262],
+      "at": [-0.514, 17.305, 2.749],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.946, 0.378, 0.946],
+      "at": [-1.821, 16.984, -2.349],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.991, 0.397, 0.991],
+      "at": [1.927, 17.394, -3.347],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "dome",
+      "size": [4.16, 1.165, 4.16],
+      "at": [-3.271, 9.512, 0.172],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [3.827, 0.12, 3.827],
+      "at": [-3.271, 8.859, 0.172],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "dome",
+      "size": [3.38, 0.946, 3.38],
+      "at": [2.017, 12.186, 3.416],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [3.11, 0.12, 3.11],
+      "at": [2.017, 11.643, 3.416],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "tubes",
+      "size": [5.816, 5.947, 4.108],
+      "at": [-0.6, 8.9, 1.6],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAgKfmfwAsf0fvfxAhflf_fyAc", "AAgOgCfwAsgVgLgEAhgagbgSAc"],
+      "sides": 8
+    },
+    {
+      "type": "cloud",
+      "size": [10.4, 11.897, 10.4],
+      "at": [1.08, 6.298, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4,
+      "puff": "mote",
+      "count": 16,
+      "cycle": 7.0,
+      "motion": "fall",
+      "sizes": [0.18, 0.08],
+      "opacity": 0.85,
+      "glow": 1.0
+    }
+  ],
+  "light": {
+    "color": "#7fe0d4",
+    "motion": "steady",
+    "radius": 25.0,
+    "strength": 1.07,
+    "at": [1.8, 12.6, 0.0]
+  },
+  "footprint": {
+    "rect": [6.6, 6.72]
+  },
+  "height": 18.0,
+  "solid": {
+    "pieces": [
+      {
+        "type": "sphere",
+        "at": [0.0, 0.0, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [6.6, 1.54, 5.94]
+      },
+      {
+        "type": "tubes",
+        "at": [0.5, 7.1, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "tubes": ["AAf7e5gACVf8fVgABnf7fxf-BhgBgNgABagGgpgABUgNhFgABN"],
+        "sides": 8
+      },
+      {
+        "type": "tubes",
+        "at": [-0.1, 0.7, -0.4],
+        "turn": [0.0, 0.0, 0.0],
+        "tubes": ["AAgBgCgEA3gNf9gMAjgbf6gMAP", "AAgBgCgEA3gIf9gQAjgOf6gcAP", "AAgBgCgEA3f1f9gMAjfrf6gVAP", "AAgBgCgEA3f0f9f-Ajfmf6fxAP", "AAgBgCgEA3gBf9f2AjgGf6fkAP"],
+        "sides": 8
+      },
+      {
+        "type": "dome",
+        "at": [1.8, 16.18, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [13.0, 3.64, 13.0]
+      },
+      {
+        "type": "cylinder",
+        "at": [1.8, 14.29, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [11.96, 0.12, 11.96]
+      },
+      {
+        "type": "sphere",
+        "at": [5.761, 17.106, 0.921],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.996, 0.398, 0.996]
+      },
+      {
+        "type": "sphere",
+        "at": [3.521, 16.787, 4.339],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [1.046, 0.418, 1.046]
+      },
+      {
+        "type": "sphere",
+        "at": [-0.514, 17.305, 2.749],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [1.262, 0.505, 1.262]
+      },
+      {
+        "type": "sphere",
+        "at": [-1.821, 16.984, -2.349],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.946, 0.378, 0.946]
+      },
+      {
+        "type": "sphere",
+        "at": [1.927, 17.394, -3.347],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.991, 0.397, 0.991]
+      },
+      {
+        "type": "dome",
+        "at": [-3.271, 9.512, 0.172],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [4.16, 1.165, 4.16]
+      },
+      {
+        "type": "cylinder",
+        "at": [-3.271, 8.859, 0.172],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [3.827, 0.12, 3.827]
+      },
+      {
+        "type": "dome",
+        "at": [2.017, 12.186, 3.416],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [3.38, 0.946, 3.38]
+      },
+      {
+        "type": "cylinder",
+        "at": [2.017, 11.643, 3.416],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [3.11, 0.12, 3.11]
+      }
+    ]
+  }
+}

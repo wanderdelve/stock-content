@@ -1,0 +1,89 @@
+{
+  "palette": [
+    {
+      "color": "#dcd8cc",
+      "param": true,
+      "name": "silk"
+    },
+    {
+      "color": "#ddd6ae",
+      "param": true,
+      "name": "cloth"
+    },
+    {
+      "color": "#8a5530",
+      "param": true,
+      "name": "leather"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [5.934, 1.697, 1.689],
+      "at": [0.0, 0.8, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAfjf8gAAgfqf9gAAqf3f-gAAygAf_gABGgMgAgABOgRf-gAAygWf-gAA4gdf7gAAU"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [5.414, 1.627, 1.619],
+      "at": [-0.1, 0.8, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAfmf9gEAGfof6gEAGfpf4gBAGfqf5f-AGfsf8f7AGftf_f8AGfugCf_AGfvgBgDAGfxf-gFAGfyf7gEAGfzf4gBAGf1f5f9AGf2f8f7AGf3gAf7AGf5gDf-AGf6gDgDAGf7gAgGAGf9f8gGAGf-f4gCAGf_f5f9AGgAf9f5AGgCgDf5AGgDgHf9AGgEgHgDAGgGgDgHAGgHf9gHAGgIf5gDAGgKf5f9AGgLf9f4AGgMgDf4AGgNgHf9AGgPgGgDAGgQgBgGAGgRf8gGAGgTf5gCAGgUf4f-AGgVf7f7AGgXgAf6AGgYgDf9AGgZgCgBAGgbf-gEAG"],
+      "sides": 8
+    },
+    {
+      "type": "box",
+      "size": [0.8, 0.6, 0.5],
+      "at": [-3.0, 0.3, 0.12],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "dome",
+      "size": [7.4, 0.25, 3.2],
+      "at": [0.0, 0.12, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "tubes",
+      "size": [4.13, 1.618, 3.289],
+      "at": [0.1, 0.8, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAfsf5fzAGftgCgAAGfsf5gNAG", "AAf3f5fyAGf4gDgAAGf3f5gOAG", "AAgGf5fwAGgHgIgAAGgGf5gQAG", "AAgTf5fyAGgUgEgAAGgTf5gOAG"],
+      "sides": 8
+    }
+  ],
+  "footprint": {
+    "rect": [7.4, 3.33]
+  },
+  "height": 1.65,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [0.0, 0.8, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "tubes": ["AAfjf8gAAgfqf9gAAqf3f-gAAygAf_gABGgMgAgABOgRf-gAAygWf-gAA4gdf7gAAU"],
+        "sides": 8
+      },
+      {
+        "type": "box",
+        "at": [-3.0, 0.3, 0.12],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.8, 0.6, 0.5]
+      },
+      {
+        "type": "dome",
+        "at": [0.0, 0.12, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [7.4, 0.25, 3.2]
+      }
+    ]
+  }
+}

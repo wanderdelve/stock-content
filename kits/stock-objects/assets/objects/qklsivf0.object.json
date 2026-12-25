@@ -1,0 +1,230 @@
+{
+  "palette": [
+    {
+      "color": "#3aa39a",
+      "param": true,
+      "name": "cap teal"
+    },
+    {
+      "color": "#e0d8c0",
+      "param": true,
+      "name": "bone"
+    },
+    {
+      "color": "#6f9fd8",
+      "param": true,
+      "name": "cap blue"
+    },
+    {
+      "color": "#7a5a3a",
+      "param": false
+    },
+    {
+      "color": "#b8f4ea",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [18.0, 1.0, 7.0],
+      "at": [5.0, 0.0, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "tubes",
+      "size": [14.819, 6.276, 4.198],
+      "at": [6.6, 2.4, 0.3],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAfAfof2Bte_fqf1BNe_fsf1BJe-fuf1BFfAfwf2BBfAfyf2A9", "AAfmfogJBzflftgIBRfmfygJBNfof3gKBIfof8gKBEfmgBgJBA", "AAgQfogBB7gPfwgBBWgSf4gDBSgQgAgBBNgRgIgCBJgQgQgBBE", "AAg8fof_B8g8fzf-BXg-f-gABSg7gJf-BOg7gUf-BJg8gff_BF"],
+      "sides": 8
+    },
+    {
+      "type": "cylinder",
+      "size": [4.051, 0.6, 4.051],
+      "at": [0.212, 1.2, -0.68],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "taper": 0.92
+    },
+    {
+      "type": "cylinder",
+      "size": [3.646, 0.3, 3.646],
+      "at": [0.212, 0.75, -0.68],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "cylinder",
+      "size": [2.836, 0.15, 2.836],
+      "at": [0.212, 1.55, -0.68],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "cylinder",
+      "size": [4.264, 0.6, 4.264],
+      "at": [4.029, 2.7, 1.18],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "taper": 0.92
+    },
+    {
+      "type": "cylinder",
+      "size": [3.838, 0.3, 3.838],
+      "at": [4.029, 2.25, 1.18],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "cylinder",
+      "size": [2.985, 0.15, 2.985],
+      "at": [4.029, 3.05, 1.18],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "cylinder",
+      "size": [4.547, 0.6, 4.547],
+      "at": [8.243, 4.2, 0.447],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "taper": 0.92
+    },
+    {
+      "type": "cylinder",
+      "size": [4.092, 0.3, 4.092],
+      "at": [8.243, 3.75, 0.447],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "cylinder",
+      "size": [3.183, 0.15, 3.183],
+      "at": [8.243, 4.55, 0.447],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "cylinder",
+      "size": [4.583, 0.6, 4.583],
+      "at": [12.643, 5.7, 0.169],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "taper": 0.92
+    },
+    {
+      "type": "cylinder",
+      "size": [4.125, 0.3, 4.125],
+      "at": [12.643, 5.25, 0.169],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "cylinder",
+      "size": [3.208, 0.15, 3.208],
+      "at": [12.643, 6.05, 0.169],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    }
+  ],
+  "footprint": {
+    "rect": [29.87, 7.0]
+  },
+  "height": 6.13,
+  "solid": {
+    "pieces": [
+      {
+        "type": "sphere",
+        "at": [5.0, 0.0, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [18.0, 1.0, 7.0]
+      },
+      {
+        "type": "tubes",
+        "at": [6.6, 2.4, 0.3],
+        "turn": [0.0, 0.0, 0.0],
+        "tubes": ["AAfAfof2Bte_fqf1BNe_fsf1BJe-fuf1BFfAfwf2BBfAfyf2A9", "AAfmfogJBzflftgIBRfmfygJBNfof3gKBIfof8gKBEfmgBgJBA", "AAgQfogBB7gPfwgBBWgSf4gDBSgQgAgBBNgRgIgCBJgQgQgBBE", "AAg8fof_B8g8fzf-BXg-f-gABSg7gJf-BOg7gUf-BJg8gff_BF"],
+        "sides": 8
+      },
+      {
+        "type": "cylinder",
+        "at": [0.212, 1.2, -0.68],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [4.051, 0.6, 4.051],
+        "taper": 0.92
+      },
+      {
+        "type": "cylinder",
+        "at": [0.212, 0.75, -0.68],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [3.646, 0.3, 3.646]
+      },
+      {
+        "type": "cylinder",
+        "at": [0.212, 1.55, -0.68],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [2.836, 0.15, 2.836]
+      },
+      {
+        "type": "cylinder",
+        "at": [4.029, 2.7, 1.18],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [4.264, 0.6, 4.264],
+        "taper": 0.92
+      },
+      {
+        "type": "cylinder",
+        "at": [4.029, 2.25, 1.18],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [3.838, 0.3, 3.838]
+      },
+      {
+        "type": "cylinder",
+        "at": [4.029, 3.05, 1.18],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [2.985, 0.15, 2.985]
+      },
+      {
+        "type": "cylinder",
+        "at": [8.243, 4.2, 0.447],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [4.547, 0.6, 4.547],
+        "taper": 0.92
+      },
+      {
+        "type": "cylinder",
+        "at": [8.243, 3.75, 0.447],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [4.092, 0.3, 4.092]
+      },
+      {
+        "type": "cylinder",
+        "at": [8.243, 4.55, 0.447],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [3.183, 0.15, 3.183]
+      },
+      {
+        "type": "cylinder",
+        "at": [12.643, 5.7, 0.169],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [4.583, 0.6, 4.583],
+        "taper": 0.92
+      },
+      {
+        "type": "cylinder",
+        "at": [12.643, 5.25, 0.169],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [4.125, 0.3, 4.125]
+      },
+      {
+        "type": "cylinder",
+        "at": [12.643, 6.05, 0.169],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [3.208, 0.15, 3.208]
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "palette": [
+    {
+      "color": "#dcd8cc",
+      "param": true,
+      "name": "silk"
+    },
+    {
+      "color": "#ddd6ae",
+      "param": true,
+      "name": "cloth"
+    },
+    {
+      "color": "#b8f4ea",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [5.432, 0.13, 5.061],
+      "at": [0.2, 0.1, -0.2],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAf-gAgCAGgFgAf_AGgMgAgBAGgUgAf8AGgbgAf7AG", "AAgOgAf-AFgSgAf_AFgXgAgBAFgbgAgEAF", "AAf-gAgCAGgAgAgJAGgCgAgMAGgDgAgQAGgFgAgXAG", "AAgCgAgNAFgBgAgQAFgAgAgTAFf_gAgYAF", "AAf-gAgCAGf5gAgGAGf0gAgOAGfwgAgVAGfrgAgZAG", "AAf0gAgOAFfvgAgOAFfqgAgRAFflgAgRAF", "AAf-gAgCAGf5gAgCAGf1gAgDAGfwgAgGAGfsgAgFAG", "AAf0gAgEAFfygAgCAFfvgAgBAFftgAf-AF", "AAf-gAgCAGf8gAf8AGf6gAf2AGf4gAfyAGf2gAftAG", "AAf5gAf2AFf6gAfzAFf6gAfwAFf6gAfrAF", "AAf-gAgCAGgAgAf9AGgCgAf1AGgEgAftAGgFgAfnAG", "AAgCgAfzAFgFgAfvAFgIgAftAFgLgAfpAF"],
+      "sides": 8
+    },
+    {
+      "type": "sphere",
+      "size": [1.5, 0.18, 1.35],
+      "at": [0.0, 0.02, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [1.092, 0.14, 0.874],
+      "at": [1.577, 0.03, -0.386],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.18, 0.14, 0.18],
+      "at": [1.777, 0.1, -0.386],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "sphere",
+      "size": [0.861, 0.14, 0.689],
+      "at": [-0.99, 0.03, 0.155],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.18, 0.14, 0.18],
+      "at": [-0.79, 0.1, 0.155],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 0.17,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

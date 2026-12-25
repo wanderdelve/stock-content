@@ -1,0 +1,76 @@
+{
+  "palette": [
+    {
+      "color": "#dcd8cc",
+      "param": true,
+      "name": "silk"
+    },
+    {
+      "color": "#ddd6ae",
+      "param": true,
+      "name": "cloth"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [4.566, 4.531, 4.566],
+      "at": [2.3, 7.8, 2.3],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAfqgWgWAIfqgAgAAIfqfqfqAI", "AAgWgWfqAIgAgAfqAIfqfqfqAI", "AAfqgWgWAIfxgQgSAIf5gLgPAIf_gIgKAIgFgHgFAIgKgIf_AIgPgLf5AIgSgQfxAIgWgWfqAI"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [4.094, 3.884, 4.094],
+      "at": [2.1, 7.5, 2.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAfsftfsAFfwf9gAAFfzgTgUAF", "AAfsftfsAFfzf6f-AFf7gOgRAF", "AAfsftfsAFf3f5f8AFgBgLgMAF", "AAfsftfsAFf6f4f5AFgHgKgHAF", "AAfsftfsAFf8f5f3AFgMgLgBAF", "AAfsftfsAFf-f6fzAFgRgOf7AF", "AAfsftfsAFgAf9fwAFgUgTfzAF", "AAfsf6f5AFfuf2f4AFfwf1f3AFfyf0f2AFf0fzf0AFf2f0fyAFf3f1fwAFf4f2fuAFf5f6fsAF", "AAfsgFgEAFfwgAgCAFf0f9gAAFf4f7f-AFf7f6f7AFf-f7f4AFgAf9f0AFgCgAfwAFgEgFfsAF", "AAfsgQgPAFfygJgMAFf4gFgJAFf9gDgGAFgCgCgCAFgGgDf9AFgJgFf4AFgMgJfyAFgPgQfsAF"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [3.207, 2.95, 3.209],
+      "at": [2.6, 7.6, 2.6],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAfzgPgNAGf0gIgOAGfzgBgOAG", "AAf-gJgFAGf_f-gGAGf_fygGAG", "AAgGgKf9AGgHgDf-AGgHf8f-AG", "AAgNgPfzAGgOgDfzAGgOf3f0AG"],
+      "sides": 4,
+      "aspect": 3.0
+    },
+    {
+      "type": "sphere",
+      "size": [0.6, 0.5, 0.6],
+      "at": [0.1, 10.0, 4.5],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.6, 0.5, 0.6],
+      "at": [4.5, 10.0, 0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.6, 0.5, 0.6],
+      "at": [0.1, 5.6, 0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 10.25,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

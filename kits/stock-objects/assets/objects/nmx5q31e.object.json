@@ -1,0 +1,114 @@
+{
+  "palette": [
+    {
+      "color": "#cdb894",
+      "param": true,
+      "name": "antler"
+    },
+    {
+      "color": "#e0d8c0",
+      "param": true,
+      "name": "bone"
+    },
+    {
+      "color": "#3a2e26",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [6.289, 1.978, 8.0],
+      "at": [0.0, 0.9, 0.5],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAfigAfiBbfsf_fjBTf3f_fmBKgAf-fqBCgJf-fwA5gQf-f3AxgWf-gAAogaf_gJAggdgAgUAXgegDgeAOgdgGgoAG"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [4.962, 2.025, 3.599],
+      "at": [-0.2, 0.9, -1.7],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAfqgAf4Beftf_f5Bc", "AAfzf_f6BXf2f_f7BV", "AAf7f-f9BPf-f-f-BN", "AAgDf-gBBIgGf-gCBG", "AAgLf-gGBBgNf-gIA_", "AAgRf-gMA6gTf-gOA4"],
+      "sides": 8
+    },
+    {
+      "type": "dodecahedron",
+      "size": [1.638, 1.911, 2.002],
+      "at": [-3.2, 0.91, -2.5],
+      "turn": [0.0, 0.0, 15.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [1.092, 1.092, 1.274],
+      "at": [-3.75, 0.91, -2.5],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.5, 0.3, 0.5],
+      "at": [-4.1, 0.15, -1.6],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.4, 0.25, 0.4],
+      "at": [-3.6, 0.12, -3.6],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    }
+  ],
+  "lowBlocking": true,
+  "footprint": {
+    "rect": [8.7, 9.13]
+  },
+  "height": 2.04,
+  "solid": {
+    "pieces": [
+      {
+        "type": "tubes",
+        "at": [0.0, 0.9, 0.5],
+        "turn": [0.0, 0.0, 0.0],
+        "tubes": ["AAfigAfiBbfsf_fjBTf3f_fmBKgAf-fqBCgJf-fwA5gQf-f3AxgWf-gAAogaf_gJAggdgAgUAXgegDgeAOgdgGgoAG"],
+        "sides": 8
+      },
+      {
+        "type": "tubes",
+        "at": [-0.2, 0.9, -1.7],
+        "turn": [0.0, 0.0, 0.0],
+        "tubes": ["AAfqgAf4Beftf_f5Bc", "AAfzf_f6BXf2f_f7BV", "AAf7f-f9BPf-f-f-BN", "AAgDf-gBBIgGf-gCBG", "AAgLf-gGBBgNf-gIA_", "AAgRf-gMA6gTf-gOA4"],
+        "sides": 8
+      },
+      {
+        "type": "dodecahedron",
+        "at": [-3.2, 0.91, -2.5],
+        "turn": [0.0, 0.0, 15.0],
+        "size": [1.638, 1.911, 2.002]
+      },
+      {
+        "type": "sphere",
+        "at": [-3.75, 0.91, -2.5],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [1.092, 1.092, 1.274]
+      },
+      {
+        "type": "dodecahedron",
+        "at": [-4.1, 0.15, -1.6],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.5, 0.3, 0.5]
+      },
+      {
+        "type": "dodecahedron",
+        "at": [-3.6, 0.12, -3.6],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.4, 0.25, 0.4]
+      }
+    ],
+    "lowBlocking": true
+  }
+}
