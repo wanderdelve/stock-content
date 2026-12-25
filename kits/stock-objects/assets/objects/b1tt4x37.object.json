@@ -11,7 +11,7 @@
       "name": "stone"
     },
     {
-      "color": "#5a1a10",
+      "color": "#d8461a",
       "param": true,
       "name": "coals"
     },
@@ -51,6 +51,7 @@
       "at": [0.0, -0.08, 0.0],
       "turn": [0.0, 0.0, 0.0],
       "color": 2,
+      "glow": 0.95,
       "blend": 0.08
     },
     {
@@ -142,7 +143,8 @@
       "size": [0.8, 0.3, 0.8],
       "at": [0.0, 0.2, 0.0],
       "turn": [0.0, 0.0, 0.0],
-      "color": 4
+      "color": 4,
+      "glow": 0.85
     },
     {
       "type": "flowingSurface",

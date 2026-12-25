@@ -16,7 +16,7 @@
       "name": "worn iron"
     },
     {
-      "color": "#5a1a10",
+      "color": "#d8461a",
       "param": false
     },
     {
@@ -65,14 +65,16 @@
       "size": [3.4, 0.2, 2.6],
       "at": [0.0, 3.02, 0.3],
       "turn": [0.0, 0.0, 0.0],
-      "color": 3
+      "color": 3,
+      "glow": 0.95
     },
     {
       "type": "sphere",
       "size": [2.6, 0.35, 2.0],
       "at": [0.0, 3.12, 0.3],
       "turn": [0.0, 0.0, 0.0],
-      "color": 4
+      "color": 4,
+      "glow": 0.85
     },
     {
       "type": "box",

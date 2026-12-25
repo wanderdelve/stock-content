@@ -45,7 +45,8 @@
       "size": [1.1, 0.12, 1.1],
       "at": [0.0, 2.25, 0.0],
       "turn": [0.0, 0.0, 0.0],
-      "color": 0
+      "color": 0,
+      "glow": 0.7
     },
     {
       "type": "tubes",
@@ -53,6 +54,7 @@
       "at": [0.0, 0.8, 0.0],
       "turn": [0.0, 0.0, 0.0],
       "color": 0,
+      "glow": 0.7,
       "tubes": ["AAgMgAgAAFgMgAgDAFgKgAgGAFgIgAgIAFgGgAgKAFgDgAgMAFgAgAgMAFf9gAgMAFf6gAgKAFf4gAgIAFf2gAgGAFf0gAgDAFf0gAgAAFf0gAf9AFf2gAf6AFf4gAf4AFf6gAf2AFf9gAf0AFgAgAf0AFgDgAf0AFgGgAf2AFgIgAf4AFgKgAf6AFgMgAf9AFgMgAgAAF"],
       "sides": 8
     },
@@ -61,42 +63,48 @@
       "size": [1.6, 2.6, 1.6],
       "at": [0.0, 4.1, 0.0],
       "turn": [0.0, 0.0, 180.0],
-      "color": 0
+      "color": 0,
+      "glow": 0.7
     },
     {
       "type": "cone",
       "size": [1.6, 2.6, 1.6],
       "at": [0.0, 6.7, 0.0],
       "turn": [0.0, 0.0, 0.0],
-      "color": 0
+      "color": 0,
+      "glow": 0.7
     },
     {
       "type": "cone",
       "size": [0.8, 2.0, 0.8],
       "at": [0.0, 6.4, 0.0],
       "turn": [0.0, 0.0, 0.0],
-      "color": 2
+      "color": 2,
+      "glow": 0.7
     },
     {
       "type": "cone",
       "size": [0.8, 2.0, 0.8],
       "at": [0.0, 4.4, 0.0],
       "turn": [0.0, 0.0, 180.0],
-      "color": 2
+      "color": 2,
+      "glow": 0.7
     },
     {
       "type": "cone",
       "size": [0.3, 0.8, 0.3],
       "at": [1.4, 5.6, 0.3],
       "turn": [0.0, 0.0, -20.0],
-      "color": 0
+      "color": 0,
+      "glow": 0.7
     },
     {
       "type": "cone",
       "size": [0.3, 0.8, 0.3],
       "at": [-1.2, 4.6, -0.6],
       "turn": [30.0, 0.0, 25.0],
-      "color": 0
+      "color": 0,
+      "glow": 0.7
     }
   ],
   "footprint": {

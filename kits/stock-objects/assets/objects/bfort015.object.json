@@ -19,8 +19,7 @@
     },
     {
       "color": "#5a1a10",
-      "param": true,
-      "name": "coals"
+      "param": false
     }
   ],
   "pieces": [
@@ -89,14 +88,16 @@
       "size": [0.2, 0.14, 0.2],
       "at": [-0.2, 4.68, 0.35],
       "turn": [0.0, 0.0, 0.0],
-      "color": 4
+      "color": 4,
+      "glow": 0.3
     },
     {
       "type": "sphere",
       "size": [0.16, 0.12, 0.16],
       "at": [0.45, 4.66, -0.2],
       "turn": [0.0, 0.0, 0.0],
-      "color": 4
+      "color": 4,
+      "glow": 0.3
     }
   ],
   "footprint": {
