@@ -13,16 +13,12 @@
   ],
   "pieces": [
     {
-      "type": "dodecahedron",
-      "size": [1.848, 0.792, 1.584],
-      "at": [0.0, 0.264, 0.0],
-      "turn": [207.575, 0.0, 0.0],
+      "type": "sphere",
+      "size": [2.112, 1.056, 1.848],
+      "at": [0.0, -0.264, 0.0],
+      "turn": [0.0, 0.0, 0.0],
       "color": 1,
-      "tile": {
-        "image": "birock00",
-        "every": 2.0,
-        "jitter": 0.12
-      }
+      "ground": true
     },
     {
       "type": "flowingSurface",

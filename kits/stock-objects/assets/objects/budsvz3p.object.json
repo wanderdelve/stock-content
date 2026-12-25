@@ -43,15 +43,16 @@
   "pieces": [
     {
       "type": "cylinder",
-      "size": [5.2, 0.2, 5.2],
-      "at": [0.0, 0.1, 0.0],
+      "size": [6.2, 0.1, 6.2],
+      "at": [0.0, 0.0, 0.0],
       "turn": [0.0, 0.0, 0.0],
-      "color": 4
+      "color": 4,
+      "mark": true
     },
     {
       "type": "flowingSurface",
       "size": [5.0, 0.1, 5.0],
-      "at": [0.0, 0.5, 0.0],
+      "at": [0.0, 0.06, 0.0],
       "turn": [0.0, 0.0, 0.0],
       "color": 0,
       "surface": "water",
@@ -223,7 +224,7 @@
     {
       "type": "tubes",
       "size": [1.073, 0.735, 1.08],
-      "at": [0.6, 0.6, -0.4],
+      "at": [0.6, 0.1, -0.4],
       "turn": [0.0, 0.0, 0.0],
       "color": 7,
       "tubes": ["AAgAgAgAANgEgAgDAF", "AAgAgAgAANf_gAgFAF", "AAgAgAgAANf7gAgAAF", "AAgAgAgAANf-gAf7AF", "AAgAgAgAANgFgAf9AF"],
@@ -275,9 +276,9 @@
     "pieces": [
       {
         "type": "cylinder",
-        "at": [0.0, 0.1, 0.0],
+        "at": [0.0, 0.0, 0.0],
         "turn": [0.0, 0.0, 0.0],
-        "size": [5.2, 0.2, 5.2]
+        "size": [6.2, 0.1, 6.2]
       },
       {
         "type": "dodecahedron",

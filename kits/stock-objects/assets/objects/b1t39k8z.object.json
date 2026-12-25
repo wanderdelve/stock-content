@@ -1,7 +1,7 @@
 {
   "palette": [
     {
-      "color": "#6a7a38",
+      "color": "#48542a",
       "param": false
     },
     {
@@ -16,31 +16,35 @@
   "pieces": [
     {
       "type": "sphere",
-      "size": [4.4, 0.12, 3.9],
-      "at": [0.0, 0.03, 0.0],
+      "size": [4.8, 0.1, 4.3],
+      "at": [0.0, 0.0, 0.0],
       "turn": [0.0, 0.0, 0.0],
-      "color": 0
+      "color": 0,
+      "mark": true
     },
     {
       "type": "sphere",
       "size": [1.211, 0.1, 0.892],
-      "at": [-0.242, 0.05, 1.041],
+      "at": [-0.242, 0.0, 1.041],
       "turn": [0.0, 0.0, 0.0],
-      "color": 1
+      "color": 1,
+      "mark": true
     },
     {
       "type": "sphere",
       "size": [1.286, 0.1, 0.963],
-      "at": [-0.419, 0.05, 0.487],
+      "at": [-0.419, 0.0, 0.487],
       "turn": [0.0, 0.0, 0.0],
-      "color": 1
+      "color": 1,
+      "mark": true
     },
     {
       "type": "sphere",
       "size": [1.371, 0.1, 0.955],
-      "at": [-0.334, 0.05, -0.868],
+      "at": [-0.334, 0.0, -0.868],
       "turn": [0.0, 0.0, 0.0],
-      "color": 1
+      "color": 1,
+      "mark": true
     },
     {
       "type": "sphere",
@@ -94,7 +98,7 @@
     {
       "type": "tubes",
       "size": [1.505, 0.108, 1.808],
-      "at": [-0.2, 0.1, 0.2],
+      "at": [-0.2, 0.0, 0.2],
       "turn": [0.0, 0.0, 0.0],
       "color": 1,
       "tubes": ["AAgEgAf-AFgEgAgAAFgDgAgBAFgCgAgCAFgAgAgDAFf-gAgCAFf9gAgBAFf8gAgAAFf8gAf-AFf8gAf9AFf9gAf7AFf-gAf6AFgAgAf6AFgCgAf6AFgDgAf7AFgEgAf9AFgEgAf-AF", "AAgHgAf-AFgGgAgBAFgFgAgDAFgDgAgEAFgAgAgFAFf9gAgEAFf7gAgDAFf6gAgBAFf5gAf-AFf6gAf8AFf7gAf5AFf9gAf4AFgAgAf4AFgDgAf4AFgFgAf5AFgGgAf8AFgHgAf-AF", "AAgFgAgGAFgFgAgHAFgEgAgHAFgEgAgIAFgDgAgIAFgCgAgIAFgCgAgHAFgBgAgHAFgBgAgGAFgBgAgFAFgCgAgEAFgCgAgEAFgDgAgEAFgEgAgEAFgEgAgEAFgFgAgFAFgFgAgGAF", "AAgGgAgGAFgGgAgHAFgFgAgIAFgEgAgJAFgDgAgJAFgCgAgJAFgBgAgIAFgAgAgHAFgAgAgGAFgAgAgFAFgBgAgEAFgCgAgDAFgDgAgDAFgEgAgDAFgFgAgEAFgGgAgFAFgGgAgGAF"],

@@ -14,9 +14,8 @@
       "name": "cap teal"
     },
     {
-      "color": "#7a5a3a",
-      "param": true,
-      "name": "soil"
+      "color": "#4e3c2a",
+      "param": false
     },
     {
       "color": "#e0d8c0",
@@ -31,10 +30,11 @@
   "pieces": [
     {
       "type": "sphere",
-      "size": [1.35, 0.3, 1.08],
-      "at": [0.0, -0.04, 0.0],
+      "size": [1.62, 0.1, 1.35],
+      "at": [0.0, 0.0, 0.0],
       "turn": [0.0, 0.0, 0.0],
-      "color": 3
+      "color": 3,
+      "mark": true
     },
     {
       "type": "cylinder",

@@ -30,16 +30,12 @@
   ],
   "pieces": [
     {
-      "type": "dodecahedron",
+      "type": "sphere",
       "size": [6.5, 1.5, 5.5],
-      "at": [0.0, 0.4, 0.0],
+      "at": [0.0, -0.35, 0.0],
       "turn": [0.0, 0.0, 0.0],
       "color": 3,
-      "tile": {
-        "image": "birock00",
-        "every": 2.0,
-        "jitter": 0.12
-      }
+      "ground": true
     },
     {
       "type": "sphere",
@@ -139,8 +135,8 @@
   "solid": {
     "pieces": [
       {
-        "type": "dodecahedron",
-        "at": [0.0, 0.4, 0.0],
+        "type": "sphere",
+        "at": [0.0, -0.35, 0.0],
         "turn": [0.0, 0.0, 0.0],
         "size": [6.5, 1.5, 5.5]
       },

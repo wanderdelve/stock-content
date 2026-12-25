@@ -34,10 +34,11 @@
     },
     {
       "type": "sphere",
-      "size": [1.47, 0.28, 1.26],
-      "at": [0.0, 0.042, 0.0],
+      "size": [2.1, 0.1, 1.82],
+      "at": [0.0, 0.0, 0.0],
       "turn": [0.0, 0.0, 0.0],
-      "color": 3
+      "color": 3,
+      "mark": true
     },
     {
       "type": "cylinder",
@@ -109,7 +110,7 @@
   "walkThrough": true,
   "lowBlocking": true,
   "footprint": {
-    "open": 0.97
+    "open": 1.39
   },
   "height": 0.92,
   "solid": {
@@ -122,9 +123,9 @@
       },
       {
         "type": "sphere",
-        "at": [0.0, 0.042, 0.0],
+        "at": [0.0, 0.0, 0.0],
         "turn": [0.0, 0.0, 0.0],
-        "size": [1.47, 0.28, 1.26]
+        "size": [2.1, 0.1, 1.82]
       },
       {
         "type": "cylinder",

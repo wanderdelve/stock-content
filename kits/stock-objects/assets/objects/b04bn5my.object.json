@@ -11,6 +11,10 @@
       "name": "stone"
     },
     {
+      "color": "#5a4430",
+      "param": false
+    },
+    {
       "color": "#8e98a2",
       "param": true,
       "name": "light stone"
@@ -19,15 +23,24 @@
   "pieces": [
     {
       "type": "sphere",
-      "size": [3.0, 0.8, 7.0],
+      "size": [4.0, 0.1, 8.4],
       "at": [0.0, 0.0, 0.0],
       "turn": [0.0, 0.0, 0.0],
-      "color": 0
+      "color": 2,
+      "mark": true
     },
     {
       "type": "sphere",
-      "size": [2.4, 0.7, 6.0],
-      "at": [0.1, 0.03, 0.2],
+      "size": [3.0, 1.4, 7.0],
+      "at": [0.0, -0.3, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "blend": 0.3
+    },
+    {
+      "type": "sphere",
+      "size": [2.4, 1.2, 6.0],
+      "at": [0.1, -0.22, 0.2],
       "turn": [0.0, 0.0, 0.0],
       "color": 0,
       "tile": {
@@ -41,7 +54,7 @@
       "size": [0.4, 0.25, 0.35],
       "at": [0.5, 0.3, -1.2],
       "turn": [0.0, 0.0, 0.0],
-      "color": 2
+      "color": 3
     },
     {
       "type": "dodecahedron",

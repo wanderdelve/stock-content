@@ -9,20 +9,33 @@
       "color": "#a8c46a",
       "param": true,
       "name": "pale leaves"
+    },
+    {
+      "color": "#5a4430",
+      "param": false
     }
   ],
   "pieces": [
     {
       "type": "sphere",
-      "size": [9.0, 0.5, 1.1],
-      "at": [0.0, 0.05, -1.5],
+      "size": [10.6, 0.1, 5.4],
+      "at": [0.0, 0.0, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "mark": true
+    },
+    {
+      "type": "sphere",
+      "size": [9.0, 1.1, 1.1],
+      "at": [0.0, -0.2, -1.5],
       "turn": [0.0, 0.0, 0.0],
       "color": 0,
       "tile": {
         "image": "bicobbl0",
         "every": 2.0,
         "jitter": 0.12
-      }
+      },
+      "blend": 0.2
     },
     {
       "type": "cone",
@@ -54,15 +67,16 @@
     },
     {
       "type": "sphere",
-      "size": [9.0, 0.5, 1.1],
-      "at": [0.0, 0.05, 0.0],
+      "size": [9.0, 1.1, 1.1],
+      "at": [0.0, -0.2, 0.0],
       "turn": [0.0, 0.0, 0.0],
       "color": 0,
       "tile": {
         "image": "bicobbl0",
         "every": 2.0,
         "jitter": 0.12
-      }
+      },
+      "blend": 0.2
     },
     {
       "type": "cone",
@@ -94,15 +108,16 @@
     },
     {
       "type": "sphere",
-      "size": [9.0, 0.5, 1.1],
-      "at": [0.0, 0.05, 1.5],
+      "size": [9.0, 1.1, 1.1],
+      "at": [0.0, -0.2, 1.5],
       "turn": [0.0, 0.0, 0.0],
       "color": 0,
       "tile": {
         "image": "bicobbl0",
         "every": 2.0,
         "jitter": 0.12
-      }
+      },
+      "blend": 0.2
     },
     {
       "type": "cone",

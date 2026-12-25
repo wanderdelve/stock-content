@@ -4,15 +4,28 @@
       "color": "#94a84c",
       "param": true,
       "name": "grass"
+    },
+    {
+      "color": "#56622e",
+      "name": "old thatch"
     }
   ],
   "pieces": [
     {
-      "type": "sphere",
-      "size": [1.26, 0.6, 1.26],
-      "at": [0, 0.1, 0],
+      "type": "cylinder",
+      "size": [2.0, 0.1, 2.0],
+      "at": [0, 0, 0],
       "turn": [0, 0, 0],
-      "color": 0
+      "color": 1,
+      "mark": true
+    },
+    {
+      "type": "sphere",
+      "size": [1.1, 0.6, 1.1],
+      "at": [0, -0.1, 0],
+      "turn": [0, 0, 0],
+      "color": 0,
+      "blend": 0.12
     },
     {
       "type": "cylinder",

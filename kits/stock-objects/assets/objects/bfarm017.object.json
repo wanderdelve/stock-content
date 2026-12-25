@@ -14,39 +14,145 @@
       "color": "#8c6c24",
       "param": true,
       "name": "old straw"
+    },
+    {
+      "color": "#5a4230",
+      "name": "turned earth"
     }
   ],
   "pieces": [
     {
       "type": "box",
-      "size": [9.8, 0.25, 1.8],
-      "at": [0, 0.12, 0],
+      "size": [11.27, 0.1, 2.88],
+      "at": [0, 0, 0],
       "turn": [0, 0, 0],
-      "color": 1
+      "color": 3,
+      "mark": true
+    },
+    {
+      "type": "sphere",
+      "size": [10.976, 0.7, 1.98],
+      "at": [0, -0.1, 0],
+      "turn": [0, 0, 0],
+      "color": 1,
+      "blend": 0.2
     },
     {
       "type": "tubes",
       "size": [9.63, 3.72, 1.55],
-      "at": [0.1, 2.1, 0.1],
+      "at": [0.1, 1.9, 0.1],
       "turn": [0, 0, 0],
       "color": 0,
-      "tubes": ["AAfRftf6AGfRf-f6AGfRgNf6AKfUgQf7AMfWgPf8AF", "AAfUftgDAGfTf6gCAGfRgFgCAKfUgJgDAMfWgHgDAF", "AAfYftgDAGfYf6gDAGfZgGgDAKfbgKgEAMfdgIgFAF", "AAfaftf6AGfaf-f6AGfZgNf5AKfcgQf6AMfegPf7AF", "AAfeftgBAGfgf-gBAGfhgOgCAKfkgRgDAMfmgQgDAF", "AAfgftf8AGfff5f7AGfegFf7AKfhgIf8AMfjgHf8AF", "AAflftf8AGflf8f8AGfkgKf7AKfmgOf8AMfogMf9AF", "AAfmftgAAGfmf-gAAGfmgNgAAKfogRgBAMfqgPgBAF", "AAfpftf8AGfqf9f9AGfsgMf-AKfugQf_AMfwgOf_AF", "AAftftgBAGfuf7gCAGfwgIgCAKfzgMgDAMf1gKgEAF", "AAfvftgEAGfvf7gEAGfugJgDAKfxgMgEAMfzgLgFAF", "AAf0ftf7AGf1f5f7AGf2gFf8AKf5gJf9AMf7gHf9AF", "AAf3ftf8AGf3f8f8AGf4gKf8AKf6gOf9AMf8gMf-AF", "AAf4ftgEAGf4f7gEAGf4gHgEAKf7gLgFAMf9gJgFAF", "AAf8ftgFAGf8f-gFAGf9gNgFAKf_gRgGAMgBgPgGAF", "AAf-ftf6AGf_f6f6AGgAgGf6AKgDgJf7AMgFgIf8AF", "AAgBftgAAGgBf6gAAGgAgHgAAKgCgKgBAMgEgJgBAF", "AAgFftgEAGgGf7gFAGgIgIgFAKgKgMgGAMgMgKgHAF", "AAgHftgDAGgIf-gDAGgKgNgEAKgMgRgFAMgOgPgFAF", "AAgLftf-AGgMf-f-AGgMgNf-AKgOgRf_AMgQgPgAAF", "AAgPftf_AGgQf7f_AGgRgIgAAKgTgLgBAMgVgKgBAF", "AAgQftf6AGgPf9f6AGgOgMf5AKgQgQf6AMgSgOf7AF", "AAgTftgAAGgVf8gBAGgWgLgCAKgZgOgDAMgbgNgDAF", "AAgYftf9AGgZf8f-AGgbgJf-AKgegNf_AMgggLgAAF", "AAgbftgEAGgcf8gFAGgegJgFAKghgNgGAMgjgLgHAF", "AAgcftf7AGgdf9f8AGgegMf8AKghgPf9AMgjgOf-AF", "AAggftf8AGgif6f9AGgjgHf-AKgmgKf_AMgogJf_AF", "AAgkftf-AGgkf9f-AGgjgNf-AKgmgQf_AMgogPf_AF", "AAgnftgEAGgnf9gEAGgngMgEAKgpgPgFAMgrgOgGAF", "AAgpftgEAGgqf8gFAGgrgKgFAKgugNgGAMgwgMgHAF"]
+      "tubes": [
+        "AAfRftf6AGfRf-f6AGfRgNf6AKfUgQf7AMfWgPf8AF",
+        "AAfUftgDAGfTf6gCAGfRgFgCAKfUgJgDAMfWgHgDAF",
+        "AAfYftgDAGfYf6gDAGfZgGgDAKfbgKgEAMfdgIgFAF",
+        "AAfaftf6AGfaf-f6AGfZgNf5AKfcgQf6AMfegPf7AF",
+        "AAfeftgBAGfgf-gBAGfhgOgCAKfkgRgDAMfmgQgDAF",
+        "AAfgftf8AGfff5f7AGfegFf7AKfhgIf8AMfjgHf8AF",
+        "AAflftf8AGflf8f8AGfkgKf7AKfmgOf8AMfogMf9AF",
+        "AAfmftgAAGfmf-gAAGfmgNgAAKfogRgBAMfqgPgBAF",
+        "AAfpftf8AGfqf9f9AGfsgMf-AKfugQf_AMfwgOf_AF",
+        "AAftftgBAGfuf7gCAGfwgIgCAKfzgMgDAMf1gKgEAF",
+        "AAfvftgEAGfvf7gEAGfugJgDAKfxgMgEAMfzgLgFAF",
+        "AAf0ftf7AGf1f5f7AGf2gFf8AKf5gJf9AMf7gHf9AF",
+        "AAf3ftf8AGf3f8f8AGf4gKf8AKf6gOf9AMf8gMf-AF",
+        "AAf4ftgEAGf4f7gEAGf4gHgEAKf7gLgFAMf9gJgFAF",
+        "AAf8ftgFAGf8f-gFAGf9gNgFAKf_gRgGAMgBgPgGAF",
+        "AAf-ftf6AGf_f6f6AGgAgGf6AKgDgJf7AMgFgIf8AF",
+        "AAgBftgAAGgBf6gAAGgAgHgAAKgCgKgBAMgEgJgBAF",
+        "AAgFftgEAGgGf7gFAGgIgIgFAKgKgMgGAMgMgKgHAF",
+        "AAgHftgDAGgIf-gDAGgKgNgEAKgMgRgFAMgOgPgFAF",
+        "AAgLftf-AGgMf-f-AGgMgNf-AKgOgRf_AMgQgPgAAF",
+        "AAgPftf_AGgQf7f_AGgRgIgAAKgTgLgBAMgVgKgBAF",
+        "AAgQftf6AGgPf9f6AGgOgMf5AKgQgQf6AMgSgOf7AF",
+        "AAgTftgAAGgVf8gBAGgWgLgCAKgZgOgDAMgbgNgDAF",
+        "AAgYftf9AGgZf8f-AGgbgJf-AKgegNf_AMgggLgAAF",
+        "AAgbftgEAGgcf8gFAGgegJgFAKghgNgGAMgjgLgHAF",
+        "AAgcftf7AGgdf9f8AGgegMf8AKghgPf9AMgjgOf-AF",
+        "AAggftf8AGgif6f9AGgjgHf-AKgmgKf_AMgogJf_AF",
+        "AAgkftf-AGgkf9f-AGgjgNf-AKgmgQf_AMgogPf_AF",
+        "AAgnftgEAGgnf9gEAGgngMgEAKgpgPgFAMgrgOgGAF",
+        "AAgpftgEAGgqf8gFAGgrgKgFAKgugNgGAMgwgMgHAF"
+      ]
     },
     {
       "type": "tubes",
       "size": [9.28, 3.72, 1.45],
-      "at": [0.1, 2.1, 0],
+      "at": [0.1, 1.9, 0],
       "turn": [0, 0, 0],
       "color": 2,
-      "tubes": ["AAfSftgDAGfSf-gEAGfTgNgEAKfVgRgFAMfXgPgFAF", "AAfWftf8AGfXf6f9AGfYgGf9AKfbgJf-AMfdgIf_AF", "AAfaftgFAGfbf7gFAGfcgJgFAKfegMgGAMfggLgHAF", "AAfdftgDAGfcf5gCAGfagFgCAKfdgIgDAMffgHgDAF", "AAffftgEAGfff6gEAGffgHgEAKfhgKgFAMfjgJgFAF", "AAfhftgCAGfgf7gCAGfegJgBAKfhgMgCAMfjgLgDAF", "AAfmftf9AGfnf6f9AGfogHf9AKfqgKf-AMfsgJf_AF", "AAfpftf8AGfof8f7AGfmgJf6AKfogNf7AMfqgLf8AF", "AAfrftf9AGfsf7f9AGftgHf-AKfvgLf_AMfxgJf_AF", "AAfuftf9AGfuf7f9AGfvgHf9AKfxgLf-AMfzgJf_AF", "AAfyftgFAGfxf8gFAGfvgKgEAKfygOgFAMf0gMgGAF", "AAfzftf8AGfyf-f8AGfxgNf7AKfzgQf8AMf1gPf9AF", "AAf4ftgAAGf4f9gAAGf4gMgAAKf7gPgBAMf9gOgBAF", "AAf7ftf7AGf7f5f7AGf7gFf7AKf-gJf8AMgAgHf9AF", "AAf-ftf-AGf9f7f9AGf8gJf9AKf-gMf-AMgAgLf-AF", "AAgAftgAAGgBf5gAAGgCgFgAAKgEgIgBAMgGgHgCAF", "AAgCftf9AGgCf9f9AGgAgMf8AKgDgPf9AMgFgOf-AF", "AAgFftgBAGgFf5gBAGgFgEgAAKgHgIgBAMgJgGgCAF", "AAgIftf-AGgJf9f-AGgLgMf_AKgNgPgAAMgPgOgAAF", "AAgLftf-AGgNf8f_AGgPgKf_AKgRgNgAAMgTgMgBAF", "AAgQftgBAGgRf6gCAGgTgGgCAKgVgJgDAMgXgIgEAF", "AAgRftgEAGgQf6gEAGgPgFgEAKgSgJgFAMgUgHgFAF", "AAgVftgDAGgUf8gCAGgSgKgCAKgUgNgDAMgWgMgDAF", "AAgXftf7AGgYf8f8AGgagKf9AKgdgNf-AMgfgMf-AF", "AAgbftgAAGgcf6gAAGgdgGgBAKgggKgCAMgigIgCAF", "AAgeftf7AGgff8f7AGgggLf8AKgigOf9AMgkgNf9AF", "AAggftgDAGgff6gDAGgegGgCAKgggKgDAMgigIgEAF", "AAgkftf6AGgkf7f6AGgjgJf6AKglgMf7AMgngLf7AF", "AAgnftgDAGgmf9gDAGglgNgDAKgngQgEAMgpgPgEAF", "AAgqftgBAGgqf-gBAGgpgOgBAKgsgRgCAMgugQgCAF"]
+      "tubes": [
+        "AAfSftgDAGfSf-gEAGfTgNgEAKfVgRgFAMfXgPgFAF",
+        "AAfWftf8AGfXf6f9AGfYgGf9AKfbgJf-AMfdgIf_AF",
+        "AAfaftgFAGfbf7gFAGfcgJgFAKfegMgGAMfggLgHAF",
+        "AAfdftgDAGfcf5gCAGfagFgCAKfdgIgDAMffgHgDAF",
+        "AAffftgEAGfff6gEAGffgHgEAKfhgKgFAMfjgJgFAF",
+        "AAfhftgCAGfgf7gCAGfegJgBAKfhgMgCAMfjgLgDAF",
+        "AAfmftf9AGfnf6f9AGfogHf9AKfqgKf-AMfsgJf_AF",
+        "AAfpftf8AGfof8f7AGfmgJf6AKfogNf7AMfqgLf8AF",
+        "AAfrftf9AGfsf7f9AGftgHf-AKfvgLf_AMfxgJf_AF",
+        "AAfuftf9AGfuf7f9AGfvgHf9AKfxgLf-AMfzgJf_AF",
+        "AAfyftgFAGfxf8gFAGfvgKgEAKfygOgFAMf0gMgGAF",
+        "AAfzftf8AGfyf-f8AGfxgNf7AKfzgQf8AMf1gPf9AF",
+        "AAf4ftgAAGf4f9gAAGf4gMgAAKf7gPgBAMf9gOgBAF",
+        "AAf7ftf7AGf7f5f7AGf7gFf7AKf-gJf8AMgAgHf9AF",
+        "AAf-ftf-AGf9f7f9AGf8gJf9AKf-gMf-AMgAgLf-AF",
+        "AAgAftgAAGgBf5gAAGgCgFgAAKgEgIgBAMgGgHgCAF",
+        "AAgCftf9AGgCf9f9AGgAgMf8AKgDgPf9AMgFgOf-AF",
+        "AAgFftgBAGgFf5gBAGgFgEgAAKgHgIgBAMgJgGgCAF",
+        "AAgIftf-AGgJf9f-AGgLgMf_AKgNgPgAAMgPgOgAAF",
+        "AAgLftf-AGgNf8f_AGgPgKf_AKgRgNgAAMgTgMgBAF",
+        "AAgQftgBAGgRf6gCAGgTgGgCAKgVgJgDAMgXgIgEAF",
+        "AAgRftgEAGgQf6gEAGgPgFgEAKgSgJgFAMgUgHgFAF",
+        "AAgVftgDAGgUf8gCAGgSgKgCAKgUgNgDAMgWgMgDAF",
+        "AAgXftf7AGgYf8f8AGgagKf9AKgdgNf-AMgfgMf-AF",
+        "AAgbftgAAGgcf6gAAGgdgGgBAKgggKgCAMgigIgCAF",
+        "AAgeftf7AGgff8f7AGgggLf8AKgigOf9AMgkgNf9AF",
+        "AAggftgDAGgff6gDAGgegGgCAKgggKgDAMgigIgEAF",
+        "AAgkftf6AGgkf7f6AGgjgJf6AKglgMf7AMgngLf7AF",
+        "AAgnftgDAGgmf9gDAGglgNgDAKgngQgEAMgpgPgEAF",
+        "AAgqftgBAGgqf-gBAGgpgOgBAKgsgRgCAMgugQgCAF"
+      ]
     },
     {
       "type": "tubes",
       "size": [9.3, 3.72, 1.45],
-      "at": [0.2, 2.1, 0],
+      "at": [0.2, 1.9, 0],
       "turn": [0, 0, 0],
       "color": 0,
-      "tubes": ["AAfSftgEAGfTf7gEAGfUgIgEAKfWgLgFAMfYgKgGAF", "AAfVftf_AGfVf5f_AGfVgFf_AKfYgIgAAMfagHgBAF", "AAfaftgDAGfaf9gDAGfagNgDAKfdgQgEAMffgPgEAF", "AAfcftgDAGfcf9gDAGfdgLgDAKffgOgEAMfhgNgFAF", "AAfgftgDAGfgf9gDAGfhgMgDAKfjgQgEAMflgOgEAF", "AAfiftgEAGfhf8gEAGfggKgDAKfigOgEAMfkgMgFAF", "AAflftf9AGfnf7f9AGfpgIf-AKfrgLf_AMftgKgAAF", "AAfoftgFAGfof9gFAGfogMgFAKfqgQgGAMfsgOgGAF", "AAfrftf8AGfqf8f8AGfqgKf7AKfsgNf8AMfugMf9AF", "AAftftf9AGfsf6f8AGfqgGf8AKftgJf9AMfvgIf9AF", "AAfyftf_AGfxf9f-AGfwgLf-AKfzgPf_AMf1gNf_AF", "AAf0ftf7AGf1f7f7AGf2gJf8AKf5gMf9AMf7gLf9AF", "AAf4ftgEAGf4f8gFAGf5gKgFAKf8gNgGAMf-gMgGAF", "AAf7ftgCAGf7f8gCAGf7gLgCAKf9gOgDAMf_gNgEAF", "AAf-ftgEAGf9f8gDAGf8gKgDAKf-gOgEAMgAgMgFAF", "AAgBftgBAGf_f5gBAGf9gFgAAKgAgJgBAMgCgHgCAF", "AAgCftf_AGgDf-f_AGgEgOf_AKgHgRgAAMgJgQgBAF", "AAgHftgEAGgIf7gEAGgIgIgFAKgLgMgGAMgNgKgGAF", "AAgIftgBAGgHf7gBAGgFgHgAAKgIgLgBAMgKgJgBAF", "AAgLftf8AGgLf5f8AGgLgFf8AKgNgIf9AMgPgHf-AF", "AAgPftgDAGgQf6gDAGgRgHgEAKgTgLgFAMgVgJgFAF", "AAgRftgAAGgRf-gAAGgSgNgAAKgUgQgBAMgWgPgCAF", "AAgWftgBAGgVf9gBAGgUgMgAAKgXgPgBAMgZgOgCAF", "AAgYftgCAGgYf8gCAGgYgJgCAKgbgNgDAMgdgLgDAF", "AAgcftgCAGgdf6gCAGgegHgCAKghgKgDAMgjgJgEAF", "AAgeftf7AGgef5f7AGgdgEf7AKgfgIf8AMghgGf8AF", "AAghftgGAGggf9gGAGgggLgFAKgigPgGAMgkgNgHAF", "AAglftf_AGglf9f_AGgmgLf_AKgpgOgAAMgrgNgBAF", "AAgnftf-AGgof5f-AGgqgFf_AKgsgJgAAMgugHgAAF", "AAgpftf7AGgpf7f6AGgogIf6AKgqgLf7AMgsgKf8AF"]
+      "tubes": [
+        "AAfSftgEAGfTf7gEAGfUgIgEAKfWgLgFAMfYgKgGAF",
+        "AAfVftf_AGfVf5f_AGfVgFf_AKfYgIgAAMfagHgBAF",
+        "AAfaftgDAGfaf9gDAGfagNgDAKfdgQgEAMffgPgEAF",
+        "AAfcftgDAGfcf9gDAGfdgLgDAKffgOgEAMfhgNgFAF",
+        "AAfgftgDAGfgf9gDAGfhgMgDAKfjgQgEAMflgOgEAF",
+        "AAfiftgEAGfhf8gEAGfggKgDAKfigOgEAMfkgMgFAF",
+        "AAflftf9AGfnf7f9AGfpgIf-AKfrgLf_AMftgKgAAF",
+        "AAfoftgFAGfof9gFAGfogMgFAKfqgQgGAMfsgOgGAF",
+        "AAfrftf8AGfqf8f8AGfqgKf7AKfsgNf8AMfugMf9AF",
+        "AAftftf9AGfsf6f8AGfqgGf8AKftgJf9AMfvgIf9AF",
+        "AAfyftf_AGfxf9f-AGfwgLf-AKfzgPf_AMf1gNf_AF",
+        "AAf0ftf7AGf1f7f7AGf2gJf8AKf5gMf9AMf7gLf9AF",
+        "AAf4ftgEAGf4f8gFAGf5gKgFAKf8gNgGAMf-gMgGAF",
+        "AAf7ftgCAGf7f8gCAGf7gLgCAKf9gOgDAMf_gNgEAF",
+        "AAf-ftgEAGf9f8gDAGf8gKgDAKf-gOgEAMgAgMgFAF",
+        "AAgBftgBAGf_f5gBAGf9gFgAAKgAgJgBAMgCgHgCAF",
+        "AAgCftf_AGgDf-f_AGgEgOf_AKgHgRgAAMgJgQgBAF",
+        "AAgHftgEAGgIf7gEAGgIgIgFAKgLgMgGAMgNgKgGAF",
+        "AAgIftgBAGgHf7gBAGgFgHgAAKgIgLgBAMgKgJgBAF",
+        "AAgLftf8AGgLf5f8AGgLgFf8AKgNgIf9AMgPgHf-AF",
+        "AAgPftgDAGgQf6gDAGgRgHgEAKgTgLgFAMgVgJgFAF",
+        "AAgRftgAAGgRf-gAAGgSgNgAAKgUgQgBAMgWgPgCAF",
+        "AAgWftgBAGgVf9gBAGgUgMgAAKgXgPgBAMgZgOgCAF",
+        "AAgYftgCAGgYf8gCAGgYgJgCAKgbgNgDAMgdgLgDAF",
+        "AAgcftgCAGgdf6gCAGgegHgCAKghgKgDAMgjgJgEAF",
+        "AAgeftf7AGgef5f7AGgdgEf7AKgfgIf8AMghgGf8AF",
+        "AAghftgGAGggf9gGAGgggLgFAKgigPgGAMgkgNgHAF",
+        "AAglftf_AGglf9f_AGgmgLf_AKgpgOgAAMgrgNgBAF",
+        "AAgnftf-AGgof5f-AGgqgFf_AKgsgJgAAMgugHgAAF",
+        "AAgpftf7AGgpf7f6AGgogIf6AKgqgLf7AMgsgKf8AF"
+      ]
     }
   ],
   "footprint": {
@@ -56,9 +162,9 @@
   "solid": {
     "pieces": [
       {
-        "type": "box",
-        "size": [9.8, 0.25, 1.8],
-        "at": [0, 0.12, 0],
+        "type": "sphere",
+        "size": [10.976, 0.7, 1.98],
+        "at": [0, -0.1, 0],
         "turn": [0, 0, 0]
       }
     ]

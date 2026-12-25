@@ -23,15 +23,16 @@
   "pieces": [
     {
       "type": "cylinder",
-      "size": [9.2, 0.3, 9.2],
-      "at": [0.0, 0.15, 0.0],
+      "size": [11.5, 0.1, 11.5],
+      "at": [0.0, 0.0, 0.0],
       "turn": [0.0, 0.0, 0.0],
-      "color": 1
+      "color": 1,
+      "mark": true
     },
     {
       "type": "flowingSurface",
       "size": [8.0, 0.1, 8.0],
-      "at": [0.0, 0.32, 0.0],
+      "at": [0.0, 0.06, 0.0],
       "turn": [0.0, 0.0, 0.0],
       "color": 0,
       "surface": "lava",
@@ -151,16 +152,16 @@
   "walkThrough": true,
   "lowBlocking": true,
   "footprint": {
-    "open": 6.51
+    "open": 8.13
   },
   "height": 7.1,
   "solid": {
     "pieces": [
       {
         "type": "cylinder",
-        "at": [0.0, 0.15, 0.0],
+        "at": [0.0, 0.0, 0.0],
         "turn": [0.0, 0.0, 0.0],
-        "size": [9.2, 0.3, 9.2]
+        "size": [11.5, 0.1, 11.5]
       },
       {
         "type": "dodecahedron",

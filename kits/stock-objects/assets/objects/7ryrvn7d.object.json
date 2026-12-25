@@ -13,11 +13,12 @@
   ],
   "pieces": [
     {
-      "type": "dodecahedron",
-      "size": [4.95, 1.0, 4.05],
-      "at": [0.0, 0.3, 0.0],
+      "type": "sphere",
+      "size": [5.4, 1.2, 4.5],
+      "at": [0.0, -0.35, 0.0],
       "turn": [0.0, 0.0, 0.0],
-      "color": 1
+      "color": 1,
+      "ground": true
     },
     {
       "type": "pyramid",
@@ -56,16 +57,16 @@
     }
   ],
   "footprint": {
-    "rect": [4.95, 4.05]
+    "rect": [5.4, 4.5]
   },
   "height": 3.96,
   "solid": {
     "pieces": [
       {
-        "type": "dodecahedron",
-        "at": [0.0, 0.3, 0.0],
+        "type": "sphere",
+        "at": [0.0, -0.35, 0.0],
         "turn": [0.0, 0.0, 0.0],
-        "size": [4.95, 1.0, 4.05]
+        "size": [5.4, 1.2, 4.5]
       },
       {
         "type": "pyramid",

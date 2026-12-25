@@ -16,6 +16,10 @@
       "name": "basalt"
     },
     {
+      "color": "#46403a",
+      "param": false
+    },
+    {
       "color": "#6e6258",
       "param": false
     },
@@ -27,22 +31,31 @@
   "pieces": [
     {
       "type": "sphere",
-      "size": [8.0, 3.2, 6.8],
+      "size": [12.0, 0.1, 10.4],
       "at": [0.0, 0.0, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3,
+      "mark": true
+    },
+    {
+      "type": "sphere",
+      "size": [8.0, 4.0, 6.8],
+      "at": [0.0, -0.4, 0.0],
       "turn": [0.0, 0.0, 0.0],
       "color": 2,
       "tile": {
         "image": "birock00",
         "every": 2.0,
         "jitter": 0.12
-      }
+      },
+      "blend": 0.35
     },
     {
       "type": "sphere",
       "size": [4.8, 2.4, 4.0],
       "at": [1.2, 0.96, -0.4],
       "turn": [0.0, 0.0, 0.0],
-      "color": 3
+      "color": 4
     },
     {
       "type": "dodecahedron",
@@ -161,7 +174,7 @@
       "size": [4.8, 2.0, 4.8],
       "at": [0.0, 2.6, 0.0],
       "turn": [0.0, 0.0, 0.0],
-      "color": 4,
+      "color": 5,
       "puff": "ember",
       "count": 7,
       "cycle": 3.0,

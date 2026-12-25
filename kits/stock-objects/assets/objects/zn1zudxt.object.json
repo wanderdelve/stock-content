@@ -16,6 +16,10 @@
       "name": "coals"
     },
     {
+      "color": "#cdc8be",
+      "param": false
+    },
+    {
       "color": "#ffe070",
       "param": false
     },
@@ -26,11 +30,20 @@
   ],
   "pieces": [
     {
-      "type": "sphere",
-      "size": [7.0, 2.25, 6.0],
-      "at": [0.0, 0.1, 0.0],
+      "type": "cylinder",
+      "size": [9.5, 0.1, 9.5],
+      "at": [0.0, 0.0, 0.0],
       "turn": [0.0, 0.0, 0.0],
-      "color": 0
+      "color": 3,
+      "mark": true
+    },
+    {
+      "type": "sphere",
+      "size": [7.0, 4.0, 6.0],
+      "at": [0.0, -0.775, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "blend": 0.3
     },
     {
       "type": "dodecahedron",
@@ -100,14 +113,14 @@
       "size": [1.5, 0.14, 1.25],
       "at": [0.5, 1.2, 0.0],
       "turn": [0.0, 0.0, 0.0],
-      "color": 3
+      "color": 4
     },
     {
       "type": "cloud",
       "size": [5.0, 2.5, 5.0],
       "at": [0.0, 1.6, 0.0],
       "turn": [0.0, 0.0, 0.0],
-      "color": 4,
+      "color": 5,
       "puff": "ember",
       "count": 5,
       "cycle": 3.0,

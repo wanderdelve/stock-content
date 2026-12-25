@@ -6,14 +6,14 @@
       "name": "bone"
     },
     {
-      "color": "#7a5a3a",
-      "param": true,
-      "name": "soil"
-    },
-    {
       "color": "#6a7e34",
       "param": true,
       "name": "moss"
+    },
+    {
+      "color": "#7a5a3a",
+      "param": true,
+      "name": "soil"
     },
     {
       "color": "#ffd27a",
@@ -27,17 +27,18 @@
   "pieces": [
     {
       "type": "sphere",
-      "size": [4.48, 1.28, 3.84],
-      "at": [0.0, 0.0, 0.0],
+      "size": [5.44, 2.24, 4.8],
+      "at": [0.0, -0.48, 0.0],
       "turn": [0.0, 0.0, 0.0],
-      "color": 1
+      "color": 2,
+      "ground": true
     },
     {
       "type": "sphere",
       "size": [2.56, 0.96, 2.24],
-      "at": [0.64, 0.04, -0.32],
+      "at": [0.64, 0.256, -0.32],
       "turn": [0.0, 0.0, 0.0],
-      "color": 2
+      "color": 1
     },
     {
       "type": "cylinder",
