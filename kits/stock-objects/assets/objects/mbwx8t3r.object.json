@@ -1,0 +1,135 @@
+{
+  "palette": [
+    {
+      "color": "#b07a30",
+      "param": true,
+      "name": "bronze"
+    },
+    {
+      "color": "#bcd0d8",
+      "param": true,
+      "name": "glass"
+    },
+    {
+      "color": "#6b4220",
+      "param": true,
+      "name": "dark wood"
+    },
+    {
+      "color": "#d4c8a0",
+      "param": false
+    },
+    {
+      "color": "#2a2622",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [0.713, 0.1, 0.92],
+      "at": [0.0, 0.05, 0.1],
+      "turn": [149.374, 2.428, -0.319],
+      "color": 3
+    },
+    {
+      "type": "cylinder",
+      "size": [0.48, 0.1, 0.48],
+      "at": [-0.1, 0.07, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.38, 0.1, 0.38],
+      "at": [-0.1, 0.09, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 0.1, 0.1],
+      "at": [0.17, 0.07, 0.0],
+      "turn": [0.0, 0.0, 90.0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.11, 0.42, 0.11],
+      "at": [0.42, 0.07, 0.0],
+      "turn": [0.0, 0.0, 90.0],
+      "color": 2
+    },
+    {
+      "type": "sphere",
+      "size": [0.14, 0.13, 0.14],
+      "at": [0.66, 0.07, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "tubes",
+      "size": [0.508, 0.108, 0.305],
+      "at": [0.0, 0.1, 0.5],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAgAgAf_AFgAgAf_AFgAgAf_AF", "AAf-gAf_AFf-gAgAAFgBgAgBAF", "AAgCgAf_AFgCgAgAAFf_gAgAAF"],
+      "sides": 8
+    },
+    {
+      "type": "cylinder",
+      "size": [0.21, 0.1, 0.21],
+      "at": [-0.12, 0.12, 0.42],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.21, 0.1, 0.21],
+      "at": [0.12, 0.12, 0.42],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.16, 0.1, 0.16],
+      "at": [-0.12, 0.14, 0.42],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.16, 0.1, 0.16],
+      "at": [0.12, 0.125, 0.42],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "wedge",
+      "size": [0.12, 0.1, 0.1],
+      "at": [0.36, 0.05, 0.62],
+      "turn": [35.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "wedge",
+      "size": [0.1, 0.1, 0.1],
+      "at": [0.42, 0.05, 0.52],
+      "turn": [-60.0, 0.0, 0.0],
+      "color": 1
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "lowBlocking": true,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 0.19,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

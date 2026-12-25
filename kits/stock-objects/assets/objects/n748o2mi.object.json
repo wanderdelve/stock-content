@@ -1,0 +1,89 @@
+{
+  "palette": [
+    {
+      "color": "#6a7e34",
+      "param": true,
+      "name": "moss"
+    },
+    {
+      "color": "#7c7a4e",
+      "param": false
+    },
+    {
+      "color": "#7a5430",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#7fa8b8",
+      "param": true,
+      "name": "clear water"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "dodecahedron",
+      "size": [2.0, 0.3, 1.4],
+      "at": [0.0, -0.15, 0.0],
+      "turn": [39.636, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "tubes",
+      "size": [0.786, 2.606, 0.329],
+      "at": [0.3, -1.4, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAf9gNgAAHf9gKgAAGf9gIgAAFf9gFgAAFf9gCgAAEf8gAf_AD", "AAf9gNgAAHf9gJgAAGf9gFgAAFf9gBgAAEf-f9gBADf-f5f_AD", "AAf9gNgAAGf9gKgAAFf8gHgAAEf9gFgAAEf8gCgBADf-f_gAAC", "AAf9gNgAAFf9gIgAAFf9gDgAAEf9f-gAADf8f5f_ADf9f0gAAC", "AAgCgNgBAHgCgIgBAGgCgCgBAFgBf9gBAEgDf4gAAEgCfzgAAD", "AAgBgNgAAHgBgKgAAGgBgGf_AFgAgDf_AEgBgAf_AEgBf9f_AD"],
+      "sides": 5
+    },
+    {
+      "type": "tubes",
+      "size": [0.651, 1.741, 0.371],
+      "at": [0.2, -1.0, -0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAgCgJgAAIgDgGgAAHgDgCgAAGgCf_gAAFgDf7f_AEgCf4gAAD", "AAf-gJgBAHf-gGgAAGf-gEgBAFf_gBgAAEf_f_gAAEf-f8gCAD"],
+      "sides": 5
+    },
+    {
+      "type": "sphere",
+      "size": [0.231, 0.369, 0.231],
+      "at": [-0.083, -1.672, -0.079],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.251, 0.402, 0.251],
+      "at": [0.668, -0.726, -0.023],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.256, 0.41, 0.256],
+      "at": [0.398, -1.58, -0.049],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.1, 0.14, 0.1],
+      "at": [0.505, -2.835, -0.016],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 0.0,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

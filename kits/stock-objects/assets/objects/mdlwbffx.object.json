@@ -1,0 +1,102 @@
+{
+  "palette": [
+    {
+      "color": "#5c524c",
+      "param": false
+    },
+    {
+      "color": "#7a2222",
+      "param": true,
+      "name": "blood"
+    },
+    {
+      "color": "#a8847a",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cone",
+      "size": [0.18, 0.26, 0.2],
+      "at": [-0.39, 0.12, -0.001],
+      "turn": [179.923, 0.0, -90.0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.1, 0.1, 0.1],
+      "at": [-0.53, 0.11, -0.001],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "sphere",
+      "size": [0.62, 0.24, 0.3],
+      "at": [0.0, 0.12, 0.0],
+      "turn": [179.923, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.3, 0.1, 0.2],
+      "at": [-0.62, 0.03, -0.051],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "tubes",
+      "size": [0.597, 0.208, 0.248],
+      "at": [0.0, 0.1, -0.2],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "tubes": ["AAf-gAgBAFf-gAf_AF", "AAf-gBgBAFf9gBf_AF", "AAgCgAgBAFgBgAf_AF", "AAgBgBgBAFgBgBf_AF"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [0.624, 0.108, 0.208],
+      "at": [0.6, 0.1, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "tubes": ["AAf9gAgAAFf_gAgAAFgBgAgBAFgDgAgAAF"],
+      "sides": 8
+    }
+  ],
+  "walkThrough": true,
+  "lowBlocking": true,
+  "lie": true,
+  "footprint": {
+    "open": 0.96
+  },
+  "height": 0.24,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cone",
+        "at": [-0.39, 0.12, -0.001],
+        "turn": [179.923, 0.0, -90.0],
+        "size": [0.18, 0.26, 0.2]
+      },
+      {
+        "type": "sphere",
+        "at": [-0.53, 0.11, -0.001],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.1, 0.1, 0.1]
+      },
+      {
+        "type": "sphere",
+        "at": [0.0, 0.12, 0.0],
+        "turn": [179.923, 0.0, 0.0],
+        "size": [0.62, 0.24, 0.3]
+      },
+      {
+        "type": "sphere",
+        "at": [-0.62, 0.03, -0.051],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.3, 0.1, 0.2]
+      }
+    ],
+    "walkThrough": true,
+    "lowBlocking": true
+  }
+}

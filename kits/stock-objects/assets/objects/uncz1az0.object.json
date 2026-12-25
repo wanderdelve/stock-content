@@ -1,0 +1,95 @@
+{
+  "palette": [
+    {
+      "color": "#dcd8cc",
+      "param": true,
+      "name": "silk"
+    },
+    {
+      "color": "#ddd6ae",
+      "param": true,
+      "name": "cloth"
+    },
+    {
+      "color": "#2e1e10",
+      "param": false
+    },
+    {
+      "color": "#5e4a30",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [1.86, 1.962, 1.86],
+      "at": [0.9, 1.0, 0.9],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAf9f7f9AEf6gBgAAEf3gGgDAE", "AAf9f7f9AEf6f9gCAEf3f_gIAE", "AAf9f7f9AEf6f6gBAEf3f5gGAE", "AAf9f7f9AEf-f5gDAEf_f2gJAE", "AAf9f7f9AEgBf5gBAEgGf2gGAE", "AAf9f7f9AEgDf5f-AEgJf2f_AE", "AAf9f7f9AEgBf6f6AEgGf5f3AE", "AAf9f7f9AEgCf9f6AEgIf_f3AE", "AAf9f7f9AEgAgBf6AEgDgGf3AE", "AAf9f7f9AEf6gCf6AEf3gJf3AE", "AAf7f-f_ADf7f8gBADf7f6gAADf9f5gBADgAf5gAADgBf5f9ADgAf6f7ADgBf8f7ADf_f-f7AD", "AAf5gCgBADf5f9gEADf5f5gDADf-f4gFADgDf4gDADgFf4f-ADgDf5f5ADgEf9f5ADgBgCf5AD", "AAf4gFgCADf4f-gHADf4f4gFADf_f2gIADgFf2gFADgIf2f_ADgFf4f4ADgHf-f4ADgCgFf4AD"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [0.672, 0.333, 0.672],
+      "at": [0.3, 0.5, 0.3],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAgDgAgDAOgAgAgAAMf-f_f-AI"],
+      "sides": 8
+    },
+    {
+      "type": "sphere",
+      "size": [0.22, 0.22, 0.22],
+      "at": [0.26, 0.44, 0.26],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "sphere",
+      "size": [0.13, 0.22, 0.13],
+      "at": [0.95, 0.72, 1.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.1, 0.1, 0.1],
+      "at": [0.95, 0.86, 1.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "sphere",
+      "size": [0.22, 0.16, 0.22],
+      "at": [0.1, 1.6, 1.2],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.22, 0.16, 0.22],
+      "at": [1.8, 0.08, 0.8],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.22, 0.16, 0.22],
+      "at": [1.2, 1.6, 0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 1.98,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

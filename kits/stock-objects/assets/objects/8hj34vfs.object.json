@@ -1,0 +1,166 @@
+{
+  "palette": [
+    {
+      "color": "#7a5430",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#6a7e34",
+      "param": true,
+      "name": "moss"
+    },
+    {
+      "color": "#7a5a3a",
+      "param": true,
+      "name": "soil"
+    },
+    {
+      "color": "#8a6c3a",
+      "param": false
+    },
+    {
+      "color": "#6a4e2e",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "dome",
+      "size": [0.4, 0.1, 0.3],
+      "at": [-0.489, 0.18, -0.799],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "dome",
+      "size": [0.4, 0.1, 0.3],
+      "at": [-0.54, 0.118, 0.695],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "tubes",
+      "size": [2.682, 0.459, 2.417],
+      "at": [-0.3, 0.1, 0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAfzgAf7ANf3gBf5AMf6gBf4ALf-gAf3AKgCf_f3AIgGf_f1AHgJf_f1AGgNgAf1AF", "AAfzgBf-ANf3gBf_AMf6gAgAALf-f_gAAKgBf_f-AIgFf_f_AHgJgAf-AGgMgAf-AF", "AAfzgBgEANf3gAgDAMf6f_gFALf-f_gGAKgBf_gIAIgFgAgIAHgIgBgJAGgMgAgMAF"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [0.564, 0.185, 2.242],
+      "at": [-0.3, 0.0, 0.3],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAf-gBf1AEgBgBf5ADgDgAf8AD", "AAf-gAgEAEgBgBgHADgDgAgLAD"],
+      "sides": 5
+    },
+    {
+      "type": "dome",
+      "size": [1.4, 0.22, 1.6],
+      "at": [-1.7, 0.09, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "polygon",
+      "size": [0.421, 0.1, 0.177],
+      "at": [0.086, 0.036, -0.163],
+      "turn": [30.163, 0.879, 0.454],
+      "color": 3,
+      "outline": [
+        [-0.5, 0.0],
+        [-0.3, -0.36],
+        [0.0, -0.5],
+        [0.3, -0.34],
+        [0.5, 0.0],
+        [0.3, 0.34],
+        [0.0, 0.5],
+        [-0.3, 0.36]
+      ]
+    },
+    {
+      "type": "polygon",
+      "size": [0.428, 0.1, 0.177],
+      "at": [-0.126, 0.066, 0.172],
+      "turn": [51.903, -1.163, -7.486],
+      "color": 3,
+      "outline": [
+        [-0.5, 0.0],
+        [-0.3, -0.36],
+        [0.0, -0.5],
+        [0.3, -0.34],
+        [0.5, 0.0],
+        [0.3, 0.34],
+        [0.0, 0.5],
+        [-0.3, 0.36]
+      ]
+    },
+    {
+      "type": "polygon",
+      "size": [0.326, 0.1, 0.141],
+      "at": [-0.145, 0.045, -0.002],
+      "turn": [356.067, 6.783, 6.71],
+      "color": 4,
+      "outline": [
+        [-0.5, 0.0],
+        [-0.3, -0.36],
+        [0.0, -0.5],
+        [0.3, -0.34],
+        [0.5, 0.0],
+        [0.3, 0.34],
+        [0.0, 0.5],
+        [-0.3, 0.36]
+      ]
+    },
+    {
+      "type": "polygon",
+      "size": [0.473, 0.1, 0.217],
+      "at": [-0.543, 0.068, -0.039],
+      "turn": [306.095, -0.409, 2.609],
+      "color": 3,
+      "outline": [
+        [-0.5, 0.0],
+        [-0.3, -0.36],
+        [0.0, -0.5],
+        [0.3, -0.34],
+        [0.5, 0.0],
+        [0.3, 0.34],
+        [0.0, 0.5],
+        [-0.3, 0.36]
+      ]
+    },
+    {
+      "type": "polygon",
+      "size": [0.322, 0.1, 0.129],
+      "at": [0.755, 0.061, -0.366],
+      "turn": [209.343, 7.576, 4.462],
+      "color": 3,
+      "outline": [
+        [-0.5, 0.0],
+        [-0.3, -0.36],
+        [0.0, -0.5],
+        [0.3, -0.34],
+        [0.5, 0.0],
+        [0.3, 0.34],
+        [0.0, 0.5],
+        [-0.3, 0.36]
+      ]
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "lowBlocking": true,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 0.33,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

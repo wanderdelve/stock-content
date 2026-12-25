@@ -1,0 +1,82 @@
+{
+  "palette": [
+    {
+      "color": "#e2d8b8",
+      "param": true,
+      "name": "shell"
+    },
+    {
+      "color": "#bcc48e",
+      "param": true,
+      "name": "sac"
+    },
+    {
+      "color": "#c49650",
+      "param": true,
+      "name": "chitin rim"
+    },
+    {
+      "color": "#c4e050",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [0.684, 0.439, 0.834],
+      "at": [0.3, 0.2, 0.3],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAf9f_f9AJf_f_f9ANgAgAf-APgBgAf_ARgCgAgBARgBf_gCAPgBf_gEAL"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [0.465, 0.363, 0.565],
+      "at": [0.4, 0.2, 0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAf-f_gBADf-f_gBADf-f-gAADf_f-f_ADf_f_f-ADf_f_f-ADf_gAf-ADf-gBf_ADf-gBgAADf-gAgAADf-f_gBAD", "AAf_gAgCADf_f_gCADgAf-gBADgBf-gAADgBf_gAADgBgAgAADgBgBgAADgAgBgAADgAgBgBADf_gBgBADf_gAgCAD", "AAf_gAgDADf_f_gDADgAf-gDADgBf-gCADgCf_gCADgCgAgCADgCgBgCADgBgBgCADgAgBgDADf_gBgDADf_gAgDAD"],
+      "sides": 8
+    },
+    {
+      "type": "sphere",
+      "size": [0.14, 0.13, 0.14],
+      "at": [0.305, 0.115, 0.737],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "flowingSurface",
+      "size": [1.0, 0.1, 1.0],
+      "at": [0.1, 0.03, 0.15],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3,
+      "surface": "slime",
+      "patch": {
+        "radius": 0.5,
+        "out": 0.02,
+        "swirl": 0.01
+      }
+    }
+  ],
+  "walkThrough": true,
+  "lowBlocking": true,
+  "lie": true,
+  "footprint": {
+    "open": 0.97
+  },
+  "height": 0.42,
+  "solid": {
+    "pieces": [
+      {
+        "type": "sphere",
+        "at": [0.305, 0.115, 0.737],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.14, 0.13, 0.14]
+      }
+    ],
+    "walkThrough": true,
+    "lowBlocking": true
+  }
+}

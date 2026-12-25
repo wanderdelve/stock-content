@@ -1,0 +1,116 @@
+{
+  "palette": [
+    {
+      "color": "#7a828c",
+      "param": true,
+      "name": "rock"
+    },
+    {
+      "color": "#ccd4c4",
+      "param": false
+    },
+    {
+      "color": "#8a9e74",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "dodecahedron",
+      "size": [0.6, 0.433, 0.51],
+      "at": [-0.111, 0.173, -0.029],
+      "turn": [319.088, -4.131, 0.0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.45, 0.151, 0.36],
+      "at": [-0.081, 0.368, -0.029],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.21, 0.12, 0.18],
+      "at": [-0.291, 0.26, 0.121],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.456, 0.33, 0.388],
+      "at": [-0.258, 0.132, -0.491],
+      "turn": [26.642, 0.42, 0.0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.342, 0.116, 0.274],
+      "at": [-0.236, 0.281, -0.491],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.305, 0.191, 0.259],
+      "at": [-0.604, 0.076, 0.163],
+      "turn": [181.26, 6.718, 0.0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.228, 0.1, 0.183],
+      "at": [-0.589, 0.163, 0.163],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.153, 0.1, 0.122],
+      "at": [-0.534, 0.02, -0.164],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.22, 0.1, 0.176],
+      "at": [0.515, 0.02, -0.344],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.24, 0.1, 0.192],
+      "at": [0.021, 0.02, -0.054],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.167, 0.1, 0.133],
+      "at": [-0.086, 0.02, 0.022],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.207, 0.1, 0.166],
+      "at": [0.122, 0.02, -0.143],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "lowBlocking": true,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 0.44,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "palette": [
+    {
+      "color": "#7a2e52",
+      "param": true,
+      "name": "plum"
+    },
+    {
+      "color": "#ddd6ae",
+      "param": true,
+      "name": "cloth"
+    },
+    {
+      "color": "#6a4058",
+      "param": false
+    },
+    {
+      "color": "#e6e0d2",
+      "param": false
+    },
+    {
+      "color": "#4a3424",
+      "param": false
+    },
+    {
+      "color": "#2e2830",
+      "param": false
+    },
+    {
+      "color": "#2a2a36",
+      "param": true,
+      "name": "stitching"
+    },
+    {
+      "color": "#a8a298",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "dome",
+      "size": [0.7, 0.34, 0.62],
+      "at": [0.0, 0.17, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.74, 0.1, 0.74],
+      "at": [0.0, 0.04, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [0.3, 0.3, 0.2],
+      "at": [0.01, 0.42, -0.04],
+      "turn": [0.0, 0.0, -8.0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.3, 0.1, 0.3],
+      "at": [0.03, 0.6, -0.04],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.15, 0.14, 0.15],
+      "at": [-0.16, 0.53, -0.04],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "sphere",
+      "size": [0.15, 0.14, 0.15],
+      "at": [0.2, 0.55, -0.04],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "sphere",
+      "size": [0.3, 0.32, 0.3],
+      "at": [0.07, 0.77, -0.02],
+      "turn": [0.0, 0.0, -18.0],
+      "color": 3
+    },
+    {
+      "type": "dome",
+      "size": [0.34, 0.2, 0.34],
+      "at": [0.1, 0.83, -0.05],
+      "turn": [0.0, 0.0, -18.0],
+      "color": 4
+    },
+    {
+      "type": "sphere",
+      "size": [0.1, 0.22, 0.1],
+      "at": [-0.09, 0.71, -0.04],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "sphere",
+      "size": [0.1, 0.22, 0.1],
+      "at": [0.23, 0.67, -0.06],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "sphere",
+      "size": [0.1, 0.1, 0.1],
+      "at": [0.01, 0.78, 0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 5
+    },
+    {
+      "type": "sphere",
+      "size": [0.12, 0.12, 0.12],
+      "at": [0.14, 0.77, 0.11],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "cut": true
+    },
+    {
+      "type": "tubes",
+      "size": [0.122, 0.237, 0.137],
+      "at": [0.1, 0.8, 0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 5,
+      "tubes": ["AAgAgBf_ACgAgAgAACgAf_gAACf_f_gAAC"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [0.694, 0.542, 0.285],
+      "at": [0.1, 0.3, 0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3,
+      "tubes": ["AAf9gCf_AFf9gAgAAEf-gAgBAE", "AAgBgDf_AFgCgAf_AEgDf-gAAE"],
+      "sides": 8
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 0.28, 0.1],
+      "at": [-0.09, 0.06, 0.4],
+      "turn": [0.0, 90.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 0.28, 0.1],
+      "at": [0.1, 0.06, 0.38],
+      "turn": [0.0, 90.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [0.12, 0.13, 0.15],
+      "at": [-0.09, 0.07, 0.58],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 6
+    },
+    {
+      "type": "box",
+      "size": [0.12, 0.13, 0.15],
+      "at": [0.1, 0.07, 0.56],
+      "turn": [10.0, 0.0, 30.0],
+      "color": 6
+    },
+    {
+      "type": "pyramid",
+      "size": [0.12, 0.1, 0.1],
+      "at": [0.28, 0.05, 0.62],
+      "turn": [40.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "dome",
+      "size": [0.3, 0.1, 0.2],
+      "at": [0.04, 0.6, -0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 7
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 0.98,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

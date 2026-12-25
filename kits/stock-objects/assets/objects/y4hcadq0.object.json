@@ -1,0 +1,98 @@
+{
+  "palette": [
+    {
+      "color": "#24414f",
+      "param": true,
+      "name": "water"
+    },
+    {
+      "color": "#eef3f2",
+      "param": false
+    },
+    {
+      "color": "#3e4a4a",
+      "param": false
+    },
+    {
+      "color": "#6a6850",
+      "param": false
+    },
+    {
+      "color": "#d8a898",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [2.164, 0.1, 2.2],
+      "at": [0.0, 0.0, 0.0],
+      "turn": [0.477, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "cylinder",
+      "size": [1.96, 0.1, 1.96],
+      "at": [0.0, 0.01, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "flowingSurface",
+      "size": [1.8, 0.1, 1.8],
+      "at": [0.0, 0.07, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "surface": "water",
+      "patch": {
+        "radius": 0.9,
+        "out": 0.03,
+        "swirl": 0.06
+      },
+      "over": {
+        "surface": "foam",
+        "color": 1,
+        "edges": 0.25,
+        "slow": 0.05,
+        "sharp": 0.4
+      }
+    },
+    {
+      "type": "sphere",
+      "size": [0.3, 0.12, 0.255],
+      "at": [0.95, 0.06, 0.2],
+      "turn": [200.252, 0.0, -14.378],
+      "color": 4
+    }
+  ],
+  "walkThrough": true,
+  "lowBlocking": true,
+  "footprint": {
+    "open": 1.54
+  },
+  "height": 0.16,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "at": [0.0, 0.0, 0.0],
+        "turn": [0.477, 0.0, 0.0],
+        "size": [2.164, 0.1, 2.2]
+      },
+      {
+        "type": "cylinder",
+        "at": [0.0, 0.01, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [1.96, 0.1, 1.96]
+      },
+      {
+        "type": "sphere",
+        "at": [0.95, 0.06, 0.2],
+        "turn": [200.252, 0.0, -14.378],
+        "size": [0.3, 0.12, 0.255]
+      }
+    ],
+    "walkThrough": true,
+    "lowBlocking": true
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "palette": [
+    {
+      "color": "#4a3430",
+      "param": true,
+      "name": "crust"
+    },
+    {
+      "color": "#5a1a10",
+      "param": true,
+      "name": "coals"
+    },
+    {
+      "color": "#ff7a1e",
+      "param": true,
+      "name": "lava"
+    },
+    {
+      "color": "#ffe070",
+      "param": false
+    },
+    {
+      "color": "#ffb040",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "dodecahedron",
+      "size": [0.266, 0.186, 0.234],
+      "at": [-1.135, 0.071, 0.503],
+      "turn": [264.636, 12.707, -5.097],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.16, 0.1, 0.133],
+      "at": [-1.135, 0.134, 0.503],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.161, 0.113, 0.119],
+      "at": [0.459, 0.043, -0.143],
+      "turn": [47.354, -3.228, -4.38],
+      "color": 1
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.138, 0.1, 0.125],
+      "at": [1.057, 0.038, 0.136],
+      "turn": [347.9, -8.002, 8.917],
+      "color": 0
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.183, 0.128, 0.154],
+      "at": [-1.298, 0.049, -0.873],
+      "turn": [162.463, 11.824, -4.011],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.11, 0.1, 0.1],
+      "at": [-1.298, 0.092, -0.873],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.178, 0.125, 0.158],
+      "at": [-0.748, 0.047, 0.042],
+      "turn": [272.128, -7.222, 1.313],
+      "color": 1
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.122, 0.1, 0.1],
+      "at": [-0.814, 0.038, -0.253],
+      "turn": [333.14, -8.821, 2.829],
+      "color": 0
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.23, 0.161, 0.182],
+      "at": [-1.13, 0.061, -0.207],
+      "turn": [119.412, -11.68, -5.85],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.138, 0.1, 0.115],
+      "at": [-1.13, 0.116, -0.207],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.273, 0.191, 0.2],
+      "at": [-1.061, 0.073, 0.574],
+      "turn": [343.031, 2.549, 0.098],
+      "color": 1
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.188, 0.131, 0.149],
+      "at": [-0.925, 0.05, 0.538],
+      "turn": [232.867, 0.448, -2.958],
+      "color": 0
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.249, 0.174, 0.247],
+      "at": [-1.126, 0.066, 0.056],
+      "turn": [253.791, 1.515, -2.119],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.15, 0.1, 0.125],
+      "at": [-1.126, 0.126, 0.056],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.233, 0.163, 0.182],
+      "at": [-0.483, 0.062, -0.234],
+      "turn": [125.785, 10.064, -7.645],
+      "color": 1
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.21, 0.147, 0.199],
+      "at": [0.919, 0.056, 0.23],
+      "turn": [281.569, -6.113, -2.687],
+      "color": 0
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.263, 0.184, 0.248],
+      "at": [-0.379, 0.07, -0.37],
+      "turn": [116.579, -1.717, 9.355],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.158, 0.1, 0.132],
+      "at": [-0.379, 0.133, -0.37],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.245, 0.171, 0.206],
+      "at": [-1.058, 0.065, 0.584],
+      "turn": [117.032, 3.084, 13.05],
+      "color": 1
+    },
+    {
+      "type": "cloud",
+      "size": [1.56, 1.4, 1.3],
+      "at": [-0.52, 0.8, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4,
+      "puff": "ember",
+      "count": 7,
+      "cycle": 3.0,
+      "motion": "rise",
+      "sizes": [0.2, 0.08],
+      "opacity": 0.9,
+      "glow": 1.0
+    }
+  ],
+  "light": {
+    "color": "#ff7a30",
+    "motion": "flicker",
+    "radius": 9.0,
+    "strength": 0.5,
+    "at": [0.0, 0.4, 0.0]
+  },
+  "walkThrough": true,
+  "blocksSight": false,
+  "lowBlocking": true,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 1.5,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

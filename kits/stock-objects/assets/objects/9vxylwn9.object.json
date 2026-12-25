@@ -1,0 +1,49 @@
+{
+  "palette": [
+    {
+      "color": "#5a4438",
+      "param": true,
+      "name": "rusty iron"
+    },
+    {
+      "color": "#aaa49c",
+      "param": true,
+      "name": "worn iron"
+    },
+    {
+      "color": "#7a4a2e",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [1.5, 0.1, 1.2],
+      "at": [0.1, 0.0, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "tubes",
+      "size": [3.287, 0.287, 1.787],
+      "at": [0.7, 0.1, 0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAgNf_f-AEgNf_f-AEgOf_f9AEgPf_f9AEgQf_f9AEgQf_f-AEgQf_f-AEgPf_f_AEgOf_f_AEgNf_f_AEgNf_f-AE", "AAgKgAf-AEgKgBf-AEgLgBf-AEgMgBf-AEgNgBf-AEgOgAf-AEgNgAf-AEgMf_f-AEgLf_f-AEgKgAf-AEgKgAf-AE", "AAgHf_f_AEgIf_f-AEgIf_f-AEgJf_f9AEgKf_f-AEgLf_f-AEgKf_f_AEgKf_f_AEgJf_f_AEgIf_f_AEgHf_f_AE", "AAgEgAf_AEgFgBf_AEgGgBf_AEgHgBf_AEgIgBf_AEgIgAf_AEgIgAf_AEgHf_f_AEgGf_f_AEgFgAf_AEgEgAf_AE", "AAgCf_f_AEgCf_f-AEgDf_f-AEgEf_f-AEgFf_f-AEgFf_f_AEgFf_f_AEgEf_gAAEgDf_gAAEgCf_gAAEgCf_f_AE", "AAgBgAgCAEgCgBgCAEgCgBgBAEgCgBgAAEgCgBf_AEgCgAf_AEgCgAf_AEgCf_gAAEgCf_gBAEgCgAgCAEgBgAgCAE", "AAgAf_gFAEgAf_gEAEgAf_gDAEgAf_gCAEgBf_gBAEgCf_gBAEgCf_gCAEgCf_gDAEgBf_gEAEgBf_gEAEgAf_gFAE", "AAf-gAgGAEf-gBgGAEf_gBgFAEgAgBgFAEgAgBgEAEgBgAgEAEgAgAgEAEgAf_gFAEf_f_gFAEf-gAgGAEf-gAgGAE", "AAf7f_gHAEf7f_gHAEf8f_gGAEf9f_gGAEf-f_gGAEf-f_gGAEf-f_gHAEf-f_gHAEf9f_gIAEf8f_gIAEf7f_gHAE", "AAf4gAgHAEf5gBgHAEf6gBgHAEf7gBgHAEf7gBgHAEf8gAgHAEf7gAgHAEf7f_gHAEf6f_gHAEf5gAgHAEf4gAgHAE", "AAf2f_gHAEf2f_gGAEf3f_gGAEf4f_gGAEf5f_gHAEf5f_gHAEf5f_gIAEf4f_gIAEf3f_gIAEf2f_gHAEf2f_gHAE", "AAfzgAgFAEf0gBgFAEf0gBgGAEf1gBgGAEf2gBgHAEf2gAgHAEf2gAgHAEf1f_gGAEf0f_gGAEf0gAgFAEfzgAgFAE", "AAfyf_gCAEfyf_gCAEfzf_gDAEf0f_gEAEf0f_gFAEf0f_gFAEfzf_gFAEfyf_gFAEfyf_gEAEfyf_gDAEfyf_gCAE", "AAfxgAgAAEfxgBgAAEfxgBgBAEfygBgCAEfygBgDAEfygAgDAEfygAgDAEfyf_gCAEfxf_gBAEfxgAgAAEfxgAgAAE", "AAfyf_f9AEfyf_f9AEfyf_f-AEfyf_f_AEfyf_gAAEfxf_gAAEfxf_gAAEfwf_f_AEfxf_f-AEfxf_f9AEfyf_f9AE", "AAfzgAf6AEfzgBf7AEfygBf8AEfygBf8AEfygBf9AEfxgAf-AEfygAf9AEfyf_f8AEfyf_f8AEfzgAf7AEfzgAf6AE", "AAf1f_f5AEf1f_f5AEf1f_f6AEf0f_f7AEfzf_f7AEfyf_f7AEfyf_f6AEfzf_f5AEf0f_f5AEf1f_f4AEf1f_f5AE", "AAf4gAf4AEf4gBf4AEf3gBf4AEf2gBf5AEf1gBf5AEf1gAf5AEf1gAf5AEf2f_f5AEf3f_f4AEf4gAf4AEf4gAf4AE", "AAf7f_f4AEf6f_f4AEf6f_f5AEf4f_f5AEf4f_f5AEf3f_f4AEf3f_f3AEf4f_f3AEf5f_f3AEf6f_f3AEf7f_f4AE", "AAf9gAf5AEf9gBf5AEf8gBf5AEf7gBf4AEf6gBf4AEf6gAf4AEf6gAf4AEf7f_f4AEf8f_f5AEf9gAf5AEf9gAf5AE", "AAf_f_f8AEf-f_f8AEf9f_f7AEf9f_f6AEf9f_f5AEf9f_f5AEf-f_f5AEf-f_f5AEf_f_f6AEf_f_f7AEf_f_f8AE", "AAgAgAf-AEgAgBf-AEf_gBf9AEf_gBf8AEf_gBf7AEf_gAf7AEf_gAf7AEf_f_f8AEf_f_f9AEgAgAf-AEgAgAf-AE", "AAf_f_gBAEf-f_gBAEf-f_gAAEf_f_f_AEf_f_f-AEgAf_f-AEgAf_f-AEgAf_f_AEgAf_gAAEgAf_gBAEf_f_gBAE", "AAf9gAgDAEf9gBgDAEf-gBgDAEf_gBgCAEf_gBgBAEgAgAgBAEf_gAgBAEf_f_gCAEf-f_gDAEf9gAgDAEf9gAgDAE", "AAf7f_gFAEf7f_gEAEf7f_gEAEf8f_gDAEf9f_gDAEf-f_gDAEf-f_gEAEf9f_gEAEf8f_gFAEf7f_gFAEf7f_gFAE", "AAf4gAgFAEf4gBgFAEf5gBgFAEf6gBgFAEf7gBgFAEf7gAgFAEf7gAgFAEf6f_gFAEf5f_gFAEf4gAgFAEf4gAgFAE", "AAf1f_gDAEf2f_gDAEf3f_gDAEf4f_gEAEf4f_gEAEf5f_gFAEf4f_gFAEf3f_gFAEf2f_gFAEf1f_gEAEf1f_gDAE", "AAf0gAgBAEf0gBgBAEf1gBgCAEf1gBgDAEf2gBgEAEf2gAgEAEf2gAgEAEf1f_gDAEf1f_gCAEf0gAgBAEf0gAgBAE", "AAf0f_f-AEf0f_f-AEf1f_f_AEf1f_gAAEf1f_gBAEf0f_gCAEfzf_gBAEfzf_gAAEfzf_f_AEfzf_f-AEf0f_f-AE", "AAf1gAf8AEf1gBf8AEf1gBf9AEf0gBf-AEf0gBf-AEf0gAf_AEf0gAf-AEf0f_f-AEf1f_f9AEf1gAf8AEf1gAf8AE", "AAf4f_f6AEf4f_f7AEf3f_f8AEf2f_f8AEf1f_f8AEf1f_f8AEf1f_f7AEf1f_f7AEf2f_f6AEf3f_f6AEf4f_f6AE"],
+      "sides": 8
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "lowBlocking": true,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 0.24,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

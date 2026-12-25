@@ -1,0 +1,110 @@
+{
+  "palette": [
+    {
+      "color": "#bcd0d8",
+      "param": true,
+      "name": "glass"
+    },
+    {
+      "color": "#5a1428",
+      "param": false
+    },
+    {
+      "color": "#3a1a20",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [0.26, 0.1, 0.26],
+      "at": [-0.3, 0.13, 0.0],
+      "turn": [0.0, 0.0, 90.0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 0.26, 0.1],
+      "at": [-0.13, 0.13, 0.0],
+      "turn": [0.0, 0.0, 90.0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.3, 0.26, 0.26],
+      "at": [0.12, 0.13, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.12, 0.12, 0.1],
+      "at": [0.27, 0.06, 0.03],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "dome",
+      "size": [1.25, 0.1, 0.85],
+      "at": [0.8, -0.01, 0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "dome",
+      "size": [1.1, 0.1, 0.72],
+      "at": [0.78, 0.0, 0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "dome",
+      "size": [0.6, 0.1, 0.42],
+      "at": [1.35, 0.0, -0.22],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.18, 0.1, 0.144],
+      "at": [1.75, 0.02, 0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.16, 0.1, 0.128],
+      "at": [1.95, 0.02, -0.25],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.14, 0.1, 0.112],
+      "at": [2.2, 0.02, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.12, 0.1, 0.1],
+      "at": [1.6, 0.02, 0.55],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    }
+  ],
+  "walkThrough": true,
+  "lowBlocking": true,
+  "lie": true,
+  "blocksSight": false,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 0.26,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

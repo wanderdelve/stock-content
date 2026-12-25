@@ -1,0 +1,105 @@
+{
+  "palette": [
+    {
+      "color": "#e0a030",
+      "param": true,
+      "name": "resin"
+    },
+    {
+      "color": "#d8a830",
+      "param": true,
+      "name": "gold"
+    },
+    {
+      "color": "#9a6826",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "dome",
+      "size": [1.5, 0.28, 0.7],
+      "at": [-1.2, -0.14, -0.088],
+      "turn": [-2.927, 0.0, 180.0],
+      "color": 0
+    },
+    {
+      "type": "dome",
+      "size": [1.5, 0.28, 0.7],
+      "at": [0.0, -0.14, -0.086],
+      "turn": [2.435, 0.0, 180.0],
+      "color": 0
+    },
+    {
+      "type": "dome",
+      "size": [1.5, 0.28, 0.7],
+      "at": [1.2, -0.14, -0.171],
+      "turn": [-10.148, 0.0, 180.0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.238, 0.333, 0.238],
+      "at": [-1.555, -2.85, 0.051],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.201, 0.282, 0.201],
+      "at": [-1.082, -1.63, 0.172],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.207, 0.29, 0.207],
+      "at": [0.034, -1.818, 0.099],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.206, 0.289, 0.206],
+      "at": [0.516, -1.798, -0.191],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.175, 0.245, 0.175],
+      "at": [1.666, -0.754, 0.088],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "tubes",
+      "size": [3.559, 2.62, 0.66],
+      "at": [0.1, -1.5, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAfvgNgBAMfwgAgBAIfvfzgBAF", "AAf0gNgCAMf0gGgCAIf0f_gCAF", "AAf_gNgBAMgAgFgBAIf_f9gBAF", "AAgEgNf-AMgEgFf-AIgEf-f-AF", "AAgQgNgBAMgQgKgBAIgQgIgBAF"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [1.959, 1.524, 0.46],
+      "at": [0.3, -1.0, 0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "tubes": ["AAf3gIgBAMf4gAgBAIf3f5gBAF", "AAgIgIf_AMgIgFf_AIgIgBf_AF"],
+      "sides": 8
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 0.0,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

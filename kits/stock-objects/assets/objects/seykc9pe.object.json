@@ -1,0 +1,115 @@
+{
+  "palette": [
+    {
+      "color": "#aaa49c",
+      "param": true,
+      "name": "worn iron"
+    },
+    {
+      "color": "#5a4438",
+      "param": true,
+      "name": "rusty iron"
+    },
+    {
+      "color": "#6b4220",
+      "param": true,
+      "name": "dark wood"
+    },
+    {
+      "color": "#b49a68",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [0.12, 0.26, 0.12],
+      "at": [-0.3, 0.06, -0.2],
+      "turn": [20.0, 0.0, 90.0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 0.55, 0.1],
+      "at": [-0.671, 0.06, -0.065],
+      "turn": [20.0, 0.0, 90.0],
+      "color": 2
+    },
+    {
+      "type": "pyramid",
+      "size": [0.1, 0.2, 0.1],
+      "at": [-0.998, 0.06, 0.075],
+      "turn": [20.0, 0.0, 90.0],
+      "color": 3
+    },
+    {
+      "type": "cone",
+      "size": [0.1, 0.592, 0.24],
+      "at": [0.1, 0.06, -0.346],
+      "turn": [20.0, 0.0, -90.0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.12, 0.26, 0.12],
+      "at": [0.4, 0.06, 0.35],
+      "turn": [150.0, 0.0, 90.0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 0.25, 0.1],
+      "at": [0.612, 0.06, 0.473],
+      "turn": [150.0, 0.0, 90.0],
+      "color": 2
+    },
+    {
+      "type": "pyramid",
+      "size": [0.1, 0.2, 0.1],
+      "at": [0.8, 0.06, 0.558],
+      "turn": [150.0, 0.0, 90.0],
+      "color": 3
+    },
+    {
+      "type": "cone",
+      "size": [0.1, 0.537, 0.24],
+      "at": [0.055, 0.06, 0.151],
+      "turn": [150.0, 0.0, -90.0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 0.265, 0.1],
+      "at": [-0.514, 0.05, 0.276],
+      "turn": [168.682, 0.0, 90.0],
+      "color": 3
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 0.424, 0.1],
+      "at": [-0.807, 0.05, 0.201],
+      "turn": [345.958, 0.0, 90.0],
+      "color": 3
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 0.257, 0.1],
+      "at": [-0.566, 0.05, -0.098],
+      "turn": [233.095, 0.0, 90.0],
+      "color": 3
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "lowBlocking": true,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 0.12,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

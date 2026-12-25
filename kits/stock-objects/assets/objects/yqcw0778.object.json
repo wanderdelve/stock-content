@@ -1,0 +1,158 @@
+{
+  "palette": [
+    {
+      "color": "#9a4a1e",
+      "param": true,
+      "name": "red wood"
+    },
+    {
+      "color": "#bcd0d8",
+      "param": true,
+      "name": "glass"
+    },
+    {
+      "color": "#d4b47a",
+      "param": false
+    },
+    {
+      "color": "#6b4220",
+      "param": true,
+      "name": "dark wood"
+    },
+    {
+      "color": "#b07a30",
+      "param": false
+    },
+    {
+      "color": "#c47a4a",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [0.5, 0.1, 0.5],
+      "at": [0.0, 0.05, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.42, 0.1, 0.42],
+      "at": [0.0, 0.13, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "cylinder",
+      "size": [0.5, 0.1, 0.5],
+      "at": [0.0, 1.0, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.42, 0.1, 0.42],
+      "at": [0.0, 0.92, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "sphere",
+      "size": [0.36, 0.4, 0.36],
+      "at": [0.0, 0.36, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.36, 0.4, 0.36],
+      "at": [0.0, 0.7, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 0.12, 0.1],
+      "at": [0.0, 0.53, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "dome",
+      "size": [0.39, 0.17, 0.39],
+      "at": [0.0, 0.255, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "cone",
+      "size": [0.24, 0.12, 0.24],
+      "at": [0.0, 0.57, 0.0],
+      "turn": [0.0, 180.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 0.78, 0.1],
+      "at": [0.182, 0.53, 0.105],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "sphere",
+      "size": [0.1, 0.1, 0.1],
+      "at": [0.182, 0.53, 0.105],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 0.78, 0.1],
+      "at": [-0.182, 0.53, 0.105],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "sphere",
+      "size": [0.1, 0.1, 0.1],
+      "at": [-0.182, 0.53, 0.105],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 0.78, 0.1],
+      "at": [0.0, 0.53, -0.21],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "sphere",
+      "size": [0.1, 0.1, 0.1],
+      "at": [0.0, 0.53, -0.21],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "wedge",
+      "size": [0.12, 0.1, 0.1],
+      "at": [0.24, 0.05, 0.1],
+      "turn": [30.0, 0.0, 0.0],
+      "color": 5
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "lowBlocking": true,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 1.05,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

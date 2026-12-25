@@ -1,0 +1,77 @@
+{
+  "palette": [
+    {
+      "color": "#e0a030",
+      "param": true,
+      "name": "resin"
+    },
+    {
+      "color": "#d8a830",
+      "param": true,
+      "name": "gold"
+    },
+    {
+      "color": "#9a6826",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "dome",
+      "size": [1.6, 0.35, 1.3],
+      "at": [0.0, -0.17, 0.0],
+      "turn": [0.0, 0.0, 180.0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.238, 0.333, 0.238],
+      "at": [0.1, -2.85, 0.05],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.188, 0.263, 0.188],
+      "at": [-0.45, -1.188, 0.2],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.18, 0.252, 0.18],
+      "at": [-0.1, -0.928, -0.4],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "tubes",
+      "size": [0.816, 2.625, 0.86],
+      "at": [-0.2, -1.5, -0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAgDgNgCAMgDgAgCAIgDfzgCAF", "AAf-gNgDAMf9gIgDAIf-gEgDAF", "AAgBgNf9AMgBgKf9AIgBgGf9AF"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [0.313, 0.749, 0.26],
+      "at": [0.3, -0.6, -0.3],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "tubes": ["AAgAgEgAAMgBgAgAAIgAf9gAAF"],
+      "sides": 8
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 0.01,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

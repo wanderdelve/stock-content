@@ -1,0 +1,87 @@
+{
+  "palette": [
+    {
+      "color": "#4a3430",
+      "param": true,
+      "name": "crust"
+    },
+    {
+      "color": "#ff7a1e",
+      "param": true,
+      "name": "lava"
+    },
+    {
+      "color": "#ffe070",
+      "param": true,
+      "name": "glow"
+    },
+    {
+      "color": "#ffb040",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "dodecahedron",
+      "size": [2.0, 0.3, 1.7],
+      "at": [0.0, -0.1, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "cone",
+      "size": [0.51, 1.4, 0.51],
+      "at": [0.0, -0.8, 0.0],
+      "turn": [238.853, 0.0, 180.0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.14, 0.2, 0.14],
+      "at": [0.02, -1.6, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "tubes",
+      "size": [0.328, 1.32, 0.152],
+      "at": [0.1, -0.8, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAgBgHgAAHgAgBgAAGf_f6gAAF"],
+      "sides": 8
+    },
+    {
+      "type": "cloud",
+      "size": [0.3, 5.0, 0.3],
+      "at": [0.0, -4.2, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3,
+      "puff": "ember",
+      "count": 3,
+      "cycle": 2.2,
+      "motion": "fall",
+      "sizes": [0.12, 0.08],
+      "opacity": 1.0,
+      "glow": 1.0
+    }
+  ],
+  "light": {
+    "color": "#ff7a30",
+    "motion": "flicker",
+    "radius": 10.0,
+    "strength": 0.7,
+    "at": [0.0, -1.4, 0.0]
+  },
+  "walkThrough": true,
+  "blocksSight": false,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 0.05,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

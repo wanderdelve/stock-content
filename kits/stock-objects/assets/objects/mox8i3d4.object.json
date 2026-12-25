@@ -1,0 +1,273 @@
+{
+  "palette": [
+    {
+      "color": "#24414f",
+      "param": true,
+      "name": "water"
+    },
+    {
+      "color": "#eef3f2",
+      "param": false
+    },
+    {
+      "color": "#5a4438",
+      "param": true,
+      "name": "rusty iron"
+    },
+    {
+      "color": "#7e9a94",
+      "param": false
+    },
+    {
+      "color": "#9a5a30",
+      "param": false
+    },
+    {
+      "color": "#3e4a4a",
+      "param": false
+    },
+    {
+      "color": "#6a6850",
+      "param": false
+    },
+    {
+      "color": "#6a7e34",
+      "param": true,
+      "name": "moss"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [0.55, 0.12, 0.55],
+      "at": [0.14, 0.2, 0.0],
+      "turn": [0.0, 0.0, 90.0],
+      "color": 2
+    },
+    {
+      "type": "cylinder",
+      "size": [0.42, 0.62, 0.42],
+      "at": [-0.23, 0.2, 0.0],
+      "turn": [0.0, 0.0, 90.0],
+      "color": 3
+    },
+    {
+      "type": "cylinder",
+      "size": [0.55, 0.1, 0.55],
+      "at": [-0.59, 0.2, 0.0],
+      "turn": [0.0, 0.0, 90.0],
+      "color": 2
+    },
+    {
+      "type": "cone",
+      "size": [0.5, 0.25, 0.5],
+      "at": [-0.76, 0.2, 0.0],
+      "turn": [0.0, 0.0, 90.0],
+      "color": 2
+    },
+    {
+      "type": "sphere",
+      "size": [0.16, 0.12, 0.16],
+      "at": [0.12, 0.32, 0.2],
+      "turn": [0.0, 0.0, 90.0],
+      "color": 4
+    },
+    {
+      "type": "sphere",
+      "size": [0.2, 0.12, 0.16],
+      "at": [-0.72, 0.1, 0.12],
+      "turn": [0.0, 0.0, 90.0],
+      "color": 4
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 0.62, 0.1],
+      "at": [-0.23, 0.4, 0.2],
+      "turn": [0.0, 0.0, 90.0],
+      "color": 2
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 0.62, 0.1],
+      "at": [-0.23, 0.0, 0.2],
+      "turn": [0.0, 0.0, 90.0],
+      "color": 2
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 0.62, 0.1],
+      "at": [-0.23, 0.0, -0.2],
+      "turn": [0.0, 0.0, 90.0],
+      "color": 2
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 0.62, 0.1],
+      "at": [-0.23, 0.4, -0.2],
+      "turn": [0.0, 0.0, 90.0],
+      "color": 2
+    },
+    {
+      "type": "tubes",
+      "size": [0.308, 0.392, 0.108],
+      "at": [-1.0, 0.2, 0.0],
+      "turn": [0.0, 0.0, 90.0],
+      "color": 2,
+      "tubes": ["AAgAgCgAAFgBgBgAAFgBgBgAAFgBgAgAAFgBf_gAAFgAf_gAAFf_f_gAAFf_gAgAAFf_gBgAAFf_gBgAAFgAgCgAAF"],
+      "sides": 8
+    },
+    {
+      "type": "cylinder",
+      "size": [2.62, 0.1, 2.6],
+      "at": [-0.35, 0.0, 0.1],
+      "turn": [264.147, 0.0, 0.0],
+      "color": 5
+    },
+    {
+      "type": "cylinder",
+      "size": [2.36, 0.1, 2.36],
+      "at": [-0.35, 0.01, 0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 6
+    },
+    {
+      "type": "flowingSurface",
+      "size": [2.2, 0.1, 2.2],
+      "at": [-0.35, 0.07, 0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "surface": "water",
+      "patch": {
+        "radius": 1.1,
+        "out": 0.03,
+        "swirl": 0.06
+      },
+      "over": {
+        "surface": "foam",
+        "color": 1,
+        "edges": 0.25,
+        "slow": 0.05,
+        "sharp": 0.4
+      }
+    },
+    {
+      "type": "pyramid",
+      "size": [0.22, 0.1, 0.16],
+      "at": [0.4, 0.04, 0.5],
+      "turn": [47.883, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "pyramid",
+      "size": [0.22, 0.1, 0.16],
+      "at": [0.65, 0.04, 0.65],
+      "turn": [84.016, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "tubes",
+      "size": [0.403, 0.204, 0.948],
+      "at": [-1.2, 0.1, 0.4],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 7,
+      "tubes": ["AAgCgBf8AFgBgAf-AFf_gAgCAFgAgAgFAF"],
+      "sides": 8
+    }
+  ],
+  "walkThrough": true,
+  "lowBlocking": true,
+  "footprint": {
+    "open": 2.18
+  },
+  "height": 0.48,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "at": [0.14, 0.2, 0.0],
+        "turn": [0.0, 0.0, 90.0],
+        "size": [0.55, 0.12, 0.55]
+      },
+      {
+        "type": "cylinder",
+        "at": [-0.23, 0.2, 0.0],
+        "turn": [0.0, 0.0, 90.0],
+        "size": [0.42, 0.62, 0.42]
+      },
+      {
+        "type": "cylinder",
+        "at": [-0.59, 0.2, 0.0],
+        "turn": [0.0, 0.0, 90.0],
+        "size": [0.55, 0.1, 0.55]
+      },
+      {
+        "type": "cone",
+        "at": [-0.76, 0.2, 0.0],
+        "turn": [0.0, 0.0, 90.0],
+        "size": [0.5, 0.25, 0.5]
+      },
+      {
+        "type": "sphere",
+        "at": [0.12, 0.32, 0.2],
+        "turn": [0.0, 0.0, 90.0],
+        "size": [0.16, 0.12, 0.16]
+      },
+      {
+        "type": "sphere",
+        "at": [-0.72, 0.1, 0.12],
+        "turn": [0.0, 0.0, 90.0],
+        "size": [0.2, 0.12, 0.16]
+      },
+      {
+        "type": "cylinder",
+        "at": [-0.23, 0.4, 0.2],
+        "turn": [0.0, 0.0, 90.0],
+        "size": [0.1, 0.62, 0.1]
+      },
+      {
+        "type": "cylinder",
+        "at": [-0.23, 0.0, 0.2],
+        "turn": [0.0, 0.0, 90.0],
+        "size": [0.1, 0.62, 0.1]
+      },
+      {
+        "type": "cylinder",
+        "at": [-0.23, 0.0, -0.2],
+        "turn": [0.0, 0.0, 90.0],
+        "size": [0.1, 0.62, 0.1]
+      },
+      {
+        "type": "cylinder",
+        "at": [-0.23, 0.4, -0.2],
+        "turn": [0.0, 0.0, 90.0],
+        "size": [0.1, 0.62, 0.1]
+      },
+      {
+        "type": "cylinder",
+        "at": [-0.35, 0.0, 0.1],
+        "turn": [264.147, 0.0, 0.0],
+        "size": [2.62, 0.1, 2.6]
+      },
+      {
+        "type": "cylinder",
+        "at": [-0.35, 0.01, 0.1],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [2.36, 0.1, 2.36]
+      },
+      {
+        "type": "pyramid",
+        "at": [0.4, 0.04, 0.5],
+        "turn": [47.883, 0.0, 0.0],
+        "size": [0.22, 0.1, 0.16]
+      },
+      {
+        "type": "pyramid",
+        "at": [0.65, 0.04, 0.65],
+        "turn": [84.016, 0.0, 0.0],
+        "size": [0.22, 0.1, 0.16]
+      }
+    ],
+    "walkThrough": true,
+    "lowBlocking": true
+  }
+}

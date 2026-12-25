@@ -1,0 +1,45 @@
+{
+  "palette": [
+    {
+      "color": "#4a3430",
+      "param": true,
+      "name": "crust"
+    },
+    {
+      "color": "#6a6466",
+      "param": true,
+      "name": "basalt"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "dome",
+      "size": [4.0, 0.22, 3.0],
+      "at": [0.0, 0.11, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "tubes",
+      "size": [3.029, 0.152, 2.299],
+      "at": [-0.1, 0.2, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAfygAf5AHf0gAf7AHf2gAf-AHf3gAgAAHf2gAgCAHf0gAgFAHfygAgHAH", "AAf4gAf3AHf6gAf6AHf7gAf9AHf9gAgAAHf7gAgDAHf6gAgGAHf3gAgJAH", "AAf9gAf2AHgAgAf5AHgCgAf9AHgEgAgAAHgDgAgDAHgBgAgHAHf9gAgKAH", "AAgCgAf1AHgGgAf5AHgIgAf8AHgHgAgAAHgHgAgEAHgGgAgHAHgDgAgLAH", "AAgIgAf3AHgMgAf6AHgOgAf9AHgPgAgAAHgOgAgDAHgMgAgGAHgIgAgJAH"],
+      "sides": 8
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "lowBlocking": true,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 0.28,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

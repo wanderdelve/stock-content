@@ -1,0 +1,135 @@
+{
+  "palette": [
+    {
+      "color": "#ccd4c4",
+      "param": false
+    },
+    {
+      "color": "#3aa39a",
+      "param": true,
+      "name": "cap teal"
+    },
+    {
+      "color": "#a8f0dc",
+      "param": false
+    },
+    {
+      "color": "#dcd8cc",
+      "param": true,
+      "name": "silk"
+    },
+    {
+      "color": "#e0d8c0",
+      "param": true,
+      "name": "bone"
+    },
+    {
+      "color": "#b8f4ea",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [1.4, 0.3, 1.19],
+      "at": [0.0, -0.05, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.84, 0.22, 0.7],
+      "at": [0.21, -0.14, -0.14],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 0.173, 0.1],
+      "at": [-0.137, -0.236, 0.303],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "dome",
+      "size": [0.25, 0.112, 0.25],
+      "at": [-0.137, -0.373, 0.303],
+      "turn": [0.0, 0.0, 180.0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.212, 0.1, 0.212],
+      "at": [-0.137, -0.303, 0.303],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 5
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 0.176, 0.1],
+      "at": [0.018, -0.238, -0.008],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "dome",
+      "size": [0.223, 0.1, 0.223],
+      "at": [0.018, -0.371, -0.008],
+      "turn": [0.0, 0.0, 180.0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.19, 0.1, 0.19],
+      "at": [0.018, -0.306, -0.008],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 5
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 0.279, 0.1],
+      "at": [0.4, -0.289, -0.207],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "dome",
+      "size": [0.214, 0.1, 0.214],
+      "at": [0.4, -0.471, -0.207],
+      "turn": [0.0, 0.0, 180.0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.182, 0.1, 0.182],
+      "at": [0.4, -0.409, -0.207],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 5
+    },
+    {
+      "type": "cloud",
+      "size": [1.68, 4.0, 1.68],
+      "at": [0.0, -2.4, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "puff": "mote",
+      "count": 8,
+      "cycle": 7.0,
+      "motion": "fall",
+      "sizes": [0.18, 0.08],
+      "opacity": 0.85,
+      "glow": 1.0
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 0.1,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

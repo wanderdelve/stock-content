@@ -1,0 +1,185 @@
+{
+  "palette": [
+    {
+      "color": "#d8862a",
+      "param": true,
+      "name": "gourd"
+    },
+    {
+      "color": "#b89a5c",
+      "param": false
+    },
+    {
+      "color": "#c8a860",
+      "param": true,
+      "name": "rope"
+    },
+    {
+      "color": "#7a5430",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#d8c89a",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [0.62, 0.56, 0.62],
+      "at": [0.0, 0.28, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.36, 0.34, 0.36],
+      "at": [0.0, 0.68, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.14, 0.2, 0.14],
+      "at": [0.0, 0.88, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.12, 0.12, 0.12],
+      "at": [0.0, 1.0, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3,
+      "taper": 1.2
+    },
+    {
+      "type": "sphere",
+      "size": [0.46, 0.4, 0.46],
+      "at": [0.6, 0.2, 0.25],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.36, 0.32, 0.38],
+      "at": [-0.45, 0.16, 0.35],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.1, 0.12, 0.1],
+      "at": [-0.45, 0.33, 0.35],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "tubes",
+      "size": [0.643, 0.737, 0.643],
+      "at": [0.0, 0.5, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "tubes": ["AAgBgDgAACgBgCgBACgBgAgCACgBf-gDACgAf9gDAC", "AAgAgDgBACf_gCgBACf-gAgBACf9f-gBACf9f9gAAC", "AAf_gDgAACf_gCf_ACf_gAf-ACf_f-f9ACgAf9f9AC", "AAgAgDf_ACgBgCf_ACgCgAf_ACgDf-f_ACgDf9gAAC", "AAgBgDgAACgBgDgBACgAgDgBACf_gDgBACf_gDgAACf_gDf_ACgAgDf_ACgBgEf_ACgBgEgAACgBgEgBACgAgEgBACf_gEgBACf_gEgAAC"],
+      "sides": 4
+    },
+    {
+      "type": "dome",
+      "size": [0.42, 0.18, 0.42],
+      "at": [-0.2, 0.27, -0.55],
+      "turn": [0.0, 0.0, 180.0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.36, 0.1, 0.36],
+      "at": [-0.2, 0.19, -0.55],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "dome",
+      "size": [0.42, 0.18, 0.42],
+      "at": [0.35, 0.09, -0.65],
+      "turn": [0.0, 0.0, 70.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.1, 0.1, 0.1],
+      "at": [-0.186, 0.05, -0.622],
+      "turn": [54.15, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "sphere",
+      "size": [0.1, 0.1, 0.1],
+      "at": [-0.071, 0.05, -0.326],
+      "turn": [115.553, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "sphere",
+      "size": [0.1, 0.1, 0.1],
+      "at": [-0.067, 0.05, -0.671],
+      "turn": [106.438, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "sphere",
+      "size": [0.1, 0.1, 0.1],
+      "at": [-0.222, 0.05, -0.747],
+      "turn": [97.328, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "sphere",
+      "size": [0.1, 0.1, 0.1],
+      "at": [-0.146, 0.05, -0.723],
+      "turn": [140.998, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "sphere",
+      "size": [0.1, 0.1, 0.1],
+      "at": [0.343, 0.05, -0.561],
+      "turn": [178.709, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "sphere",
+      "size": [0.1, 0.1, 0.1],
+      "at": [0.439, 0.05, -0.463],
+      "turn": [37.187, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "dome",
+      "size": [0.34, 0.14, 0.28],
+      "at": [0.75, 0.21, -0.2],
+      "turn": [20.0, 0.0, 180.0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 0.5, 0.1],
+      "at": [1.05, 0.06, -0.05],
+      "turn": [-30.0, 0.0, 98.0],
+      "color": 1
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "lowBlocking": true,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 1.06,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "palette": [
+    {
+      "color": "#dcd8cc",
+      "param": true,
+      "name": "silk"
+    },
+    {
+      "color": "#ddd6ae",
+      "param": true,
+      "name": "cloth"
+    },
+    {
+      "color": "#a8a298",
+      "param": false
+    },
+    {
+      "color": "#2e2830",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "dome",
+      "size": [2.2, 0.2, 0.42],
+      "at": [1.1, 0.0, 0.21],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "dome",
+      "size": [0.42, 0.2, 2.0],
+      "at": [0.21, 0.0, 1.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "dome",
+      "size": [0.7, 0.26, 0.7],
+      "at": [0.35, 0.0, 0.35],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "tubes",
+      "size": [1.343, 1.243, 1.343],
+      "at": [0.7, 0.6, 0.7],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAf8f9f8ADf7gBf9ADf5gGf-AD", "AAf8f9f8ADf7f-gAADf5gAgEAD", "AAf8f9f8ADf7f8gBADf5f7gGAD", "AAf8f9f8ADf_f8f_ADgCf6gCAD", "AAf8f9f8ADgBf8f7ADgGf7f5AD", "AAf8f9f8ADgAf-f7ADgEgAf5AD", "AAf8f9f8ADf9gBf7ADf-gGf5AD"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [1.164, 0.955, 1.164],
+      "at": [0.6, 0.5, 0.6],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAf8gBf-ADf8f_gBADf8f8gCADgAf8gAADgCf8f8ADgBf_f8ADf-gBf8AD", "AAf7gFf_ADf7gAgEADf7f8gGADgCf8gCADgGf8f7ADgEgAf7ADf_gFf7AD"],
+      "sides": 8
+    },
+    {
+      "type": "sphere",
+      "size": [0.3, 0.24, 0.3],
+      "at": [0.6, 0.12, 0.2],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.22, 0.176, 0.22],
+      "at": [1.6, 0.088, 0.25],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.24, 0.192, 0.24],
+      "at": [0.2, 0.096, 1.5],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.16, 0.128, 0.16],
+      "at": [1.0, 0.07, 0.6],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.18, 0.144, 0.18],
+      "at": [0.5, 0.072, 1.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.2, 0.13, 0.24],
+      "at": [0.95, 0.07, 0.75],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "tubes",
+      "size": [0.365, 0.122, 0.365],
+      "at": [0.9, 0.2, 0.8],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3,
+      "tubes": ["AAgCf_gAADgCgAgAACgCgAgAAC", "AAgBf_gBADgBgAgBACgBgAgBAC", "AAgAf_gBADgAgAgBACgAgAgBAC", "AAf_f_gAADf_gAgAACf_gAgAAC", "AAf_f_f_ADf_gAf_ACf_gAf_AC", "AAgAf_f-ADgAgAf-ACgAgAf-AC", "AAgBf_f-ADgBgAf-ACgBgAf-AC", "AAgCf_f_ADgCgAf_ACgCgAf_AC"],
+      "sides": 8
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 1.22,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

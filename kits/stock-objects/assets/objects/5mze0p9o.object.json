@@ -1,0 +1,164 @@
+{
+  "palette": [
+    {
+      "color": "#e0a030",
+      "param": true,
+      "name": "resin"
+    },
+    {
+      "color": "#e2d8b8",
+      "param": true,
+      "name": "shell"
+    },
+    {
+      "color": "#2e1e10",
+      "param": false
+    },
+    {
+      "color": "#9a6826",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [0.7, 0.3, 0.7],
+      "at": [0.0, 0.2, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAgAf-gAANgAgBgAAN", "AAgCf-gAANgCgAgAAN", "AAgBf-gCANgBgAgCAN", "AAf_f-gCANf_gBgCAN", "AAf-f-gAANf-gAgAAN", "AAf_f-f-ANf_gBf-AN", "AAgBf-f-ANgBgAf-AN"],
+      "sides": 6
+    },
+    {
+      "type": "tubes",
+      "size": [0.508, 0.208, 0.608],
+      "at": [0.1, 0.3, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "tubes": ["AAgBf_gAAJgBgAgAAJ", "AAgAf_gCAJgAgAgCAJ", "AAf-gAf-AJf-gAf-AJ"],
+      "sides": 6
+    },
+    {
+      "type": "tubes",
+      "size": [0.554, 0.2, 0.654],
+      "at": [-0.1, 0.2, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAgBgAgAALgBgBgAAL", "AAgAgAgCALgAgBgCAL", "AAf_f_gAALf_gAgAAL", "AAgCgAf-ALgCgBf-AL"],
+      "sides": 6
+    },
+    {
+      "type": "tubes",
+      "size": [0.412, 0.3, 0.412],
+      "at": [0.8, 0.1, 0.5],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3,
+      "tubes": ["AAf_gAf_ANgBgAgBAN"],
+      "sides": 6
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.225, 0.157, 0.225],
+      "at": [0.122, 0.067, -0.466],
+      "turn": [286.893, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.174, 0.122, 0.174],
+      "at": [-0.057, 0.052, 0.017],
+      "turn": [194.193, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.239, 0.167, 0.239],
+      "at": [-0.077, 0.072, -0.132],
+      "turn": [312.951, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.166, 0.116, 0.166],
+      "at": [-0.915, 0.05, -0.118],
+      "turn": [302.083, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.153, 0.107, 0.153],
+      "at": [0.039, 0.046, 0.031],
+      "turn": [299.471, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.237, 0.166, 0.237],
+      "at": [0.081, 0.071, -0.041],
+      "turn": [347.523, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.219, 0.153, 0.219],
+      "at": [-0.569, 0.066, 0.599],
+      "turn": [10.515, 0.0, 0.0],
+      "color": 0
+    }
+  ],
+  "walkThrough": true,
+  "lowBlocking": true,
+  "lie": true,
+  "footprint": {
+    "open": 1.29
+  },
+  "height": 0.4,
+  "solid": {
+    "pieces": [
+      {
+        "type": "dodecahedron",
+        "at": [0.122, 0.067, -0.466],
+        "turn": [286.893, 0.0, 0.0],
+        "size": [0.225, 0.157, 0.225]
+      },
+      {
+        "type": "dodecahedron",
+        "at": [-0.057, 0.052, 0.017],
+        "turn": [194.193, 0.0, 0.0],
+        "size": [0.174, 0.122, 0.174]
+      },
+      {
+        "type": "dodecahedron",
+        "at": [-0.077, 0.072, -0.132],
+        "turn": [312.951, 0.0, 0.0],
+        "size": [0.239, 0.167, 0.239]
+      },
+      {
+        "type": "dodecahedron",
+        "at": [-0.915, 0.05, -0.118],
+        "turn": [302.083, 0.0, 0.0],
+        "size": [0.166, 0.116, 0.166]
+      },
+      {
+        "type": "dodecahedron",
+        "at": [0.039, 0.046, 0.031],
+        "turn": [299.471, 0.0, 0.0],
+        "size": [0.153, 0.107, 0.153]
+      },
+      {
+        "type": "dodecahedron",
+        "at": [0.081, 0.071, -0.041],
+        "turn": [347.523, 0.0, 0.0],
+        "size": [0.237, 0.166, 0.237]
+      },
+      {
+        "type": "dodecahedron",
+        "at": [-0.569, 0.066, 0.599],
+        "turn": [10.515, 0.0, 0.0],
+        "size": [0.219, 0.153, 0.219]
+      }
+    ],
+    "walkThrough": true,
+    "lowBlocking": true
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "palette": [
+    {
+      "color": "#a8f0dc",
+      "param": false
+    },
+    {
+      "color": "#5e8a80",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [2.4, 0.1, 2.2],
+      "at": [0.0, 0.0, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [1.2, 0.1, 1.0],
+      "at": [0.4, 0.0, 0.3],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "cloud",
+      "size": [2.6, 6.0, 2.6],
+      "at": [0.0, 3.2, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "puff": "mote",
+      "count": 18,
+      "cycle": 7.0,
+      "motion": "fall",
+      "sizes": [0.18, 0.08],
+      "opacity": 0.85,
+      "glow": 1.0
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "lowBlocking": true,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 6.2,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "palette": [
+    {
+      "color": "#4e545c",
+      "param": true,
+      "name": "slate"
+    },
+    {
+      "color": "#6e6258",
+      "param": true,
+      "name": "ore"
+    },
+    {
+      "color": "#4a3c32",
+      "param": true,
+      "name": "char"
+    },
+    {
+      "color": "#46403a",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [0.9, 0.1, 0.55],
+      "at": [-0.3, 0.0, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.206, 0.144, 0.186],
+      "at": [-0.541, 0.052, 0.496],
+      "turn": [285.928, 18.699, 0.0],
+      "color": 0
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.271, 0.189, 0.244],
+      "at": [-0.06, 0.068, -0.2],
+      "turn": [166.734, -14.582, 0.0],
+      "color": 1
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.214, 0.15, 0.192],
+      "at": [-0.261, 0.053, -0.045],
+      "turn": [324.42, 7.497, 0.0],
+      "color": 2
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.322, 0.226, 0.29],
+      "at": [-0.294, 0.081, 0.317],
+      "turn": [120.584, 16.378, 0.0],
+      "color": 0
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.276, 0.193, 0.248],
+      "at": [0.139, 0.069, -0.221],
+      "turn": [135.118, 3.724, 0.0],
+      "color": 1
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.282, 0.197, 0.254],
+      "at": [-0.425, 0.07, -0.513],
+      "turn": [133.717, -2.641, 0.0],
+      "color": 2
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.18, 0.126, 0.162],
+      "at": [0.306, 0.045, -0.072],
+      "turn": [190.412, -10.834, 0.0],
+      "color": 0
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.242, 0.169, 0.218],
+      "at": [-0.123, 0.06, 0.171],
+      "turn": [0.277, -4.019, 0.0],
+      "color": 1
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.236, 0.165, 0.212],
+      "at": [-0.309, 0.059, -0.014],
+      "turn": [347.425, -19.77, 0.0],
+      "color": 2
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.255, 0.178, 0.229],
+      "at": [0.436, 0.064, 0.06],
+      "turn": [311.528, -10.669, 0.0],
+      "color": 0
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "lowBlocking": true,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 0.23,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "palette": [
+    {
+      "color": "#4e545c",
+      "param": true,
+      "name": "slate"
+    },
+    {
+      "color": "#857c9c",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [0.9, 0.12, 0.62],
+      "at": [0.0, 0.06, 0.0],
+      "turn": [10.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.46, 0.12, 0.6],
+      "at": [-0.07, 0.06, 0.85],
+      "turn": [-20.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.4, 0.12, 0.6],
+      "at": [0.45, 0.06, 0.95],
+      "turn": [-12.0, 0.0, 3.0],
+      "color": 0
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.14, 0.1, 0.12],
+      "at": [0.75, 0.05, 1.2],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.1, 0.1, 0.1],
+      "at": [0.9, 0.05, 0.95],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "tubes",
+      "size": [0.992, 0.108, 1.208],
+      "at": [0.1, 0.1, 0.5],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAf8gAf8AFf8gAf7AFf7gAf8AF", "AAf_gAf7AFf-gAf7AFf_gAf7AF", "AAgAgAf7AFgBgAf7AFgAgAf7AF", "AAgCgAf7AFgBgAf7AFgCgAf6AFgCgAf6AF", "AAf_gAgEAFf_gAgEAFf-gAgEAF", "AAgEgAgFAFgEgAgFAFgDgAgFAFgDgAgEAF"],
+      "sides": 8
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "lowBlocking": true,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 0.15,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

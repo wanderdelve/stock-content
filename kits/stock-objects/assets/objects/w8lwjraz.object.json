@@ -1,0 +1,103 @@
+{
+  "palette": [
+    {
+      "color": "#ff7a1e",
+      "param": true,
+      "name": "lava"
+    },
+    {
+      "color": "#4a3430",
+      "param": true,
+      "name": "crust"
+    },
+    {
+      "color": "#6a6466",
+      "param": true,
+      "name": "basalt"
+    },
+    {
+      "color": "#ffb040",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "flowingSurface",
+      "size": [1.0, 0.1, 1.0],
+      "at": [2.8, 0.1, 0.3],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "surface": "lava",
+      "patch": {
+        "radius": 0.5,
+        "out": 0.12,
+        "swirl": 0.08
+      },
+      "over": {
+        "surface": "crust",
+        "color": 1,
+        "cover": 0.18,
+        "edges": 0.8,
+        "slow": 0.3,
+        "sharp": 0.65
+      }
+    },
+    {
+      "type": "dome",
+      "size": [6.0, 0.22, 4.0],
+      "at": [0.0, 0.11, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "tubes",
+      "size": [4.329, 0.152, 3.095],
+      "at": [-0.2, 0.2, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "tubes": ["AAfrgAf3AHfugAf6AHfwgAf9AHfwgAgAAHfwgAgDAHfugAgGAHfrgAgJAH", "AAfygAf1AHf0gAf5AHf1gAf8AHf2gAgAAHf1gAgEAHf0gAgHAHfxgAgLAH", "AAf4gAf0AHf5gAf4AHf6gAf8AHf7gAgAAHf7gAgEAHf6gAgIAHf3gAgMAH", "AAf9gAfyAHgBgAf3AHgCgAf7AHgCgAgAAHgCgAgFAHgAgAgJAHf9gAgOAH", "AAgDgAfxAHgHgAf2AHgJgAf7AHgKgAgAAHgJgAgFAHgHgAgKAHgDgAgPAH", "AAgJgAfzAHgMgAf3AHgOgAf8AHgOgAgAAHgNgAgEAHgMgAgJAHgJgAgNAH", "AAgPgAf0AHgTgAf4AHgUgAf8AHgVgAgAAHgUgAgEAHgTgAgIAHgPgAgMAH"],
+      "sides": 8
+    },
+    {
+      "type": "dome",
+      "size": [1.4, 0.24, 1.6],
+      "at": [2.4, 0.14, 0.3],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "cloud",
+      "size": [1.0, 1.0, 1.0],
+      "at": [2.8, 0.6, 0.3],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3,
+      "puff": "ember",
+      "count": 3,
+      "cycle": 3.0,
+      "motion": "rise",
+      "sizes": [0.2, 0.08],
+      "opacity": 0.9,
+      "glow": 1.0
+    }
+  ],
+  "light": {
+    "color": "#ff7a30",
+    "motion": "flicker",
+    "radius": 8.0,
+    "strength": 0.6,
+    "at": [1.8, 0.5, 0.0]
+  },
+  "walkThrough": true,
+  "blocksSight": false,
+  "lowBlocking": true,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 1.1,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

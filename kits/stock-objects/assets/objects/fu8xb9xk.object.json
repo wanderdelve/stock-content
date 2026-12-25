@@ -1,0 +1,191 @@
+{
+  "palette": [
+    {
+      "color": "#e0d8c0",
+      "param": true,
+      "name": "bone"
+    },
+    {
+      "color": "#a83228",
+      "param": true,
+      "name": "red paint"
+    },
+    {
+      "color": "#2e7470",
+      "param": false
+    },
+    {
+      "color": "#7a5a3a",
+      "param": true,
+      "name": "soil"
+    },
+    {
+      "color": "#7a5430",
+      "param": false
+    },
+    {
+      "color": "#4a3c32",
+      "param": false
+    },
+    {
+      "color": "#c8a860",
+      "param": false
+    },
+    {
+      "color": "#d8a830",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "dome",
+      "size": [0.5, 0.14, 0.45],
+      "at": [0.0, 0.07, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 1.25, 0.1],
+      "at": [0.063, 0.595, 0.042],
+      "turn": [-0.419, 3.978, -6.015],
+      "color": 4,
+      "taper": 0.7
+    },
+    {
+      "type": "sphere",
+      "size": [0.2, 0.18, 0.22],
+      "at": [0.129, 1.232, 0.067],
+      "turn": [-0.419, 3.978, -6.015],
+      "color": 0
+    },
+    {
+      "type": "cone",
+      "size": [0.12, 0.3, 0.1],
+      "at": [0.124, 1.177, 0.283],
+      "turn": [-157.255, 74.792, -156.517],
+      "color": 0
+    },
+    {
+      "type": "cone",
+      "size": [0.1, 0.18, 0.1],
+      "at": [0.119, 1.13, 0.24],
+      "turn": [-171.191, 55.537, -169.355],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.1, 0.1, 0.1],
+      "at": [0.061, 1.255, 0.128],
+      "turn": [-0.419, 3.978, -6.015],
+      "color": 5
+    },
+    {
+      "type": "sphere",
+      "size": [0.1, 0.1, 0.1],
+      "at": [0.201, 1.24, 0.128],
+      "turn": [-0.419, 3.978, -6.015],
+      "color": 5
+    },
+    {
+      "type": "tubes",
+      "size": [0.243, 0.143, 0.243],
+      "at": [0.115, 1.091, 0.077],
+      "turn": [-0.419, 3.978, -6.015],
+      "color": 1,
+      "tubes": ["AAgBf_gAACgAf_gAACgAf_gBACgAf_gAACf_f_gAACgAf_gAACgAf_f_ACgAf_gAACgBf_gAACgAgAgAACgAgAgBACgAgAgAACf_gAgAACgAgAgAACgAgAf_ACgAgAgAACgBgAgAACgAgAgAACgAgAgBACgAgAgAACf_gAgAAC"],
+      "sides": 4
+    },
+    {
+      "type": "leafset",
+      "size": [0.139, 0.44, 0.315],
+      "at": [0.134, 0.802, 0.047],
+      "turn": [-0.419, 3.978, -6.015],
+      "color": 1,
+      "strips": [
+        [
+          [-0.009, 0.208, 0.06, 0.025, 0.0],
+          [0.02, 0.046, 0.098, 0.1, 0.0],
+          [0.049, -0.181, 0.137, 0.04, 0.0]
+        ],
+        [
+          [-0.029, 0.188, -0.04, 0.025, 0.0],
+          [-0.02, 0.026, -0.089, 0.1, 0.0],
+          [-0.01, -0.2, -0.137, 0.04, 0.0]
+        ]
+      ]
+    },
+    {
+      "type": "leafset",
+      "size": [0.272, 0.431, 0.179],
+      "at": [0.085, 0.819, 0.087],
+      "turn": [-0.419, 3.978, -6.015],
+      "color": 2,
+      "strips": [
+        [
+          [-0.039, 0.193, 0.01, 0.025, 0.0],
+          [-0.077, 0.031, 0.039, 0.1, 0.0],
+          [-0.116, -0.195, 0.068, 0.04, 0.0]
+        ],
+        [
+          [0.001, 0.203, -0.03, 0.025, 0.0],
+          [0.059, 0.043, -0.039, 0.1, 0.0],
+          [0.116, -0.18, -0.049, 0.04, 0.0]
+        ]
+      ]
+    },
+    {
+      "type": "tubes",
+      "size": [0.1, 0.4, 0.1],
+      "at": [0.182, 0.776, 0.156],
+      "turn": [-0.419, 3.978, -6.015],
+      "color": 6,
+      "tubes": ["AAgAgCgAACgAgBgAACgAgAgAACgAf_gAACgAf-gAAC"],
+      "sides": 4
+    },
+    {
+      "type": "sphere",
+      "size": [0.1, 0.1, 0.1],
+      "at": [0.154, 0.892, 0.123],
+      "turn": [-0.419, 3.978, -6.015],
+      "color": 7
+    },
+    {
+      "type": "sphere",
+      "size": [0.1, 0.1, 0.1],
+      "at": [0.155, 0.712, 0.111],
+      "turn": [-0.419, 3.978, -6.015],
+      "color": 7
+    },
+    {
+      "type": "polygon",
+      "size": [0.4, 0.1, 0.1],
+      "at": [0.4, 0.04, 0.25],
+      "turn": [-22.0, 0.0, 4.0],
+      "color": 2,
+      "outline": [
+        [-0.5, 0.0],
+        [-0.3, -0.36],
+        [0.0, -0.5],
+        [0.3, -0.34],
+        [0.5, 0.0],
+        [0.3, 0.34],
+        [0.0, 0.5],
+        [-0.3, 0.36]
+      ]
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "lowBlocking": true,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 1.34,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

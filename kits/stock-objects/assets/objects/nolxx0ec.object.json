@@ -1,0 +1,380 @@
+{
+  "palette": [
+    {
+      "color": "#d4846e",
+      "param": true,
+      "name": "coral"
+    },
+    {
+      "color": "#6a7e34",
+      "param": true,
+      "name": "moss"
+    },
+    {
+      "color": "#c8c2a2",
+      "param": false
+    },
+    {
+      "color": "#3e6a5c",
+      "param": true,
+      "name": "teal"
+    },
+    {
+      "color": "#e2d8b8",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [0.5, 0.45, 0.6],
+      "at": [0.0, 0.22, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "sphere",
+      "size": [0.4, 0.3, 0.34],
+      "at": [0.0, 0.15, 0.25],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "sphere",
+      "size": [0.13, 0.13, 0.13],
+      "at": [-0.1, 0.2, 0.4],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "cut": true
+    },
+    {
+      "type": "sphere",
+      "size": [0.13, 0.13, 0.13],
+      "at": [0.1, 0.2, 0.4],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "cut": true
+    },
+    {
+      "type": "sphere",
+      "size": [0.53, 0.18, 0.64],
+      "at": [0.0, 0.06, 0.04],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "cone",
+      "size": [0.1, 0.1, 0.1],
+      "at": [0.096, 0.44, -0.163],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "cone",
+      "size": [0.1, 0.1, 0.1],
+      "at": [-0.012, 0.44, 0.04],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "cone",
+      "size": [0.1, 0.1, 0.1],
+      "at": [0.054, 0.44, -0.01],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "tubes",
+      "size": [0.108, 0.192, 0.238],
+      "at": [-0.1, 0.1, 0.5],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAgAgBf_AFgAgAgAAFgAgAgBAF"],
+      "sides": 8
+    },
+    {
+      "type": "cylinder",
+      "size": [0.13, 1.5, 0.13],
+      "at": [0.95, 0.065, -0.35],
+      "turn": [25.0, 0.0, 90.0],
+      "color": 2
+    },
+    {
+      "type": "sphere",
+      "size": [0.221, 0.169, 0.195],
+      "at": [0.27, 0.078, -0.033],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "sphere",
+      "size": [0.221, 0.169, 0.195],
+      "at": [1.63, 0.078, -0.667],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "cylinder",
+      "size": [0.11, 1.2, 0.11],
+      "at": [0.4, 0.055, -0.95],
+      "turn": [-60.0, 0.0, 90.0],
+      "color": 2
+    },
+    {
+      "type": "sphere",
+      "size": [0.187, 0.143, 0.165],
+      "at": [0.1, 0.066, -1.47],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "sphere",
+      "size": [0.187, 0.143, 0.165],
+      "at": [0.7, 0.066, -0.43],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "tubes",
+      "size": [0.584, 0.273, 0.755],
+      "at": [1.5, 0.1, 0.7],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "tubes": ["AAf9f_f8AEf-gBf-AEf-gBgBAEf-f_gDAD", "AAf_f_f8AEgAgBf-AEgAgBgBAEgAf_gDAD", "AAgBf_f8AEgCgBf-AEgCgBgBAEgCf_gDAD"],
+      "sides": 8
+    },
+    {
+      "type": "cylinder",
+      "size": [0.17, 0.12, 0.17],
+      "at": [1.05, 0.06, 0.1],
+      "turn": [0.0, 5.735, 97.828],
+      "color": 2
+    },
+    {
+      "type": "cylinder",
+      "size": [0.17, 0.12, 0.17],
+      "at": [1.27, 0.06, 0.06],
+      "turn": [0.0, 5.548, 87.133],
+      "color": 2
+    },
+    {
+      "type": "cylinder",
+      "size": [0.17, 0.12, 0.17],
+      "at": [1.49, 0.06, 0.02],
+      "turn": [0.0, 2.756, 96.061],
+      "color": 2
+    },
+    {
+      "type": "sphere",
+      "size": [0.24, 0.105, 0.3],
+      "at": [0.02, 0.48, -0.02],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "tubes",
+      "size": [0.327, 0.13, 0.527],
+      "at": [0.0, 0.5, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAgBgAf_ACgBgAf-ACgCf_f-AB", "AAgAgAf_ACgAgAf-ACgBf_f9AB", "AAgAgAf_ACgAgAf-ACf_f_f9AB", "AAgAgAf_ACf_gAf_ACf_f_f-AB", "AAgBgAgAACgBgAgBACgCf_gCAB", "AAgAgAgBACgAgAgCACgBf_gCAB", "AAgAgAgBACgAgAgBACf_f_gCAB", "AAgAgAgAACf_gAgBACf_f_gBAB"],
+      "sides": 8
+    },
+    {
+      "type": "sphere",
+      "size": [0.105, 0.1, 0.1],
+      "at": [0.185, 0.495, -0.095],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.12, 0.1, 0.1],
+      "at": [0.2, 0.504, 0.055],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.4, 0.175, 0.5],
+      "at": [1.65, 0.1, 1.2],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "tubes",
+      "size": [0.539, 0.243, 0.84],
+      "at": [1.6, 0.1, 1.2],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAgBgAf_ADgCgBf-ADgDf_f9AC", "AAgBgAf_ADgBgBf9ADgBf_f8AC", "AAgAgAf_ADgAgBf9ADf_f_f8AC", "AAgAgAf_ADf_gBf-ADf-f_f-AC", "AAgBgAgBADgCgBgCADgDf_gDAC", "AAgBgAgBADgBgBgDADgBf_gEAC", "AAgAgAgBADgAgBgDADf_f_gEAC", "AAgAgAgBADf_gBgCADf-f_gCAC"],
+      "sides": 8
+    },
+    {
+      "type": "sphere",
+      "size": [0.175, 0.1, 0.11],
+      "at": [1.925, 0.125, 1.075],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.2, 0.11, 0.125],
+      "at": [1.95, 0.14, 1.325],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    }
+  ],
+  "walkThrough": true,
+  "lowBlocking": true,
+  "footprint": {
+    "open": 2.48
+  },
+  "height": 0.56,
+  "solid": {
+    "pieces": [
+      {
+        "type": "sphere",
+        "at": [0.0, 0.22, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.5, 0.45, 0.6]
+      },
+      {
+        "type": "sphere",
+        "at": [0.0, 0.15, 0.25],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.4, 0.3, 0.34]
+      },
+      {
+        "type": "sphere",
+        "at": [-0.1, 0.2, 0.4],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.13, 0.13, 0.13],
+        "cut": true
+      },
+      {
+        "type": "sphere",
+        "at": [0.1, 0.2, 0.4],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.13, 0.13, 0.13],
+        "cut": true
+      },
+      {
+        "type": "sphere",
+        "at": [0.0, 0.06, 0.04],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.53, 0.18, 0.64]
+      },
+      {
+        "type": "cone",
+        "at": [0.096, 0.44, -0.163],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.1, 0.1, 0.1]
+      },
+      {
+        "type": "cone",
+        "at": [-0.012, 0.44, 0.04],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.1, 0.1, 0.1]
+      },
+      {
+        "type": "cone",
+        "at": [0.054, 0.44, -0.01],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.1, 0.1, 0.1]
+      },
+      {
+        "type": "cylinder",
+        "at": [0.95, 0.065, -0.35],
+        "turn": [25.0, 0.0, 90.0],
+        "size": [0.13, 1.5, 0.13]
+      },
+      {
+        "type": "sphere",
+        "at": [0.27, 0.078, -0.033],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.221, 0.169, 0.195]
+      },
+      {
+        "type": "sphere",
+        "at": [1.63, 0.078, -0.667],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.221, 0.169, 0.195]
+      },
+      {
+        "type": "cylinder",
+        "at": [0.4, 0.055, -0.95],
+        "turn": [-60.0, 0.0, 90.0],
+        "size": [0.11, 1.2, 0.11]
+      },
+      {
+        "type": "sphere",
+        "at": [0.1, 0.066, -1.47],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.187, 0.143, 0.165]
+      },
+      {
+        "type": "sphere",
+        "at": [0.7, 0.066, -0.43],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.187, 0.143, 0.165]
+      },
+      {
+        "type": "cylinder",
+        "at": [1.05, 0.06, 0.1],
+        "turn": [0.0, 5.735, 97.828],
+        "size": [0.17, 0.12, 0.17]
+      },
+      {
+        "type": "cylinder",
+        "at": [1.27, 0.06, 0.06],
+        "turn": [0.0, 5.548, 87.133],
+        "size": [0.17, 0.12, 0.17]
+      },
+      {
+        "type": "cylinder",
+        "at": [1.49, 0.06, 0.02],
+        "turn": [0.0, 2.756, 96.061],
+        "size": [0.17, 0.12, 0.17]
+      },
+      {
+        "type": "sphere",
+        "at": [0.02, 0.48, -0.02],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.24, 0.105, 0.3]
+      },
+      {
+        "type": "sphere",
+        "at": [0.185, 0.495, -0.095],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.105, 0.1, 0.1]
+      },
+      {
+        "type": "sphere",
+        "at": [0.2, 0.504, 0.055],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.12, 0.1, 0.1]
+      },
+      {
+        "type": "sphere",
+        "at": [1.65, 0.1, 1.2],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.4, 0.175, 0.5]
+      },
+      {
+        "type": "sphere",
+        "at": [1.925, 0.125, 1.075],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.175, 0.1, 0.11]
+      },
+      {
+        "type": "sphere",
+        "at": [1.95, 0.14, 1.325],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.2, 0.11, 0.125]
+      }
+    ],
+    "walkThrough": true,
+    "lowBlocking": true
+  }
+}

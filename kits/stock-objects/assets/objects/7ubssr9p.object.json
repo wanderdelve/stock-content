@@ -1,0 +1,125 @@
+{
+  "palette": [
+    {
+      "color": "#3aa39a",
+      "param": true,
+      "name": "cap teal"
+    },
+    {
+      "color": "#2c6a64",
+      "param": false
+    },
+    {
+      "color": "#5c4a34",
+      "param": false
+    },
+    {
+      "color": "#4e3c2a",
+      "param": false
+    },
+    {
+      "color": "#634872",
+      "param": false
+    },
+    {
+      "color": "#86aaa0",
+      "param": false
+    },
+    {
+      "color": "#c4b890",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [0.64, 0.1, 0.504],
+      "at": [-0.48, 0.0, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "dome",
+      "size": [0.262, 0.1, 0.262],
+      "at": [0.579, 0.05, -0.256],
+      "turn": [42.014, 0.0, 180.0],
+      "color": 4
+    },
+    {
+      "type": "cylinder",
+      "size": [0.21, 0.1, 0.21],
+      "at": [0.579, 0.12, -0.256],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 5
+    },
+    {
+      "type": "dome",
+      "size": [0.38, 0.152, 0.38],
+      "at": [-0.532, 0.152, 0.208],
+      "turn": [257.408, 0.0, 76.194],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.129, 0.521, 0.129],
+      "at": [0.438, 0.064, -0.022],
+      "turn": [192.773, 0.0, 93.421],
+      "color": 6
+    },
+    {
+      "type": "sphere",
+      "size": [0.164, 0.1, 0.106],
+      "at": [0.229, 0.04, -0.085],
+      "turn": [158.256, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "cylinder",
+      "size": [0.128, 0.43, 0.128],
+      "at": [-0.211, 0.064, -0.227],
+      "turn": [193.998, 0.0, 87.012],
+      "color": 6
+    },
+    {
+      "type": "dome",
+      "size": [0.395, 0.15, 0.395],
+      "at": [-0.041, 0.075, 0.057],
+      "turn": [84.029, 0.0, 180.0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.316, 0.1, 0.316],
+      "at": [-0.041, 0.17, 0.057],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 5
+    },
+    {
+      "type": "dome",
+      "size": [0.496, 0.198, 0.496],
+      "at": [-0.718, 0.198, -0.505],
+      "turn": [299.71, 0.0, 74.558],
+      "color": 2
+    },
+    {
+      "type": "cylinder",
+      "size": [0.109, 0.39, 0.109],
+      "at": [0.066, 0.055, 0.177],
+      "turn": [214.52, 0.0, 90.835],
+      "color": 6
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "lowBlocking": true,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 0.46,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

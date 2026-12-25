@@ -1,0 +1,172 @@
+{
+  "palette": [
+    {
+      "color": "#d8a830",
+      "param": true,
+      "name": "gold"
+    },
+    {
+      "color": "#2a9a5e",
+      "param": false
+    },
+    {
+      "color": "#8a4ab8",
+      "param": false
+    },
+    {
+      "color": "#e2a83a",
+      "param": false
+    },
+    {
+      "color": "#c83a50",
+      "param": false
+    },
+    {
+      "color": "#3a5ac8",
+      "param": false
+    },
+    {
+      "color": "#a8862e",
+      "param": false
+    },
+    {
+      "color": "#2a2a36",
+      "param": true,
+      "name": "stitching"
+    },
+    {
+      "color": "#b07a30",
+      "param": true,
+      "name": "bronze"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "dodecahedron",
+      "size": [0.16, 0.12, 0.16],
+      "at": [-0.221, 0.051, 0.124],
+      "turn": [306.65, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "pyramid",
+      "size": [0.151, 0.182, 0.151],
+      "at": [0.0, 0.064, 0.003],
+      "turn": [311.953, 0.0, 95.0],
+      "color": 2
+    },
+    {
+      "type": "box",
+      "size": [0.112, 0.1, 0.112],
+      "at": [0.003, 0.031, 0.005],
+      "turn": [65.503, 0.0, -9.247],
+      "color": 3
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.132, 0.1, 0.132],
+      "at": [0.096, 0.042, 0.0],
+      "turn": [333.128, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "pyramid",
+      "size": [0.177, 0.212, 0.177],
+      "at": [-0.039, 0.074, -0.105],
+      "turn": [79.67, 0.0, 95.0],
+      "color": 5
+    },
+    {
+      "type": "box",
+      "size": [0.101, 0.1, 0.101],
+      "at": [0.105, 0.028, -0.068],
+      "turn": [333.537, 0.0, -15.642],
+      "color": 1
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.141, 0.106, 0.141],
+      "at": [-0.352, 0.045, 0.061],
+      "turn": [21.327, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "pyramid",
+      "size": [0.108, 0.13, 0.108],
+      "at": [-0.064, 0.045, 0.116],
+      "turn": [131.99, 0.0, 95.0],
+      "color": 3
+    },
+    {
+      "type": "box",
+      "size": [0.128, 0.1, 0.128],
+      "at": [-0.105, 0.036, 0.056],
+      "turn": [284.787, 0.0, 0.172],
+      "color": 4
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.168, 0.126, 0.168],
+      "at": [0.276, 0.054, -0.168],
+      "turn": [37.498, 0.0, 0.0],
+      "color": 5
+    },
+    {
+      "type": "pyramid",
+      "size": [0.177, 0.213, 0.177],
+      "at": [0.157, 0.074, 0.017],
+      "turn": [174.306, 0.0, 95.0],
+      "color": 1
+    },
+    {
+      "type": "tubes",
+      "size": [0.387, 0.1, 0.287],
+      "at": [0.5, 0.1, 0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 6,
+      "tubes": ["AAgBgAgAAEgBgAgBAEgBgAgBAEgAgAgBAEf_gAgBAEf_gAgBAEf-gAgAAEf_gAf_AEf_gAf_AEgAgAf_AEgBgAf_AEgBgAf_AEgBgAgAAE"],
+      "sides": 8
+    },
+    {
+      "type": "cylinder",
+      "size": [0.18, 0.1, 0.18],
+      "at": [0.48, 0.04, 0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 7
+    },
+    {
+      "type": "cylinder",
+      "size": [0.2, 0.1, 0.2],
+      "at": [-0.713, 0.055, -0.033],
+      "turn": [315.141, 0.0, 3.743],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.2, 0.1, 0.2],
+      "at": [-0.269, 0.053, -0.12],
+      "turn": [58.873, 0.0, 2.312],
+      "color": 8
+    },
+    {
+      "type": "cylinder",
+      "size": [0.2, 0.1, 0.2],
+      "at": [-0.096, 0.054, -0.339],
+      "turn": [24.045, 0.0, 3.107],
+      "color": 0
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "lowBlocking": true,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 0.17,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

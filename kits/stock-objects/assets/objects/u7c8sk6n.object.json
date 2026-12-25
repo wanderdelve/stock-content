@@ -1,0 +1,140 @@
+{
+  "palette": [
+    {
+      "color": "#c0b494",
+      "param": false
+    },
+    {
+      "color": "#3aa39a",
+      "param": true,
+      "name": "cap teal"
+    },
+    {
+      "color": "#6a7e34",
+      "param": true,
+      "name": "moss"
+    },
+    {
+      "color": "#2a2a36",
+      "param": true,
+      "name": "stitching"
+    },
+    {
+      "color": "#e0d8c0",
+      "param": false
+    },
+    {
+      "color": "#b8f4ea",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [1.4, 0.16, 1.2],
+      "at": [0.1, 0.0, 0.05],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "sphere",
+      "size": [0.63, 0.595, 0.7],
+      "at": [0.0, 0.3, 0.0],
+      "turn": [25.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.42, 0.21, 0.315],
+      "at": [0.089, 0.076, 0.19],
+      "turn": [25.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.168, 0.154, 0.112],
+      "at": [-0.003, 0.335, 0.326],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "sphere",
+      "size": [0.168, 0.154, 0.112],
+      "at": [0.251, 0.335, 0.207],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 0.3, 0.1],
+      "at": [0.02, 0.73, -0.08],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4,
+      "taper": 0.8
+    },
+    {
+      "type": "dome",
+      "size": [0.307, 0.138, 0.307],
+      "at": [0.02, 0.949, -0.08],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 0.2, 0.1],
+      "at": [-0.14, 0.68, 0.02],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4,
+      "taper": 0.8
+    },
+    {
+      "type": "dome",
+      "size": [0.228, 0.103, 0.228],
+      "at": [-0.14, 0.831, 0.02],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 5
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 0.16, 0.1],
+      "at": [0.14, 0.66, -0.04],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4,
+      "taper": 0.8
+    },
+    {
+      "type": "dome",
+      "size": [0.175, 0.1, 0.175],
+      "at": [0.14, 0.79, -0.04],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 5
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 0.18, 0.1],
+      "at": [0.134, 0.4, 0.265],
+      "turn": [0.0, 20.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "dome",
+      "size": [0.16, 0.1, 0.16],
+      "at": [0.134, 0.53, 0.305],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 5
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "lowBlocking": true,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 1.02,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

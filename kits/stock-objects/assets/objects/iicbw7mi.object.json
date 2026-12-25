@@ -1,0 +1,129 @@
+{
+  "palette": [
+    {
+      "color": "#818c7a",
+      "param": true,
+      "name": "mossy stone"
+    },
+    {
+      "color": "#a83228",
+      "param": true,
+      "name": "red paint"
+    },
+    {
+      "color": "#6a7e34",
+      "param": true,
+      "name": "moss"
+    },
+    {
+      "color": "#8e98a2",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [0.7, 0.16, 0.45],
+      "at": [-0.35, 0.08, 0.1],
+      "turn": [8.0, -2.474, 0.0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.315, 0.1, 0.135],
+      "at": [-0.35, 0.12, 0.1],
+      "turn": [8.0, -2.474, 0.0],
+      "color": 1
+    },
+    {
+      "type": "dome",
+      "size": [0.2, 0.1, 0.36],
+      "at": [-0.087, 0.18, 0.063],
+      "turn": [8.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "box",
+      "size": [0.5, 0.16, 0.35],
+      "at": [0.3, 0.08, 0.35],
+      "turn": [-30.0, -1.298, 0.0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.225, 0.1, 0.105],
+      "at": [0.3, 0.12, 0.35],
+      "turn": [-30.0, -1.298, 0.0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [0.4, 0.16, 0.3],
+      "at": [0.55, 0.08, -0.35],
+      "turn": [70.0, 3.244, 0.0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.18, 0.1, 0.1],
+      "at": [0.55, 0.12, -0.35],
+      "turn": [70.0, 3.244, 0.0],
+      "color": 1
+    },
+    {
+      "type": "dome",
+      "size": [0.2, 0.1, 0.24],
+      "at": [0.602, 0.18, -0.493],
+      "turn": [70.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.141, 0.1, 0.133],
+      "at": [1.044, 0.038, -0.214],
+      "turn": [209.144, -0.298, 2.504],
+      "color": 3
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.195, 0.136, 0.193],
+      "at": [-0.011, 0.052, 0.338],
+      "turn": [43.039, 4.287, 3.43],
+      "color": 0
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.175, 0.123, 0.149],
+      "at": [0.937, 0.047, -0.216],
+      "turn": [316.476, 3.155, 3.235],
+      "color": 0
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.16, 0.112, 0.127],
+      "at": [-0.354, 0.043, -0.583],
+      "turn": [334.214, 3.765, 5.379],
+      "color": 3
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.144, 0.101, 0.107],
+      "at": [0.563, 0.038, -0.044],
+      "turn": [72.792, -4.944, 7.909],
+      "color": 0
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "lowBlocking": true,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 0.23,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

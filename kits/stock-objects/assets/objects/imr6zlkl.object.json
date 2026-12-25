@@ -1,0 +1,86 @@
+{
+  "palette": [
+    {
+      "color": "#7a2e52",
+      "param": true,
+      "name": "plum"
+    },
+    {
+      "color": "#d4c8a0",
+      "param": false
+    },
+    {
+      "color": "#2a2a36",
+      "param": true,
+      "name": "stitching"
+    },
+    {
+      "color": "#b09c70",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [0.62, 0.1, 0.9],
+      "at": [-0.247, 0.191, 0.096],
+      "turn": [21.309, 0.0, 28.0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.56, 0.12, 0.84],
+      "at": [-0.203, 0.103, 0.079],
+      "turn": [21.309, 0.0, 28.0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [0.62, 0.1, 0.9],
+      "at": [0.247, 0.191, -0.096],
+      "turn": [21.309, 0.0, -28.0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.56, 0.12, 0.84],
+      "at": [0.203, 0.103, -0.079],
+      "turn": [21.309, 0.0, -28.0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.14, 0.9, 0.14],
+      "at": [0.0, 0.34, 0.0],
+      "turn": [21.309, 90.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "box",
+      "size": [0.62, 0.1, 0.8],
+      "at": [0.994, 0.05, -0.066],
+      "turn": [61.309, 0.0, 2.0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [0.3, 0.1, 0.2],
+      "at": [0.499, 0.05, -0.785],
+      "turn": [91.309, 0.0, 0.0],
+      "color": 3
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "lowBlocking": true,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 0.41,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

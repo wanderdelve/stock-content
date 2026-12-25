@@ -1,0 +1,103 @@
+{
+  "palette": [
+    {
+      "color": "#4e545c",
+      "param": true,
+      "name": "slate"
+    },
+    {
+      "color": "#857c9c",
+      "param": false
+    },
+    {
+      "color": "#9060d8",
+      "param": false
+    },
+    {
+      "color": "#c8a8ff",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [0.9, 0.12, 0.62],
+      "at": [0.039, 0.06, -0.028],
+      "turn": [6.722, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.9, 0.12, 0.62],
+      "at": [-0.057, 0.18, -0.047],
+      "turn": [-12.272, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.9, 0.12, 0.62],
+      "at": [-0.05, 0.3, -0.025],
+      "turn": [10.108, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.12, 0.9, 0.62],
+      "at": [0.72, 0.4, 0.05],
+      "turn": [0.0, 0.0, 30.0],
+      "color": 0
+    },
+    {
+      "type": "tubes",
+      "size": [1.291, 0.577, 0.406],
+      "at": [0.2, 0.3, 0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAgCf-gBAFgCf-gBAFgCf-gBAF", "AAf6f_gBAFf7f_gCAFf7f_gBAF", "AAgGf_gAAFgFgDf_AFgFgCgBAF"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [0.708, 0.108, 0.254],
+      "at": [0.0, 0.4, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "tubes": ["AAf9gAgBAFf9gAgAAFf9gAgAAFf9gAgBAF", "AAf_gAgAAFf_gAgAAFf-gAf_AFf_gAgAAF", "AAgBgAgAAFgCgAgAAFgBgAgAAFgBgAgBAF", "AAgDgAgBAFgDgAgAAFgDgAgAAF"],
+      "sides": 8
+    },
+    {
+      "type": "cloud",
+      "size": [0.9, 0.8, 0.7],
+      "at": [0.0, 0.75, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3,
+      "puff": "mote",
+      "count": 4,
+      "cycle": 8.0,
+      "motion": "rise",
+      "sizes": [0.16, 0.07],
+      "opacity": 0.8,
+      "glow": 1.0
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "lowBlocking": true,
+  "light": {
+    "color": "#a880ff",
+    "motion": "pulse",
+    "radius": 5.0,
+    "strength": 0.4,
+    "at": [0.2, 0.8, 0.0]
+  },
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 1.15,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

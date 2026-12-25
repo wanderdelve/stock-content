@@ -1,0 +1,166 @@
+{
+  "palette": [
+    {
+      "color": "#d4846e",
+      "param": true,
+      "name": "coral"
+    },
+    {
+      "color": "#7a2e52",
+      "param": true,
+      "name": "plum"
+    },
+    {
+      "color": "#7a828c",
+      "param": true,
+      "name": "rock"
+    },
+    {
+      "color": "#3e6a5c",
+      "param": false
+    },
+    {
+      "color": "#e2d8b8",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "dodecahedron",
+      "size": [1.4, 0.588, 1.19],
+      "at": [0.0, 0.196, 0.0],
+      "turn": [23.248, 0.0, 5.069],
+      "color": 2
+    },
+    {
+      "type": "sphere",
+      "size": [1.47, 0.28, 1.26],
+      "at": [0.0, 0.042, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "cylinder",
+      "size": [0.219, 0.215, 0.219],
+      "at": [0.32, 0.541, 0.108],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "taper": 1.2
+    },
+    {
+      "type": "cylinder",
+      "size": [0.238, 0.287, 0.238],
+      "at": [-0.124, 0.578, 0.257],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "taper": 1.2
+    },
+    {
+      "type": "cylinder",
+      "size": [0.235, 0.199, 0.235],
+      "at": [-0.147, 0.533, -0.126],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "taper": 1.2
+    },
+    {
+      "type": "cone",
+      "size": [0.12, 0.1, 0.12],
+      "at": [-0.432, 0.28, 0.339],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "cone",
+      "size": [0.12, 0.1, 0.12],
+      "at": [-0.101, 0.28, -0.492],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "flowingSurface",
+      "size": [0.957, 0.337, 0.743],
+      "at": [0.1, 0.7, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "surface": "slime",
+      "speed": 0.2,
+      "sway": {
+        "reach": 0.06,
+        "speed": 0.4
+      },
+      "tubes": ["AAgDf_gBAEgEgBgBADgEgCgBAC", "AAgDf_gCAEgEgBgCADgEgCgDAC", "AAgCf_gCAEgCgBgDADgDgCgDAC", "AAgCf_gCAEgBgBgDADgBgCgDAC", "AAgBf_gBAEgAgBgCADgAgCgCAC", "AAgBf_gBAEgAgBgAADgAgCgAAC", "AAgCf_gAAEgBgBf_ADgBgCf_AC", "AAgCf_gAAEgDgBf_ADgDgCf_AC", "AAgDf_gAAEgEgBgAADgEgCgAAC", "AAf_f_f_AEgAgBf_ADgAgCf_AC", "AAf-f_gAAEf_gBgAADf_gCgBAC", "AAf9f_gAAEf9gBgBADf9gCgBAC", "AAf9f_f_AEf8gBgAADf8gCgAAC", "AAf8f_f_AEf7gBf_ADf7gCf_AC", "AAf9f_f-AEf8gBf-ADf8gCf9AC", "AAf9f_f-AEf9gBf9ADf9gCf8AC", "AAf-f_f-AEf-gBf9ADf-gCf9AC", "AAf-f_f-AEf_gBf-ADgAgCf-AC"]
+    },
+    {
+      "type": "flowingSurface",
+      "size": [0.542, 0.249, 0.544],
+      "at": [-0.1, 0.8, 0.3],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "surface": "slime",
+      "speed": 0.2,
+      "sway": {
+        "reach": 0.06,
+        "speed": 0.4
+      },
+      "tubes": ["AAgBf_gAAEgCgAgAADgCgBgBAC", "AAgAf_gBAEgBgAgBADgBgBgCAC", "AAgAf_gBAEf_gAgCADf_gBgCAC", "AAf_f_gAAEf-gAgBADf-gBgBAC", "AAf_f_f_AEf-gAf_ADf9gBf_AC", "AAf_f_f_AEf-gAf-ADf-gBf-AC", "AAgAf_f-AEgAgAf-ADf_gBf9AC", "AAgAf_f_AEgBgAf-ADgBgBf-AC", "AAgBf_f_AEgCgAf_ADgCgBf_AC"]
+    }
+  ],
+  "walkThrough": true,
+  "lowBlocking": true,
+  "footprint": {
+    "open": 0.97
+  },
+  "height": 0.92,
+  "solid": {
+    "pieces": [
+      {
+        "type": "dodecahedron",
+        "at": [0.0, 0.196, 0.0],
+        "turn": [23.248, 0.0, 5.069],
+        "size": [1.4, 0.588, 1.19]
+      },
+      {
+        "type": "sphere",
+        "at": [0.0, 0.042, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [1.47, 0.28, 1.26]
+      },
+      {
+        "type": "cylinder",
+        "at": [0.32, 0.541, 0.108],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.219, 0.215, 0.219],
+        "taper": 1.2
+      },
+      {
+        "type": "cylinder",
+        "at": [-0.124, 0.578, 0.257],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.238, 0.287, 0.238],
+        "taper": 1.2
+      },
+      {
+        "type": "cylinder",
+        "at": [-0.147, 0.533, -0.126],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.235, 0.199, 0.235],
+        "taper": 1.2
+      },
+      {
+        "type": "cone",
+        "at": [-0.432, 0.28, 0.339],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.12, 0.1, 0.12]
+      },
+      {
+        "type": "cone",
+        "at": [-0.101, 0.28, -0.492],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.12, 0.1, 0.12]
+      }
+    ],
+    "walkThrough": true,
+    "lowBlocking": true
+  }
+}
