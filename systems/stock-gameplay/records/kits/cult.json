@@ -653,16 +653,9 @@
     {
       "id": "callFromBetween",
       "params": {
-        "damage": {
-          "name": "Damage",
-          "default": 14,
-          "min": 1,
-          "max": 200,
-          "at": ["effects.0.amount"]
-        },
         "cooldown": {
           "name": "Cooldown",
-          "default": 15,
+          "default": 30,
           "min": 0,
           "max": 300,
           "at": ["cooldown"]
@@ -673,31 +666,21 @@
           "min": 0,
           "max": 10,
           "at": ["castTime"]
-        },
-        "range": {
-          "name": "Range",
-          "default": 90,
-          "min": 5,
-          "max": 150,
-          "at": ["range"]
         }
       },
       "ability": {
         "name": "Call from Between",
-        "description": "Calls to the dark between the stars: something reaches through at the target.",
-        "target": "enemy",
-        "range": 90,
+        "description": "Calls to the dark between the stars, and a knuckleshaug climbs through beside it.",
+        "target": "none",
         "school": "shadow",
         "gcd": 1,
-        "cooldown": 15,
+        "cooldown": 30,
         "castTime": 2,
         "effects": [
           {
-            "type": "damage",
-            "affects": "enemies",
-            "amount": 14,
-            "around": "target",
-            "radius": 8
+            "type": "summon",
+            "creature": "knuckleshaug",
+            "radius": 10
           }
         ],
         "animation": "castBig",
@@ -730,8 +713,7 @@
             "volume": 0.25,
             "pitchVariation": 0.1
           }
-        ],
-        "notes": "Placeholder: a shadow strike until creatures can summon (#685 mob-summons). Then it should summon a knuckleshaug beside the summoner."
+        ]
       }
     },
     {
