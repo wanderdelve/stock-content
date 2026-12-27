@@ -1,0 +1,116 @@
+{
+  "id": "fen-hut",
+  "name": "Fen hut",
+  "walls": {
+    "outside": {
+      "color": "#8e8250",
+      "tile": {
+        "image": "bithtch0",
+        "every": 3.5,
+        "jitter": 0.18
+      }
+    },
+    "inside": {
+      "preset": "packedEarth",
+      "color": "#6e5a40"
+    }
+  },
+  "floor": {
+    "color": "#9a8a5c",
+    "tile": {
+      "image": "bithtch0",
+      "every": 2.5,
+      "jitter": 0.15
+    }
+  },
+  "ceiling": {
+    "color": "#5e5032",
+    "tile": {
+      "image": "bithtch0",
+      "every": 3.5,
+      "jitter": 0.15
+    }
+  },
+  "roof": {
+    "color": "#7e7244",
+    "tile": {
+      "image": "bithtch0",
+      "every": 4.0,
+      "jitter": 0.18
+    }
+  },
+  "stairs": {
+    "preset": "logs",
+    "color": "#6a5236"
+  },
+  "ramp": {
+    "preset": "logs",
+    "color": "#6a5236"
+  },
+  "foundation": {
+    "preset": "logs",
+    "color": "#4e3e2a"
+  },
+  "trim": {
+    "surface": {
+      "preset": "logs",
+      "color": "#5e4a30"
+    },
+    "corners": true,
+    "beams": false
+  },
+  "door": "pointed-arch",
+  "window": "latticed",
+  "light": "brazier",
+  "thickness": {
+    "wall": 1,
+    "floor": 1,
+    "roof": 1.5
+  },
+  "scatter": {
+    "walls": {
+      "damp": 0.7,
+      "moss": 0.5,
+      "soot": 0.3
+    },
+    "floors": {
+      "straw": 0.7,
+      "stains": 0.4
+    },
+    "ceilings": {
+      "soot": 0.6,
+      "cobwebs": 0.3
+    }
+  },
+  "objects": {
+    "builtIn": [
+      "stock-objects:0j91r3il",
+      "stock-objects:i5wyl0os"
+    ],
+    "furnishing": [
+      "stock-objects:054p7i7f",
+      "stock-objects:0nww41dj",
+      "stock-objects:2jtjiinl",
+      "stock-objects:2uv02u91",
+      "stock-objects:6n4u1vrh",
+      "stock-objects:7fe9mee7",
+      "stock-objects:aspvixig",
+      "stock-objects:cfzfgnlk",
+      "stock-objects:dno6bks4",
+      "stock-objects:e3gw7wi1",
+      "stock-objects:egmqt6zd",
+      "stock-objects:ezbzi8lj",
+      "stock-objects:ft5jjqo5",
+      "stock-objects:m4537ppo",
+      "stock-objects:nj5sm6ma",
+      "stock-objects:oxmf1deb",
+      "stock-objects:pznq1rmu",
+      "stock-objects:q13aju6n",
+      "stock-objects:q3vi99cz",
+      "stock-objects:sfy1w7ky",
+      "stock-objects:wjsj2pto",
+      "stock-objects:ye1dzrhz",
+      "stock-objects:yt0cvw0q"
+    ]
+  }
+}

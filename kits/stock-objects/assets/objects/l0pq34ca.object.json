@@ -1,0 +1,136 @@
+{
+  "palette": [
+    {
+      "color": "#6a6a44",
+      "param": false
+    },
+    {
+      "color": "#8a8456",
+      "param": false
+    },
+    {
+      "color": "#c08a2e",
+      "param": false
+    },
+    {
+      "color": "#e0d8c0",
+      "param": true,
+      "name": "bone"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "dome",
+      "size": [1.4, 0.49, 1.12],
+      "at": [-0.9, 0.245, 0.0],
+      "turn": [67.681, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "dome",
+      "size": [0.308, 0.112, 0.28],
+      "at": [-0.9, 0.462, 0.0],
+      "turn": [67.681, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "dome",
+      "size": [0.308, 0.112, 0.28],
+      "at": [-0.783, 0.462, -0.285],
+      "turn": [67.681, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "dome",
+      "size": [0.308, 0.112, 0.28],
+      "at": [-1.017, 0.462, 0.285],
+      "turn": [67.681, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "dome",
+      "size": [1.1, 0.385, 0.88],
+      "at": [0.7, 0.193, 0.6],
+      "turn": [50.497, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "dome",
+      "size": [0.242, 0.1, 0.22],
+      "at": [0.7, 0.363, 0.6],
+      "turn": [50.497, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "dome",
+      "size": [0.242, 0.1, 0.22],
+      "at": [0.854, 0.363, 0.413],
+      "turn": [50.497, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "dome",
+      "size": [0.242, 0.1, 0.22],
+      "at": [0.546, 0.363, 0.787],
+      "turn": [50.497, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "dome",
+      "size": [1.2, 0.42, 0.96],
+      "at": [0.6, 0.21, -0.8],
+      "turn": [72.054, 0.0, 180.0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.84, 0.1, 0.84],
+      "at": [0.6, 0.336, -0.8],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "tubes",
+      "size": [1.303, 0.108, 1.308],
+      "at": [0.6, 0.4, -0.8],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAgGgAgAAFgFgAgCAFgEgAgEAFgCgAgFAFgAgAgGAFf-gAgFAFf8gAgEAFf7gAgCAFf6gAgAAFf7gAf-AFf8gAf8AFf-gAf7AFgAgAf6AFgCgAf7AFgEgAf8AFgFgAf-AFgGgAgAAF"],
+      "sides": 8
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 0.7, 0.1],
+      "at": [-0.2, 0.06, 1.0],
+      "turn": [25.0, 0.0, 90.0],
+      "color": 3
+    },
+    {
+      "type": "sphere",
+      "size": [0.2, 0.17, 0.2],
+      "at": [0.117, 0.06, 0.852],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "sphere",
+      "size": [0.2, 0.17, 0.2],
+      "at": [-0.517, 0.06, 1.148],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "lowBlocking": true,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 0.52,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

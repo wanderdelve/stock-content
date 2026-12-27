@@ -1,0 +1,69 @@
+{
+  "palette": [
+    {
+      "color": "#b8963c",
+      "param": true,
+      "name": "straw"
+    },
+    {
+      "color": "#c8a860",
+      "param": true,
+      "name": "rope"
+    },
+    {
+      "color": "#c4ad62",
+      "param": false
+    },
+    {
+      "color": "#4a3e2e",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [6.027, 10.77, 5.753],
+      "at": [0.2, 5.3, 0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAgafLf8AogMf9f-AkgAg1f_AU", "AAgJfLgYApgDf9gMAlf_g1gBAV", "AAf0fLgWAtf5f9gKAof9g1gAAW", "AAfmfLf_Anfyf9f_Ajf9g1f_AT", "AAfvfLfnAof3f9fzAkf9g1f-AU", "AAgNfLfqAqgFf9f1Amf_g1f-AV"],
+      "sides": 8,
+      "tile": {
+        "image": "bithtch0",
+        "every": 0.8,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "tubes",
+      "size": [5.023, 7.473, 4.73],
+      "at": [0.2, 6.2, 0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAgYfbf9AGgXfbf_AGgWfbgAAGgVfbgBAGgTfbgBAGgSfbgBAGgQfbgAAGgPfbf_AGgPfbf9AGgPfbf7AGgQfbf6AGgSfbf5AGgTfbf5AGgVfbf5AGgWfbf6AGgXfbf7AGgYfbf9AG", "AAgLfbgSAGgKfbgUAGgJfbgVAGgIfbgWAGgGfbgXAGgEfbgWAGgDfbgVAGgCfbgUAGgCfbgSAGgCfbgQAGgDfbgPAGgEfbgOAGgGfbgOAGgIfbgOAGgJfbgPAGgKfbgQAGgLfbgSAG", "AAf8fbgQAGf7fbgSAGf6fbgTAGf5fbgUAGf3fbgVAGf1fbgUAGfzfbgTAGfyfbgSAGfyfbgQAGfyfbgOAGfzfbgNAGf1fbgMAGf3fbgLAGf5fbgMAGf6fbgNAGf7fbgOAGf8fbgQAG", "AAfwfbf_AGfwfbgAAGfvfbgCAGftfbgDAGfsfbgDAGfqfbgDAGfpfbgCAGfofbgAAGfnfbf_AGfofbf9AGfpfbf8AGfqfbf7AGfsfbf6AGftfbf7AGfvfbf8AGfwfbf9AGfwfbf_AG", "AAf3fbftAGf3fbfvAGf2fbfwAGf1fbfxAGfzfbfxAGfxfbfxAGfwfbfwAGfvfbfvAGfvfbftAGfvfbfsAGfwfbfqAGfxfbfpAGfzfbfpAGf1fbfpAGf2fbfqAGf3fbfsAGf3fbftAG", "AAgOfbfvAGgNfbfxAGgMfbfzAGgLfbf0AGgJfbf0AGgHfbf0AGgGfbfzAGgFfbfxAGgEfbfvAGgFfbfuAGgGfbfsAGgHfbfrAGgJfbfrAGgLfbfrAGgMfbfsAGgNfbfuAGgOfbfvAG", "AAgGgkf_AKgFgkgCAKgDgkgEAKgBgkgGAKf-gkgHAKf7gkgGAKf5gkgEAKf3gkgCAKf3gkf_AKf3gkf8AKf5gkf6AKf7gkf4AKf-gkf4AKgBgkf4AKgDgkf6AKgFgkf8AKgGgkf_AK", "AAgGggf_AKgGgggCAKgEgggFAKgBgggHAKf-gggIAKf7gggHAKf4gggFAKf2gggCAKf2ggf_AKf2ggf8AKf4ggf5AKf7ggf3AKf-ggf3AKgBggf3AKgEggf5AKgGggf8AKgGggf_AK"],
+      "sides": 8
+    },
+    {
+      "type": "cylinder",
+      "size": [4.2, 0.1, 4.2],
+      "at": [0.0, 0.0, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3,
+      "mark": true
+    }
+  ],
+  "footprint": {
+    "circle": 3.43
+  },
+  "height": 10.68,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "at": [0.0, 0.0, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [4.2, 0.1, 4.2]
+      }
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "palette": [
+    {
+      "color": "#b8742f",
+      "param": true,
+      "name": "wood"
+    },
+    {
+      "color": "#7a5430",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#3e6a5c",
+      "param": true,
+      "name": "teal"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [2.623, 0.152, 0.55],
+      "at": [-1.3, 0.1, -0.2],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAfzgAf-AHgNgAgCAH"],
+      "sides": 8
+    },
+    {
+      "type": "box",
+      "size": [1.6, 0.12, 0.6],
+      "at": [0.84, 0.1, 0.129],
+      "turn": [-8.715, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.3, 0.12, 0.62],
+      "at": [1.433, 0.12, 0.22],
+      "turn": [-8.715, 0.0, 0.0],
+      "color": 2
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "lowBlocking": true,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 0.18,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "palette": [
+    {
+      "color": "#bcb894",
+      "param": false
+    },
+    {
+      "color": "#949270",
+      "param": false
+    },
+    {
+      "color": "#4a3e2e",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [8.0, 0.1, 8.0],
+      "at": [0.0, 0.0, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "mark": true
+    },
+    {
+      "type": "tubes",
+      "size": [6.372, 3.21, 7.101],
+      "at": [0.0, 0.3, -0.2],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAfqf_frAaf5gAfrAagHf_ftAagWf_ftAagWgBf5AYgHgBf5AYf5gCf3AYfqgBf4AYfqgEgJAWf5gDgJAWgHgDgMAWgWgDgMAWgWgFgXAUgHgFgYAUf5gFgWAUfqgFgWAU"],
+      "sides": 4,
+      "aspect": 4.0
+    },
+    {
+      "type": "tubes",
+      "size": [5.104, 0.73, 5.13],
+      "at": [0.0, 0.7, -0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAfqf-fnAGf5f-foAGgHf9fpAGgZf9fsAGgWf_f7AGgHf_f6AGf5gAf5AGftgAf3AGfqgCgFAGf5gBgGAGgHgBgIAGgYgBgLAGgWgDgYAGgHgDgZAGf5gDgXAG", "AAfqf-fqAGf5f-fqAGgHf9fsAGgWf9fsAGgWf_f4AGgHf_f4AGf5gAf2AGfqgAf3AGfqgCgIAGf5gBgIAGgHgBgLAGgWgBgLAGgWgDgWAGgHgDgXAGf5gDgVAG", "AAfqf-ftAGf4f-ftAGgHf9fuAGgTf9fsAGgWf_f2AGgIf_f1AGf5gAf0AGfngAf3AGfqgCgKAGf4gBgKAGgHgBgNAGgUgBgLAGgWgDgUAGgIgDgVAGf5gDgSAG"],
+      "sides": 8
+    },
+    {
+      "type": "wedge",
+      "size": [0.9, 0.1, 0.6],
+      "at": [-1.9, 0.1, 1.579],
+      "turn": [5.662, 0.0, -4.547],
+      "color": 0
+    },
+    {
+      "type": "wedge",
+      "size": [0.9, 0.1, 0.6],
+      "at": [-1.6, 0.1, 1.979],
+      "turn": [-0.858, 0.0, 0.134],
+      "color": 0
+    },
+    {
+      "type": "wedge",
+      "size": [0.9, 0.1, 0.6],
+      "at": [-1.3, 0.1, 2.379],
+      "turn": [-37.8, 0.0, 3.663],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [1.6, 0.5, 1.3],
+      "at": [-2.2, 0.25, -2.286],
+      "turn": [150.092, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.3, 0.12, 0.2],
+      "at": [-1.7, 0.42, -2.036],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.3, 0.12, 0.2],
+      "at": [-1.7, 0.42, -2.536],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "lowBlocking": true,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 1.91,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

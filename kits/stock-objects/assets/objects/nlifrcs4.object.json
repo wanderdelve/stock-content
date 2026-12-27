@@ -1,0 +1,236 @@
+{
+  "palette": [
+    {
+      "color": "#7a5430",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#9aa8b0",
+      "param": true,
+      "name": "fish"
+    },
+    {
+      "color": "#7a8a5a",
+      "param": false
+    },
+    {
+      "color": "#4a3e2e",
+      "param": false
+    },
+    {
+      "color": "#c8a860",
+      "param": true,
+      "name": "rope"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [8.0, 0.1, 8.0],
+      "at": [0.0, 0.0, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3,
+      "mark": true
+    },
+    {
+      "type": "tubes",
+      "size": [6.764, 6.032, 0.433],
+      "at": [0.0, 2.7, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAfifigAAUfjgWgAAR", "AAfigVgAAMffgegAAI", "AAfigVgAAMflgegAAI", "AAgefigAAUgfgWgAAR", "AAgegVgAAMgbgegAAI", "AAgegVgAAMghgegAAI"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [7.0, 0.26, 0.26],
+      "at": [0.0, 5.1, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAfdgAgAAMfvgAgAAMgAgAgAAMgSgAgAAMgjgAgAAM"],
+      "sides": 8
+    },
+    {
+      "type": "sphere",
+      "size": [0.32, 1.049, 0.42],
+      "at": [-2.3, 4.276, 0.0],
+      "turn": [1.588, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "wedge",
+      "size": [0.4, 0.3, 0.12],
+      "at": [-2.3, 4.85, 0.0],
+      "turn": [142.337, 0.0, 180.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.32, 0.951, 0.42],
+      "at": [-1.38, 4.125, 0.0],
+      "turn": [31.859, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "wedge",
+      "size": [0.4, 0.3, 0.12],
+      "at": [-1.38, 4.65, 0.0],
+      "turn": [167.515, 0.0, 180.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.32, 1.066, 0.42],
+      "at": [-0.46, 4.267, 0.0],
+      "turn": [44.359, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "wedge",
+      "size": [0.4, 0.3, 0.12],
+      "at": [-0.46, 4.85, 0.0],
+      "turn": [114.33, 0.0, 180.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.32, 1.077, 0.42],
+      "at": [0.46, 4.061, 0.0],
+      "turn": [163.103, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "wedge",
+      "size": [0.4, 0.3, 0.12],
+      "at": [0.46, 4.65, 0.0],
+      "turn": [134.528, 0.0, 180.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.32, 1.039, 0.42],
+      "at": [1.38, 4.281, 0.0],
+      "turn": [40.721, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "wedge",
+      "size": [0.4, 0.3, 0.12],
+      "at": [1.38, 4.85, 0.0],
+      "turn": [154.379, 0.0, 180.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.32, 1.086, 0.42],
+      "at": [2.3, 4.057, 0.0],
+      "turn": [78.237, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "wedge",
+      "size": [0.4, 0.3, 0.12],
+      "at": [2.3, 4.65, 0.0],
+      "turn": [34.887, 0.0, 180.0],
+      "color": 1
+    },
+    {
+      "type": "tubes",
+      "size": [6.508, 0.648, 0.508],
+      "at": [0.0, 5.0, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4,
+      "tubes": ["AAfkf-gAAFfkf-gCAFfif_gCAFfgf_gCAFfggAgAAFfggAf-AFfigAf-AFfkgBf-AFfkgBgAAFfkgBgCAFfigCgCAFfggCgCAFfggDgAAF", "AAggf-gAAFggf-gCAFgef_gCAFgcf_gCAFgcgAgAAFgcgAf-AFgegAf-AFgggBf-AFgggBgAAFgggBgCAFgegCgCAFgcgCgCAFgcgDgAAF", "AAfpgBgAAEfpf_gAAE", "AAfygBgAAEfyf9gAAE", "AAf7gBgAAEf7f_gAAE", "AAgFgBgAAEgFf9gAAE", "AAgOgBgAAEgOf_gAAE", "AAgXgBgAAEgXf9gAAE"],
+      "sides": 8
+    }
+  ],
+  "blocksSight": false,
+  "footprint": {
+    "rect": [8.0, 8.0]
+  },
+  "height": 5.72,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "at": [0.0, 0.0, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [8.0, 0.1, 8.0]
+      },
+      {
+        "type": "sphere",
+        "at": [-2.3, 4.276, 0.0],
+        "turn": [1.588, 0.0, 0.0],
+        "size": [0.32, 1.049, 0.42]
+      },
+      {
+        "type": "wedge",
+        "at": [-2.3, 4.85, 0.0],
+        "turn": [142.337, 0.0, 180.0],
+        "size": [0.4, 0.3, 0.12]
+      },
+      {
+        "type": "sphere",
+        "at": [-1.38, 4.125, 0.0],
+        "turn": [31.859, 0.0, 0.0],
+        "size": [0.32, 0.951, 0.42]
+      },
+      {
+        "type": "wedge",
+        "at": [-1.38, 4.65, 0.0],
+        "turn": [167.515, 0.0, 180.0],
+        "size": [0.4, 0.3, 0.12]
+      },
+      {
+        "type": "sphere",
+        "at": [-0.46, 4.267, 0.0],
+        "turn": [44.359, 0.0, 0.0],
+        "size": [0.32, 1.066, 0.42]
+      },
+      {
+        "type": "wedge",
+        "at": [-0.46, 4.85, 0.0],
+        "turn": [114.33, 0.0, 180.0],
+        "size": [0.4, 0.3, 0.12]
+      },
+      {
+        "type": "sphere",
+        "at": [0.46, 4.061, 0.0],
+        "turn": [163.103, 0.0, 0.0],
+        "size": [0.32, 1.077, 0.42]
+      },
+      {
+        "type": "wedge",
+        "at": [0.46, 4.65, 0.0],
+        "turn": [134.528, 0.0, 180.0],
+        "size": [0.4, 0.3, 0.12]
+      },
+      {
+        "type": "sphere",
+        "at": [1.38, 4.281, 0.0],
+        "turn": [40.721, 0.0, 0.0],
+        "size": [0.32, 1.039, 0.42]
+      },
+      {
+        "type": "wedge",
+        "at": [1.38, 4.85, 0.0],
+        "turn": [154.379, 0.0, 180.0],
+        "size": [0.4, 0.3, 0.12]
+      },
+      {
+        "type": "sphere",
+        "at": [2.3, 4.057, 0.0],
+        "turn": [78.237, 0.0, 0.0],
+        "size": [0.32, 1.086, 0.42]
+      },
+      {
+        "type": "wedge",
+        "at": [2.3, 4.65, 0.0],
+        "turn": [34.887, 0.0, 180.0],
+        "size": [0.4, 0.3, 0.12]
+      }
+    ],
+    "blocksSight": false
+  }
+}

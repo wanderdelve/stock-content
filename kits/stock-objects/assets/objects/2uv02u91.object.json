@@ -1,0 +1,153 @@
+{
+  "palette": [
+    {
+      "color": "#7a5430",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#c08a2e",
+      "param": false
+    },
+    {
+      "color": "#3e6a5c",
+      "param": true,
+      "name": "teal"
+    },
+    {
+      "color": "#4a3e2e",
+      "param": false
+    },
+    {
+      "color": "#b8bcc0",
+      "param": false
+    },
+    {
+      "color": "#4a4a50",
+      "param": false
+    },
+    {
+      "color": "#e0d8c0",
+      "param": true,
+      "name": "bone"
+    },
+    {
+      "color": "#c8a860",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [1.4, 0.1, 1.4],
+      "at": [0.0, 0.0, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3,
+      "mark": true
+    },
+    {
+      "type": "tubes",
+      "size": [0.698, 4.521, 0.273],
+      "at": [0.2, 2.0, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAf-fqgAAIf-f0gAAIf_f-gAAIgAgIgAAIgAgSgBAI", "AAgAgQgBAGf9gWgBAF", "AAgAgQgBAGgDgXgBAF"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [0.387, 0.387, 0.287],
+      "at": [0.1, 2.8, 0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAgCf_gAAEgBf_gBAEgAf_gBAEgAf_gBAEf_f_gAAEgAgAf_AEgAgAf_AEgBgAf_AEgCgAgAAEgBgAgBAEgBgAgBAEgAgBgBAEf_gBgAAEgAgBf_AEgAgBf_AEgBgBf_AEgCgCgAAEgBgCgBAEgBgCgBAEgAgCgBAEf_gCgAAE"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [0.287, 0.374, 0.387],
+      "at": [0.1, 2.2, 0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "tubes": ["AAgBf_gAAEgBf_gBAEgAf_gBAEf_f_gBAEf_gAgAAEf_gAf_AEgAgAf-AEgBgAf_AEgBgAgAAEgBgAgBAEgAgBgBAEf_gBgBAEf_gBgAAEf_gBf_AEgAgBf-AEgBgBf_AEgBgCgAAE"],
+      "sides": 8
+    },
+    {
+      "type": "leafset",
+      "size": [0.737, 0.88, 0.734],
+      "at": [0.211, 2.46, 0.032],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4,
+      "strips": [
+        [
+          [-0.011, 0.39, 0.052, 0.1, 0.0],
+          [0.239, 0.09, 0.069, 0.2, 0.0],
+          [0.338, -0.41, 0.076, 0.06, 0.0]
+        ],
+        [
+          [-0.095, 0.39, 0.085, 0.1, 0.0],
+          [-0.268, 0.09, 0.265, 0.2, 0.0],
+          [-0.338, -0.41, 0.337, 0.06, 0.0]
+        ],
+        [
+          [-0.047, 0.39, 0.0, 0.1, 0.0],
+          [0.02, 0.09, -0.241, 0.2, 0.0],
+          [0.046, -0.41, -0.337, 0.06, 0.0]
+        ]
+      ]
+    },
+    {
+      "type": "leafset",
+      "size": [0.441, 0.88, 0.742],
+      "at": [0.059, 2.46, 0.137],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 5,
+      "strips": [
+        [
+          [0.096, 0.39, -0.007, 0.1, 0.0],
+          [0.121, 0.09, 0.242, 0.2, 0.0],
+          [0.131, -0.41, 0.341, 0.06, 0.0]
+        ],
+        [
+          [0.056, 0.39, -0.092, 0.1, 0.0],
+          [-0.12, 0.09, -0.27, 0.2, 0.0],
+          [-0.191, -0.41, -0.341, 0.06, 0.0]
+        ]
+      ]
+    },
+    {
+      "type": "box",
+      "size": [0.1, 0.35, 0.1],
+      "at": [-0.05, 1.73, 0.08],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 6
+    },
+    {
+      "type": "box",
+      "size": [0.1, 0.35, 0.1],
+      "at": [0.35, 1.53, 0.08],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 6
+    },
+    {
+      "type": "tubes",
+      "size": [0.363, 0.718, 0.1],
+      "at": [0.2, 2.0, 0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 7,
+      "tubes": ["AAf_gEgAADf-f_gAAD", "AAf_gEgAADgBf9gAAD"],
+      "sides": 8
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 4.26,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

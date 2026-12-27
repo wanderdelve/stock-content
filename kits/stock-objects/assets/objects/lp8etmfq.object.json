@@ -1,0 +1,78 @@
+{
+  "palette": [
+    {
+      "color": "#3e4c2e",
+      "param": false
+    },
+    {
+      "color": "#8a9a50",
+      "param": false
+    },
+    {
+      "color": "#7a5430",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#b08848",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "flowingSurface",
+      "size": [4.0, 0.1, 3.6],
+      "at": [2.0, 0.05, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "surface": "water",
+      "strips": [
+        [
+          [-2.0, 0.0, 0.0, 3.6],
+          [0.0, 0.0, 0.0, 3.6],
+          [2.0, 0.0, 0.0, 3.6]
+        ]
+      ],
+      "speed": 0.15,
+      "over": {
+        "surface": "foam",
+        "color": 1,
+        "cover": 0.15,
+        "edges": 0.4,
+        "slow": 0.05,
+        "sharp": 0.5
+      },
+      "repeat": "each"
+    },
+    {
+      "type": "tubes",
+      "size": [3.646, 4.2, 0.346],
+      "at": [1.8, 1.6, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "tubes": ["AAfwfrgAAQfwgMgAAOfwgPgAAF", "AAf4frgAAQf4gQgAAOf4gTgAAF", "AAgAfrgAAQgAgNgAAOgAgQgAAF", "AAgIfrgAAQgIgSgAAOgIgVgAAF", "AAgRfrgAAQgRgRgAAOgRgUgAAF"],
+      "sides": 8,
+      "repeat": "each"
+    },
+    {
+      "type": "tubes",
+      "size": [4.082, 2.173, 0.573],
+      "at": [2.2, 1.5, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3,
+      "tubes": ["AAfsf2gCAIf0f2f-AIf8f2gCAIgEf2f-AIgNf2gCAIgUf2f-AI", "AAfsf7f-AIf0f7gCAIf8f7f-AIgEf7gCAIgNf7f-AIgUf7gCAI", "AAfsgAgCAIf0gAf-AIf8gAgCAIgEgAf-AIgNgAgCAIgUgAf-AI", "AAfsgFf-AIf0gFgCAIf8gFf-AIgEgFgCAIgNgFf-AIgUgFgCAI", "AAfsgKgCAIf0gKf-AIf8gKgCAIgEgKf-AIgNgKgCAIgUgKf-AI"],
+      "sides": 8,
+      "repeat": "each"
+    }
+  ],
+  "step": [4.0, 0.0, 0.0],
+  "blocksSight": false,
+  "footprint": {
+    "rect": [8.57, 0.57]
+  },
+  "height": 3.7,
+  "solid": {
+    "pieces": [],
+    "blocksSight": false
+  }
+}

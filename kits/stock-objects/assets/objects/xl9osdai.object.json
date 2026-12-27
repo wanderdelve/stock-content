@@ -1,0 +1,109 @@
+{
+  "palette": [
+    {
+      "color": "#b8963c",
+      "param": true,
+      "name": "straw"
+    },
+    {
+      "color": "#c8a860",
+      "param": true,
+      "name": "rope"
+    },
+    {
+      "color": "#4a3c32",
+      "param": true,
+      "name": "char"
+    },
+    {
+      "color": "#d8461a",
+      "param": false
+    },
+    {
+      "color": "#ff8a2a",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [0.563, 5.5, 0.563],
+      "at": [0.0, 2.5, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAgAfkgAAUgAgBgAAWgAgbgAAa"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [0.608, 2.908, 0.508],
+      "at": [0.0, 2.7, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAgCfygAAFgCfygBAFgCfygCAFgBfygCAFgAfygCAFf_fygCAFf-fygCAFf-fygBAFf-fygAAFf-fyf_AFf-fyf-AFf_fyf-AFgAfyf-AFgBfyf-AFgCfyf-AFgCfyf_AFgCfygAAF", "AAgCf_gAAFgCf_gBAFgCf_gCAFgBf_gCAFgAf_gCAFf_f_gCAFf-f_gCAFf-f_gBAFf-f_gAAFf-f_f_AFf-f_f-AFf_f_f-AFgAf_f-AFgBf_f-AFgCf_f-AFgCf_f_AFgCf_gAAF", "AAgCgOgAAFgCgOgBAFgCgOgCAFgBgOgCAFgAgOgCAFf_gOgCAFf-gOgCAFf-gOgBAFf9gOgAAFf-gOf_AFf-gOf-AFf_gOf-AFgAgOf-AFgBgOf-AFgCgOf-AFgCgOf_AFgCgOgAAF"],
+      "sides": 8
+    },
+    {
+      "type": "sphere",
+      "size": [0.62, 0.6, 0.62],
+      "at": [-0.015, 5.3, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "sphere",
+      "size": [0.46, 0.2, 0.46],
+      "at": [-0.015, 5.58, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3,
+      "glow": 0.95
+    },
+    {
+      "type": "flowingSurface",
+      "size": [0.697, 1.249, 0.694],
+      "at": [0.0, 6.2, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4,
+      "surface": "flame",
+      "dissolve": {
+        "end": 0.55,
+        "edges": 0.7
+      },
+      "sway": {
+        "reach": 0.12,
+        "speed": 1.5
+      },
+      "speed": 2.0,
+      "tubes": ["AAgCf6gAAPgBf_gAALf_gGgAAD", "AAgAf6gCAPf_f_gBALgAgGgAAD", "AAf-f6gAAPf-f_gAALf_gDgAAD", "AAgAf6f-APf_f_f_ALgAgGgAAD"]
+    }
+  ],
+  "light": {
+    "color": "#ff9a40",
+    "motion": "flicker",
+    "radius": 24.0,
+    "strength": 1.0,
+    "at": [0.0, 5.8, 0.0]
+  },
+  "blocksSight": false,
+  "footprint": {
+    "rect": [0.71, 0.62]
+  },
+  "height": 6.82,
+  "solid": {
+    "pieces": [
+      {
+        "type": "sphere",
+        "at": [-0.015, 5.3, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.62, 0.6, 0.62]
+      },
+      {
+        "type": "sphere",
+        "at": [-0.015, 5.58, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.46, 0.2, 0.46]
+      }
+    ],
+    "blocksSight": false
+  }
+}

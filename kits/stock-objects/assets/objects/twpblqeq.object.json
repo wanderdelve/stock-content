@@ -1,0 +1,181 @@
+{
+  "palette": [
+    {
+      "color": "#b08848",
+      "param": false
+    },
+    {
+      "color": "#c8a860",
+      "param": true,
+      "name": "rope"
+    },
+    {
+      "color": "#8c6c24",
+      "param": true,
+      "name": "old straw"
+    },
+    {
+      "color": "#7a5430",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#4a3e2e",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cone",
+      "size": [1.573, 3.6, 1.573],
+      "at": [0.0, 0.85, 0.0],
+      "turn": [-0.401, 0.0, 90.0],
+      "color": 2
+    },
+    {
+      "type": "tubes",
+      "size": [3.724, 1.806, 1.806],
+      "at": [0.0, 0.9, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAgSf_gJAFgAf_gFAFftf_gAAE", "AAgSgGgGAFgAgDgDAFftf_gAAE", "AAgSgIgAAFgAgEgAAFftf_gAAE", "AAgSgGf6AFgAgDf9AFftf_gAAE", "AAgSgAf4AFgAgAf7AFftf_gAAE", "AAgSf5f6AFgAf8f9AFftf_gAAE", "AAgSf3gAAFgAf7gAAFftf_gAAE", "AAgSf5gGAFgAf8gDAFftf_gAAE"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [2.53, 1.83, 1.929],
+      "at": [0.5, 0.9, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAgMf_gJAGgMgEgIAGgMgHgFAGgMgIgAAGgMgHf8AGgMgEf4AGgMgAf3AGgMf7f4AGgMf4f8AGgMf3gAAGgMf4gFAGgMf7gIAGgMf_gJAG", "AAgAf_gGAGgAgDgFAGgAgFgDAGgAgGgAAGgAgFf9AGgAgDf7AGgAgAf6AGgAf8f7AGgAf6f9AGgAf5gAAGgAf6gDAGgAf8gFAGgAf_gGAG", "AAf0f_gDAGf0gBgDAGf0gCgBAGf0gDgAAGf0gCf-AGf0gBf9AGf0f_f9AGf0f-f9AGf0f9f-AGf0f8gAAGf0f9gBAGf0f-gDAGf0f_gDAG"],
+      "sides": 8
+    },
+    {
+      "type": "cone",
+      "size": [1.105, 1.44, 1.105],
+      "at": [1.152, 0.85, 0.008],
+      "turn": [-0.401, 0.0, -90.0],
+      "color": 3
+    },
+    {
+      "type": "cylinder",
+      "size": [2.0, 0.1, 2.0],
+      "at": [0.0, 0.0, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4,
+      "mark": true
+    },
+    {
+      "type": "cone",
+      "size": [1.147, 2.6, 1.147],
+      "at": [0.4, 0.62, 1.6],
+      "turn": [38.246, 0.0, 90.0],
+      "color": 2
+    },
+    {
+      "type": "tubes",
+      "size": [2.559, 1.306, 2.273],
+      "at": [0.5, 0.6, 1.4],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAgNgAf_AFgBgAgFAFf0gAgLAE", "AAgMgFf9AFgAgDgEAFf0gAgLAE", "AAgJgGf6AFf_gEgCAFf0gAgLAE", "AAgGgFf3AFf-gDgAAFf0gAgLAE", "AAgFgAf1AFf9gAf_AFf0gAgLAE", "AAgGf8f3AFf-f-gAAFf0gAgLAE", "AAgJf6f6AFf_f9gCAFf0gAgLAE", "AAgMf8f9AFgAf-gEAFf0gAgLAE"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [2.127, 1.43, 1.93],
+      "at": [0.8, 0.6, 1.2],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAgKgAgBAGgJgDgBAGgIgGf_AGgGgHf8AGgEgGf6AGgCgDf4AGgCgAf3AGgCf9f4AGgEf7f6AGgGf6f8AGgIf7f_AGgJf9gBAGgKgAgBAG", "AAgCgAgFAGgBgCgFAGgAgEgDAGf_gFgCAGf-gEgAAGf9gCf_AGf8gAf-AGf9f-f_AGf-f8gAAGf_f8gCAGgAf8gDAGgBf-gFAGgCgAgFAG", "AAf5gAgJAGf5gBgJAGf5gCgIAGf4gDgHAGf3gCgGAGf3gBgGAGf2gAgFAGf3f_gGAGf3f-gGAGf4f-gHAGf5f-gIAGf5f_gJAGf5gAgJAG"],
+      "sides": 8
+    },
+    {
+      "type": "cone",
+      "size": [0.806, 1.04, 0.806],
+      "at": [1.053, 0.62, 1.085],
+      "turn": [38.246, 0.0, -90.0],
+      "color": 3
+    },
+    {
+      "type": "tubes",
+      "size": [1.429, 0.252, 1.149],
+      "at": [-1.9, 0.1, 1.4],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAf5gAgDAHf8gAgAAHf8gAf-AHf-gAf8AHgAgAf7AHgCgAf7AHgEgAf8AHgGgAf-AHgGgAgAAHgGgAgCAHgEgAgEAHgCgAgFAHgAgAgFAHf-gAgEAHf9gAgCAHf8gAgAAHf8gAf-AHf-gAf8AHgAgAf7AHgCgAf7AHgEgAf8AHgFgAf-AHgGgAgAAHgFgBgCAHgEgBgEAHgCgBgEAHgAgBgFAHf-gBgEAHf9gBgCAHf8gBgAAH"],
+      "sides": 8
+    }
+  ],
+  "lowBlocking": true,
+  "blocksSight": false,
+  "footprint": {
+    "outlines": [
+      [
+        [-1.94, -0.04],
+        [-1.79, -0.8],
+        [-1.0, -1.0],
+        [1.0, -1.0],
+        [1.76, -0.96],
+        [1.85, -0.85],
+        [1.88, -0.54],
+        [1.86, 1.36],
+        [-0.27, 2.86],
+        [-0.74, 2.54],
+        [-1.81, 0.77],
+        [-1.94, 0.04]
+      ],
+      [
+        [-2.68, 1.62],
+        [-2.38, 1.12],
+        [-2.18, 0.92],
+        [-1.98, 0.82],
+        [-1.62, 0.82],
+        [-1.42, 0.92],
+        [-1.22, 1.12],
+        [-1.22, 1.68],
+        [-1.42, 1.88],
+        [-1.62, 1.98],
+        [-1.98, 1.98],
+        [-2.68, 1.78]
+      ]
+    ]
+  },
+  "height": 1.82,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cone",
+        "at": [0.0, 0.85, 0.0],
+        "turn": [-0.401, 0.0, 90.0],
+        "size": [1.573, 3.6, 1.573]
+      },
+      {
+        "type": "cone",
+        "at": [1.152, 0.85, 0.008],
+        "turn": [-0.401, 0.0, -90.0],
+        "size": [1.105, 1.44, 1.105]
+      },
+      {
+        "type": "cylinder",
+        "at": [0.0, 0.0, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [2.0, 0.1, 2.0]
+      },
+      {
+        "type": "cone",
+        "at": [0.4, 0.62, 1.6],
+        "turn": [38.246, 0.0, 90.0],
+        "size": [1.147, 2.6, 1.147]
+      },
+      {
+        "type": "cone",
+        "at": [1.053, 0.62, 1.085],
+        "turn": [38.246, 0.0, -90.0],
+        "size": [0.806, 1.04, 0.806]
+      }
+    ],
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

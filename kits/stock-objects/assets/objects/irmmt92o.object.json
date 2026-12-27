@@ -1,0 +1,98 @@
+{
+  "palette": [
+    {
+      "color": "#c4ad62",
+      "param": false
+    },
+    {
+      "color": "#8c6c24",
+      "param": true,
+      "name": "old straw"
+    },
+    {
+      "color": "#3e6a5c",
+      "param": true,
+      "name": "teal"
+    },
+    {
+      "color": "#c8a860",
+      "param": true,
+      "name": "rope"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [3.2, 0.1, 5.0],
+      "at": [0.0, 0.05, 0.0],
+      "turn": [3.161, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "tubes",
+      "size": [3.521, 0.13, 5.275],
+      "at": [0.0, 0.1, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAfvgAfoAGgPgAfmAGgRgAgYAGfxgAgaAGfvgAfoAG"],
+      "sides": 8
+    },
+    {
+      "type": "box",
+      "size": [3.1, 0.1, 0.3],
+      "at": [-0.094, 0.07, -1.697],
+      "turn": [3.161, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [3.1, 0.1, 0.3],
+      "at": [-0.03, 0.07, -0.549],
+      "turn": [3.161, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [3.1, 0.1, 0.3],
+      "at": [0.033, 0.07, 0.599],
+      "turn": [3.161, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [3.1, 0.1, 0.3],
+      "at": [0.096, 0.07, 1.747],
+      "turn": [3.161, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.7, 3.2, 0.7],
+      "at": [0.64, 0.35, 3.4],
+      "turn": [3.161, 0.0, 90.0],
+      "color": 0
+    },
+    {
+      "type": "tubes",
+      "size": [2.008, 0.808, 0.903],
+      "at": [0.6, 0.3, 3.4],
+      "turn": [3.161, 0.0, 0.0],
+      "color": 3,
+      "tubes": ["AAf3gAgEAFf3gCgDAFf3gEgCAFf3gEgAAFf3gEf-AFf3gCf9AFf3gAf8AFf3f_f9AFf3f9f-AFf3f9gAAFf3f9gCAFf3f_gDAFf3gAgEAF", "AAgKgAgEAFgKgCgDAFgKgEgCAFgKgEgAAFgKgEf-AFgKgCf9AFgKgAf8AFgKf_f9AFgKf9f-AFgKf9gAAFgKf9gCAFgKf_gDAFgKgAgEAF"],
+      "sides": 8
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "lowBlocking": true,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 0.7,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

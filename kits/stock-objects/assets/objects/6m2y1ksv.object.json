@@ -1,0 +1,108 @@
+{
+  "palette": [
+    {
+      "color": "#3e4c2e",
+      "param": false
+    },
+    {
+      "color": "#8a9a50",
+      "param": false
+    },
+    {
+      "color": "#4a3e2e",
+      "param": false
+    },
+    {
+      "color": "#c8d0a0",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "flowingSurface",
+      "size": [1.8, 0.1, 1.8],
+      "at": [0.0, 0.04, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "surface": "water",
+      "patch": {
+        "radius": 0.9,
+        "out": 0.01,
+        "swirl": 0.03
+      },
+      "over": {
+        "surface": "foam",
+        "color": 1,
+        "cover": 0.2,
+        "edges": 0.5,
+        "slow": 0.05,
+        "sharp": 0.5
+      }
+    },
+    {
+      "type": "polygon",
+      "size": [3.24, 0.1, 2.7],
+      "at": [0.0, 0.02, 0.0],
+      "turn": [43.745, 0.0, 0.0],
+      "color": 2,
+      "outline": [
+        [0.46184119823413244, 0.03247683597501316],
+        [0.3916034517946779, 0.24271918804546097],
+        [0.09612204010711327, 0.3331570779628831],
+        [-0.2110750678358826, 0.31618135717498225],
+        [-0.3421654998443917, 0.19350251523837442],
+        [-0.3430804140313571, -0.16643028361021675],
+        [-0.16999910711156666, -0.2536189157138362],
+        [0.07930905615002085, -0.34609797277310644],
+        [0.27129995970220827, -0.15926647976266342]
+      ],
+      "mark": true
+    },
+    {
+      "type": "cloud",
+      "size": [0.8, 1.6, 0.8],
+      "at": [0.1, 0.8, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3,
+      "puff": "bubble",
+      "count": 6,
+      "cycle": 2.5,
+      "motion": "rise",
+      "sizes": [0.15, 0.35],
+      "opacity": 0.75
+    },
+    {
+      "type": "tubes",
+      "size": [1.182, 0.1, 1.187],
+      "at": [0.1, 0.1, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAgDgAgAAEgDgAgBAEgCgAgCAEgBgAgDAEgAgAgDAEf_gAgDAEf-gAgCAEf9gAgBAEf9gAgAAEf9gAf_AEf-gAf-AEf_gAf9AEgAgAf9AEgBgAf9AEgCgAf-AEgDgAf_AEgDgAgAAE", "AAgGgAgAAEgFgAgCAEgEgAgEAEgCgAgFAEgAgAgGAEf-gAgFAEf8gAgEAEf7gAgCAEf7gAgAAEf7gAf-AEf8gAf8AEf-gAf7AEgAgAf7AEgCgAf7AEgEgAf8AEgFgAf-AEgGgAgAAE"],
+      "sides": 8
+    },
+    {
+      "type": "cloud",
+      "size": [1.8, 3.0, 1.8],
+      "at": [0.0, 1.6, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3,
+      "puff": "soft",
+      "count": 6,
+      "cycle": 6.0,
+      "motion": "rise",
+      "sizes": [0.6, 2.0],
+      "opacity": 0.15
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 3.1,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}
