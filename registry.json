@@ -900,6 +900,43 @@
       "hash": "e193e4a55d6bd788cfd83d78fbb3f5aeccf05e69049826198dc899646ee6fb1a",
       "size": 13781781,
       "url": "https://github.com/wanderdelve/stock-content/releases/download/kits/stock-objects-1.9/stock-objects-1.9-e193e4a5.zip"
+    },
+    {
+      "manifest": {
+        "slug": "stock-gameplay",
+        "name": "Stock gameplay",
+        "version": "1.16",
+        "format": "1.12",
+        "dependencies": [
+          {
+            "slug": "stock-audio",
+            "version": "1.0"
+          },
+          {
+            "slug": "stock-objects",
+            "version": "1.0"
+          }
+        ],
+        "holds": {
+          "records": [
+            "classes",
+            "creatures",
+            "item-templates",
+            "items",
+            "kits",
+            "loot-tables",
+            "origins",
+            "professions"
+          ],
+          "lands": [],
+          "assets": [
+            "icons"
+          ]
+        }
+      },
+      "hash": "fb57b2557e363b80e847696486e2542b19fb0d6d10b2a426e8b03f2682e0cdc6",
+      "size": 586493,
+      "url": "https://github.com/wanderdelve/stock-content/releases/download/systems/stock-gameplay-1.16/stock-gameplay-1.16-fb57b255.zip"
     }
   ]
 }
