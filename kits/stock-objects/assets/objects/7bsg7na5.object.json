@@ -1,0 +1,108 @@
+{
+  "palette": [
+    {
+      "color": "#b49a68",
+      "param": true,
+      "name": "weathered wood"
+    },
+    {
+      "color": "#c9ad78",
+      "param": true,
+      "name": "pale wood"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [0.6, 3.8, 0.6],
+      "at": [0.0, 1.9, 0.0],
+      "turn": [0.0, 0.0, 1.5],
+      "color": 0,
+      "tile": {
+        "image": "bigrain0",
+        "every": 1.5,
+        "jitter": 0.12
+      },
+      "repeat": "each"
+    },
+    {
+      "type": "pyramid",
+      "size": [0.7, 0.4, 0.7],
+      "at": [0.05, 4.0, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "repeat": "each"
+    },
+    {
+      "type": "box",
+      "size": [0.6, 3.8, 0.6],
+      "at": [6.0, 1.9, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tile": {
+        "image": "bigrain0",
+        "every": 1.5,
+        "jitter": 0.12
+      },
+      "repeat": "end"
+    },
+    {
+      "type": "pyramid",
+      "size": [0.7, 0.4, 0.7],
+      "at": [6.0, 4.0, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "repeat": "end"
+    },
+    {
+      "type": "tubes",
+      "size": [6.0, 2.366, 0.622],
+      "at": [3.0, 2.7, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAfigIgAAWfqgIgAAWfxgHgAAWf5gHgAAWgAgHgAAWgIgHgAAWgPgHgAAWgXgIgAAWgegIgAAW", "AAfif3gAASfqf3gAASfxf3gAASf5f3gAASgAf2gAASgIf3gAASgPf3gAASgXf3gAASgef3gAAS"],
+      "sides": 4,
+      "aspect": 1.0,
+      "repeat": "each"
+    }
+  ],
+  "step": [6.0, 0.0, 0.0],
+  "blocksSight": false,
+  "footprint": {
+    "rect": [12.7, 0.7]
+  },
+  "height": 4.2,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "at": [0.0, 1.9, 0.0],
+        "turn": [0.0, 0.0, 1.5],
+        "size": [0.6, 3.8, 0.6],
+        "repeat": "each"
+      },
+      {
+        "type": "pyramid",
+        "at": [0.05, 4.0, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.7, 0.4, 0.7],
+        "repeat": "each"
+      },
+      {
+        "type": "box",
+        "at": [6.0, 1.9, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.6, 3.8, 0.6],
+        "repeat": "end"
+      },
+      {
+        "type": "pyramid",
+        "at": [6.0, 4.0, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.7, 0.4, 0.7],
+        "repeat": "end"
+      }
+    ],
+    "blocksSight": false
+  }
+}

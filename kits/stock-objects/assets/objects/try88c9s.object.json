@@ -1,0 +1,95 @@
+{
+  "palette": [
+    {
+      "color": "#6a7e34",
+      "param": true,
+      "name": "moss"
+    },
+    {
+      "color": "#4c5432",
+      "param": true,
+      "name": "grime"
+    },
+    {
+      "color": "#a8c8d4",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [0.851, 3.021, 5.852],
+      "at": [0.0, -1.5, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAgCgPfkAHgCgJfkAHgBgFfjAHgBgAfkAHgBf8fkAH", "AAf_gPfpAHf_gIfpAHgAgAfpAHgAf6foAHgAfzfpAH", "AAgAgPftAHgAgKfuAHgAgEftAHgBf8ftAHgBf2ftAH", "AAgBgPfxAHgBgKfxAHgBgCfxAHgBf8fxAHgCf2fxAH", "AAf9gPf2AHf9gKf2AHf9gGf2AHf9f_f1AHf9f7f2AH", "AAgDgPf6AHgDgJf5AHgDgFf6AHgDgAf6AHgEf6f6AH", "AAgBgPf_AHgBgJgAAHgAgCf-AHgAf6f_AHgAf1f_AH", "AAf-gPgDAHf-gJgEAHf-gBgDAHf-f5gEAHf-fzgDAH", "AAf-gPgHAHf-gKgGAHf-gFgHAHf-gAgHAHf9f7gHAH", "AAf_gPgKAHf_gLgKAHf_gFgKAHf_gAgKAHf_f8gKAH", "AAf_gPgQAHf-gKgRAHf-gFgQAHf-gAgRAHf-f6gQAH", "AAgAgPgSAHgAgIgSAHgAgCgSAHgBf9gSAHgBf2gSAH", "AAf-gPgXAHf_gKgXAHf_gDgXAHf_f8gXAHf_f3gXAH", "AAgAgPgcAHgAgIgcAHgAgBgcAHgAf5gcAHgAfxgcAH"],
+      "sides": 8
+    },
+    {
+      "type": "sphere",
+      "size": [0.14, 0.18, 0.14],
+      "at": [0.206, -1.919, -2.834],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.14, 0.18, 0.14],
+      "at": [0.111, -2.583, -1.515],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.14, 0.18, 0.14],
+      "at": [0.094, -2.694, -0.096],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.14, 0.18, 0.14],
+      "at": [-0.077, -1.921, 0.99],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.14, 0.18, 0.14],
+      "at": [-0.16, -2.496, 2.311],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [0.7, 0.2, 6.3],
+      "at": [0.0, -0.1, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "cloud",
+      "size": [0.6, 3.0, 3.6],
+      "at": [0.0, -4.5, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "puff": "soft",
+      "count": 4,
+      "cycle": 2.0,
+      "motion": "fall",
+      "sizes": [0.1, 0.08],
+      "opacity": 0.7
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 0.01,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

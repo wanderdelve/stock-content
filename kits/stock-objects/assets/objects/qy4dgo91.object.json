@@ -1,0 +1,275 @@
+{
+  "palette": [
+    {
+      "color": "#b8742f",
+      "param": true,
+      "name": "wood"
+    },
+    {
+      "color": "#6b4220",
+      "param": true,
+      "name": "dark wood"
+    },
+    {
+      "color": "#b0603a",
+      "param": true,
+      "name": "clay"
+    },
+    {
+      "color": "#b49a68",
+      "param": false
+    },
+    {
+      "color": "#3a2c22",
+      "param": false
+    },
+    {
+      "color": "#ece4d0",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [0.6, 2.8, 6.4],
+      "at": [0.3, 1.4, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3,
+      "tile": {
+        "image": "biboard0",
+        "every": 1.5,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "box",
+      "size": [0.6, 8.0, 0.6],
+      "at": [0.3, 4.0, -3.5],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [0.6, 8.0, 0.6],
+      "at": [0.3, 4.0, 3.5],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [0.7, 0.7, 7.6],
+      "at": [0.35, 7.6, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [0.2, 4.4, 6.4],
+      "at": [0.1, 5.0, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "box",
+      "size": [2.2, 0.3, 6.4],
+      "at": [1.4, 3.0, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tile": {
+        "image": "biboard0",
+        "every": 1.2,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "box",
+      "size": [2.6, 0.25, 6.8],
+      "at": [1.25, 7.0, 0.0],
+      "turn": [0.0, 0.0, -22.0],
+      "color": 0,
+      "tile": {
+        "image": "biboard0",
+        "every": 1.2,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "tubes",
+      "size": [0.252, 3.3, 5.952],
+      "at": [2.4, 4.9, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAf_fvfjAHf_f6fjAHgAgFfjAHgAgQfjAH", "AAf_fvgdAHf_f6gdAHgAgFgdAHgAgQgdAH"],
+      "sides": 8
+    },
+    {
+      "type": "wedge",
+      "size": [0.3, 1.0, 1.6],
+      "at": [0.9, 2.35, -2.4],
+      "turn": [90.0, 0.0, 180.0],
+      "color": 1
+    },
+    {
+      "type": "wedge",
+      "size": [0.3, 1.0, 1.6],
+      "at": [0.9, 2.35, 2.4],
+      "turn": [90.0, 0.0, 180.0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.8, 1.3, 0.8],
+      "at": [1.3, 3.8, -2.4],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "taper": 0.7
+    },
+    {
+      "type": "cylinder",
+      "size": [0.8, 0.9, 0.8],
+      "at": [1.3, 3.6, -1.6],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "taper": 0.7
+    },
+    {
+      "type": "cylinder",
+      "size": [0.8, 1.5, 0.8],
+      "at": [1.3, 3.9, -0.7],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "taper": 0.7
+    },
+    {
+      "type": "cylinder",
+      "size": [0.8, 1.0, 0.8],
+      "at": [1.3, 3.65, 0.3],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "taper": 0.7
+    },
+    {
+      "type": "cylinder",
+      "size": [0.8, 0.8, 0.8],
+      "at": [1.3, 3.55, 1.2],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "taper": 0.7
+    },
+    {
+      "type": "tubes",
+      "size": [0.216, 1.7, 2.416],
+      "at": [1.6, 6.1, 1.7],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 5,
+      "tubes": ["AAgAgIf1AKgAf8f1AK", "AAgAgFf4AKgAf5f4AK", "AAgAgDf7AKgAf3f7AK", "AAgAgIf_AKgAf8f_AK", "AAgAgFgCAKgAf5gCAK", "AAgAgDgFAKgAf3gFAK", "AAgAgIgIAKgAf8gIAK", "AAgAgFgLAKgAf5gLAK"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [0.152, 0.152, 2.9],
+      "at": [1.6, 7.0, 1.8],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAgAgAfxAHgAgAgOAH"],
+      "sides": 8
+    }
+  ],
+  "footprint": {
+    "rect": [5.0, 7.6]
+  },
+  "height": 8.0,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "at": [0.3, 1.4, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.6, 2.8, 6.4]
+      },
+      {
+        "type": "box",
+        "at": [0.3, 4.0, -3.5],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.6, 8.0, 0.6]
+      },
+      {
+        "type": "box",
+        "at": [0.3, 4.0, 3.5],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.6, 8.0, 0.6]
+      },
+      {
+        "type": "box",
+        "at": [0.35, 7.6, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.7, 0.7, 7.6]
+      },
+      {
+        "type": "box",
+        "at": [0.1, 5.0, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.2, 4.4, 6.4]
+      },
+      {
+        "type": "box",
+        "at": [1.4, 3.0, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [2.2, 0.3, 6.4]
+      },
+      {
+        "type": "box",
+        "at": [1.25, 7.0, 0.0],
+        "turn": [0.0, 0.0, -22.0],
+        "size": [2.6, 0.25, 6.8]
+      },
+      {
+        "type": "wedge",
+        "at": [0.9, 2.35, -2.4],
+        "turn": [90.0, 0.0, 180.0],
+        "size": [0.3, 1.0, 1.6]
+      },
+      {
+        "type": "wedge",
+        "at": [0.9, 2.35, 2.4],
+        "turn": [90.0, 0.0, 180.0],
+        "size": [0.3, 1.0, 1.6]
+      },
+      {
+        "type": "cylinder",
+        "at": [1.3, 3.8, -2.4],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.8, 1.3, 0.8],
+        "taper": 0.7
+      },
+      {
+        "type": "cylinder",
+        "at": [1.3, 3.6, -1.6],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.8, 0.9, 0.8],
+        "taper": 0.7
+      },
+      {
+        "type": "cylinder",
+        "at": [1.3, 3.9, -0.7],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.8, 1.5, 0.8],
+        "taper": 0.7
+      },
+      {
+        "type": "cylinder",
+        "at": [1.3, 3.65, 0.3],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.8, 1.0, 0.8],
+        "taper": 0.7
+      },
+      {
+        "type": "cylinder",
+        "at": [1.3, 3.55, 1.2],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.8, 0.8, 0.8],
+        "taper": 0.7
+      }
+    ]
+  }
+}

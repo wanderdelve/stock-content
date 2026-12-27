@@ -1,0 +1,114 @@
+{
+  "palette": [
+    {
+      "color": "#7c8794",
+      "param": true,
+      "name": "stone"
+    },
+    {
+      "color": "#aaa49c",
+      "param": true,
+      "name": "worn iron"
+    },
+    {
+      "color": "#c8a860",
+      "param": true,
+      "name": "rope"
+    },
+    {
+      "color": "#8e98a2",
+      "param": false
+    },
+    {
+      "color": "#6a7e34",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [1.7, 3.2, 1.7],
+      "at": [0.0, 1.6, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "taper": 0.88,
+      "tile": {
+        "image": "biblock0",
+        "every": 1.5,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "dome",
+      "size": [1.7, 0.6, 1.7],
+      "at": [0.0, 3.5, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "box",
+      "size": [0.12, 0.7, 0.6],
+      "at": [0.78, 2.2, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "tubes",
+      "size": [0.964, 0.973, 0.173],
+      "at": [0.9, 1.7, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAgEgAgAAIgDgCgAAIgCgDgAAIgBgEgAAIgAgEgAAIf-gEgAAIf9gDgAAIf8gCgAAIf8gAgAAIf8f-gAAIf9f9gAAIf-f8gAAIgAf8gAAIgBf8gAAIgCf9gAAIgDf-gAAIgEgAgAAI"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [2.557, 2.961, 2.055],
+      "at": [0.2, 1.5, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "tubes": ["AAgMfygCAMgHgKf_AMgHgKgDAMgEgKgHAMgBgKgJAMf9gLgJAMf5gLgIAMf2gLgFAMf1gLgBAMf2gLf9AMf4gLf5AMf7gLf3AMf_gLf3AMgDgLf5AMgGgLf8AMgHgLf_AMgGgLgDAMgEgMgGAMgBgMgIAMf9gMgJAMf5gMgHAMf3gMgEAMf1gMgBAMf2gMf9AMf4gMf6AMf7gMf4AMf_gMf4AMgDgMf5AMgFgMf8AMgGgNf_AMgGgNgDAMgEgNgGAMgAgNgIAMf9gNgIAMf5gNgHAMf3gNgEAMf2gNgBAMf3gNf9AMf5gNf6AMf8gNf4AMf_gNf4AMgCgOf5AMgFgOf8AMgGgOf_AM"],
+      "sides": 8
+    },
+    {
+      "type": "cylinder",
+      "size": [1.85, 0.6, 1.85],
+      "at": [0.0, 0.3, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4
+    }
+  ],
+  "footprint": {
+    "rect": [3.06, 2.06]
+  },
+  "height": 3.8,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "at": [0.0, 1.6, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [1.7, 3.2, 1.7],
+        "taper": 0.88
+      },
+      {
+        "type": "dome",
+        "at": [0.0, 3.5, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [1.7, 0.6, 1.7]
+      },
+      {
+        "type": "box",
+        "at": [0.78, 2.2, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.12, 0.7, 0.6]
+      },
+      {
+        "type": "cylinder",
+        "at": [0.0, 0.3, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [1.85, 0.6, 1.85]
+      }
+    ]
+  }
+}

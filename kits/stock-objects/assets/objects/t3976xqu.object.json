@@ -1,0 +1,85 @@
+{
+  "palette": [
+    {
+      "color": "#b49a68",
+      "param": true,
+      "name": "weathered wood"
+    },
+    {
+      "color": "#aaa49c",
+      "param": true,
+      "name": "worn iron"
+    },
+    {
+      "color": "#8e98a2",
+      "param": true,
+      "name": "light stone"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [8.036, 10.489, 6.6],
+      "at": [4.0, -5.3, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAfagwfnAggogwfnAg", "AAfgfVfnAkf1fxfnAkgJgPfoAkgegrfnAk", "AAfagwgZAggogwgZAg", "AAfgfVgZAkf1fxgZAkgJgNgZAkgegrgZAk", "AAfefSffAtfefSghAt", "AAf_gDfnAWf_gDgZAW"],
+      "sides": 4,
+      "aspect": 1.0
+    },
+    {
+      "type": "box",
+      "size": [1.6, 1.1, 7.2],
+      "at": [0.7, -10.6, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "tile": {
+        "image": "biblock0",
+        "every": 2.0,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "box",
+      "size": [0.9, 0.3, 0.9],
+      "at": [7.0, -1.1, -2.5],
+      "turn": [0.0, 0.0, -20.0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [0.9, 0.3, 0.9],
+      "at": [7.0, -1.1, 2.5],
+      "turn": [0.0, 0.0, -20.0],
+      "color": 1
+    }
+  ],
+  "blocksSight": false,
+  "footprint": {
+    "rect": [16.91, 7.87]
+  },
+  "height": 0.0,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "at": [0.7, -10.6, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [1.6, 1.1, 7.2]
+      },
+      {
+        "type": "box",
+        "at": [7.0, -1.1, -2.5],
+        "turn": [0.0, 0.0, -20.0],
+        "size": [0.9, 0.3, 0.9]
+      },
+      {
+        "type": "box",
+        "at": [7.0, -1.1, 2.5],
+        "turn": [0.0, 0.0, -20.0],
+        "size": [0.9, 0.3, 0.9]
+      }
+    ],
+    "blocksSight": false
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "palette": [
+    {
+      "color": "#c9ad78",
+      "param": true,
+      "name": "pale wood"
+    },
+    {
+      "color": "#6b4220",
+      "param": true,
+      "name": "dark wood"
+    },
+    {
+      "color": "#c8a860",
+      "param": true,
+      "name": "rope"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [1.406, 0.252, 0.451],
+      "at": [0.0, 0.1, -0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAf6gAf_AHgHgAf_AH", "AAf6gAgAAHgHgAgBAH", "AAf6gAgCAHgGgAgBAH", "AAf5gBf_AHgGgBf_AH", "AAf6gBgAAHgGgBgBAH", "AAf6gBgCAHgHgBgBAH"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [1.008, 0.108, 0.4],
+      "at": [-0.1, 0.2, -0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAf8gAgAAFf8gAf-AF", "AAf-gAgAAFf-gAf-AF", "AAf_gAgAAFf_gAf-AF", "AAgBgAgAAFgBgAf-AF", "AAgCgAgAAFgCgAf-AF", "AAgEgAgAAFgEgAf-AF", "AAf9gAgBAFf9gAgAAF", "AAf-gAgBAFf-gAgAAF", "AAf_gAgBAFf_gAgAAF", "AAgAgAgBAFgAgAgAAF", "AAgCgAgBAFgCgAgAAF", "AAgDgAgBAFgDgAgAAF", "AAgEgAgBAFgEgAgAAF", "AAf9gAgCAFf9gAgBAF", "AAf-gAgCAFf-gAgBAF", "AAf_gAgCAFf_gAgBAF", "AAgAgAgCAFgAgAgBAF", "AAgBgAgCAFgBgAgBAF", "AAgCgAgCAFgCgAgBAF", "AAgDgAgCAFgDgAgBAF", "AAgFgAgCAFgFgAgBAF"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [0.708, 0.608, 0.608],
+      "at": [0.0, 0.1, -0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "tubes": ["AAf9gDgAAFf9gDgBAFf9gCgCAFf9gBgDAFf9gAgDAFf9f_gDAFf9f_gCAFf9f-gBAFf9f-gAAFf9f-f_AFf9f_f_AFf9f_f-AFf9gAf-AFf9gBf-AFf9gCf_AFf9gDf_AFf9gDgAAF", "AAgDgDgAAFgDgDgBAFgDgCgCAFgDgBgDAFgDgAgDAFgDf_gDAFgDf_gCAFgDf-gBAFgDf-gAAFgDf-f_AFgDf_f_AFgDf_f-AFgDgAf-AFgDgBf-AFgDgCf_AFgDgDf_AFgDgDgAAF"],
+      "sides": 8
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "lowBlocking": true,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 0.4,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

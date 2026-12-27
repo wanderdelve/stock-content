@@ -1,0 +1,93 @@
+{
+  "palette": [
+    {
+      "color": "#7a5430",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#b8963c",
+      "param": true,
+      "name": "straw"
+    },
+    {
+      "color": "#e2d8b8",
+      "param": true,
+      "name": "shell"
+    },
+    {
+      "color": "#8c6c24",
+      "param": false
+    },
+    {
+      "color": "#e8e4dc",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [2.2, 0.308, 1.105],
+      "at": [0.0, 0.2, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3,
+      "tubes": ["AAf_gAgAAFf-gAgCAFf8gAgEAF", "AAf-f_gDAFf8f_gEAFf5f_gFAF", "AAf6gBgEAFf3gBgDAFf2gBgAAF", "AAf3gAgEAFf2gAgCAFf1gAgAAF", "AAf2gAgBAFf2gAf-AFf4gAf8AF", "AAf2gAf_AFf3gAf9AFf5gAf8AF", "AAf3gAf8AFf6gAf7AFf8gAf8AF", "AAf6gAf7AFf8gAf8AFf-gAf-AF", "AAf-gAf9AFf_gAf_AFf-gAgBAF", "AAgKgAgBAFgJgAgEAFgGgAgFAF", "AAgJgAgEAFgHgAgEAFgFgAgEAF", "AAgFgAgFAFgDgAgDAFgDgAgBAF", "AAgDgAgEAFgCgAgBAFgDgAf-AF", "AAgCf_gCAFgCf_f_AFgEf_f-AF", "AAgDgAf_AFgFgAf9AFgHgAf-AF", "AAgGgAf-AFgJgAf-AFgKgAgAAF", "AAgJgAf_AFgJgAgBAFgKgAgDAF"],
+      "sides": 8
+    },
+    {
+      "type": "dome",
+      "size": [0.75, 0.22, 0.7],
+      "at": [-0.6, 0.04, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "dome",
+      "size": [0.65, 0.2, 0.6],
+      "at": [0.6, 0.04, 0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.16, 0.13, 0.2],
+      "at": [0.6, 0.26, 0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "wedge",
+      "size": [0.4, 0.1, 0.14],
+      "at": [1.2, 0.05, 0.5],
+      "turn": [30.0, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "wedge",
+      "size": [0.4, 0.1, 0.14],
+      "at": [-1.2, 0.05, -0.4],
+      "turn": [120.0, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "wedge",
+      "size": [0.4, 0.1, 0.14],
+      "at": [0.1, 0.05, -0.5],
+      "turn": [80.0, 0.0, 0.0],
+      "color": 4
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "lowBlocking": true,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 0.35,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

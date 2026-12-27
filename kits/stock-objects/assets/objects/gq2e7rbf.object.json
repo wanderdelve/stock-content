@@ -1,0 +1,191 @@
+{
+  "palette": [
+    {
+      "color": "#b8742f",
+      "param": true,
+      "name": "wood"
+    },
+    {
+      "color": "#5a4438",
+      "param": true,
+      "name": "rusty iron"
+    },
+    {
+      "color": "#6b4220",
+      "param": true,
+      "name": "dark wood"
+    },
+    {
+      "color": "#aaa49c",
+      "param": false
+    },
+    {
+      "color": "#d88a36",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [2.6, 3.2, 2.6],
+      "at": [0.0, 2.6, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tile": {
+        "image": "bigrain0",
+        "every": 1.2,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "box",
+      "size": [9.0, 0.8, 1.0],
+      "at": [0.0, 0.4, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "tile": {
+        "image": "bigrain0",
+        "every": 2.0,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "box",
+      "size": [1.0, 0.8, 9.0],
+      "at": [0.0, 0.4, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "tile": {
+        "image": "bigrain0",
+        "every": 2.0,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "cylinder",
+      "size": [3.4, 0.5, 3.4],
+      "at": [0.0, 1.05, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [3.1, 0.22, 3.1],
+      "at": [0.0, 1.38, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "box",
+      "size": [0.3, 0.3, 1.3],
+      "at": [1.9, 1.0, -0.4],
+      "turn": [25.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "cylinder",
+      "size": [3.4, 0.7, 3.4],
+      "at": [0.0, 4.55, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "cylinder",
+      "size": [3.48, 0.16, 3.48],
+      "at": [0.0, 4.85, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "cylinder",
+      "size": [0.35, 9.5, 0.35],
+      "at": [0.0, 4.5, 0.0],
+      "turn": [12.0, 0.0, 90.0],
+      "color": 4
+    },
+    {
+      "type": "cylinder",
+      "size": [0.35, 9.5, 0.35],
+      "at": [0.0, 4.6, 0.0],
+      "turn": [102.0, 0.0, 90.0],
+      "color": 4
+    },
+    {
+      "type": "tubes",
+      "size": [10.771, 3.781, 3.175],
+      "at": [3.9, 1.9, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAfyf8gDAMfyf8gCAMfwf9gAAMfuf9f_AMfrf-f_AMfpf-gAAMfof-gCAMfof-gEAMfqf-gFAMftf9gGAMfvf9gGAMfyf8gFAMfyf8gDAM", "AAf7f6gEAMf6f8gEAMf5f-gEAMf2f_gEAMfzf_gDAMfxf-gDAMfwf9gDAMfwf7gDAMfyf5gDAMf1f4gEAMf3f4gEAMf6f5gEAMf7f6gEAM", "AAgDf5gFAMgCf5gEAMgBf5gCAMf-f6gCAMf7f6gCAMf5f7gDAMf4f7gEAMf5f7gGAMf7f6gHAMf9f6gIAMgAf5gIAMgCf5gHAMgDf5gFAM", "AAgLf3gHAMgLf5gHAMgJf6gGAMgGf7gGAMgEf7gGAMgBf7gFAMgAf5gFAMgBf3gFAMgDf2gFAMgFf1gGAMgIf1gGAMgKf1gGAMgLf3gHAM", "AAgTf1gIAMgTf1gGAMgRf2gFAMgOf2gEAMgMf3gEAMgKf3gFAMgJf3gGAMgJf3gIAMgLf3gJAMgOf2gKAMgQf2gKAMgSf1gJAMgTf1gIAM", "AAgcfzgJAMgbf1gJAMgZf3gJAMgXf4gIAMgUf4gIAMgSf3gIAMgRf2gHAMgRf0gHAMgTfygIAMgWfxgIAMgYfxgIAMgbfygJAMgcfzgJAM", "AAgkfygKAMgjfygIAMghfygHAMgffzgGAMgcfzgGAMgaf0gHAMgZf0gJAMgaf0gKAMgbfzgMAMgefzgMAMghfygMAMgjfygLAMgkfygKAM", "AAgsfwgLAMgsfygLAMgqfzgLAMgnf0gKAMglf1gKAMgif0gKAMghfygKAMgifxgKAMgjfvgKAMgmfugKAMgpfugLAMgrfvgLAMgsfwgLAM", "AAg0fugMAMg0fugKAMgyfvgJAMgvfvgIAMgtfwgIAMgqfwgJAMgqfxgLAMgqfwgMAMgsfwgOAMgufvgPAMgxfvgPAMgzfugOAMg0fugMAM", "AAfof-gAAOfkf_gJAOfcf_gOAOfSgAgNAOfLgAgFAOfLgBf7AOfSgBfzAOfcgBfyAOfkgCf3AOfogCgAAOfkgDgJAOfcgDgOAOfSgEgNAOfLgEgFAOfLgEf7AOfSgFfzAOfcgFfyAOfkgGf3AOfogGgAAOfkgGgJAOfcgHgOAOfSgHgNAOfLgIgFAOfLgIf7AOfSgJfzAOfcgJfyAOfkgJf3AOfogKgAAOfkgKgJAOfcgLgOAOfSgLgNAOfLgMgFAOfLgMf7AOfSgMfzAOfcgNfyAOfkgNf3AOfogOgAAOfkgOgJAOfcgOgOAOfSgPgNAOfLgPgFAOfLgQf7AOfSgQfzAOfcgRfyAOfkgRf3AO"],
+      "sides": 8
+    }
+  ],
+  "footprint": {
+    "rect": [18.46, 9.37]
+  },
+  "height": 4.93,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "at": [0.0, 2.6, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [2.6, 3.2, 2.6]
+      },
+      {
+        "type": "box",
+        "at": [0.0, 0.4, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [9.0, 0.8, 1.0]
+      },
+      {
+        "type": "box",
+        "at": [0.0, 0.4, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [1.0, 0.8, 9.0]
+      },
+      {
+        "type": "cylinder",
+        "at": [0.0, 1.05, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [3.4, 0.5, 3.4]
+      },
+      {
+        "type": "cylinder",
+        "at": [0.0, 1.38, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [3.1, 0.22, 3.1]
+      },
+      {
+        "type": "box",
+        "at": [1.9, 1.0, -0.4],
+        "turn": [25.0, 0.0, 0.0],
+        "size": [0.3, 0.3, 1.3]
+      },
+      {
+        "type": "cylinder",
+        "at": [0.0, 4.55, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [3.4, 0.7, 3.4]
+      },
+      {
+        "type": "cylinder",
+        "at": [0.0, 4.85, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [3.48, 0.16, 3.48]
+      },
+      {
+        "type": "cylinder",
+        "at": [0.0, 4.5, 0.0],
+        "turn": [12.0, 0.0, 90.0],
+        "size": [0.35, 9.5, 0.35]
+      },
+      {
+        "type": "cylinder",
+        "at": [0.0, 4.6, 0.0],
+        "turn": [102.0, 0.0, 90.0],
+        "size": [0.35, 9.5, 0.35]
+      }
+    ]
+  }
+}

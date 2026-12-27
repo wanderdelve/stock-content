@@ -1,0 +1,161 @@
+{
+  "palette": [
+    {
+      "color": "#b49a68",
+      "param": true,
+      "name": "weathered wood"
+    },
+    {
+      "color": "#b07a30",
+      "param": true,
+      "name": "bronze"
+    },
+    {
+      "color": "#9a3e26",
+      "param": true,
+      "name": "roof red"
+    },
+    {
+      "color": "#6b4220",
+      "param": false
+    },
+    {
+      "color": "#4a4648",
+      "param": false
+    },
+    {
+      "color": "#c8a860",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [5.0, 7.919, 2.8],
+      "at": [0.0, 3.9, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAfsfdgAAefsf0gAAefsgMgAAefsgkgAAe", "AAgUfdgAAegUf0gAAegUgMgAAegUgkgAAe", "AAfngjgAAegZgjgAAe", "AAfsfdfyAjfsfdgOAj", "AAgUfdfyAjgUfdgOAj"],
+      "sides": 4,
+      "aspect": 1.0
+    },
+    {
+      "type": "cylinder",
+      "size": [1.9, 1.8, 1.9],
+      "at": [0.0, 6.0, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "taper": 0.6
+    },
+    {
+      "type": "tubes",
+      "size": [2.256, 0.26, 2.26],
+      "at": [0.0, 5.2, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAgKgAgAAMgJgAgEAMgHgAgHAMgEgAgJAMgAgAgKAMf8gAgJAMf5gAgHAMf3gAgEAMf2gAgAAMf3gAf8AMf5gAf5AMf8gAf3AMgAgAf2AMgEgAf3AMgHgAf5AMgJgAf8AMgKgAgAAM"],
+      "sides": 8
+    },
+    {
+      "type": "box",
+      "size": [0.7, 0.5, 1.0],
+      "at": [0.0, 7.0, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "sphere",
+      "size": [0.4, 0.4, 0.4],
+      "at": [0.0, 5.0, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "tubes",
+      "size": [0.23, 2.313, 0.329],
+      "at": [0.1, 3.7, 0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 5,
+      "tubes": ["AAf_gLf_AGgAf0gBAG"],
+      "sides": 8
+    },
+    {
+      "type": "sphere",
+      "size": [0.22, 0.3, 0.22],
+      "at": [0.1, 2.4, 0.2],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 5
+    },
+    {
+      "type": "box",
+      "size": [5.6, 0.25, 1.9],
+      "at": [0.0, 8.25, -0.75],
+      "turn": [0.0, -32.0, 0.0],
+      "color": 2,
+      "tile": {
+        "image": "bishngl0",
+        "every": 1.5,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "box",
+      "size": [5.6, 0.25, 1.9],
+      "at": [0.0, 8.25, 0.75],
+      "turn": [0.0, 32.0, 0.0],
+      "color": 2,
+      "tile": {
+        "image": "bishngl0",
+        "every": 1.5,
+        "jitter": 0.12
+      }
+    }
+  ],
+  "blocksSight": false,
+  "footprint": {
+    "rect": [5.85, 3.79]
+  },
+  "height": 8.86,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "at": [0.0, 6.0, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [1.9, 1.8, 1.9],
+        "taper": 0.6
+      },
+      {
+        "type": "box",
+        "at": [0.0, 7.0, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.7, 0.5, 1.0]
+      },
+      {
+        "type": "sphere",
+        "at": [0.0, 5.0, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.4, 0.4, 0.4]
+      },
+      {
+        "type": "sphere",
+        "at": [0.1, 2.4, 0.2],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.22, 0.3, 0.22]
+      },
+      {
+        "type": "box",
+        "at": [0.0, 8.25, -0.75],
+        "turn": [0.0, -32.0, 0.0],
+        "size": [5.6, 0.25, 1.9]
+      },
+      {
+        "type": "box",
+        "at": [0.0, 8.25, 0.75],
+        "turn": [0.0, 32.0, 0.0],
+        "size": [5.6, 0.25, 1.9]
+      }
+    ],
+    "blocksSight": false
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "palette": [
+    {
+      "color": "#d88a36",
+      "param": true,
+      "name": "light wood"
+    },
+    {
+      "color": "#7c8794",
+      "param": true,
+      "name": "stone"
+    },
+    {
+      "color": "#dcd8cc",
+      "param": true,
+      "name": "silk"
+    },
+    {
+      "color": "#4a4648",
+      "param": false
+    },
+    {
+      "color": "#9aa8b0",
+      "param": false
+    },
+    {
+      "color": "#b8963c",
+      "param": false
+    },
+    {
+      "color": "#b8742f",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [0.14, 0.2, 0.14],
+      "at": [6.597, -9.468, -2.136],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.534, 0.374, 0.463],
+      "at": [0.6, 0.142, -2.2],
+      "turn": [227.916, 14.565, 9.017],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.14, 0.2, 0.14],
+      "at": [6.496, -12.812, 0.578],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.539, 0.377, 0.477],
+      "at": [0.6, 0.143, 0.2],
+      "turn": [196.572, -9.189, 5.032],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.24, 0.9, 0.16],
+      "at": [6.496, -10.212, 0.578],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "wedge",
+      "size": [0.3, 0.3, 0.1],
+      "at": [6.496, -10.762, 0.578],
+      "turn": [0.0, 0.0, 180.0],
+      "color": 4
+    },
+    {
+      "type": "sphere",
+      "size": [0.14, 0.2, 0.14],
+      "at": [6.552, -15.167, 2.595],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.459, 0.321, 0.447],
+      "at": [0.6, 0.122, 2.4],
+      "turn": [323.232, -5.782, 11.65],
+      "color": 1
+    },
+    {
+      "type": "tubes",
+      "size": [6.23, 1.538, 4.941],
+      "at": [3.4, 0.8, 0.2],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAfhf5foAJf8f-foAHgfgGfpAE", "AAfhf5gAAJf8f-gCAHgegFgEAE", "AAfhf5gWAJf8f-gXAHgfgHgYAE"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [0.308, 16.601, 4.808],
+      "at": [6.5, -6.8, 0.2],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "tubes": ["AAgAhSfpAFgBfmfpAF", "AAf_hRgEAFgAfFgEAF", "AAgAhTgYAFgBetgYAF"],
+      "sides": 8
+    },
+    {
+      "type": "cylinder",
+      "size": [1.0, 0.9, 1.0],
+      "at": [1.0, 0.45, 1.3],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 5,
+      "taper": 0.85,
+      "tile": {
+        "image": "biburlp0",
+        "every": 0.4,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "box",
+      "size": [1.0, 0.12, 0.9],
+      "at": [1.0, 0.95, 1.3],
+      "turn": [0.0, 0.0, 8.0],
+      "color": 6
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 1.57,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

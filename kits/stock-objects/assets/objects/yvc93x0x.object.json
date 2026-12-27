@@ -1,0 +1,215 @@
+{
+  "palette": [
+    {
+      "color": "#b49a68",
+      "param": true,
+      "name": "weathered wood"
+    },
+    {
+      "color": "#4a4648",
+      "param": true,
+      "name": "iron"
+    },
+    {
+      "color": "#7c8794",
+      "param": true,
+      "name": "stone"
+    },
+    {
+      "color": "#f0d890",
+      "param": false
+    },
+    {
+      "color": "#ffc23a",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [3.109, 8.724, 1.118],
+      "at": [1.0, 5.2, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAf2fUgAAkf2fwgAAkf2gNgBAkf3grgAAk", "AAf2glgAASgQglgAAS", "AAf2gVgAAMgGgkgAAM"],
+      "sides": 4,
+      "aspect": 1.0
+    },
+    {
+      "type": "box",
+      "size": [1.6, 0.8, 1.6],
+      "at": [0.0, 0.4, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "tile": {
+        "image": "biblock0",
+        "every": 2.0,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "pyramid",
+      "size": [0.8, 0.4, 0.8],
+      "at": [0.05, 9.7, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.1, 0.4, 0.1],
+      "at": [2.2, 8.65, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "cone",
+      "size": [1.0, 0.45, 1.0],
+      "at": [2.2, 8.15, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.2, 0.2, 0.2],
+      "at": [2.2, 8.45, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [0.55, 0.75, 0.55],
+      "at": [2.2, 7.5, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3,
+      "glow": 0.85
+    },
+    {
+      "type": "box",
+      "size": [0.7, 0.12, 0.7],
+      "at": [2.2, 7.08, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 0.9, 0.1],
+      "at": [2.0, 7.5, -0.2],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 0.9, 0.1],
+      "at": [2.4, 7.5, -0.2],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 0.9, 0.1],
+      "at": [2.0, 7.5, 0.2],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 0.9, 0.1],
+      "at": [2.4, 7.5, 0.2],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "flowingSurface",
+      "size": [0.18, 0.4, 0.18],
+      "at": [2.2, 7.4, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4,
+      "surface": "flame",
+      "dissolve": {
+        "end": 0.55,
+        "edges": 0.7
+      },
+      "sway": {
+        "reach": 0.03
+      },
+      "speed": 1.9500000000000002,
+      "tubes": ["AAgAf-gAAJgAgAgAAHgAgCgAAC"]
+    }
+  ],
+  "blocksSight": false,
+  "footprint": {
+    "rect": [1.6, 1.6]
+  },
+  "height": 9.9,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "at": [0.0, 0.4, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [1.6, 0.8, 1.6]
+      },
+      {
+        "type": "pyramid",
+        "at": [0.05, 9.7, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.8, 0.4, 0.8]
+      },
+      {
+        "type": "box",
+        "at": [2.2, 8.65, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.1, 0.4, 0.1]
+      },
+      {
+        "type": "cone",
+        "at": [2.2, 8.15, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [1.0, 0.45, 1.0]
+      },
+      {
+        "type": "cylinder",
+        "at": [2.2, 8.45, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.2, 0.2, 0.2]
+      },
+      {
+        "type": "box",
+        "at": [2.2, 7.5, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.55, 0.75, 0.55]
+      },
+      {
+        "type": "box",
+        "at": [2.2, 7.08, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.7, 0.12, 0.7]
+      },
+      {
+        "type": "cylinder",
+        "at": [2.0, 7.5, -0.2],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.1, 0.9, 0.1]
+      },
+      {
+        "type": "cylinder",
+        "at": [2.4, 7.5, -0.2],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.1, 0.9, 0.1]
+      },
+      {
+        "type": "cylinder",
+        "at": [2.0, 7.5, 0.2],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.1, 0.9, 0.1]
+      },
+      {
+        "type": "cylinder",
+        "at": [2.4, 7.5, 0.2],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.1, 0.9, 0.1]
+      }
+    ],
+    "blocksSight": false
+  }
+}

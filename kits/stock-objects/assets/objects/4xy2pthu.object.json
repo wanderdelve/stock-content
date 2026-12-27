@@ -1,0 +1,62 @@
+{
+  "palette": [
+    {
+      "color": "#d88a36",
+      "param": true,
+      "name": "light wood"
+    },
+    {
+      "color": "#aaa49c",
+      "param": true,
+      "name": "worn iron"
+    },
+    {
+      "color": "#ddd6ae",
+      "param": true,
+      "name": "cloth"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [2.316, 0.888, 1.857],
+      "at": [-0.1, 0.3, -0.2],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAgDf-gJAFgBf-f8AF", "AAgDf8f8AFgKgEf3AF", "AAgBf-f7AFf0f-f_AF", "AAgAf-gIAFgCf-f8AF", "AAgBf8gCAFgFf-gCAF", "AAgHf-gEAFgLf-gEAF"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [0.526, 0.198, 1.734],
+      "at": [0.0, 0.1, 0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAgCgAgGAHgCgAgIAC", "AAgAgAf4AHgCgAf3AC", "AAf_gAgFAHf-gAgIAC"],
+      "sides": 4
+    },
+    {
+      "type": "tubes",
+      "size": [2.388, 1.044, 1.479],
+      "at": [-0.1, 0.4, -0.5],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "tubes": ["AAgBf9gCAGgBf9f_AF", "AAgIgCf7AGgKgEf6AF", "AAf3f9gBAGf0f9gCAF", "AAgCf9gCAGgCf9f_AF", "AAgHgCgFAGgJgEgFAF"],
+      "sides": 4,
+      "aspect": 2.5
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "lowBlocking": true,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 0.92,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "palette": [
+    {
+      "color": "#9a4a1e",
+      "param": true,
+      "name": "red wood"
+    },
+    {
+      "color": "#aaa49c",
+      "param": true,
+      "name": "worn iron"
+    },
+    {
+      "color": "#d88a36",
+      "param": true,
+      "name": "light wood"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [4.643, 0.524, 3.373],
+      "at": [-0.2, 0.1, -0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAfxgAf0AGf4gBf_AGf_gAgLAG", "AAgHgAgAAGf6gBgEAGftgAgJAG", "AAf-gAgCAGgKgBf8AGgWgAf2AG", "AAgDgAfwAGgJgBf8AGgOgAgIAG", "AAfpgAf7AGf3gBf-AGgEgAgBAG", "AAgCgAgQAGf9gBgDAGf4gAf3AG"],
+      "sides": 4,
+      "aspect": 2.5
+    },
+    {
+      "type": "tubes",
+      "size": [2.334, 0.439, 1.939],
+      "at": [0.3, 0.1, -0.2],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAgKgAgAAGgJgAgEAGgFgBgHAGgAgBgIAGf7gBgHAGf3gAgEAGf2gAgAAGf3gAf8AGf7gAf5AGgAgAf4AGgFgAf5AGgJgAf8AGgKgAgAAG"],
+      "sides": 4,
+      "aspect": 2.0
+    },
+    {
+      "type": "box",
+      "size": [1.49, 0.1, 0.4],
+      "at": [0.13, 0.05, 0.036],
+      "turn": [70.118, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "box",
+      "size": [1.757, 0.1, 0.4],
+      "at": [-0.354, 0.07, 0.01],
+      "turn": [3.725, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "box",
+      "size": [1.839, 0.1, 0.4],
+      "at": [0.014, 0.09, 0.027],
+      "turn": [97.716, 0.0, 0.0],
+      "color": 2
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "lowBlocking": true,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 0.36,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

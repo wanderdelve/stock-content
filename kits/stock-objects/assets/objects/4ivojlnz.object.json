@@ -1,0 +1,101 @@
+{
+  "palette": [
+    {
+      "color": "#aaa49c",
+      "param": true,
+      "name": "worn iron"
+    },
+    {
+      "color": "#5a4438",
+      "param": true,
+      "name": "rusty iron"
+    },
+    {
+      "color": "#2a2a36",
+      "param": true,
+      "name": "stitching"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [2.26, 0.108, 1.671],
+      "at": [0.1, 0.1, -0.5],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAgCgAgFAFgCgAgGAFgBgAgHAFgAgAgIAFf_gAgIAFf-gAgIAFf9gAgHAFf8gAgGAFf8gAgFAFf8gAgEAFf9gAgDAFf-gAgCAFf_gAgCAFgAgAgCAFgBgAgDAFgCgAgEAFgCgAgFAF", "AAf7gAgEAFf1gAgAAF", "AAf8gAgDAFf8gAgEAFf7gAgEAFf7gAgEAFf6gAgFAFf6gAgEAFf6gAgEAFf5gAgEAFf5gAgDAFf5gAgDAFf6gAgDAFf6gAgCAFf6gAgCAFf7gAgCAFf7gAgDAFf8gAgDAFf8gAgDAF", "AAf9gAgCAFf6gAf6AF", "AAf-gAgBAFf-gAgBAFf9gAgCAFf9gAgCAFf9gAgCAFf8gAgCAFf8gAgCAFf7gAgBAFf7gAgBAFf7gAgAAFf8gAgAAFf8gAgAAFf9gAgAAFf9gAgAAFf9gAgAAFf-gAgAAFf-gAgBAF", "AAgAgAgBAFgDgAf4AF", "AAgBgAgAAFgBgAgBAFgBgAgBAFgAgAgBAFgAgAgBAFf_gAgBAFf_gAgBAFf_gAgBAFf_gAgAAFf_gAgAAFf_gAf_AFf_gAf_AFgAgAf_AFgAgAf_AFgBgAf_AFgBgAgAAFgBgAgAAF", "AAgCgAgDAFgLgAf9AF", "AAgEgAgCAFgEgAgCAFgEgAgDAFgDgAgDAFgDgAgDAFgCgAgDAFgCgAgDAFgCgAgCAFgBgAgCAFgCgAgBAFgCgAgBAFgCgAgBAFgDgAgBAFgDgAgBAFgEgAgBAFgEgAgBAFgEgAgCAF"],
+      "sides": 8
+    },
+    {
+      "type": "box",
+      "size": [0.14, 0.1, 0.18],
+      "at": [-0.971, 0.05, -0.516],
+      "turn": [-208.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.14, 0.1, 0.18],
+      "at": [-0.457, 0.05, -1.131],
+      "turn": [-248.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.14, 0.1, 0.18],
+      "at": [0.414, 0.05, -1.274],
+      "turn": [-288.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.14, 0.1, 0.18],
+      "at": [1.238, 0.05, -0.774],
+      "turn": [-328.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.6, 0.26, 0.5],
+      "at": [1.2, 0.13, 0.8],
+      "turn": [25.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [0.64, 0.1, 0.54],
+      "at": [1.2, 0.26, 0.8],
+      "turn": [25.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "tubes",
+      "size": [0.492, 0.108, 0.654],
+      "at": [1.2, 0.3, 1.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAf-gAf9AFf-gAgBAFgAgAgDAFgCgAgBAF"],
+      "sides": 8
+    },
+    {
+      "type": "box",
+      "size": [0.12, 0.1, 0.1],
+      "at": [1.3, 0.27, 0.65],
+      "turn": [25.0, 0.0, 0.0],
+      "color": 2
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "lowBlocking": true,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 0.35,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

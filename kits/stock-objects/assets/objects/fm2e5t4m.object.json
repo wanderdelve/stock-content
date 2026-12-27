@@ -1,0 +1,178 @@
+{
+  "palette": [
+    {
+      "color": "#b49a68",
+      "param": true,
+      "name": "weathered wood"
+    },
+    {
+      "color": "#5a4438",
+      "param": true,
+      "name": "rusty iron"
+    },
+    {
+      "color": "#aaa49c",
+      "param": true,
+      "name": "worn iron"
+    },
+    {
+      "color": "#8e98a2",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [1.8, 0.6, 1.8],
+      "at": [0.0, 0.3, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3,
+      "repeat": "each"
+    },
+    {
+      "type": "box",
+      "size": [1.2, 3.8, 1.2],
+      "at": [0.0, 2.5, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tile": {
+        "image": "bigrain0",
+        "every": 1.5,
+        "jitter": 0.12
+      },
+      "repeat": "each"
+    },
+    {
+      "type": "pyramid",
+      "size": [1.3, 0.6, 1.3],
+      "at": [0.0, 4.7, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "repeat": "each"
+    },
+    {
+      "type": "box",
+      "size": [1.36, 0.4, 1.36],
+      "at": [0.0, 3.6, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "repeat": "each"
+    },
+    {
+      "type": "box",
+      "size": [1.8, 0.6, 1.8],
+      "at": [10.0, 0.3, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3,
+      "repeat": "end"
+    },
+    {
+      "type": "box",
+      "size": [1.2, 3.8, 1.2],
+      "at": [10.0, 2.5, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tile": {
+        "image": "bigrain0",
+        "every": 1.5,
+        "jitter": 0.12
+      },
+      "repeat": "end"
+    },
+    {
+      "type": "pyramid",
+      "size": [1.3, 0.6, 1.3],
+      "at": [10.0, 4.7, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "repeat": "end"
+    },
+    {
+      "type": "box",
+      "size": [1.36, 0.4, 1.36],
+      "at": [10.0, 3.6, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "repeat": "end"
+    },
+    {
+      "type": "tubes",
+      "size": [9.003, 2.697, 1.103],
+      "at": [5.0, 2.5, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAffgDgAAOfegDf-AOfcgFf9AOfagHf8AOfXgJf9AOfVgKf-AOfVgLgAAOfVgKgCAOfXgJgDAOfagHgEAOfcgFgDAOfegDgCAOffgDgAAO", "AAfof9gAAOfof_gAAOfngCgAAOfkgEgAAOfhgFgAAOffgFgAAOfdgEgAAOfcgCgAAOfegAgAAOfgf-gAAOfjf8gAAOfmf8gAAOfof9gAAO", "AAfxf6gAAOfwf6f-AOfuf7f9AOfrf8f8AOfof-f9AOfmf_f-AOflf_gAAOfmf_gCAOfof-gDAOfrf8gEAOfuf7gDAOfwf6gCAOfxf6gAAO", "AAf6f4gAAOf5f6gAAOf3f8gAAOf0f9gAAOfxf9gAAOfuf9gAAOftf7gAAOftf5gAAOfvf3gAAOfyf1gAAOf2f1gAAOf4f2gAAOf6f4gAAO", "AAgCf3gAAOgBf3f-AOf_f3f9AOf8f4f8AOf5f4f9AOf2f4f-AOf1f4gAAOf2f4gCAOf5f4gDAOf8f4gEAOf_f3gDAOgBf3gCAOgCf3gAAO", "AAgLf4gAAOgKf6gAAOgHf7gAAOgEf8gAAOgBf7gAAOf-f5gAAOf-f3gAAOf_f1gAAOgBf0gAAOgFf0gAAOgIf1gAAOgKf2gAAOgLf4gAAO", "AAgTf7gAAOgSf7f-AOgQf6f9AOgNf5f8AOgKf4f9AOgHf4f-AOgGf4gAAOgHf4gCAOgKf4gDAOgNf5gEAOgQf6gDAOgSf7gCAOgTf7gAAO", "AAgbf_gAAOgagAgAAOgXgBgAAOgUgAgAAOgRf-gAAOgPf8gAAOgPf6gAAOgRf4gAAOgUf4gAAOgXf5gAAOgaf6gAAOgbf9gAAOgbf_gAAO", "AAgjgEgAAOgjgEf-AOghgDf9AOgegBf8AOgbf_f9AOgZf-f-AOgYf9gAAOgZf-gCAOgbf_gDAOgegBgEAOghgDgDAOgjgEgCAOgjgEgAAO", "AAgrgLgAAOgpgMgAAOgngMgAAOgkgKgAAOgigHgAAOghgFgAAOghgDgAAOgjgCgAAOgmgCgAAOgpgEgAAOgrgGgAAOgsgJgAAOgrgLgAAO"],
+      "sides": 8,
+      "repeat": "each"
+    }
+  ],
+  "step": [10.0, 0.0, 0.0],
+  "blocksSight": false,
+  "lowBlocking": true,
+  "footprint": {
+    "rect": [21.8, 1.8]
+  },
+  "height": 5.0,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "at": [0.0, 0.3, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [1.8, 0.6, 1.8],
+        "repeat": "each"
+      },
+      {
+        "type": "box",
+        "at": [0.0, 2.5, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [1.2, 3.8, 1.2],
+        "repeat": "each"
+      },
+      {
+        "type": "pyramid",
+        "at": [0.0, 4.7, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [1.3, 0.6, 1.3],
+        "repeat": "each"
+      },
+      {
+        "type": "box",
+        "at": [0.0, 3.6, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [1.36, 0.4, 1.36],
+        "repeat": "each"
+      },
+      {
+        "type": "box",
+        "at": [10.0, 0.3, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [1.8, 0.6, 1.8],
+        "repeat": "end"
+      },
+      {
+        "type": "box",
+        "at": [10.0, 2.5, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [1.2, 3.8, 1.2],
+        "repeat": "end"
+      },
+      {
+        "type": "pyramid",
+        "at": [10.0, 4.7, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [1.3, 0.6, 1.3],
+        "repeat": "end"
+      },
+      {
+        "type": "box",
+        "at": [10.0, 3.6, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [1.36, 0.4, 1.36],
+        "repeat": "end"
+      }
+    ],
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

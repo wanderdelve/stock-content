@@ -1,0 +1,67 @@
+{
+  "palette": [
+    {
+      "color": "#b49a68",
+      "param": true,
+      "name": "weathered wood"
+    },
+    {
+      "color": "#c9ad78",
+      "param": true,
+      "name": "pale wood"
+    },
+    {
+      "color": "#4a4648",
+      "param": true,
+      "name": "iron"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [5.2, 0.3, 0.9],
+      "at": [0.0, 0.15, 0.0],
+      "turn": [8.0, 0.0, 0.0],
+      "color": 0,
+      "tile": {
+        "image": "bigrain0",
+        "every": 1.5,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "box",
+      "size": [4.6, 0.3, 0.8],
+      "at": [0.4, 0.42, 0.2],
+      "turn": [-38.0, 0.0, 3.0],
+      "color": 1,
+      "tile": {
+        "image": "bigrain0",
+        "every": 1.5,
+        "jitter": 0.12
+      }
+    }
+  ],
+  "lowBlocking": true,
+  "footprint": {
+    "rect": [5.27, 3.87]
+  },
+  "height": 0.69,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "at": [0.0, 0.15, 0.0],
+        "turn": [8.0, 0.0, 0.0],
+        "size": [5.2, 0.3, 0.9]
+      },
+      {
+        "type": "box",
+        "at": [0.4, 0.42, 0.2],
+        "turn": [-38.0, 0.0, 3.0],
+        "size": [4.6, 0.3, 0.8]
+      }
+    ],
+    "lowBlocking": true
+  }
+}

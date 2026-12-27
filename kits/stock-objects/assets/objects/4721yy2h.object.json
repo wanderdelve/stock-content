@@ -1,0 +1,38 @@
+{
+  "palette": [
+    {
+      "color": "#c8a860",
+      "param": true,
+      "name": "rope"
+    },
+    {
+      "color": "#aaa49c",
+      "param": true,
+      "name": "worn iron"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [1.711, 0.516, 1.808],
+      "at": [0.0, 0.2, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAgAf_f3AKgAf_f4AKgDf_f5AKgGf_f7AKgIf_f-AKgIf_gBAKgGf_gFAKgEf_gHAKgAf_gIAKf9gAgHAKf6gAgFAKf5gAgCAKf5gAf_AKf6gAf8AKf8gAf5AKgAgAf5AKgDgAf5AKgGgAf7AKgHgAf-AKgHgAgBAKgGgAgEAKgDgAgGAKgAgAgHAKf9gBgHAKf7gBgFAKf5gBgCAKf5gBf_AKf6gBf8AKf9gBf6AKgAgBf5AKgDgBf6AKgFgBf7AKgHgBf-AKgHgBgBAKgFgBgEAKgDgBgGAKgAgBgHAKf9gCgGAKf7gCgEAKf6gCgCAKf6gCf_AKf7gCf8AKf9gCf6AKgAgCf6AK"],
+      "sides": 8
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "lowBlocking": true,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 0.46,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

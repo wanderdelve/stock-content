@@ -1,0 +1,121 @@
+{
+  "palette": [
+    {
+      "color": "#b8963c",
+      "param": true,
+      "name": "straw"
+    },
+    {
+      "color": "#c8a860",
+      "param": true,
+      "name": "rope"
+    },
+    {
+      "color": "#b49a68",
+      "param": true,
+      "name": "weathered wood"
+    },
+    {
+      "color": "#6b4220",
+      "param": false
+    },
+    {
+      "color": "#d88a36",
+      "param": false
+    },
+    {
+      "color": "#b8742f",
+      "param": false
+    },
+    {
+      "color": "#aaa49c",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [2.2, 1.8, 2.2],
+      "at": [0.0, -6.0, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "taper": 1.18,
+      "tile": {
+        "image": "biburlp0",
+        "every": 0.5,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "box",
+      "size": [1.0, 0.8, 4.0],
+      "at": [0.0, -0.4, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "tile": {
+        "image": "bigrain0",
+        "every": 1.5,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "box",
+      "size": [0.5, 0.9, 0.4],
+      "at": [0.0, -1.3, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "cylinder",
+      "size": [0.6, 0.45, 0.6],
+      "at": [0.0, -1.4, 0.0],
+      "turn": [0.0, 90.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "tubes",
+      "size": [1.504, 6.203, 1.504],
+      "at": [0.0, -4.7, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAgBgfgAAHgBgSgAAH", "AAf-gfgAAHf9fhgBAH", "AAgBgSgAAFgHf8gHAF", "AAgBgSgAAFf5f8gHAF", "AAgBgSgAAFf5f8f5AF", "AAgBgSgAAFgHf8f5AF"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [2.814, 0.216, 2.816],
+      "at": [0.0, -5.1, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 5,
+      "tubes": ["AAgNgAgAAKgMgAgFAKgJgAgJAKgFgAgMAKgAgAgNAKf7gAgMAKf3gAgJAKf0gAgFAKfzgAgAAKf0gAf7AKf3gAf3AKf7gAf0AKgAgAfzAKgFgAf0AKgJgAf3AKgMgAf7AKgNgAgAAK"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [0.549, 2.449, 0.39],
+      "at": [0.1, -1.9, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 6,
+      "tubes": ["AAf_gLgAASf_gLgAAS", "AAgCf2gAAFgCf3gAAFgBf3gAAFgBf3gAAFgAf3gAAFgAf3gAAFgAf3gAAFf_f3gAAFf_f2gAAFf_f1gAAFgAf1gAAFgAf1gAAFgAf1gAAFgBf1gAAFgBf1gAAFgCf1gAAFgCf2gAAF"],
+      "sides": 8
+    },
+    {
+      "type": "sphere",
+      "size": [0.3, 0.3, 0.3],
+      "at": [-0.3, -7.9, 0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 0.0,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

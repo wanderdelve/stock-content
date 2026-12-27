@@ -1,0 +1,104 @@
+{
+  "palette": [
+    {
+      "color": "#4a4648",
+      "param": true,
+      "name": "iron"
+    },
+    {
+      "color": "#aaa49c",
+      "param": true,
+      "name": "worn iron"
+    },
+    {
+      "color": "#f0d890",
+      "param": false
+    },
+    {
+      "color": "#ffc23a",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [0.708, 3.738, 0.708],
+      "at": [0.0, -1.8, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAgAgSgAAFgBgRgAAFgBgQgAAFgBgOgAAFgBgNgAAFgAgNgAAFf_gNgAAFf_gOgAAFf_gQgAAFf_gRgAAFgAgSgAAF", "AAgAgOgAAFgAgNgBAFgAgMgBAFgAgKgBAFgAgJgBAFgAgIgAAFgAgJf_AFgAgKf_AFgAgMf_AFgAgNf_AFgAgOgAAF", "AAgAgJgAAFgBgJgAAFgBgHgAAFgBgGgAAFgBgEgAAFgAgEgAAFf_gEgAAFf_gGgAAFf_gHgAAFf_gJgAAFgAgJgAAF", "AAgAgFgAAFgAgEgBAFgAgDgBAFgAgBgBAFgAgAgBAFgAf_gAAFgAgAf_AFgAgBf_AFgAgDf_AFgAgEf_AFgAgFgAAF", "AAgDftgDAFgDf3gDAF", "AAf9ftgDAFf9f3gDAF", "AAf9ftf9AFf9f3f9AF", "AAgDftf9AFgDf3f9AF"],
+      "sides": 8
+    },
+    {
+      "type": "cylinder",
+      "size": [0.8, 1.0, 0.8],
+      "at": [0.0, -3.2, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "glow": 0.85
+    },
+    {
+      "type": "cone",
+      "size": [1.05, 0.55, 1.05],
+      "at": [0.0, -2.4, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [1.0, 0.15, 1.0],
+      "at": [0.0, -3.75, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [1.02, 0.12, 1.02],
+      "at": [0.0, -2.7, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.3, 0.2, 0.3],
+      "at": [0.0, -2.05, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "flowingSurface",
+      "size": [0.2, 0.4, 0.2],
+      "at": [0.0, -3.3, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3,
+      "surface": "flame",
+      "dissolve": {
+        "end": 0.55,
+        "edges": 0.7
+      },
+      "sway": {
+        "reach": 0.03
+      },
+      "speed": 2.0,
+      "tubes": ["AAgAf-gAAKgAgAgAAIgAgCgAAC"]
+    }
+  ],
+  "light": {
+    "color": "#ffcf7a",
+    "motion": "flicker",
+    "radius": 26.0,
+    "strength": 1.0,
+    "at": [0.0, -3.3000000000000003, 0.0]
+  },
+  "walkThrough": true,
+  "blocksSight": false,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 0.07,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

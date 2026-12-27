@@ -1,0 +1,84 @@
+{
+  "palette": [
+    {
+      "color": "#7a5430",
+      "param": true,
+      "name": "bark"
+    },
+    {
+      "color": "#8a5530",
+      "param": true,
+      "name": "leather"
+    },
+    {
+      "color": "#aaa49c",
+      "param": true,
+      "name": "worn iron"
+    },
+    {
+      "color": "#c9ad78",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [6.059, 1.188, 1.19],
+      "at": [-0.6, 0.6, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAfif9gAAagBf-gBAkgegAgAA3"],
+      "sides": 8,
+      "tile": {
+        "image": "bigrain0",
+        "every": 1.5,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "dodecahedron",
+      "size": [1.7, 1.4, 1.5],
+      "at": [3.0, 0.7, 0.0],
+      "turn": [20.0, 10.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "tubes",
+      "size": [1.73, 0.73, 0.73],
+      "at": [-2.6, 0.3, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAf4gAgDAGf4gCgCAGf5gDgAAGf5gCf-AGf6gAf9AGf6f-f-AGf6f9gAAGf7f-gCAGf7gAgDAGf8gCgCAGf8gDgAAGf8gCf-AGf9gAf9AGf9f-f-AGf-f9gAAGf-f-gCAGf-gAgDAGf_gCgCAGf_gDgAAGgAgCf-AGgAgAf9AGgAf-f-AGgBf9gAAGgBf-gCAGgCgAgDAGgCgCgCAGgCgDgAAGgDgCf-AGgDgAf9AGgEf-f-AGgEf9gAAGgEf-gCAGgFgAgDAGgFgCgCAGgGgDgAAGgGgCf-AGgGgAf9AGgHf-f-AGgHf9gAAGgIf-gCAGgIgAgDAG"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [0.554, 2.218, 2.119],
+      "at": [3.0, 0.7, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "tubes": ["AAgAgAgGAIf_gAgLAC", "AAf_gFgEAIf9gJgHAC", "AAf_gGf_AIf_gLf9AC", "AAf-gCf7AIgAgEf2AC", "AAgBf9f7AIgCf7f2AC", "AAf_f6f_AIf-f1f-AC", "AAgBf8gEAIgCf4gHAC"],
+      "sides": 4
+    },
+    {
+      "type": "cylinder",
+      "size": [0.5, 0.12, 0.5],
+      "at": [-3.66, 0.28, 0.0],
+      "turn": [0.0, 0.0, 90.0],
+      "color": 3
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "lowBlocking": true,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 1.81,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

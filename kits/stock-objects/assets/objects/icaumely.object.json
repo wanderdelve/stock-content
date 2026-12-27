@@ -1,0 +1,138 @@
+{
+  "palette": [
+    {
+      "color": "#8a5530",
+      "param": true,
+      "name": "leather"
+    },
+    {
+      "color": "#7a2e52",
+      "param": true,
+      "name": "plum"
+    },
+    {
+      "color": "#aaa49c",
+      "param": true,
+      "name": "worn iron"
+    },
+    {
+      "color": "#c8a860",
+      "param": false
+    },
+    {
+      "color": "#d8a830",
+      "param": false
+    },
+    {
+      "color": "#c4c8cc",
+      "param": false
+    },
+    {
+      "color": "#6b4220",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "sphere",
+      "size": [0.7, 0.4, 0.6],
+      "at": [0.0, 0.2, 0.0],
+      "turn": [20.0, 0.0, 10.0],
+      "color": 0
+    },
+    {
+      "type": "tubes",
+      "size": [0.408, 0.408, 0.108],
+      "at": [0.3, 0.3, 0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3,
+      "tubes": ["AAgBgAgAAFgBgBgAAFgBgBgAAFgBgCgAAFgAgCgAAFf_gCgAAFf_gBgAAFf_gBgAAFf-gAgAAFf_gAgAAFf_f_gAAFf_f_gAAFgAf_gAAFgBf_gAAFgBf_gAAFgBgAgAAFgBgAgAAF"],
+      "sides": 8
+    },
+    {
+      "type": "cylinder",
+      "size": [0.24, 0.1, 0.24],
+      "at": [0.55, 0.06, 0.2],
+      "turn": [0.0, -10.0, -6.0],
+      "color": 4
+    },
+    {
+      "type": "cylinder",
+      "size": [0.24, 0.1, 0.24],
+      "at": [0.8, 0.06, -0.1],
+      "turn": [0.0, 7.0, 4.2],
+      "color": 4
+    },
+    {
+      "type": "cylinder",
+      "size": [0.24, 0.1, 0.24],
+      "at": [0.7, 0.06, 0.45],
+      "turn": [0.0, 4.0, 2.4],
+      "color": 5
+    },
+    {
+      "type": "cylinder",
+      "size": [0.24, 0.1, 0.24],
+      "at": [1.1, 0.06, 0.25],
+      "turn": [0.0, 1.0, 0.6],
+      "color": 4
+    },
+    {
+      "type": "box",
+      "size": [0.55, 0.14, 0.45],
+      "at": [-1.1, 0.07, 0.6],
+      "turn": [60.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "tubes",
+      "size": [0.503, 0.108, 0.534],
+      "at": [-0.9, 0.1, 0.3],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAf-gAgAAFf_gAf9AF", "AAf_gAgBAFgAgAf-AF", "AAgAgAgBAFgBgAf_AF", "AAgBgAgCAFgCgAf_AF"],
+      "sides": 8
+    },
+    {
+      "type": "box",
+      "size": [0.95, 0.12, 0.38],
+      "at": [0.2, 0.26, -1.0],
+      "turn": [-70.0, 0.0, 80.0],
+      "color": 6
+    },
+    {
+      "type": "box",
+      "size": [0.6, 0.38, 0.36],
+      "at": [0.149, 0.5, -1.141],
+      "turn": [-70.0, 0.0, 80.0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.42, 0.28, 0.36],
+      "at": [0.296, 0.4, -0.737],
+      "turn": [-70.0, 0.0, 80.0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.12, 0.12, 0.38],
+      "at": [0.217, 0.55, -0.953],
+      "turn": [-70.0, 0.0, 80.0],
+      "color": 2
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "lowBlocking": true,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 0.83,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

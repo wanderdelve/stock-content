@@ -1,0 +1,99 @@
+{
+  "palette": [
+    {
+      "color": "#8a5530",
+      "param": true,
+      "name": "leather"
+    },
+    {
+      "color": "#7a2e52",
+      "param": true,
+      "name": "plum"
+    },
+    {
+      "color": "#aaa49c",
+      "param": true,
+      "name": "worn iron"
+    },
+    {
+      "color": "#6b4220",
+      "param": false
+    },
+    {
+      "color": "#e8e4dc",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [0.95, 0.12, 0.38],
+      "at": [-0.8, 0.06, 0.3],
+      "turn": [30.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "box",
+      "size": [0.6, 0.38, 0.36],
+      "at": [-0.93, 0.3, 0.375],
+      "turn": [30.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.42, 0.28, 0.36],
+      "at": [-0.558, 0.2, 0.16],
+      "turn": [30.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.12, 0.12, 0.38],
+      "at": [-0.757, 0.35, 0.275],
+      "turn": [30.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "cylinder",
+      "size": [1.4, 0.1, 1.4],
+      "at": [0.8, 0.05, -0.2],
+      "turn": [0.0, 6.0, 4.0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.8, 0.4, 0.8],
+      "at": [0.85, 0.25, -0.2],
+      "turn": [0.0, 6.0, 18.0],
+      "color": 1,
+      "taper": 0.8
+    },
+    {
+      "type": "box",
+      "size": [0.8, 0.12, 0.85],
+      "at": [0.85, 0.32, -0.2],
+      "turn": [0.0, 6.0, 18.0],
+      "color": 0
+    },
+    {
+      "type": "wedge",
+      "size": [0.9, 0.1, 0.2],
+      "at": [1.2, 0.4, 0.1],
+      "turn": [-30.0, 0.0, 15.0],
+      "color": 4
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "lowBlocking": true,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 0.6,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

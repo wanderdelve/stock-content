@@ -1,0 +1,85 @@
+{
+  "palette": [
+    {
+      "color": "#b8963c",
+      "param": true,
+      "name": "straw"
+    },
+    {
+      "color": "#b8742f",
+      "param": true,
+      "name": "wood"
+    },
+    {
+      "color": "#c8a860",
+      "param": true,
+      "name": "rope"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cone",
+      "size": [1.4, 3.6, 1.4],
+      "at": [0.0, 0.7, -0.9],
+      "turn": [8.0, 0.0, -90.0],
+      "color": 0,
+      "tile": {
+        "image": "biburlp0",
+        "every": 0.4,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "cone",
+      "size": [1.4, 3.6, 1.4],
+      "at": [0.3, 0.7, 0.9],
+      "turn": [-6.0, 0.0, -90.0],
+      "color": 0,
+      "tile": {
+        "image": "biburlp0",
+        "every": 0.4,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "tubes",
+      "size": [2.752, 1.548, 2.852],
+      "at": [-0.5, 0.7, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAf0gHf5AHf0gGf8AHf0gFf-AHf1gDgAAHf1gAgAAHf1f9gAAHf0f7f-AHf0f6f8AHf0f5f5AHfzf6f3AHfzf7f1AHfzf9fzAHfzgAfzAHfzgDfzAHfzgFf1AHfzgGf3AHf0gHf5AH", "AAf_gFf4AHf_gFf6AHgAgEf7AHgAgCf8AHgAgAf9AHgAf-f8AHgAf8f7AHf_f7f6AHf_f7f4AHf_f7f2AHf_f8f0AHf-f-fzAHf-gAfzAHf-gCfzAHf_gEf0AHf_gFf2AHf_gFf4AH", "AAgKgDf2AHgKgDf3AHgKgCf4AHgKgBf5AHgKgAf5AHgKf_f5AHgKf-f4AHgKf9f3AHgKf9f2AHgKf9f1AHgKf-f0AHgKf_f0AHgKgAfzAHgKgBf0AHgKgCf0AHgKgDf1AHgKgDf2AH", "AAf3gHgHAHf2gGgKAHf2gFgMAHf2gDgOAHf2gAgOAHf2f9gOAHf2f7gMAHf2f6gKAHf3f5gHAHf3f6gFAHf3f7gCAHf3f9gBAHf3gAgAAHf3gDgBAHf3gFgCAHf3gGgFAHf3gHgHAH", "AAgCgFgIAHgCgFgKAHgCgEgMAHgCgCgNAHgCgAgNAHgCf-gNAHgCf8gMAHgCf7gKAHgCf7gIAHgCf7gGAHgCf8gFAHgDf-gEAHgDgAgDAHgDgCgEAHgCgEgFAHgCgFgGAHgCgFgIAH", "AAgNgDgKAHgNgDgLAHgNgCgMAHgNgBgMAHgNgAgNAHgNf_gMAHgNf-gMAHgNf9gLAHgNf9gKAHgNf9gIAHgNf-gHAHgNf_gHAHgNgAgHAHgNgBgHAHgNgCgHAHgNgDgIAHgNgDgKAH"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [1.704, 0.13, 1.327],
+      "at": [-2.4, 0.1, 0.4],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "tubes": ["AAgIgAgDAGgEgAgAAGgEgAgDAGgCgAgFAGf_gAgGAGf9gAgGAGf6gAgFAGf4gAgDAGf4gAgAAGf4gAf9AGf6gAf7AGf9gAf6AGf_gAf6AGgCgAf7AGgDgAf9AGgEgAgAAGgDgAgDAGgCgAgFAGf_gAgGAGf9gAgGAGf6gAgFAGf5gAgDAGf4gAgAAGf5gAf9AGf6gAf7AGf9gAf6AGf_gAf6AGgCgAf8AGgDgAf-AGgEgAgAAG"],
+      "sides": 8
+    }
+  ],
+  "lowBlocking": true,
+  "footprint": {
+    "rect": [6.53, 3.69]
+  },
+  "height": 1.47,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cone",
+        "at": [0.0, 0.7, -0.9],
+        "turn": [8.0, 0.0, -90.0],
+        "size": [1.4, 3.6, 1.4]
+      },
+      {
+        "type": "cone",
+        "at": [0.3, 0.7, 0.9],
+        "turn": [-6.0, 0.0, -90.0],
+        "size": [1.4, 3.6, 1.4]
+      }
+    ],
+    "lowBlocking": true
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "palette": [
+    {
+      "color": "#c8a860",
+      "param": true,
+      "name": "rope"
+    },
+    {
+      "color": "#aaa49c",
+      "param": true,
+      "name": "worn iron"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [2.272, 0.538, 1.934],
+      "at": [-0.1, 0.3, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAf1f-f-ALf5f-f8ALf7f-f5ALf_f-f3ALgDf-f3ALgGf-f5ALgJf-f8ALgKf_gAALgJf_gDALgHf_gHALgDf_gIALf_f_gIALf8f_gHALf6f_gEALf5f_gAALf5f_f9ALf8f_f6ALf_f_f4ALgDf_f4ALgGf_f5ALgIgAf8ALgJgAgAALgIgAgDALgGgAgGALgDgAgIALgAgAgIALf8gAgGALf6gAgEALf5gAgAALf6gAf9ALf8gAf6ALf_gAf4ALgCgBf4ALgGgBf6ALgIgBf8ALgJgBgAALgIgBgDALgGgBgGALgDgBgHALgAgBgHALf9gBgGALf6gBgEALf6gBgAALf6gBf9AL"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [1.614, 0.471, 1.707],
+      "at": [0.9, 0.3, 0.5],
+      "turn": [0.0, 6.0, 8.0],
+      "color": 0,
+      "tubes": ["AAf_f-f4AKgAgAf5AKgDgAf5AKgGgAf7AKgHgAf-AKgHgAgBAKgGgAgEAKgDgAgGAKgAgAgHAKf9gAgHAKf7gAgFAKf5gBgCAKf5gBf_AKf6gBf8AKf9gBf6AKgAgBf5AKgDgBf5AKgFgBf7AKgHgBf-AKgHgBgBAKgGgBgEAKgDgBgGAKgAgBgHAKf9gBgGAKf7gBgFAKf5gBgCAKf5gBf_AKf6gBf8AKf9gBf6AKgAgBf5AK"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [2.264, 0.216, 0.81],
+      "at": [2.1, 0.1, -0.6],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAf1gAgAAKf9gAf9AKgDgAgDAKgLgAgBAK"],
+      "sides": 8
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "lowBlocking": true,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 0.73,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

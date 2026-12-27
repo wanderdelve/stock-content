@@ -1,0 +1,145 @@
+{
+  "id": "bridge-town",
+  "name": "Bridge town",
+  "walls": {
+    "outside": {
+      "preset": "plaster",
+      "color": "#d6c8a6"
+    },
+    "inside": {
+      "preset": "plaster",
+      "color": "#cbbd9a"
+    }
+  },
+  "floor": {
+    "color": "#9a7c52",
+    "tile": {
+      "image": "biplank0",
+      "every": 4.0,
+      "jitter": 0.15
+    }
+  },
+  "ceiling": {
+    "color": "#6e5034",
+    "tile": {
+      "image": "biacros0",
+      "every": 3.0,
+      "jitter": 0.15
+    }
+  },
+  "roof": {
+    "color": "#6e6258",
+    "tile": {
+      "image": "bishngl0",
+      "every": 3.0,
+      "jitter": 0.18
+    }
+  },
+  "stairs": {
+    "color": "#a0763e",
+    "tile": {
+      "image": "bigrain0",
+      "every": 2.5,
+      "jitter": 0.15
+    }
+  },
+  "ramp": {
+    "color": "#86909a",
+    "tile": {
+      "image": "bicobbl0",
+      "every": 4.0,
+      "jitter": 0.15
+    }
+  },
+  "foundation": {
+    "color": "#7e858c",
+    "tile": {
+      "image": "biblock0",
+      "every": 5.0,
+      "jitter": 0.15
+    }
+  },
+  "trim": {
+    "surface": {
+      "color": "#4e3a26",
+      "tile": {
+        "image": "bigrain0",
+        "every": 2.5,
+        "jitter": 0.15
+      }
+    },
+    "corners": true,
+    "beams": true,
+    "sills": true,
+    "base": {
+      "color": "#7e858c",
+      "tile": {
+        "image": "biblock0",
+        "every": 5.0,
+        "jitter": 0.15
+      }
+    },
+    "inside": {
+      "baseboard": true,
+      "chairRail": false
+    }
+  },
+  "door": "planked",
+  "window": "latticed",
+  "light": "lamp",
+  "thickness": {
+    "wall": 1,
+    "floor": 1,
+    "roof": 1
+  },
+  "scatter": {
+    "walls": {
+      "damp": 0.5,
+      "cracks": 0.3,
+      "soot": 0.3,
+      "moss": 0.15
+    },
+    "floors": {
+      "stains": 0.4,
+      "straw": 0.3
+    },
+    "ceilings": {
+      "soot": 0.4,
+      "cobwebs": 0.3,
+      "damp": 0.3
+    }
+  },
+  "objects": {
+    "builtIn": [
+      "stock-objects:7133yxsf",
+      "stock-objects:f50m4gaz",
+      "stock-objects:wscih5ib"
+    ],
+    "furnishing": [
+      "stock-objects:2yobm6d6",
+      "stock-objects:3so6iuq9",
+      "stock-objects:4ivojlnz",
+      "stock-objects:4o3950wn",
+      "stock-objects:4wdehesw",
+      "stock-objects:5ec1unws",
+      "stock-objects:5guaetda",
+      "stock-objects:5scxuvj8",
+      "stock-objects:5td1n7fc",
+      "stock-objects:65yzh9ol",
+      "stock-objects:68d573k1",
+      "stock-objects:6vcq7zmb",
+      "stock-objects:8c55l7v1",
+      "stock-objects:8hargwd6",
+      "stock-objects:dxucc78v",
+      "stock-objects:gq2e7rbf",
+      "stock-objects:gqy395w2",
+      "stock-objects:gs8kz0pf",
+      "stock-objects:hdrizkqk",
+      "stock-objects:hzzr43w5",
+      "stock-objects:iihis172",
+      "stock-objects:j7fe6epf",
+      "stock-objects:jzxk45ot",
+      "stock-objects:l0tuozbq"
+    ]
+  }
+}
