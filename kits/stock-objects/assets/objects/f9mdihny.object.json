@@ -1,0 +1,126 @@
+{
+  "palette": [
+    {
+      "color": "#b07a30",
+      "param": true,
+      "name": "bronze"
+    },
+    {
+      "color": "#d8a830",
+      "param": true,
+      "name": "gold"
+    },
+    {
+      "color": "#9a948c",
+      "param": true,
+      "name": "ash"
+    },
+    {
+      "color": "#ffa040",
+      "param": false
+    },
+    {
+      "color": "#c8c0b4",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [1.2, 0.2, 1.2],
+      "at": [0.0, 0.1, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.25, 2.0, 0.25],
+      "at": [0.0, 1.2, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.7, 0.15, 0.7],
+      "at": [0.0, 2.2, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [1.0, 0.7, 1.0],
+      "at": [0.0, 2.55, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "cone",
+      "size": [0.95, 0.6, 0.95],
+      "at": [0.0, 3.15, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.22, 0.22, 0.22],
+      "at": [0.0, 3.5, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.92, 0.1, 0.12],
+      "at": [0.0, 3.0, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3,
+      "glow": 0.95
+    },
+    {
+      "type": "box",
+      "size": [0.12, 0.1, 0.92],
+      "at": [0.0, 3.0, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3,
+      "glow": 0.95
+    },
+    {
+      "type": "cloud",
+      "size": [0.6, 2.6, 0.6],
+      "at": [0.2, 4.6, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4,
+      "puff": "soft",
+      "count": 8,
+      "cycle": 4.0,
+      "motion": "rise",
+      "sizes": [0.12, 0.8],
+      "opacity": 0.3
+    },
+    {
+      "type": "cloud",
+      "size": [0.6, 2.2, 0.6],
+      "at": [-0.2, 4.4, 0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4,
+      "puff": "soft",
+      "count": 8,
+      "cycle": 4.0,
+      "motion": "rise",
+      "sizes": [0.12, 0.8],
+      "opacity": 0.3
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "lowBlocking": true,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 5.9,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

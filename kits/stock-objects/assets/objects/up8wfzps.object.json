@@ -1,0 +1,72 @@
+{
+  "palette": [
+    {
+      "color": "#b0603a",
+      "param": true,
+      "name": "clay"
+    },
+    {
+      "color": "#4a3c32",
+      "param": true,
+      "name": "char"
+    },
+    {
+      "color": "#a83228",
+      "param": true,
+      "name": "red paint"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [0.54, 0.144, 0.54],
+      "at": [0.0, 0.072, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.384, 0.96, 0.384],
+      "at": [0.0, 0.624, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "taper": 0.7
+    },
+    {
+      "type": "sphere",
+      "size": [0.312, 0.36, 0.312],
+      "at": [0.0, 1.26, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "tubes",
+      "size": [0.926, 0.669, 0.152],
+      "at": [0.0, 1.2, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAf_f-gAAHf9gAgAAGf8gEgAAG", "AAgBf-gAAHgDgAgAAGgEgEgAAG"],
+      "sides": 8
+    },
+    {
+      "type": "box",
+      "size": [0.24, 0.1, 0.1],
+      "at": [0.0, 1.296, 0.144],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "lowBlocking": true,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 1.53,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

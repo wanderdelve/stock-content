@@ -1,0 +1,125 @@
+{
+  "palette": [
+    {
+      "color": "#a83228",
+      "param": true,
+      "name": "red paint"
+    },
+    {
+      "color": "#463e52",
+      "param": true,
+      "name": "obsidian"
+    },
+    {
+      "color": "#7c8794",
+      "param": true,
+      "name": "stone"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [2.4, 0.1, 1.6],
+      "at": [0.0, 0.05, 0.0],
+      "turn": [8.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "wedge",
+      "size": [0.18, 0.1, 0.9],
+      "at": [-0.9, 0.14, -0.1],
+      "turn": [6.637, 0.0, 90.0],
+      "color": 1
+    },
+    {
+      "type": "wedge",
+      "size": [0.18, 0.1, 0.8],
+      "at": [-0.58, 0.14, -0.1],
+      "turn": [10.98, 0.0, 90.0],
+      "color": 1
+    },
+    {
+      "type": "wedge",
+      "size": [0.18, 0.1, 0.7],
+      "at": [-0.26, 0.14, -0.1],
+      "turn": [10.675, 0.0, 90.0],
+      "color": 1
+    },
+    {
+      "type": "wedge",
+      "size": [0.18, 0.1, 0.6],
+      "at": [0.06, 0.14, -0.1],
+      "turn": [5.903, 0.0, 90.0],
+      "color": 1
+    },
+    {
+      "type": "wedge",
+      "size": [0.18, 0.1, 0.5],
+      "at": [0.38, 0.14, -0.1],
+      "turn": [12.838, 0.0, 90.0],
+      "color": 1
+    },
+    {
+      "type": "wedge",
+      "size": [0.18, 0.1, 0.4],
+      "at": [0.7, 0.14, -0.1],
+      "turn": [6.154, 0.0, 90.0],
+      "color": 1
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.45, 0.35, 0.335],
+      "at": [0.9, 0.133, 0.45],
+      "turn": [313.872, -4.218, 0.499],
+      "color": 1
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.4, 0.3, 0.306],
+      "at": [-0.8, 0.114, 0.5],
+      "turn": [321.445, 8.149, -1.644],
+      "color": 2
+    },
+    {
+      "type": "wedge",
+      "size": [0.15, 0.1, 0.12],
+      "at": [0.671, 0.12, 0.495],
+      "turn": [298.881, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "wedge",
+      "size": [0.15, 0.1, 0.12],
+      "at": [1.232, 0.12, 0.524],
+      "turn": [115.826, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "wedge",
+      "size": [0.15, 0.1, 0.12],
+      "at": [1.033, 0.12, 0.422],
+      "turn": [304.649, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "wedge",
+      "size": [0.15, 0.1, 0.12],
+      "at": [0.668, 0.12, 0.127],
+      "turn": [172.173, 0.0, 0.0],
+      "color": 1
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "lowBlocking": true,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 0.32,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

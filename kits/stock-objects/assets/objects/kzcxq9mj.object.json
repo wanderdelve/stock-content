@@ -1,0 +1,86 @@
+{
+  "palette": [
+    {
+      "color": "#5a4438",
+      "param": true,
+      "name": "rusty iron"
+    },
+    {
+      "color": "#4a4648",
+      "param": true,
+      "name": "iron"
+    },
+    {
+      "color": "#8a5a3a",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "polygon",
+      "size": [2.6, 0.1, 1.2],
+      "at": [1.2, 0.01, 0.0],
+      "turn": [283.229, 0.0, 0.0],
+      "color": 2,
+      "outline": [
+        [0.3537176900228065, 0.025160958475451117],
+        [0.20486703858112845, 0.19724469393718216],
+        [0.005014129781729765, 0.3198349931025659],
+        [-0.2436717399812644, 0.36263339915457693],
+        [-0.4702526132594161, 0.10473050128095827],
+        [-0.40448599343525754, -0.2395530869443622],
+        [-0.2474683519458403, -0.30092552241928666],
+        [0.05466106974570843, -0.385835538185318],
+        [0.295127531590478, -0.17654334439172653]
+      ],
+      "mark": true
+    },
+    {
+      "type": "tubes",
+      "size": [0.729, 0.152, 0.752],
+      "at": [0.0, 0.1, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAgDgAgBAHgCgAgCAHgBgAgDAHgAgAgDAHf_gAgDAHf-gAgCAHf9gAgBAHf9gAgAAHf9gAf_AHf-gAf-AHf_gAf9AHgAgAf9AHgBgAf9AHgCgAf-AH"],
+      "sides": 8
+    },
+    {
+      "type": "box",
+      "size": [0.18, 0.14, 0.2],
+      "at": [0.26, 0.08, 0.15],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "tubes",
+      "size": [2.408, 0.304, 0.803],
+      "at": [1.5, 0.1, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAf3gAgCAFf3gAgCAFf2gAgCAFf0gAgBAFf0gAgBAFf0gAgAAFf0gAf_AFf1gAgAAFf2gAgAAFf3gAgBAFf3gAgCAF", "AAf6gAgDAFf6f_gDAFf5f_gCAFf4f_gCAFf3f_gBAFf3gAgBAFf3gAgBAFf4gBgCAFf5gBgCAFf6gAgDAFf6gAgDAF", "AAf9gAgCAFf9gAgDAFf8gAgDAFf7gAgEAFf6gAgEAFf5gAgDAFf5gAgCAFf6gAgCAFf7gAgBAFf9gAgBAFf9gAgCAF", "AAgAgAgBAFgAf_gBAFf_f_gBAFf-f_gCAFf9f_gCAFf8gAgCAFf9gAgCAFf-gBgCAFf_gBgBAFgAgAgBAFgAgAgBAF", "AAgDgAf_AFgDgAgAAFgCgAgBAFgBgAgCAFgAgAgCAFf_gAgBAFf_gAgBAFgAgAgAAFgBgAf_AFgCgAf_AFgDgAf_AF", "AAgGgAf-AFgFf_f-AFgEf_f-AFgDf_f_AFgDf_gAAFgCgAgAAFgDgAgAAFgDgBf_AFgEgBf-AFgFgAf-AFgGgAf-AF", "AAgJgAf_AFgIgAf_AFgHgAf_AFgGgAf_AFgFgAf-AFgFgAf9AFgGgAf9AFgHgAf9AFgIgAf9AFgIgAf-AFgJgAf_AF", "AAgLgAgAAFgLf_gAAFgKf_gAAFgJf_f_AFgIf_f_AFgIgAf-AFgIgAf_AFgJgBf_AFgKgBgAAFgLgAgAAFgLgAgAAF"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [0.408, 0.108, 0.208],
+      "at": [2.9, 0.1, -0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAf-gAgAAFf-gAgAAFf_gAf_AFf_gAf_AFgAgAf_AFgAgAf_AFgBgAgAAFgBgAgAAF"],
+      "sides": 8
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "lowBlocking": true,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 0.25,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

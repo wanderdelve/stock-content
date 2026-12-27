@@ -1,0 +1,163 @@
+{
+  "palette": [
+    {
+      "color": "#ddd6ae",
+      "param": true,
+      "name": "cloth"
+    },
+    {
+      "color": "#4a3c32",
+      "param": true,
+      "name": "char"
+    },
+    {
+      "color": "#bab2a2",
+      "param": false
+    },
+    {
+      "color": "#ffc860",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "polygon",
+      "size": [1.4, 0.1, 4.0],
+      "at": [-0.6, 0.02, 0.0],
+      "turn": [173.47, 0.0, 0.0],
+      "color": 0,
+      "outline": [
+        [0.3782467429829545, 0.013322731414229154],
+        [0.22150204995466105, 0.16904081333714605],
+        [0.10333737952088932, 0.48598121825172597],
+        [-0.19333826447438676, 0.2839944076401258],
+        [-0.3310651617945372, 0.057696071014335666],
+        [-0.29728197967116754, -0.13180091064496302],
+        [-0.17986306947355105, -0.2149876220862446],
+        [0.0374130631621561, -0.31829608657558073],
+        [0.300090700587967, -0.3323306501003548]
+      ]
+    },
+    {
+      "type": "polygon",
+      "size": [0.9, 0.1, 1.6],
+      "at": [-0.5, 0.03, 1.0],
+      "turn": [179.459, 0.0, 0.0],
+      "color": 2,
+      "outline": [
+        [0.3140806287706528, -0.055396821599059155],
+        [0.2756169363983547, 0.2138212247063324],
+        [0.04566023346278958, 0.46620708890665885],
+        [-0.22223947918355402, 0.35189007130881295],
+        [-0.32815605598259767, 0.0921401313343928],
+        [-0.41261113819247686, -0.16516093229309908],
+        [-0.14445709850419727, -0.42971445009374903],
+        [0.030632938084197824, -0.4417694802595571],
+        [0.19976044877346488, -0.23743187675441788]
+      ]
+    },
+    {
+      "type": "sphere",
+      "size": [0.14, 0.18, 0.14],
+      "at": [0.08, -1.445, -1.607],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.14, 0.18, 0.14],
+      "at": [0.08, -1.041, -0.62],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.14, 0.18, 0.14],
+      "at": [0.08, -1.002, 0.559],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "sphere",
+      "size": [0.14, 0.18, 0.14],
+      "at": [0.08, -1.488, 1.509],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "tubes",
+      "size": [0.265, 1.476, 3.252],
+      "at": [0.0, -0.7, -0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAf_gHfxAHgAgHfxAHgBgAfxAGgBf5fxAF", "AAf_gHf2AHgAgHf2AHgBgBf2AGgBf7f2AF", "AAf_gHf7AHgAgHf7AHgBgCf6AGgBf9f7AF", "AAf_gHgAAHgAgHgAAHgBgBgAAGgBf7gAAF", "AAf_gHgHAHgAgHgHAHgBgCgHAGgBf-gHAF", "AAf_gHgMAHgAgHgMAHgBgEgNAGgBgCgMAF", "AAf_gHgQAHgAgHgQAHgBgAgQAGgBf5gQAF"],
+      "sides": 8
+    },
+    {
+      "type": "cylinder",
+      "size": [0.22, 0.3, 0.22],
+      "at": [-0.55, 0.15, -1.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.22, 0.5, 0.22],
+      "at": [-0.55, 0.25, 0.2],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "cylinder",
+      "size": [0.22, 0.2, 0.22],
+      "at": [-0.55, 0.1, 1.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "cylinder",
+      "size": [0.2, 0.1, 0.2],
+      "at": [-0.55, 0.21, 1.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "flowingSurface",
+      "size": [0.178, 0.509, 1.32],
+      "at": [-0.6, 0.6, -0.4],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3,
+      "surface": "flame",
+      "ramp": 3,
+      "dissolve": {
+        "end": 0.55,
+        "edges": 0.7
+      },
+      "sway": {
+        "reach": 0.03
+      },
+      "speed": 1.6,
+      "tubes": ["AAgBf9f6AGgBf-f6AGgAgAf6AC", "AAgBf_gGAGgBgAgGAGgAgCgGAC"]
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "lowBlocking": true,
+  "light": {
+    "color": "#ffad5c",
+    "motion": "flicker",
+    "radius": 8.0,
+    "strength": 0.4,
+    "at": [-0.5, 0.6, 0.0]
+  },
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 0.85,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

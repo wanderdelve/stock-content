@@ -1,0 +1,285 @@
+{
+  "palette": [
+    {
+      "color": "#b07a30",
+      "param": true,
+      "name": "bronze"
+    },
+    {
+      "color": "#d8a830",
+      "param": true,
+      "name": "gold"
+    },
+    {
+      "color": "#d8461a",
+      "param": true,
+      "name": "coals"
+    },
+    {
+      "color": "#4a3430",
+      "param": false
+    },
+    {
+      "color": "#ffe070",
+      "param": false
+    },
+    {
+      "color": "#e04a18",
+      "param": false
+    },
+    {
+      "color": "#ffc23a",
+      "param": false
+    },
+    {
+      "color": "#ffb040",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [1.4, 0.8, 1.4],
+      "at": [0.0, 4.6, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "taper": 1.5
+    },
+    {
+      "type": "tubes",
+      "size": [2.902, 4.458, 2.602],
+      "at": [0.0, 2.3, 0.4],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAgAfqgLAOgAgCgJANgAgWgDAN", "AAfzfqf0AOf1gCf2ANf6gWf5AN", "AAgNfqf0AOgLgCf2ANgGgWf4AN"],
+      "sides": 8
+    },
+    {
+      "type": "sphere",
+      "size": [0.4, 0.3, 0.4],
+      "at": [0.0, 0.15, 1.55],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.4, 0.3, 0.4],
+      "at": [-1.342, 0.15, -0.775],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "sphere",
+      "size": [0.4, 0.3, 0.4],
+      "at": [1.342, 0.15, -0.775],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "cone",
+      "size": [0.25, 0.6, 0.25],
+      "at": [0.866, 5.3, 0.5],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "cone",
+      "size": [0.25, 0.6, 0.25],
+      "at": [-0.866, 5.3, 0.5],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "cone",
+      "size": [0.25, 0.6, 0.25],
+      "at": [0.0, 5.3, -1.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "tubes",
+      "size": [2.772, 2.895, 2.773],
+      "at": [0.0, 3.6, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAgKgOgAAKgJgOgEAKgHgOgHAKgEgOgJAKgAgOgKAKf8gOgJAKf5gOgHAKf3gOgEAKf2gOgAAKf3gOf8AKf5gOf5AKf8gOf3AKgAgOf2AKgEgOf3AKgHgOf5AKgJgOf8AKgKgOgAAK", "AAgNfzgAAIgMfzgFAIgJfzgJAIgFfzgMAIgAfzgNAIf7fzgMAIf3fzgJAIf0fzgFAIfzfzgAAIf0fzf7AIf3fzf3AIf7fzf0AIgAfzfzAIgFfzf0AIgJfzf3AIgMfzf7AIgNfzgAAI"],
+      "sides": 8
+    },
+    {
+      "type": "dome",
+      "size": [1.9, 0.475, 1.9],
+      "at": [0.0, 5.0, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "glow": 0.95
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.268, 0.161, 0.268],
+      "at": [-0.069, 5.234, -0.096],
+      "turn": [98.125, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.364, 0.218, 0.364],
+      "at": [-0.126, 5.216, -0.251],
+      "turn": [3.641, 0.0, 0.0],
+      "color": 2,
+      "glow": 0.95
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.272, 0.163, 0.272],
+      "at": [0.378, 5.125, 0.484],
+      "turn": [40.051, 0.0, 0.0],
+      "color": 4,
+      "glow": 0.85
+    },
+    {
+      "type": "dodecahedron",
+      "size": [0.221, 0.133, 0.221],
+      "at": [-0.026, 5.237, 0.049],
+      "turn": [80.643, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "flowingSurface",
+      "size": [1.574, 1.812, 1.67],
+      "at": [0.1, 5.9, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 5,
+      "surface": "flame",
+      "ramp": 2,
+      "dissolve": {
+        "end": 0.55,
+        "edges": 0.7
+      },
+      "sway": {
+        "reach": 0.06
+      },
+      "speed": 1.88,
+      "tubes": ["AAgDf4gBAsgDf-gAAjf_gHgAAE", "AAgAf4gEAsgAf-gDAjf_gHgBAE", "AAf8f4gDAsf9f-gCAjf-gGgBAE", "AAf9f4f8Asf9f-f9Ajf_gIf_AE", "AAgAf4f8Asf_f_f9AjgBgJf_AE"]
+    },
+    {
+      "type": "flowingSurface",
+      "size": [1.078, 2.357, 0.876],
+      "at": [0.0, 6.3, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 6,
+      "surface": "flame",
+      "ramp": 3,
+      "dissolve": {
+        "end": 0.55,
+        "edges": 0.7
+      },
+      "sway": {
+        "reach": 0.03
+      },
+      "speed": 2.0,
+      "tubes": ["AAgCf1gBAigBf-gAAcgAgLgAAD", "AAf-f1f_Aif-f-gAAcgAgMgAAD"]
+    },
+    {
+      "type": "cloud",
+      "size": [1.4, 3.0, 1.4],
+      "at": [0.0, 8.0, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 7,
+      "puff": "ember",
+      "count": 7,
+      "cycle": 3.0,
+      "motion": "rise",
+      "sizes": [0.2, 0.08],
+      "opacity": 0.9,
+      "glow": 1.0
+    }
+  ],
+  "light": {
+    "color": "#ff9a40",
+    "motion": "flicker",
+    "radius": 30.0,
+    "strength": 1.3,
+    "at": [0.0, 6.5, 0.0]
+  },
+  "footprint": {
+    "circle": 1.82
+  },
+  "height": 9.5,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "at": [0.0, 4.6, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [1.4, 0.8, 1.4],
+        "taper": 1.5
+      },
+      {
+        "type": "sphere",
+        "at": [0.0, 0.15, 1.55],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.4, 0.3, 0.4]
+      },
+      {
+        "type": "sphere",
+        "at": [-1.342, 0.15, -0.775],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.4, 0.3, 0.4]
+      },
+      {
+        "type": "sphere",
+        "at": [1.342, 0.15, -0.775],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.4, 0.3, 0.4]
+      },
+      {
+        "type": "cone",
+        "at": [0.866, 5.3, 0.5],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.25, 0.6, 0.25]
+      },
+      {
+        "type": "cone",
+        "at": [-0.866, 5.3, 0.5],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.25, 0.6, 0.25]
+      },
+      {
+        "type": "cone",
+        "at": [0.0, 5.3, -1.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.25, 0.6, 0.25]
+      },
+      {
+        "type": "dome",
+        "at": [0.0, 5.0, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [1.9, 0.475, 1.9]
+      },
+      {
+        "type": "dodecahedron",
+        "at": [-0.069, 5.234, -0.096],
+        "turn": [98.125, 0.0, 0.0],
+        "size": [0.268, 0.161, 0.268]
+      },
+      {
+        "type": "dodecahedron",
+        "at": [-0.126, 5.216, -0.251],
+        "turn": [3.641, 0.0, 0.0],
+        "size": [0.364, 0.218, 0.364]
+      },
+      {
+        "type": "dodecahedron",
+        "at": [0.378, 5.125, 0.484],
+        "turn": [40.051, 0.0, 0.0],
+        "size": [0.272, 0.163, 0.272]
+      },
+      {
+        "type": "dodecahedron",
+        "at": [-0.026, 5.237, 0.049],
+        "turn": [80.643, 0.0, 0.0],
+        "size": [0.221, 0.133, 0.221]
+      }
+    ]
+  }
+}

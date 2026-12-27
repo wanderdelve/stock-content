@@ -1,0 +1,106 @@
+{
+  "palette": [
+    {
+      "color": "#b8742f",
+      "param": true,
+      "name": "wood"
+    },
+    {
+      "color": "#aaa49c",
+      "param": true,
+      "name": "worn iron"
+    },
+    {
+      "color": "#8c6c24",
+      "param": true,
+      "name": "old straw"
+    },
+    {
+      "color": "#4e545c",
+      "param": false
+    },
+    {
+      "color": "#c9ad78",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [1.72, 4.172, 4.527],
+      "at": [0.9, 2.1, -0.5],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAgDfsf8ALf5gRf6AL", "AAgBfvgJAKf5gVgIAK", "AAgIfsgUAKf-gTgWAK", "AAgHfsftALf6gJfrAL"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [0.294, 0.393, 1.831],
+      "at": [0.3, 3.8, -1.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAgAf_f3AGf_gBgAAMgAf_gJAG"],
+      "sides": 8
+    },
+    {
+      "type": "box",
+      "size": [0.12, 1.0, 0.8],
+      "at": [1.05, 0.5, 0.42],
+      "turn": [0.0, 0.0, 13.0],
+      "color": 1
+    },
+    {
+      "type": "wedge",
+      "size": [1.4, 0.9, 0.8],
+      "at": [0.72, 4.35, 1.7],
+      "turn": [90.0, 0.0, 15.0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.55, 0.5, 0.9],
+      "at": [0.35, 3.1, -2.6],
+      "turn": [0.0, 0.0, 24.0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [1.2, 1.0, 1.2],
+      "at": [2.3, 0.5, 0.2],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "taper": 1.2,
+      "tile": {
+        "image": "bithtch0",
+        "every": 0.6,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "dome",
+      "size": [1.2, 0.3, 1.2],
+      "at": [2.3, 1.1, 0.2],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "box",
+      "size": [0.1, 0.4, 0.24],
+      "at": [0.66, 2.15, -1.0],
+      "turn": [0.0, 0.0, 15.72],
+      "color": 4
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 4.97,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

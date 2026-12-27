@@ -1,0 +1,91 @@
+{
+  "palette": [
+    {
+      "color": "#4a4648",
+      "param": true,
+      "name": "iron"
+    },
+    {
+      "color": "#aaa49c",
+      "param": true,
+      "name": "worn iron"
+    },
+    {
+      "color": "#5a4438",
+      "param": true,
+      "name": "rusty iron"
+    },
+    {
+      "color": "#3e3632",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [2.535, 0.13, 0.529],
+      "at": [-0.1, 0.1, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAf0gAgCAGgGgAgAAGgLgAgBAGgNgAgAAF", "AAf0gAf-AGgGgAgBAGgLgAf_AGgNgAgAAF"],
+      "sides": 8
+    },
+    {
+      "type": "sphere",
+      "size": [0.16, 0.12, 0.16],
+      "at": [0.5, 0.1, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "tubes",
+      "size": [2.798, 0.152, 1.826],
+      "at": [0.6, 0.1, -0.2],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAfygAf3AHgKgAgIAHgNgAgIAGgNgAgGAF"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [0.408, 0.108, 0.408],
+      "at": [-1.0, 0.1, -1.3],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAgCgAgBAFgCgAgBAFgCgAgCAFgBgAgCAFgBgAgCAFgAgAgCAFf_gAgCAFf_gAgBAFf_gAgBAFf_gAgAAFf_gAf_AFgAgAf_AFgBgAf_AFgBgAf_AFgCgAf_AFgCgAgAAFgCgAgBAF"],
+      "sides": 8
+    },
+    {
+      "type": "polygon",
+      "size": [1.8, 0.1, 1.0],
+      "at": [1.0, 0.01, 0.2],
+      "turn": [219.984, 0.0, 0.0],
+      "color": 3,
+      "outline": [
+        [0.28583393934224927, -0.014866335898732267],
+        [0.20900316472670802, 0.2088849213980091],
+        [0.08149323290472306, 0.33470462007821],
+        [-0.2049634493751202, 0.24800103586915553],
+        [-0.2612652278296023, 0.08794459237287185],
+        [-0.249956350492481, -0.13120048686930863],
+        [-0.0970118773252586, -0.2741638425872862],
+        [0.12250705179496581, -0.4381604971990446],
+        [0.3496289294885989, -0.33405367483834225]
+      ],
+      "mark": true
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "lowBlocking": true,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 0.18,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

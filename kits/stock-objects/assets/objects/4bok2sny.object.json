@@ -1,0 +1,68 @@
+{
+  "palette": [
+    {
+      "color": "#b8742f",
+      "param": true,
+      "name": "wood"
+    },
+    {
+      "color": "#aaa49c",
+      "param": true,
+      "name": "worn iron"
+    },
+    {
+      "color": "#8c6c24",
+      "param": true,
+      "name": "old straw"
+    },
+    {
+      "color": "#c9ad78",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [1.23, 4.154, 1.727],
+      "at": [0.7, 2.1, -0.4],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAgFfsf7ALf7gRf5AL", "AAgDfvgIAKf7gVgHAK"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [0.294, 0.393, 1.831],
+      "at": [0.3, 3.8, -1.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAgAf_f3AGf_gBgAAMgAf_gJAG"],
+      "sides": 8
+    },
+    {
+      "type": "box",
+      "size": [0.12, 1.0, 0.8],
+      "at": [1.05, 0.5, 0.42],
+      "turn": [0.0, 0.0, 13.0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [0.1, 0.4, 0.24],
+      "at": [0.66, 2.15, -1.0],
+      "turn": [0.0, 0.0, 14.132],
+      "color": 3
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 4.18,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

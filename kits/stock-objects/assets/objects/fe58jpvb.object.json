@@ -1,0 +1,88 @@
+{
+  "palette": [
+    {
+      "color": "#b0603a",
+      "param": true,
+      "name": "clay"
+    },
+    {
+      "color": "#9a948c",
+      "param": true,
+      "name": "ash"
+    },
+    {
+      "color": "#4a3c32",
+      "param": true,
+      "name": "char"
+    },
+    {
+      "color": "#cdc8be",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [1.1, 0.35, 1.1],
+      "at": [0.0, 0.175, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "taper": 1.5
+    },
+    {
+      "type": "tubes",
+      "size": [1.705, 0.108, 1.708],
+      "at": [0.0, 0.3, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAgIgAgAAFgHgAgDAFgGgAgGAFgDgAgHAFgAgAgIAFf9gAgHAFf6gAgGAFf5gAgDAFf4gAgAAFf5gAf9AFf6gAf6AFf9gAf5AFgAgAf4AFgDgAf5AFgGgAf6AFgHgAf9AFgIgAgAAF"],
+      "sides": 8
+    },
+    {
+      "type": "dome",
+      "size": [1.15, 0.28, 1.15],
+      "at": [0.0, 0.42, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.1, 1.1, 0.1],
+      "at": [0.25, 0.6, 0.1],
+      "turn": [30.0, 0.0, 130.0],
+      "color": 2
+    },
+    {
+      "type": "polygon",
+      "size": [1.6, 0.1, 1.0],
+      "at": [0.9, 0.02, 0.3],
+      "turn": [262.152, 0.0, 0.0],
+      "color": 3,
+      "outline": [
+        [0.2818543540419053, -0.05425949126565088],
+        [0.22508828931929742, 0.1647132640933734],
+        [0.0797233074389831, 0.33268892567236186],
+        [-0.22610534193416393, 0.25116971418941675],
+        [-0.29688943089062214, 0.1112632461477427],
+        [-0.48981466479655944, -0.08918561640083317],
+        [-0.1745875308298597, -0.3890974069357559],
+        [-0.00022055858380375587, -0.36556379784745063],
+        [0.3211011241633785, -0.1924587524737368]
+      ],
+      "mark": true
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "lowBlocking": true,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 0.99,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

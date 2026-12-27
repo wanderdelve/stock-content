@@ -1,0 +1,110 @@
+{
+  "palette": [
+    {
+      "color": "#a83228",
+      "param": true,
+      "name": "red paint"
+    },
+    {
+      "color": "#463e52",
+      "param": true,
+      "name": "obsidian"
+    },
+    {
+      "color": "#b07a30",
+      "param": true,
+      "name": "bronze"
+    },
+    {
+      "color": "#d8a830",
+      "param": false
+    },
+    {
+      "color": "#8a5530",
+      "param": false
+    },
+    {
+      "color": "#9a948c",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [2.2, 0.1, 1.5],
+      "at": [0.0, 0.05, 0.0],
+      "turn": [-6.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [2.2, 0.11, 0.16],
+      "at": [0.08, 0.055, -0.66],
+      "turn": [-6.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "box",
+      "size": [2.2, 0.11, 0.16],
+      "at": [-0.08, 0.055, 0.66],
+      "turn": [-6.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "wedge",
+      "size": [0.24, 0.1, 0.9],
+      "at": [-0.15, 0.14, 0.1],
+      "turn": [-96.0, 0.0, 90.0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [0.12, 0.12, 0.42],
+      "at": [-0.65, 0.14, 0.05],
+      "turn": [-6.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "cylinder",
+      "size": [0.12, 0.5, 0.12],
+      "at": [-0.95, 0.14, 0.02],
+      "turn": [-6.0, 0.0, 90.0],
+      "color": 4
+    },
+    {
+      "type": "sphere",
+      "size": [0.18, 0.16, 0.18],
+      "at": [-1.22, 0.14, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "cylinder",
+      "size": [0.75, 0.25, 0.75],
+      "at": [0.6, 0.22, 0.25],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "taper": 1.4
+    },
+    {
+      "type": "dome",
+      "size": [0.75, 0.12, 0.75],
+      "at": [0.6, 0.36, 0.25],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 5
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "lowBlocking": true,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 0.42,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

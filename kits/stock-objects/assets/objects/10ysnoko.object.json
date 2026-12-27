@@ -1,0 +1,130 @@
+{
+  "palette": [
+    {
+      "color": "#a83228",
+      "param": true,
+      "name": "red paint"
+    },
+    {
+      "color": "#d8862a",
+      "param": true,
+      "name": "gourd"
+    },
+    {
+      "color": "#ddd6ae",
+      "param": true,
+      "name": "cloth"
+    },
+    {
+      "color": "#4a4648",
+      "param": false
+    },
+    {
+      "color": "#4a3c32",
+      "param": false
+    },
+    {
+      "color": "#c8a860",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [0.2, 0.15, 0.2],
+      "at": [-3.0, -0.075, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "box",
+      "size": [0.2, 0.15, 0.2],
+      "at": [3.0, -0.075, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "box",
+      "size": [0.32, 1.195, 0.1],
+      "at": [-2.4, -1.042, 0.0],
+      "turn": [5.367, 0.0, 0.848],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.3, 0.2, 0.12],
+      "at": [-2.4, -1.649, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "box",
+      "size": [0.32, 1.135, 0.1],
+      "at": [-1.2, -1.443, 0.0],
+      "turn": [-11.863, 0.0, -1.778],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [0.32, 1.827, 0.1],
+      "at": [-0.6, -1.898, 0.0],
+      "turn": [-12.256, 0.0, 2.917],
+      "color": 2
+    },
+    {
+      "type": "box",
+      "size": [0.3, 0.2, 0.12],
+      "at": [-0.6, -2.821, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "box",
+      "size": [0.32, 1.466, 0.1],
+      "at": [0.6, -1.717, 0.0],
+      "turn": [1.64, 0.0, 0.876],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.32, 1.78, 0.1],
+      "at": [1.2, -1.766, 0.0],
+      "turn": [-2.478, 0.0, 3.058],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [0.3, 0.2, 0.12],
+      "at": [1.2, -2.666, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4
+    },
+    {
+      "type": "box",
+      "size": [0.32, 1.733, 0.1],
+      "at": [2.4, -1.311, 0.0],
+      "turn": [14.248, 0.0, -0.404],
+      "color": 2
+    },
+    {
+      "type": "tubes",
+      "size": [6.048, 1.003, 0.108],
+      "at": [0.0, -0.5, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 5,
+      "tubes": ["AAfigEgAAFfogBgAAFfuf-gAAFf0f9gAAFf6f8gAAFgAf7gAAFgGf8gAAFgMf9gAAFgSf-gAAFgYgBgAAFgegEgAAF"],
+      "sides": 8
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 0.0,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

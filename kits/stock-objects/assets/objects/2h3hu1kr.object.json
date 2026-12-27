@@ -1,0 +1,102 @@
+{
+  "palette": [
+    {
+      "color": "#b07a30",
+      "param": true,
+      "name": "bronze"
+    },
+    {
+      "color": "#d8a830",
+      "param": true,
+      "name": "gold"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "cylinder",
+      "size": [1.1, 0.35, 1.1],
+      "at": [0.0, 0.175, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "taper": 1.5
+    },
+    {
+      "type": "tubes",
+      "size": [1.705, 0.108, 1.708],
+      "at": [0.0, 0.3, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAgIgAgAAFgHgAgDAFgGgAgGAFgDgAgHAFgAgAgIAFf9gAgHAFf6gAgGAFf5gAgDAFf4gAgAAFf5gAf9AFf6gAf6AFf9gAf5AFgAgAf4AFgDgAf5AFgGgAf6AFgHgAf9AFgIgAgAAF"],
+      "sides": 8
+    },
+    {
+      "type": "dome",
+      "size": [1.2, 0.3, 1.2],
+      "at": [0.0, 0.43, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.24, 0.1, 0.24],
+      "at": [0.979, 0.05, -0.147],
+      "turn": [35.138, 0.0, 0.642],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.24, 0.1, 0.24],
+      "at": [1.021, 0.05, 0.863],
+      "turn": [126.321, 0.0, 7.552],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.24, 0.1, 0.24],
+      "at": [0.336, 0.05, 1.03],
+      "turn": [125.119, 0.0, 0.209],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.24, 0.1, 0.24],
+      "at": [1.302, 0.12, 0.312],
+      "turn": [11.537, 0.0, 80.0],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.24, 0.1, 0.24],
+      "at": [1.069, 0.05, -0.482],
+      "turn": [84.541, 0.0, -1.186],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.24, 0.1, 0.24],
+      "at": [0.876, 0.05, -0.304],
+      "turn": [101.191, 0.0, 3.534],
+      "color": 1
+    },
+    {
+      "type": "cylinder",
+      "size": [0.24, 0.1, 0.24],
+      "at": [1.409, 0.05, -0.052],
+      "turn": [157.246, 0.0, 7.946],
+      "color": 1
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "lowBlocking": true,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 0.58,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "lowBlocking": true,
+    "blocksSight": false
+  }
+}

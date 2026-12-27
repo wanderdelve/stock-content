@@ -1,0 +1,75 @@
+{
+  "palette": [
+    {
+      "color": "#4a4648",
+      "param": true,
+      "name": "iron"
+    },
+    {
+      "color": "#5a4438",
+      "param": true,
+      "name": "rusty iron"
+    },
+    {
+      "color": "#aaa49c",
+      "param": true,
+      "name": "worn iron"
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [4.2, 0.16, 0.8],
+      "at": [0.2, -0.08, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "tubes",
+      "size": [3.908, 5.408, 1.008],
+      "at": [0.2, -2.8, 0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAfugaf_AFfvgaf_AFfvgZf_AFfvgXf_AFfvgWf_AFfugVf_AFftgWf_AFftgXf_AFftgZf_AFftgaf_AFfugaf_AF", "AAfugWf_AFfugWgAAFfugVgAAFfugTgAAFfugSgAAFfugRf_AFfugSf-AFfugTf-AFfugVf-AFfugWf-AFfugWf_AF", "AAfugSf_AFfvgSf_AFfvgRf_AFfvgPf_AFfvgOf_AFfugNf_AFftgOf_AFftgPf_AFftgRf_AFftgSf_AFfugSf_AF", "AAfugOf_AFfugOgAAFfugNgAAFfugLgAAFfugKgAAFfugJf_AFfugKf-AFfugLf-AFfugNf-AFfugOf-AFfugOf_AF", "AAfugKf_AFfvgKf_AFfvgJf_AFfvgHf_AFfvgGf_AFfugFf_AFftgGf_AFftgHf_AFftgJf_AFftgKf_AFfugKf_AF", "AAf4gagDAFf5gagDAFf5gZgDAFf5gXgDAFf5gWgDAFf4gVgDAFf3gWgDAFf3gXgDAFf3gZgDAFf3gagDAFf4gagDAF", "AAf4gWgDAFf4gWgEAFf4gVgEAFf4gTgEAFf4gSgEAFf4gRgDAFf4gSgCAFf4gTgCAFf4gVgCAFf4gWgCAFf4gWgDAF", "AAf4gSgDAFf5gSgDAFf5gRgDAFf5gPgDAFf5gOgDAFf4gNgDAFf3gOgDAFf3gPgDAFf3gRgDAFf3gSgDAFf4gSgDAF", "AAf4gOgDAFf4gOgEAFf4gNgEAFf4gLgEAFf4gKgEAFf4gJgDAFf4gKgCAFf4gLgCAFf4gNgCAFf4gOgCAFf4gOgDAF", "AAf4gKgDAFf5gKgDAFf5gJgDAFf5gHgDAFf5gGgDAFf4gFgDAFf3gGgDAFf3gHgDAFf3gJgDAFf3gKgDAFf4gKgDAF", "AAf4gGgDAFf4gGgEAFf4gFgEAFf4gDgEAFf4gCgEAFf4gBgDAFf4gCgCAFf4gDgCAFf4gFgCAFf4gGgCAFf4gGgDAF", "AAf4gCgDAFf5gCgDAFf5gBgDAFf5f_gDAFf5f-gDAFf4f9gDAFf3f-gDAFf3f_gDAFf3gBgDAFf3gCgDAFf4gCgDAF", "AAf4f-gDAFf4f-gEAFf4f9gEAFf4f7gEAFf4f6gEAFf4f5gDAFf4f6gCAFf4f7gCAFf4f9gCAFf4f-gCAFf4f-gDAF", "AAf4f6gDAFf5f6gDAFf5f5gDAFf5f3gDAFf5f2gDAFf4f1gDAFf3f2gDAFf3f3gDAFf3f5gDAFf3f6gDAFf4f6gDAF", "AAgBgaf8AFgCgaf8AFgCgZf8AFgCgXf8AFgCgWf8AFgBgVf8AFgAgWf8AFgAgXf8AFgAgZf8AFgAgaf8AFgBgaf8AF", "AAgBgWf8AFgBgWf9AFgBgVf9AFgBgTf9AFgBgSf9AFgBgRf8AFgBgSf7AFgBgTf7AFgBgVf7AFgBgWf7AFgBgWf8AF", "AAgBgSf8AFgCgSf8AFgCgRf8AFgCgPf8AFgCgOf8AFgBgNf8AFgAgOf8AFgAgPf8AFgAgRf8AFgAgSf8AFgBgSf8AF", "AAgBgOf8AFgBgOf9AFgBgNf9AFgBgLf9AFgBgKf9AFgBgJf8AFgBgKf7AFgBgLf7AFgBgNf7AFgBgOf7AFgBgOf8AF", "AAgBgKf8AFgCgKf8AFgCgJf8AFgCgHf8AFgCgGf8AFgBgFf8AFgAgGf8AFgAgHf8AFgAgJf8AFgAgKf8AFgBgKf8AF", "AAgBgGf8AFgBgGf9AFgBgFf9AFgBgDf9AFgBgCf9AFgBgBf8AFgBgCf7AFgBgDf7AFgBgFf7AFgBgGf7AFgBgGf8AF", "AAgBgCf8AFgCgCf8AFgCgBf8AFgCf_f8AFgCf-f8AFgBf9f8AFgAf-f8AFgAf_f8AFgAgBf8AFgAgCf8AFgBgCf8AF", "AAgBf-f8AFgBf-f9AFgBf9f9AFgBf7f9AFgBf6f9AFgBf5f8AFgBf6f7AFgBf7f7AFgBf9f7AFgBf-f7AFgBf-f8AF", "AAgBf6f8AFgCf6f8AFgCf5f8AFgCf3f8AFgCf2f8AFgBf1f8AFgAf2f8AFgAf3f8AFgAf5f8AFgAf6f8AFgBf6f8AF", "AAgBf2f8AFgBf2f9AFgBf1f9AFgBfzf9AFgBfyf9AFgBfxf8AFgBfyf7AFgBfzf7AFgBf1f7AFgBf2f7AFgBf2f8AF", "AAgBfyf8AFgCfyf8AFgCfxf8AFgCfvf8AFgCfuf8AFgBftf8AFgAfuf8AFgAfvf8AFgAfxf8AFgAfyf8AFgBfyf8AF", "AAgBfuf8AFgBfuf9AFgBftf9AFgBfrf9AFgBfqf9AFgBfpf8AFgBfqf7AFgBfrf7AFgBftf7AFgBfuf7AFgBfuf8AF", "AAgBfqf8AFgCfqf8AFgCfpf8AFgCfnf8AFgCfmf8AFgBflf8AFgAfmf8AFgAfnf8AFgAfpf8AFgAfqf8AFgBfqf8AF", "AAgKgagBAFgLgagBAFgLgZgBAFgLgXgBAFgLgWgBAFgKgVgBAFgJgWgBAFgJgXgBAFgJgZgBAFgJgagBAFgKgagBAF", "AAgKgWgBAFgKgWgCAFgKgVgCAFgKgTgCAFgKgSgCAFgKgRgBAFgKgSgAAFgKgTgAAFgKgVgAAFgKgWgAAFgKgWgBAF", "AAgKgSgBAFgLgSgBAFgLgRgBAFgLgPgBAFgLgOgBAFgKgNgBAFgJgOgBAFgJgPgBAFgJgRgBAFgJgSgBAFgKgSgBAF", "AAgKgOgBAFgKgOgCAFgKgNgCAFgKgLgCAFgKgKgCAFgKgJgBAFgKgKgAAFgKgLgAAFgKgNgAAFgKgOgAAFgKgOgBAF", "AAgKgKgBAFgLgKgBAFgLgJgBAFgLgHgBAFgLgGgBAFgKgFgBAFgJgGgBAFgJgHgBAFgJgJgBAFgJgKgBAFgKgKgBAF", "AAgKgGgBAFgKgGgCAFgKgFgCAFgKgDgCAFgKgCgCAFgKgBgBAFgKgCgAAFgKgDgAAFgKgFgAAFgKgGgAAFgKgGgBAF", "AAgKgCgBAFgLgCgBAFgLgBgBAFgLf_gBAFgLf-gBAFgKf9gBAFgJf-gBAFgJf_gBAFgJgBgBAFgJgCgBAFgKgCgBAF", "AAgSgaf-AFgTgaf-AFgTgZf-AFgTgXf-AFgTgWf-AFgSgVf-AFgRgWf-AFgRgXf-AFgRgZf-AFgRgaf-AFgSgaf-AF", "AAgSgWf-AFgSgWf_AFgSgVf_AFgSgTf_AFgSgSf_AFgSgRf-AFgSgSf9AFgSgTf9AFgSgVf9AFgSgWf9AFgSgWf-AF", "AAgSgSf-AFgTgSf-AFgTgRf-AFgTgPf-AFgTgOf-AFgSgNf-AFgRgOf-AFgRgPf-AFgRgRf-AFgRgSf-AFgSgSf-AF", "AAgSgOf-AFgSgOf_AFgSgNf_AFgSgLf_AFgSgKf_AFgSgJf-AFgSgKf9AFgSgLf9AFgSgNf9AFgSgOf9AFgSgOf-AF"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [0.654, 0.897, 0.195],
+      "at": [0.5, -5.9, -0.3],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "tubes": ["AAf-gEgAAIf-f_gAAJgBf8gAAJgDf_gAAH"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [2.908, 1.803, 0.508],
+      "at": [-0.2, -1.1, 0.1],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAf0gEf_AFf0gFgAAFfzgGgAAFfygHgAAFfygIgAAFfygIf_AFfygIf-AFfzgHf-AFfzgGf-AFf0gFf-AFf0gEf_AF", "AAf1gBf_AFf1gBf_AFf0gCf_AFfzgDf_AFfzgEf_AFfzgFf_AFf0gFf_AFf1gEf_AFf2gDf_AFf2gCf_AFf1gBf_AF", "AAf3f-f_AFf3f_gAAFf2f_gBAFf2gBgAAFf1gCgAAFf1gCf_AFf1gCf-AFf2gBf-AFf3f_f-AFf3f_f_AFf3f-f_AF", "AAf6f7gAAFf5f7f_AFf4f8f_AFf3f9f_AFf3f-f_AFf3f_f_AFf4f_f_AFf5f-f_AFf6f9gAAFf6f8gAAFf6f7gAAF", "AAf8f5gAAFf8f5gAAFf7f6gBAFf6f7gBAFf5f8gAAFf5f8gAAFf5f8f_AFf6f7f-AFf7f6f-AFf8f5f_AFf8f5gAAF", "AAgAf4gAAFf_f3gAAFf-f3gAAFf9f4gAAFf8f4gAAFf8f5gAAFf8f6gAAFf9f6gAAFf_f6gAAFgAf5gAAFgAf4gAAF", "AAgDf5gAAFgDf5gBAFgCf5gBAFgAf4gBAFf_f4gBAFf_f4gAAFf_f4f_AFgBf4f_AFgCf5f_AFgDf5f_AFgDf5gAAF", "AAgGf7gAAFgGf6gAAFgGf5gAAFgFf4gAAFgDf4gAAFgDf4gAAFgDf5gAAFgDf6gAAFgEf7gAAFgFf7gAAFgGf7gAAF", "AAgIf-gBAFgIf-gBAFgHf9gCAFgHf8gCAFgGf7gBAFgGf6gAAFgGf7gAAFgHf8f_AFgIf9f_AFgIf-gAAFgIf-gBAF", "AAgKgBgBAFgLgAgBAFgKf_gBAFgKf-gBAFgJf9gBAFgIf9gBAFgIf-gBAFgIf_gBAFgJgAgBAFgKgBgBAFgKgBgBAF", "AAgMgEgBAFgMgEgCAFgLgDgCAFgLgBgCAFgKgAgBAFgKgAgBAFgKgAgAAFgLgBgAAFgLgDgAAFgMgEgAAFgMgEgBAF", "AAgOgHgBAFgOgHgBAFgOgFgBAFgNgEgBAFgMgDgBAFgMgDgBAFgLgEgBAFgLgFgBAFgMgGgBAFgNgHgBAFgOgHgBAF"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [0.53, 0.13, 0.53],
+      "at": [-1.6, -2.4, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAgCgAgAAGgCgAgBAGgCgAgBAGgBgAgCAGgAgAgCAGf_gAgCAGf_gAgCAGf-gAgBAGf-gAgAAGf-gAgAAGf-gAf_AGf_gAf-AGgAgAf-AGgAgAf-AGgBgAf-AG"],
+      "sides": 8
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 0.0,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

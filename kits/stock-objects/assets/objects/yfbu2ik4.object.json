@@ -1,0 +1,136 @@
+{
+  "palette": [
+    {
+      "color": "#4a4648",
+      "param": true,
+      "name": "iron"
+    },
+    {
+      "color": "#5a4438",
+      "param": true,
+      "name": "rusty iron"
+    },
+    {
+      "color": "#aaa49c",
+      "param": true,
+      "name": "worn iron"
+    },
+    {
+      "color": "#8a5a3a",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [0.16, 0.6, 1.4],
+      "at": [0.08, 6.2, -1.6],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.1, 2.4, 0.5],
+      "at": [0.05, 4.6, -1.6],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "box",
+      "size": [0.16, 0.6, 1.4],
+      "at": [0.08, 6.2, 1.6],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.1, 2.4, 0.5],
+      "at": [0.05, 4.6, 1.6],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "box",
+      "size": [0.16, 0.5, 1.2],
+      "at": [0.08, 0.9, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "polygon",
+      "size": [1.6, 0.1, 1.2],
+      "at": [1.6, 0.02, 0.1],
+      "turn": [87.843, 0.0, 0.0],
+      "color": 3,
+      "outline": [
+        [0.42302756683926646, 0.07918203722002852],
+        [0.28375406264543596, 0.1787585097923792],
+        [0.07937152824059038, 0.3477668364589455],
+        [-0.18075818969152754, 0.37356656698280527],
+        [-0.3186542602114938, 0.18997207440914476],
+        [-0.4350558377511208, -0.21464920488557482],
+        [-0.18675824120681467, -0.24694179233060243],
+        [0.13131416525351275, -0.35479027821754605],
+        [0.32236144542115286, -0.23550114273377815]
+      ],
+      "mark": true
+    },
+    {
+      "type": "tubes",
+      "size": [2.708, 6.308, 4.503],
+      "at": [1.5, 3.1, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAf0gffsAFf1gffsAFf1gefsAFf1gcfsAFf1gbfsAFf0gbfsAFfzgbfsAFfzgcfsAFfzgefsAFfzgffsAFf0gffsAF", "AAf0gcfsAFf0gbfsAFf0gaftAFf0gZftAFf0gYfsAFf0gXfsAFf0gYfrAFf0gZfqAFf0gafqAFf0gbfrAFf0gcfsAF", "AAf0gYfsAFf1gYfsAFf1gXfsAFf1gWfsAFf1gUfsAFf0gUfsAFfzgUfsAFfzgWfsAFfzgXfsAFfzgYfsAFf0gYfsAF", "AAf0gVfsAFf0gVfsAFf0gTftAFf0gSftAFf0gRfsAFf0gRfsAFf0gRfrAFf0gSfqAFf0gTfqAFf0gVfrAFf0gVfsAF", "AAf0gff1AFf1gff1AFf1gef1AFf1gcf1AFf1gbf1AFf0gbf1AFfzgbf1AFfzgcf1AFfzgef1AFfzgff1AFf0gff1AF", "AAf0gcf1AFf0gbf1AFf0gaf2AFf0gZf2AFf0gYf1AFf0gXf1AFf0gYf0AFf0gZfzAFf0gafzAFf0gbf0AFf0gcf1AF", "AAf0gYf1AFf1gYf1AFf1gXf1AFf1gWf1AFf1gUf1AFf0gUf1AFfzgUf1AFfzgWf1AFfzgXf1AFfzgYf1AFf0gYf1AF", "AAf0gVf1AFf0gVf1AFf0gTf2AFf0gSf2AFf0gRf1AFf0gRf1AFf0gRf0AFf0gSfzAFf0gTfzAFf0gVf0AFf0gVf1AF", "AAf0gfgMAFf1gfgMAFf1gegMAFf1gcgMAFf1gbgMAFf0gbgMAFfzgbgMAFfzgcgMAFfzgegMAFfzgfgMAFf0gfgMAF", "AAf0gcgMAFf0gbgMAFf0gagNAFf0gZgNAFf0gYgMAFf0gXgMAFf0gYgLAFf0gZgKAFf0gagKAFf0gbgLAFf0gcgMAF", "AAf0gYgMAFf1gYgMAFf1gXgMAFf1gWgMAFf1gUgMAFf0gUgMAFfzgUgMAFfzgWgMAFfzgXgMAFfzgYgMAFf0gYgMAF", "AAf0gVgMAFf0gVgMAFf0gTgNAFf0gSgNAFf0gRgMAFf0gRgMAFf0gRgLAFf0gSgKAFf0gTgKAFf0gVgLAFf0gVgMAF", "AAf0gfgVAFf1gfgVAFf1gegVAFf1gcgVAFf1gbgVAFf0gbgVAFfzgbgVAFfzgcgVAFfzgegVAFfzgfgVAFf0gfgVAF", "AAf0gcgVAFf0gbgVAFf0gagWAFf0gZgWAFf0gYgVAFf0gXgVAFf0gYgUAFf0gZgTAFf0gagTAFf0gbgUAFf0gcgVAF", "AAf0gYgVAFf1gYgVAFf1gXgVAFf1gWgVAFf1gUgVAFf0gUgVAFfzgUgVAFfzgWgVAFfzgXgVAFfzgYgVAFf0gYgVAF", "AAf0gVgVAFf0gVgVAFf0gTgWAFf0gSgWAFf0gRgVAFf0gRgVAFf0gRgUAFf0gSgTAFf0gTgTAFf0gVgUAFf0gVgVAF", "AAf2fmgBAFf1fmgBAFf1fngBAFf0fogBAFf0fpgBAFf0fpgAAFf0fpf_AFf1fof_AFf1fnf_AFf2fmgAAFf2fmgBAF", "AAf3fjgBAFf2fjgBAFf1fjgAAFf1flgAAFf1fmgAAFf1fmgAAFf2fmgBAFf3flgBAFf3fkgBAFf3fjgBAFf3fjgBAF", "AAf6figCAFf5figCAFf4figCAFf3figCAFf2figBAFf2figBAFf2figAAFf4figAAFf5figAAFf6figBAFf6figCAF", "AAf9figDAFf9fhgCAFf8fhgCAFf6fhgCAFf5fhgCAFf5figCAFf6fjgCAFf7fjgCAFf8fjgCAFf9fjgCAFf9figDAF", "AAgAfigDAFgAfigEAFf_figEAFf9figEAFf9figDAFf8figCAFf9figCAFf-figCAFf_figCAFgAfigDAFgAfigDAF", "AAgEfigEAFgDfhgEAFgCfhgEAFgBfhgDAFgAfhgDAFgAfigDAFgAfjgDAFgBfjgEAFgCfjgEAFgDfigEAFgEfigEAF", "AAgHfigCAFgHfigDAFgGfigEAFgFfigEAFgEfigEAFgDfigEAFgDfigDAFgEfigCAFgFfigCAFgGfigCAFgHfigCAF", "AAgKfigBAFgJfhgBAFgIfhgBAFgHfhgCAFgGfhgCAFgGfigDAFgGfigCAFgHfjgCAFgIfjgBAFgJfigBAFgKfigBAF", "AAgNfif_AFgNfigAAFgMfigBAFgLfigBAFgKfigBAFgJfigBAFgJfigAAFgKfif_AFgLfif_AFgMfif_AFgNfif_AF"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [3.13, 4.73, 4.73],
+      "at": [1.6, 2.4, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAf1gXfsAGf1gXfsAGf0gXftAGf0gXftAGfzgXftAGfygXftAGfygXftAGfxgXfsAGfxgXfsAGfxgXfrAGfygXfqAGfygXfqAGfzgXfpAGf0gXfqAGf0gXfqAGf1gXfrAGf1gXfsAG", "AAf1gXf1AGf1gXf1AGf0gXf2AGf0gXf2AGfzgXf2AGfygXf2AGfygXf2AGfxgXf1AGfxgXf1AGfxgXf0AGfygXfzAGfygXfzAGfzgXfzAGf0gXfzAGf0gXfzAGf1gXf0AGf1gXf1AG", "AAf1gXgMAGf1gXgMAGf0gXgNAGf0gXgNAGfzgXgOAGfygXgNAGfygXgNAGfxgXgMAGfxgXgMAGfxgXgLAGfygXgKAGfygXgKAGfzgXgKAGf0gXgKAGf0gXgKAGf1gXgLAGf1gXgMAG", "AAf1gXgVAGf1gXgVAGf0gXgWAGf0gXgWAGfzgXgXAGfygXgWAGfygXgWAGfxgXgVAGfxgXgVAGfxgXgUAGfygXgTAGfygXgTAGfzgXgTAGf0gXgTAGf0gXgTAGf1gXgUAGf1gXgVAG", "AAgPfpf-AGgPfpf_AGgPfpgAAGgOfpgAAGgNfpgAAGgMfpgAAGgLfpgAAGgLfpf_AGgLfpf-AGgLfpf9AGgLfpf8AGgMfpf8AGgNfpf8AGgOfpf8AGgPfpf8AGgPfpf9AGgPfpf-AG", "AAgPfpgDAGgPfpgEAGgPfpgFAGgOfpgFAGgNfpgFAGgMfpgFAGgLfpgFAGgLfpgEAGgLfpgDAGgLfpgCAGgLfpgBAGgMfpgBAGgNfpgBAGgOfpgBAGgPfpgBAGgPfpgCAGgPfpgDAG"],
+      "sides": 8
+    },
+    {
+      "type": "sphere",
+      "size": [0.16, 0.16, 0.16],
+      "at": [0.18, 6.38, -2.05],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "sphere",
+      "size": [0.16, 0.16, 0.16],
+      "at": [0.18, 6.38, -1.15],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "sphere",
+      "size": [0.16, 0.16, 0.16],
+      "at": [0.18, 6.38, 1.15],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "sphere",
+      "size": [0.16, 0.16, 0.16],
+      "at": [0.18, 6.38, 2.05],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 6.5,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

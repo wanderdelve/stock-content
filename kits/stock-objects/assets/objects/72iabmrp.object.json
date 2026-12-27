@@ -1,0 +1,82 @@
+{
+  "palette": [
+    {
+      "color": "#4a4648",
+      "param": true,
+      "name": "iron"
+    },
+    {
+      "color": "#5a4438",
+      "param": true,
+      "name": "rusty iron"
+    },
+    {
+      "color": "#aaa49c",
+      "param": true,
+      "name": "worn iron"
+    },
+    {
+      "color": "#8a5a3a",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [0.16, 0.6, 1.4],
+      "at": [0.08, 6.0, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0
+    },
+    {
+      "type": "box",
+      "size": [0.1, 2.4, 0.5],
+      "at": [0.05, 4.4, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "tubes",
+      "size": [0.308, 1.508, 1.303],
+      "at": [0.3, 5.3, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAgAgHf8AFgBgHf8AFgBgGf8AFgBgEf8AFgBgDf8AFgAgDf8AFf_gDf8AFf_gEf8AFf_gGf8AFf_gHf8AFgAgHf8AF", "AAgAgEf8AFgAgDf8AFgAgCf9AFgAgBf9AFgAgAf8AFgAf_f8AFgAgAf7AFgAgBf6AFgAgCf6AFgAgDf7AFgAgEf8AF", "AAgAgAf8AFgBgAf8AFgBf_f8AFgBf-f8AFgBf8f8AFgAf8f8AFf_f8f8AFf_f-f8AFf_f_f8AFf_gAf8AFgAgAf8AF", "AAgAf9f8AFgAf9f8AFgAf7f9AFgAf6f9AFgAf5f8AFgAf5f8AFgAf5f7AFgAf6f6AFgAf7f6AFgAf9f7AFgAf9f8AF", "AAgAgHgFAFgBgHgFAFgBgGgFAFgBgEgFAFgBgDgFAFgAgDgFAFf_gDgFAFf_gEgFAFf_gGgFAFf_gHgFAFgAgHgFAF", "AAgAgEgFAFgAgDgFAFgAgCgGAFgAgBgGAFgAgAgFAFgAf_gFAFgAgAgEAFgAgBgDAFgAgCgDAFgAgDgEAFgAgEgEAF", "AAgAgAgFAFgBgAgFAFgBf_gFAFgBf-gFAFgBf8gFAFgAf8gFAFf_f8gFAFf_f-gFAFf_f_gFAFf_gAgFAFgAgAgFAF", "AAgAf9gFAFgAf9gFAFgAf7gGAFgAf6gGAFgAf5gFAFgAf5gFAFgAf5gEAFgAf6gDAFgAf7gDAFgAf9gEAFgAf9gEAF"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [0.53, 0.13, 1.43],
+      "at": [0.3, 4.5, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAgCgAf8AGgCgAf8AGgBgAf9AGgBgAf9AGgAgAf-AGf_gAf9AGf_gAf9AGf-gAf8AGf-gAf8AGf-gAf7AGf_gAf6AGf_gAf6AGgAgAf6AGgBgAf6AGgBgAf6AGgCgAf7AGgCgAf8AG", "AAgCgAgFAGgCgAgFAGgBgAgGAGgBgAgGAGgAgAgHAGf_gAgGAGf_gAgGAGf-gAgFAGf-gAgFAGf-gAgEAGf_gAgDAGf_gAgDAGgAgAgDAGgBgAgDAGgBgAgDAGgCgAgEAGgCgAgEAG"],
+      "sides": 8
+    },
+    {
+      "type": "sphere",
+      "size": [0.16, 0.16, 0.16],
+      "at": [0.18, 6.18, -0.45],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "sphere",
+      "size": [0.16, 0.16, 0.16],
+      "at": [0.18, 6.18, 0.45],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 6.3,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}
