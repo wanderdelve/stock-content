@@ -1,0 +1,45 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "lizardfolk",
+    "loadouts": [
+      {
+        "weapon": "polearm",
+        "weaponStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "leather",
+            "style": "tattered"
+          },
+          "hands": {
+            "type": "leather",
+            "style": "tattered"
+          }
+        }
+      }
+    ]
+  },
+  "reaction": "hostile",
+  "name": "Lizardfolk Hunter",
+  "id": "lizardfolk-hunter",
+  "family": "lizardfolk",
+  "levels": [16, 30],
+  "stealthed": "humanoid/sneak",
+  "attack": {
+    "speed": 1.6
+  },
+  "health": 0.85,
+  "damage": 1.15,
+  "armor": 0.8,
+  "abilities": ["humanoid/strike", "humanoid/net"],
+  "tactics": {
+    "type": "priority",
+    "abilities": ["humanoid/net", "humanoid/strike"]
+  },
+  "tags": ["melee"],
+  "notes": "Waits in the reeds, nets its prey, then spears it.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T01:26:10Z"
+  }
+}

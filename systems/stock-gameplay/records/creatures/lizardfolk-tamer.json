@@ -1,0 +1,45 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "lizardfolk",
+    "scale": 1.1,
+    "loadouts": [
+      {
+        "weapon": "mace",
+        "weaponStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "leather",
+            "style": "tattered"
+          },
+          "shoulders": {
+            "type": "leather",
+            "style": "tattered"
+          }
+        }
+      }
+    ]
+  },
+  "reaction": "hostile",
+  "name": "Lizardfolk Tamer",
+  "id": "lizardfolk-tamer",
+  "family": "lizardfolk",
+  "levels": [16, 30],
+  "attack": {
+    "speed": 2.8
+  },
+  "health": 1.25,
+  "damage": 0.9,
+  "armor": 1.0,
+  "abilities": ["humanoid/strike", "humanoid/chainWhip", "humanoid/callCrocodile"],
+  "tactics": {
+    "type": "priority",
+    "abilities": ["humanoid/callCrocodile", "humanoid/chainWhip", "humanoid/strike"]
+  },
+  "tags": ["melee"],
+  "notes": "Keeps crocodiles, and whistles one up out of the water when a fight starts.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T01:26:10Z"
+  }
+}
