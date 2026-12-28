@@ -2231,6 +2231,203 @@
           }
         ]
       }
+    },
+    {
+      "id": "callCrocodile",
+      "params": {
+        "cooldown": {
+          "name": "Cooldown",
+          "default": 30,
+          "min": 0,
+          "max": 300,
+          "at": ["cooldown"]
+        },
+        "castTime": {
+          "name": "Cast time",
+          "default": 1.5,
+          "min": 0,
+          "max": 10,
+          "at": ["castTime"]
+        }
+      },
+      "ability": {
+        "name": "Call Crocodile",
+        "description": "Whistles over the water, and a crocodile hauls itself out beside it.",
+        "target": "none",
+        "school": "physical",
+        "gcd": 1,
+        "cooldown": 30,
+        "castTime": 1.5,
+        "effects": [
+          {
+            "type": "summon",
+            "creature": "swamp-crocodile",
+            "radius": 12
+          }
+        ],
+        "animation": "shout",
+        "visuals": [
+          {
+            "effect": "shockwave",
+            "when": "impact",
+            "colors": ["#3a3a1a", "#7a8a3a"],
+            "on": "caster",
+            "at": "feet",
+            "facing": "ground",
+            "sizeEnd": 20,
+            "lifetime": 0.4,
+            "opacity": 0.5
+          }
+        ],
+        "sounds": [
+          {
+            "sound": "stock-audio:growl",
+            "when": "impact",
+            "volume": 0.3,
+            "pitchVariation": 0.1
+          }
+        ]
+      }
+    },
+    {
+      "id": "wallowBlessing",
+      "params": {
+        "healing": {
+          "name": "Healing",
+          "default": 40,
+          "min": 1,
+          "max": 500,
+          "at": ["effects.0.amount"]
+        },
+        "cooldown": {
+          "name": "Cooldown",
+          "default": 15,
+          "min": 0,
+          "max": 300,
+          "at": ["cooldown"]
+        },
+        "castTime": {
+          "name": "Cast time",
+          "default": 2.5,
+          "min": 0,
+          "max": 10,
+          "at": ["castTime"]
+        }
+      },
+      "ability": {
+        "name": "Wallow Blessing",
+        "description": "Sings over the mud, and closes the wounds of everything on its side near it.",
+        "target": "none",
+        "school": "nature",
+        "gcd": 1,
+        "cooldown": 15,
+        "castTime": 2.5,
+        "effects": [
+          {
+            "type": "heal",
+            "affects": "allies",
+            "radius": 40,
+            "amount": 40
+          }
+        ],
+        "animation": "castBig",
+        "visuals": [
+          {
+            "effect": "motes",
+            "when": "cast",
+            "colors": ["#4a6a2a", "#b8d070"],
+            "on": "caster",
+            "duration": "cast",
+            "rate": 20,
+            "radius": 1.2,
+            "gravity": -2,
+            "lifetime": 1
+          },
+          {
+            "effect": "glow",
+            "when": "impact",
+            "colors": ["#4a6a2a", "#b8d070"],
+            "on": "caster",
+            "scale": 1.4,
+            "opacity": 0.5
+          }
+        ],
+        "sounds": [
+          {
+            "sound": "stock-audio:heal",
+            "when": "impact",
+            "volume": 0.2,
+            "pitchVariation": 0.1
+          }
+        ]
+      }
+    },
+    {
+      "id": "callBrood",
+      "params": {
+        "cooldown": {
+          "name": "Cooldown",
+          "default": 40,
+          "min": 0,
+          "max": 300,
+          "at": ["cooldown"]
+        },
+        "castTime": {
+          "name": "Cast time",
+          "default": 2.5,
+          "min": 0,
+          "max": 10,
+          "at": ["castTime"]
+        }
+      },
+      "ability": {
+        "name": "Call the Brood",
+        "description": "Beats the water, and two of the hydra's brood come up out of it.",
+        "target": "none",
+        "school": "nature",
+        "gcd": 1,
+        "cooldown": 40,
+        "castTime": 2.5,
+        "effects": [
+          {
+            "type": "summon",
+            "creature": "hydra-brood",
+            "count": 2,
+            "radius": 14
+          }
+        ],
+        "animation": "castBig",
+        "visuals": [
+          {
+            "effect": "shockwave",
+            "when": "impact",
+            "colors": ["#3a3a1a", "#7a8a3a"],
+            "on": "caster",
+            "at": "feet",
+            "facing": "ground",
+            "sizeEnd": 28,
+            "lifetime": 0.5,
+            "opacity": 0.6
+          },
+          {
+            "effect": "decal",
+            "when": "impact",
+            "colors": ["#3a3a1a", "#7a8a3a"],
+            "on": "caster",
+            "radius": 14,
+            "duration": 0.8,
+            "opacity": 0.4
+          }
+        ],
+        "sounds": [
+          {
+            "sound": "stock-audio:growl",
+            "when": "impact",
+            "volume": 0.35,
+            "pitchVariation": 0.1
+          }
+        ]
+      }
     }
   ],
   "statuses": [
