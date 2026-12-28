@@ -1,0 +1,26 @@
+{
+  "creatureType": "beast",
+  "look": {
+    "body": "hydra-brood"
+  },
+  "reaction": "hostile",
+  "name": "Hydra Brood",
+  "id": "hydra-brood",
+  "family": "hydras",
+  "skinnable": true,
+  "variants": 3,
+  "levels": [16, 30],
+  "attack": {
+    "speed": 1.4
+  },
+  "health": 0.85,
+  "damage": 1.15,
+  "armor": 0.85,
+  "abilities": ["beast/bite"],
+  "tags": ["melee"],
+  "notes": "A hydra not yet grown: three heads, the size of a dog, in packs in the shallows.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-28T01:26:10Z"
+  }
+}
