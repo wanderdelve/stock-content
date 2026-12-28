@@ -1,0 +1,177 @@
+{
+  "name": "fen",
+  "tags": [
+    "fen",
+    "wet",
+    "temperate"
+  ],
+  "color": "#6f7448",
+  "ground": {
+    "flat": {
+      "look": "straw",
+      "patch": "moorGrass",
+      "share": 0.35
+    },
+    "slope": {
+      "look": "moorGrass",
+      "patch": "straw",
+      "share": 0.4
+    },
+    "steep": {
+      "look": "blackMud",
+      "patch": "peat",
+      "share": 0.3
+    },
+    "shore": {
+      "look": "blackMud"
+    },
+    "bank": {
+      "look": "blackMud",
+      "patch": "straw",
+      "share": 0.3
+    }
+  },
+  "water": {
+    "color": "#4f4a2a",
+    "opacity": 0.92
+  },
+  "clutter": [
+    {
+      "kind": "stock-objects:clutter/dead grass",
+      "per": 0.6,
+      "patches": 0.5
+    },
+    {
+      "kind": "stock-objects:clutter/mud grass",
+      "per": 0.5,
+      "patches": 0.4
+    },
+    {
+      "kind": "stock-objects:clutter/reeds",
+      "per": 0.35,
+      "patches": 0.6
+    },
+    {
+      "kind": "stock-objects:clutter/twig",
+      "per": 0.08
+    },
+    {
+      "kind": "stock-objects:clutter/reeds",
+      "per": 2.2,
+      "patches": 0.7,
+      "water": {
+        "side": [
+          "in",
+          "out"
+        ],
+        "running": false,
+        "sea": false,
+        "edge": [
+          -3,
+          2
+        ]
+      }
+    },
+    {
+      "kind": "stock-objects:clutter/reeds",
+      "per": 0.6,
+      "patches": 0.4,
+      "water": {
+        "side": [
+          "in",
+          "out"
+        ],
+        "running": true,
+        "sea": false,
+        "edge": [
+          -1,
+          1
+        ]
+      }
+    },
+    {
+      "kind": "stock-objects:clutter/mud grass",
+      "per": 0.8,
+      "water": {
+        "side": [
+          "out"
+        ],
+        "running": false,
+        "sea": false,
+        "edge": [
+          null,
+          4
+        ]
+      }
+    },
+    {
+      "kind": "stock-objects:clutter/shoots",
+      "per": 0.4,
+      "patches": 0.5,
+      "water": {
+        "side": [
+          "in"
+        ],
+        "running": false,
+        "sea": false,
+        "edge": [
+          -2,
+          null
+        ]
+      }
+    },
+    {
+      "kind": "stock-objects:clutter/lily",
+      "per": 0.15,
+      "patches": 0.6,
+      "water": {
+        "side": [
+          "on"
+        ],
+        "running": false,
+        "sea": false,
+        "edge": [
+          -8,
+          -1
+        ]
+      }
+    },
+    {
+      "kind": "stock-objects:clutter/waterweed",
+      "per": 0.5,
+      "patches": 0.4,
+      "water": {
+        "side": [
+          "in"
+        ],
+        "running": false,
+        "sea": false,
+        "edge": [
+          null,
+          -1.5
+        ]
+      }
+    },
+    {
+      "kind": "stock-objects:clutter/pebble",
+      "per": 0.3,
+      "water": {
+        "side": [
+          "in"
+        ],
+        "running": true,
+        "sea": false,
+        "edge": [
+          -2,
+          null
+        ]
+      }
+    }
+  ],
+  "subBiomes": [
+    {
+      "id": 1,
+      "name": "sparse"
+    }
+  ]
+}
