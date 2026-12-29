@@ -1,0 +1,87 @@
+{
+  "rock": [
+    62,
+    60,
+    62
+  ],
+  "floor": [
+    74,
+    70,
+    68
+  ],
+  "grain": "jagged",
+  "floorTexture": "cracked",
+  "strata": {
+    "color": [
+      40,
+      38,
+      42
+    ],
+    "every": 4,
+    "strength": 0.5
+  },
+  "veins": {
+    "color": [
+      34,
+      32,
+      34
+    ],
+    "strength": 0.5,
+    "size": 18,
+    "width": 0.03,
+    "fine": 0.3
+  },
+  "patches": {
+    "color": [
+      96,
+      90,
+      84
+    ],
+    "size": 9,
+    "share": 0.18
+  },
+  "floors": {
+    "patches": {
+      "color": [
+        84,
+        80,
+        76
+      ],
+      "size": 7,
+      "share": 0.3
+    }
+  },
+  "atmosphere": {
+    "light": "#ff7a3a",
+    "strength": 1.4,
+    "fog": "#2a0c04"
+  },
+  "decals": [
+    {
+      "marks": [
+        "cracks"
+      ],
+      "spacing": 24,
+      "size": [
+        5,
+        9
+      ]
+    },
+    {
+      "marks": [
+        "soot"
+      ],
+      "spacing": 30,
+      "size": [
+        5,
+        9
+      ],
+      "where": {
+        "surface": [
+          "wall",
+          "ceiling"
+        ]
+      }
+    }
+  ]
+}
