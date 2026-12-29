@@ -28,5 +28,45 @@
     ],
     "every": 4,
     "strength": 0.3
-  }
+  },
+  "decals": [
+    {
+      "marks": [
+        "damp"
+      ],
+      "spacing": 26,
+      "size": [
+        4,
+        8
+      ],
+      "where": {
+        "surface": [
+          "wall",
+          "ceiling"
+        ]
+      }
+    },
+    {
+      "marks": [
+        "moss"
+      ],
+      "spacing": 18,
+      "size": [
+        4,
+        7
+      ],
+      "where": {
+        "surface": [
+          "floor",
+          "wall"
+        ],
+        "mouth": [
+          [
+            0,
+            40
+          ]
+        ]
+      }
+    }
+  ]
 }

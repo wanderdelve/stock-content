@@ -18,5 +18,38 @@
     ],
     "every": 3,
     "strength": 0.35
-  }
+  },
+  "decals": [
+    {
+      "marks": [
+        "runes"
+      ],
+      "spacing": 60,
+      "size": [
+        3,
+        5
+      ],
+      "where": {
+        "surface": [
+          "wall"
+        ]
+      }
+    },
+    {
+      "marks": [
+        "cracks"
+      ],
+      "spacing": 34,
+      "size": [
+        4,
+        7
+      ],
+      "where": {
+        "surface": [
+          "floor",
+          "wall"
+        ]
+      }
+    }
+  ]
 }

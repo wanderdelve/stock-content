@@ -51,5 +51,54 @@
     "light": "#ff7a3a",
     "strength": 1.4,
     "fog": "#2a0c04"
-  }
+  },
+  "decals": [
+    {
+      "marks": [
+        "seams"
+      ],
+      "spacing": 22,
+      "size": [
+        5,
+        10
+      ],
+      "where": {
+        "surface": [
+          "floor"
+        ],
+        "wall": [
+          [
+            0,
+            10
+          ]
+        ]
+      }
+    },
+    {
+      "marks": [
+        "embers"
+      ],
+      "spacing": 28,
+      "size": [
+        4,
+        7
+      ]
+    },
+    {
+      "marks": [
+        "soot"
+      ],
+      "spacing": 26,
+      "size": [
+        5,
+        9
+      ],
+      "where": {
+        "surface": [
+          "wall",
+          "ceiling"
+        ]
+      }
+    }
+  ]
 }

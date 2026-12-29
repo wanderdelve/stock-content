@@ -9,5 +9,38 @@
     138,
     122
   ],
-  "grain": "smooth"
+  "grain": "smooth",
+  "decals": [
+    {
+      "marks": [
+        "cracks"
+      ],
+      "spacing": 32,
+      "size": [
+        4,
+        7
+      ],
+      "where": {
+        "surface": [
+          "wall"
+        ]
+      }
+    },
+    {
+      "marks": [
+        "damp"
+      ],
+      "spacing": 30,
+      "size": [
+        4,
+        7
+      ],
+      "where": {
+        "surface": [
+          "wall",
+          "ceiling"
+        ]
+      }
+    }
+  ]
 }

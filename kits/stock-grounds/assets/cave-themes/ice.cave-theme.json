@@ -11,5 +11,23 @@
   ],
   "grain": "smooth",
   "rockTexture": "ice",
-  "floorTexture": "ice"
+  "floorTexture": "ice",
+  "decals": [
+    {
+      "marks": [
+        "cracks"
+      ],
+      "spacing": 24,
+      "size": [
+        4,
+        9
+      ],
+      "where": {
+        "surface": [
+          "floor",
+          "wall"
+        ]
+      }
+    }
+  ]
 }
