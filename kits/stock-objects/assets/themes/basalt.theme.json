@@ -135,11 +135,14 @@
   "scatter": {
     "walls": {
       "cracks": 1.0,
-      "soot": 0.9
+      "soot": 0.9,
+      "seams": 0.25
     },
     "floors": {
       "cracks": 0.8,
-      "scorch": 0.6
+      "scorch": 0.6,
+      "seams": 0.2,
+      "embers": 0.3
     },
     "ceilings": {
       "soot": 0.8,
