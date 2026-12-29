@@ -10,5 +10,46 @@
     80
   ],
   "grain": "jagged",
-  "floorTexture": "cracked"
+  "floorTexture": "cracked",
+  "strata": {
+    "color": [
+      58,
+      30,
+      30
+    ],
+    "every": 5,
+    "strength": 0.6
+  },
+  "veins": {
+    "color": [
+      120,
+      34,
+      14
+    ],
+    "size": 20,
+    "width": 0.035,
+    "fine": 0.4,
+    "glow": {
+      "color": [
+        255,
+        108,
+        32
+      ],
+      "share": 0.85
+    }
+  },
+  "patches": {
+    "color": [
+      70,
+      66,
+      64
+    ],
+    "size": 10,
+    "share": 0.2
+  },
+  "atmosphere": {
+    "light": "#ff7a3a",
+    "strength": 1.4,
+    "fog": "#2a0c04"
+  }
 }
