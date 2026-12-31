@@ -1,0 +1,86 @@
+{
+  "palette": [
+    {
+      "color": "#4a3d52",
+      "param": false
+    },
+    {
+      "color": "#8a6a9a",
+      "param": false
+    },
+    {
+      "color": "#2e2636",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [7.0, 0.22, 1.5],
+      "at": [0.0, 1.5, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tile": {
+        "image": "bigrain0",
+        "every": 1.5,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "box",
+      "size": [6.7, 0.25, 1.3],
+      "at": [0.0, 1.67, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "tubes",
+      "size": [6.216, 1.362, 2.06],
+      "at": [0.0, 0.8, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAfigGf7AKfigEf7AJfigCf7AJfif_f6AIfif9f6AHfif6f5AGfif5f5AGfif7f2AF", "AAfigGgFAKfigEgFAJfigCgFAJfif_gGAIfif9gGAHfif6gHAGfif5gHAGfif7gKAF", "AAgAgGf7AKgAgEf7AJgAgCf7AJgAf_f6AIgAf9f6AHgAf6f5AGgAf5f5AGgAf7f2AF", "AAgAgGgFAKgAgEgFAJgAgCgFAJgAf_gGAIgAf9gGAHgAf6gHAGgAf5gHAGgAf7gKAF", "AAgegGf7AKgegEf7AJgegCf7AJgef_f6AIgef9f6AHgef6f5AGgef5f5AGgef7f2AF", "AAgegGgFAKgegEgFAJgegCgFAJgef_gGAIgef9gGAHgef6gHAGgef5gHAGgef7gKAF"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [6.697, 2.097, 0.216],
+      "at": [0.0, 2.6, -0.6],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "tubes": ["AAffgKgAAKfngGgAAKfwgGgAAKf4gGgAAKgAgGgAAKgIgGgAAKgQgGgAAKgZgGgAAKghgKgAAK", "AAfgf2gAAIfggGgAAI", "AAf0f2gAAIf0gGgAAI", "AAgMf2gAAIgMgGgAAI", "AAggf2gAAIgggGgAAI"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [7.116, 0.63, 0.26],
+      "at": [0.0, 3.8, -0.7],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "tubes": ["AAfff-gBAMfef-gBALfef_gBAJfegAgBAIfdgBgBAGfdgCgBAFfdgDgBAE", "AAfff-gBAMfgf-gBALfgf_gBAJfggAgBAIfhgBgBAGfhgCgBAFfhgDgBAE", "AAghf-gBAMggf-gBALggf_gBAJgggAgBAIgfgBgBAGgfgCgBAFgfgDgBAE", "AAghf-gBAMgif-gBALgif_gBAJgigAgBAIgjgBgBAGgjgCgBAFgjgDgBAE"],
+      "sides": 8
+    }
+  ],
+  "blocksSight": false,
+  "footprint": {
+    "rect": [7.13, 2.11]
+  },
+  "height": 4.12,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "at": [0.0, 1.5, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [7.0, 0.22, 1.5]
+      },
+      {
+        "type": "box",
+        "at": [0.0, 1.67, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [6.7, 0.25, 1.3]
+      }
+    ],
+    "blocksSight": false
+  }
+}

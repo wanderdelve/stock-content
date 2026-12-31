@@ -1,0 +1,79 @@
+{
+  "palette": [
+    {
+      "color": "#4a3d52",
+      "param": false
+    },
+    {
+      "color": "#b8c8b0",
+      "param": false
+    },
+    {
+      "color": "#2e2636",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [8.0, 3.1, 2.0],
+      "at": [0.0, 1.55, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tile": {
+        "image": "bigrain0",
+        "every": 2.0,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "box",
+      "size": [8.4, 0.2, 2.4],
+      "at": [0.0, 3.2, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [8.1, 0.4, 2.1],
+      "at": [0.0, 0.2, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2
+    },
+    {
+      "type": "tubes",
+      "size": [8.26, 0.83, 0.703],
+      "at": [0.0, 3.6, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "tubes": ["AAfYf9gAAMfYf9gBALfYf-gBAJfYf_gCAIfYgBgCAGfYgCgDAFfYgEgDAE", "AAfYf9gAAMfYf9f_ALfYf-f_AJfYf_f-AIfYgBf-AGfYgCf9AFfYgEf9AE", "AAgof9gAAMgof9gBALgof-gBAJgof_gCAIgogBgCAGgogCgDAFgogEgDAE", "AAgof9gAAMgof9f_ALgof-f_AJgof_f-AIgogBf-AGgogCf9AFgogEf9AE"],
+      "sides": 8
+    }
+  ],
+  "footprint": {
+    "rect": [8.4, 2.4]
+  },
+  "height": 4.01,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "at": [0.0, 1.55, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [8.0, 3.1, 2.0]
+      },
+      {
+        "type": "box",
+        "at": [0.0, 3.2, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [8.4, 0.2, 2.4]
+      },
+      {
+        "type": "box",
+        "at": [0.0, 0.2, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [8.1, 0.4, 2.1]
+      }
+    ]
+  }
+}

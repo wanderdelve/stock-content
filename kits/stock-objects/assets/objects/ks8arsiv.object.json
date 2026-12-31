@@ -1,0 +1,124 @@
+{
+  "palette": [
+    {
+      "color": "#4a3d52",
+      "param": false
+    },
+    {
+      "color": "#2e2636",
+      "param": false
+    },
+    {
+      "color": "#c8c0a8",
+      "param": false
+    },
+    {
+      "color": "#c9ad78",
+      "param": true,
+      "name": "pale wood"
+    },
+    {
+      "color": "#9fd6ff",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [0.606, 9.0, 0.606],
+      "at": [0.0, 4.5, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAgAfTgAAcgAgtgAAQ"],
+      "sides": 8
+    },
+    {
+      "type": "cylinder",
+      "size": [1.2, 0.3, 1.2],
+      "at": [0.0, 0.15, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "tubes",
+      "size": [1.776, 1.02, 0.195],
+      "at": [0.8, 9.5, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAf4f7gAAJf5f_gAAJf7gCgAAJf-gEgAAJgCgEgAAJgGgDgAAJgIgAgAAJ"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [0.108, 0.6, 0.108],
+      "at": [1.6, 9.2, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "tubes": ["AAgAgDgAAFgAf9gAAF"],
+      "sides": 8
+    },
+    {
+      "type": "cone",
+      "size": [0.9, 0.5, 0.9],
+      "at": [1.628, 8.679, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "sphere",
+      "size": [0.6, 0.8, 0.6],
+      "at": [1.628, 8.079, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4,
+      "glow": 0.85
+    },
+    {
+      "type": "cone",
+      "size": [0.5, 0.35, 0.5],
+      "at": [1.628, 7.579, 0.0],
+      "turn": [0.0, 0.0, 180.0],
+      "color": 1
+    }
+  ],
+  "blocksSight": false,
+  "light": {
+    "color": "#9fd6ff",
+    "motion": "pulse",
+    "radius": 26,
+    "strength": 0.9,
+    "at": [1.6281152949374527, 8.079006727063227, 0.0]
+  },
+  "footprint": {
+    "rect": [1.2, 1.2]
+  },
+  "height": 10.01,
+  "solid": {
+    "pieces": [
+      {
+        "type": "cylinder",
+        "at": [0.0, 0.15, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [1.2, 0.3, 1.2]
+      },
+      {
+        "type": "cone",
+        "at": [1.628, 8.679, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.9, 0.5, 0.9]
+      },
+      {
+        "type": "sphere",
+        "at": [1.628, 8.079, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.6, 0.8, 0.6]
+      },
+      {
+        "type": "cone",
+        "at": [1.628, 7.579, 0.0],
+        "turn": [0.0, 0.0, 180.0],
+        "size": [0.5, 0.35, 0.5]
+      }
+    ],
+    "blocksSight": false
+  }
+}
