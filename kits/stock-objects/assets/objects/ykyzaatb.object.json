@@ -1,0 +1,54 @@
+{
+  "palette": [
+    {
+      "color": "#c8c0a8",
+      "param": false
+    },
+    {
+      "color": "#4a3d52",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [1.952, 1.2, 0.152],
+      "at": [0.0, 0.6, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAf3f6gAAHf3gGgAAH", "AAgJf6gAAHgJgGgAAH"],
+      "sides": 8,
+      "repeat": "each"
+    },
+    {
+      "type": "box",
+      "size": [1.9, 0.18, 0.35],
+      "at": [0.0, 0.6, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "repeat": "each"
+    }
+  ],
+  "step": [0.0, 1.2, 0.0],
+  "ladder": {
+    "foot": [0.0, 0.0, 1.5],
+    "top": [0.0, 0.0, -2.0]
+  },
+  "walkThrough": true,
+  "footprint": {
+    "open": 0.98
+  },
+  "height": 1.2,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "at": [0.0, 0.6, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [1.9, 0.18, 0.35],
+        "repeat": "each"
+      }
+    ],
+    "walkThrough": true
+  }
+}
