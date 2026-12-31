@@ -1,0 +1,199 @@
+{
+  "palette": [
+    {
+      "color": "#4a3d52",
+      "param": false
+    },
+    {
+      "color": "#2e2636",
+      "param": false
+    },
+    {
+      "color": "#c8c0a8",
+      "param": false
+    },
+    {
+      "color": "#c9ad78",
+      "param": true,
+      "name": "pale wood"
+    },
+    {
+      "color": "#9fd6ff",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [16.0, 0.4, 16.0],
+      "at": [8.0, -0.2, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tile": {
+        "image": "biplank0",
+        "every": 1.0,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "box",
+      "size": [16.0, 0.5, 0.5],
+      "at": [8.0, -0.55, -7.7],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "box",
+      "size": [16.0, 0.5, 0.5],
+      "at": [8.0, -0.55, 7.7],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1
+    },
+    {
+      "type": "tubes",
+      "size": [14.191, 11.6, 15.191],
+      "at": [8.5, -6.2, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAe_g6e6A3e_fGe6Ay", "AAe_g6hGA3e_fGhGAy", "AAhBg6e6A3hBfGe6Ay", "AAhBg6hGA3hBfGhGAy"],
+      "sides": 8,
+      "tile": {
+        "image": "bigrain0",
+        "every": 1.5,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "tubes",
+      "size": [15.098, 14.2, 9.763],
+      "at": [7.7, 6.9, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAe3e5fSAUe3gffSAN", "AAe3e5guAUe3gfguAN", "AAhJe5fSAahJhHfSAS", "AAhJe5guAahJhHguAS"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [0.346, 1.733, 9.333],
+      "at": [15.0, 14.7, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAgAf5fSAQgAf-feAQgAgDfpAQgAgGf1AQgAgHgAAQgAgGgMAQgAgDgXAQgAf-giAQgAf5guAQ"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [14.86, 7.192, 10.126],
+      "at": [7.7, 13.5, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAe3fdfSAMe3fefTALe3fffUAJe3fhfVAIe3fjfWAGe3flfWAFe3fofWAE", "AAe3fdfSAMe3fefRALe3fffQAJe3fhfPAIe3fjfOAGe3flfOAFe3fofOAE", "AAe3fdguAMe3fegvALe3ffgwAJe3fhgxAIe3fjgyAGe3flgyAFe3fogyAE", "AAe3fdguAMe3fegtALe3ffgsAJe3fhgrAIe3fjgqAGe3flgqAFe3fogqAE", "AAhJgTgAAMhJgUgCALhJgWgEAJhJgZgFAIhJgcgGAGhJgggHAFhJgkgHAE", "AAhJgTgAAMhJgUf-ALhJgWf8AJhJgZf7AIhJgcf6AGhJggf5AFhJgkf5AE"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [1.191, 2.5, 15.591],
+      "at": [8.0, 1.3, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAgAfze4AtgAgJe4AogAgMe4A3", "AAgAfzhIAtgAgJhIAogAgMhIA3"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [0.108, 1.2, 0.108],
+      "at": [15.0, 14.6, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "tubes": ["AAgAgGgAAFgAf6gAAF"],
+      "sides": 8
+    },
+    {
+      "type": "cone",
+      "size": [0.9, 0.5, 0.9],
+      "at": [15.0, 13.75, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3
+    },
+    {
+      "type": "sphere",
+      "size": [0.6, 0.8, 0.6],
+      "at": [15.0, 13.15, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 4,
+      "glow": 0.85
+    },
+    {
+      "type": "cone",
+      "size": [0.5, 0.35, 0.5],
+      "at": [15.0, 12.65, 0.0],
+      "turn": [0.0, 0.0, 180.0],
+      "color": 1
+    }
+  ],
+  "light": {
+    "color": "#9fd6ff",
+    "motion": "pulse",
+    "radius": 30,
+    "strength": 0.9,
+    "at": [15.0, 12.5, 0.0]
+  },
+  "footprint": {
+    "rect": [32.0, 16.0]
+  },
+  "height": 17.1,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "at": [8.0, -0.2, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [16.0, 0.4, 16.0]
+      },
+      {
+        "type": "box",
+        "at": [8.0, -0.55, -7.7],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [16.0, 0.5, 0.5]
+      },
+      {
+        "type": "box",
+        "at": [8.0, -0.55, 7.7],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [16.0, 0.5, 0.5]
+      },
+      {
+        "type": "tubes",
+        "at": [8.5, -6.2, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "tubes": ["AAe_g6e6A3e_fGe6Ay", "AAe_g6hGA3e_fGhGAy", "AAhBg6e6A3hBfGe6Ay", "AAhBg6hGA3hBfGhGAy"],
+        "sides": 8
+      },
+      {
+        "type": "tubes",
+        "at": [8.0, 1.3, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "tubes": ["AAgAfze4AtgAgJe4AogAgMe4A3", "AAgAfzhIAtgAgJhIAogAgMhIA3"],
+        "sides": 8
+      },
+      {
+        "type": "cone",
+        "at": [15.0, 13.75, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.9, 0.5, 0.9]
+      },
+      {
+        "type": "sphere",
+        "at": [15.0, 13.15, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [0.6, 0.8, 0.6]
+      },
+      {
+        "type": "cone",
+        "at": [15.0, 12.65, 0.0],
+        "turn": [0.0, 0.0, 180.0],
+        "size": [0.5, 0.35, 0.5]
+      }
+    ]
+  }
+}

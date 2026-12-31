@@ -1,0 +1,75 @@
+{
+  "palette": [
+    {
+      "color": "#ddd6ae",
+      "param": true,
+      "name": "cloth"
+    },
+    {
+      "color": "#a07a48",
+      "param": true,
+      "name": "patch"
+    },
+    {
+      "color": "#6b4220",
+      "param": true,
+      "name": "dark wood"
+    },
+    {
+      "color": "#c8a860",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [1.818, 1.818, 31.032],
+      "at": [1.3, 0.9, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAgAf-dlAegAf_d4A2gAf_eMA_gAf_efA9gAf_ezBEgAgAfGBRgAgAfZBRgAf_ftBGgAf_gABDgAgAgTBOgAgAgnBUgAf_g6BJgAf_hOBAgAf_hhBDgAf_h0BEgAf_iIAzgAf-ibAb"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [1.848, 1.852, 24.152],
+      "at": [1.3, 0.5, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3,
+      "tubes": ["AAgHgAeIAHgFgFeIAHgAgHeIAHf8gFeIAHf6gAeIAHf8f7eIAHgAf5eIAHgFf7eIAHgHgAeIAH", "AAgJgAewAHgGgGewAHgAgIewAHf7gGewAHf4gAewAHf7f6ewAHgAf4ewAHgGf6ewAHgJgAewAH", "AAgJgAfYAHgGgGfYAHgAgIfYAHf7gGfYAHf4gAfYAHf7f6fYAHgAf4fYAHgGf6fYAHgJgAfYAH", "AAgJgAgAAHgHgGgAAHgAgJgAAHf6gGgAAHf4gAgAAHf6f6gAAHgAf4gAAHgHf6gAAHgJgAgAAH", "AAgJgAgoAHgGgGgoAHgAgIgoAHf7gGgoAHf4gAgoAHf7f6goAHgAf4goAHgGf6goAHgJgAgoAH", "AAgJgAhQAHgGgGhQAHgAgIhQAHf7gGhQAHf4gAhQAHf7f6hQAHgAf4hQAHgGf6hQAHgJgAhQAH", "AAgHgAh4AHgFgFh4AHgAgHh4AHf8gFh4AHf6gAh4AHf8f7h4AHgAf5h4AHgFf7h4AHgHgAh4AH"],
+      "sides": 8
+    },
+    {
+      "type": "cylinder",
+      "size": [0.8, 35.0, 0.8],
+      "at": [1.2, 0.0, 0.0],
+      "turn": [90.0, 0.0, 90.0],
+      "color": 2,
+      "tile": {
+        "image": "bigrain0",
+        "every": 3.0,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "tubes",
+      "size": [1.232, 2.116, 0.26],
+      "at": [0.7, 1.2, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3,
+      "tubes": ["AAgFf2gAAMf7gKgAAM"],
+      "sides": 8
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 2.26,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

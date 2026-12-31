@@ -1,0 +1,75 @@
+{
+  "palette": [
+    {
+      "color": "#ddd6ae",
+      "param": true,
+      "name": "cloth"
+    },
+    {
+      "color": "#a07a48",
+      "param": true,
+      "name": "patch"
+    },
+    {
+      "color": "#6b4220",
+      "param": true,
+      "name": "dark wood"
+    },
+    {
+      "color": "#c8a860",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "tubes",
+      "size": [1.818, 1.818, 39.026],
+      "at": [1.3, 0.9, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tubes": ["AAgAf-c9AegAf_dVA2gAf_duA_gAf_eGA9gAf_efBEgAgAe3BRgAgAfPBRgAf_foBGgAf_gABDgAgAgYBOgAgAgxBUgAf_hJBJgAf_hiBAgAf_h6BDgAf_iSBEgAf_irAzgAf-jDAb"],
+      "sides": 8
+    },
+    {
+      "type": "tubes",
+      "size": [1.848, 1.852, 32.152],
+      "at": [1.3, 0.5, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3,
+      "tubes": ["AAgHgAdgAHgFgFdgAHgAgGdgAHf8gFdgAHf6gAdgAHf8f7dgAHgAf6dgAHgFf7dgAHgHgAdgAH", "AAgIgAeIAHgGgGeIAHgAgIeIAHf7gGeIAHf5gAeIAHf7f6eIAHgAf4eIAHgGf6eIAHgIgAeIAH", "AAgJgAewAHgGgGewAHgAgIewAHf7gGewAHf4gAewAHf7f6ewAHgAf4ewAHgGf6ewAHgJgAewAH", "AAgJgAfYAHgHgGfYAHgAgIfYAHf6gGfYAHf4gAfYAHf6f6fYAHgAf4fYAHgHf6fYAHgJgAfYAH", "AAgJgAgAAHgHgGgAAHgAgJgAAHf6gGgAAHf4gAgAAHf6f6gAAHgAf4gAAHgHf6gAAHgJgAgAAH", "AAgJgAgoAHgHgGgoAHgAgIgoAHf6gGgoAHf4gAgoAHf6f6goAHgAf4goAHgHf6goAHgJgAgoAH", "AAgJgAhQAHgGgGhQAHgAgIhQAHf7gGhQAHf4gAhQAHf7f6hQAHgAf4hQAHgGf6hQAHgJgAhQAH", "AAgIgAh4AHgGgGh4AHgAgIh4AHf7gGh4AHf5gAh4AHf7f6h4AHgAf4h4AHgGf6h4AHgIgAh4AH", "AAgHgAigAHgFgFigAHgAgGigAHf8gFigAHf6gAigAHf8f7igAHgAf6igAHgFf7igAHgHgAigAH"],
+      "sides": 8
+    },
+    {
+      "type": "cylinder",
+      "size": [0.8, 43.0, 0.8],
+      "at": [1.2, 0.0, 0.0],
+      "turn": [90.0, 0.0, 90.0],
+      "color": 2,
+      "tile": {
+        "image": "bigrain0",
+        "every": 3.0,
+        "jitter": 0.12
+      }
+    },
+    {
+      "type": "tubes",
+      "size": [1.232, 2.116, 0.26],
+      "at": [0.7, 1.2, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3,
+      "tubes": ["AAgFf2gAAMf7gKgAAM"],
+      "sides": 8
+    }
+  ],
+  "walkThrough": true,
+  "blocksSight": false,
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 2.26,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "palette": [
+    {
+      "color": "#4a3d52",
+      "param": false
+    },
+    {
+      "color": "#2e2636",
+      "param": false
+    },
+    {
+      "color": "#c8c0a8",
+      "param": false
+    },
+    {
+      "color": "#9fd6ff",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "box",
+      "size": [16.0, 0.4, 10.0],
+      "at": [0.0, -0.2, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 0,
+      "tile": {
+        "image": "biplank0",
+        "every": 1.0,
+        "jitter": 0.12
+      },
+      "repeat": "each"
+    },
+    {
+      "type": "box",
+      "size": [16.0, 0.5, 0.5],
+      "at": [0.0, -0.55, -4.6],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "repeat": "each"
+    },
+    {
+      "type": "box",
+      "size": [16.0, 0.5, 0.5],
+      "at": [0.0, -0.55, 4.6],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "repeat": "each"
+    },
+    {
+      "type": "tubes",
+      "size": [9.082, 11.6, 10.282],
+      "at": [0.0, -6.2, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAfYg6fSAyfYfGfSAt", "AAfYg6guAyfYfGguAt", "AAgog6fSAygofGfSAt", "AAgog6guAygofGguAt"],
+      "sides": 8,
+      "tile": {
+        "image": "bigrain0",
+        "every": 1.5,
+        "jitter": 0.12
+      },
+      "repeat": "each"
+    },
+    {
+      "type": "tubes",
+      "size": [0.433, 10.2, 9.633],
+      "at": [-8.0, 4.9, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAgAfNfSAUgAgzfSAN", "AAgAfNguAUgAgzguAN"],
+      "sides": 8,
+      "repeat": "each"
+    },
+    {
+      "type": "tubes",
+      "size": [0.26, 1.192, 10.126],
+      "at": [-8.0, 10.5, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "tubes": ["AAgAf7fSAMgAf8fTALgAf9fUAJgAf_fVAIgAgBfWAGgAgDfWAFgAgGfWAE", "AAgAf7fSAMgAf8fRALgAf9fQAJgAf_fPAIgAgBfOAGgAgDfOAFgAgGfOAE", "AAgAf7guAMgAf8gvALgAf9gwAJgAf_gxAIgAgBgyAGgAgDgyAFgAgGgyAE", "AAgAf7guAMgAf8gtALgAf9gsAJgAf_grAIgAgBgqAGgAgDgqAFgAgGgqAE"],
+      "sides": 8,
+      "repeat": "each"
+    },
+    {
+      "type": "tubes",
+      "size": [16.031, 1.684, 9.287],
+      "at": [0.0, 8.8, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "tubes": ["AAewgIfSAEe9gDfSAEfLf_fSAEfYf8fSAEflf6fSAEfzf4fSAEgAf4fSAEgNf4fSAEgbf6fSAEgof8fSAEg1f_fSAEhDgDfSAEhQgIfSAE", "AAewgIguAEe9gDguAEfLf_guAEfYf8guAEflf6guAEfzf4guAEgAf4guAEgNf4guAEgbf6guAEgof8guAEg1f_guAEhDgDguAEhQgIguAE"],
+      "sides": 8,
+      "repeat": "each"
+    },
+    {
+      "type": "tubes",
+      "size": [12.433, 1.5, 9.633],
+      "at": [0.0, 8.1, 0.0],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3,
+      "glow": 0.85,
+      "tubes": ["AAfEgHfSAQfEgEfSAUfEgBfSAI", "AAfYgCfSAQfYf-fSAUfYf8fSAI", "AAfsf_fSAQfsf7fSAUfsf5fSAI", "AAgAf-fSAQgAf7fSAUgAf4fSAI", "AAgUf_fSAQgUf7fSAUgUf5fSAI", "AAgogCfSAQgof-fSAUgof8fSAI", "AAg8gHfSAQg8gEfSAUg8gBfSAI", "AAfEgHguAQfEgEguAUfEgBguAI", "AAfYgCguAQfYf-guAUfYf8guAI", "AAfsf_guAQfsf7guAUfsf5guAI", "AAgAf-guAQgAf7guAUgAf4guAI", "AAgUf_guAQgUf7guAUgUf5guAI", "AAgogCguAQgof-guAUgof8guAI", "AAg8gHguAQg8gEguAUg8gBguAI"],
+      "sides": 8,
+      "repeat": "each"
+    }
+  ],
+  "step": [16.0, 0.0, 0.0],
+  "light": {
+    "color": "#9fd6ff",
+    "motion": "pulse",
+    "radius": 22,
+    "strength": 0.6,
+    "at": [0.0, 8.0, 0.0]
+  },
+  "footprint": {
+    "rect": [16.43, 10.28]
+  },
+  "height": 11.1,
+  "solid": {
+    "pieces": [
+      {
+        "type": "box",
+        "at": [0.0, -0.2, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [16.0, 0.4, 10.0],
+        "repeat": "each"
+      },
+      {
+        "type": "box",
+        "at": [0.0, -0.55, -4.6],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [16.0, 0.5, 0.5],
+        "repeat": "each"
+      },
+      {
+        "type": "box",
+        "at": [0.0, -0.55, 4.6],
+        "turn": [0.0, 0.0, 0.0],
+        "size": [16.0, 0.5, 0.5],
+        "repeat": "each"
+      },
+      {
+        "type": "tubes",
+        "at": [0.0, -6.2, 0.0],
+        "turn": [0.0, 0.0, 0.0],
+        "tubes": ["AAfYg6fSAyfYfGfSAt", "AAfYg6guAyfYfGguAt", "AAgog6fSAygofGfSAt", "AAgog6guAygofGguAt"],
+        "sides": 8,
+        "repeat": "each"
+      }
+    ]
+  }
+}
