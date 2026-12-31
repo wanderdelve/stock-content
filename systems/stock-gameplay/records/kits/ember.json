@@ -1,0 +1,575 @@
+{
+  "id": "ember",
+  "abilities": [
+    {
+      "id": "brandStrike",
+      "params": {
+        "damage": {
+          "name": "Damage",
+          "default": 6,
+          "min": 1,
+          "max": 200,
+          "at": ["effects.0.amount"]
+        },
+        "cooldown": {
+          "name": "Cooldown",
+          "default": 10,
+          "min": 0,
+          "max": 300,
+          "at": ["cooldown"]
+        }
+      },
+      "ability": {
+        "name": "Brand Strike",
+        "description": "Strikes with a burning brand, setting the target alight.",
+        "target": "enemy",
+        "range": "melee",
+        "school": "fire",
+        "gcd": 1,
+        "cooldown": 10,
+        "effects": [
+          {
+            "type": "damage",
+            "affects": "target",
+            "amount": 6
+          },
+          {
+            "type": "status",
+            "affects": "target",
+            "status": "ember/burning"
+          }
+        ],
+        "animation": "attack",
+        "visuals": [
+          {
+            "effect": "flare",
+            "when": "impact",
+            "colors": ["#ff6a1a", "#ffd070"],
+            "scale": 0.6
+          }
+        ],
+        "sounds": [
+          {
+            "sound": "stock-audio:fire",
+            "when": "impact",
+            "volume": 0.2,
+            "pitchVariation": 0.1
+          }
+        ]
+      }
+    },
+    {
+      "id": "burningFists",
+      "params": {
+        "damage": {
+          "name": "Damage",
+          "default": 7,
+          "min": 1,
+          "max": 200,
+          "at": ["effects.0.amount"]
+        },
+        "cooldown": {
+          "name": "Cooldown",
+          "default": 6,
+          "min": 0,
+          "max": 300,
+          "at": ["cooldown"]
+        }
+      },
+      "ability": {
+        "name": "Burning Fists",
+        "description": "Pounds the target with smouldering fists.",
+        "target": "enemy",
+        "range": "melee",
+        "school": "fire",
+        "gcd": 1,
+        "cooldown": 6,
+        "effects": [
+          {
+            "type": "damage",
+            "affects": "target",
+            "amount": 7
+          }
+        ],
+        "animation": "attack",
+        "visuals": [
+          {
+            "effect": "flare",
+            "when": "impact",
+            "colors": ["#ff6a1a", "#ffd070"],
+            "scale": 0.6
+          }
+        ],
+        "sounds": [
+          {
+            "sound": "stock-audio:fire",
+            "when": "impact",
+            "volume": 0.2,
+            "pitchVariation": 0.1
+          }
+        ]
+      }
+    },
+    {
+      "id": "coalStride",
+      "params": {
+        "damage": {
+          "name": "Damage",
+          "default": 2,
+          "min": 1,
+          "max": 200,
+          "at": ["effects.0.effect.amount"]
+        },
+        "cooldown": {
+          "name": "Cooldown",
+          "default": 3,
+          "min": 0,
+          "max": 300,
+          "at": ["cooldown"]
+        }
+      },
+      "ability": {
+        "name": "Coal Stride",
+        "description": "Its bare feet leave burning coals where it stands.",
+        "target": "none",
+        "school": "fire",
+        "gcd": 0,
+        "cooldown": 3,
+        "effects": [
+          {
+            "type": "effectArea",
+            "affects": "enemies",
+            "radius": 5,
+            "lasts": 6,
+            "every": 1,
+            "areaLook": "flames",
+            "areaColor": "#ff6a1a",
+            "effect": {
+              "type": "damage",
+              "affects": "self",
+              "amount": 2
+            }
+          }
+        ],
+        "visuals": [
+          {
+            "effect": "decal",
+            "when": "impact",
+            "colors": ["#ff6a1a", "#ffd070"],
+            "on": "caster",
+            "radius": 5,
+            "duration": 0.6,
+            "opacity": 0.4
+          }
+        ],
+        "sounds": [
+          {
+            "sound": "stock-audio:fire",
+            "when": "impact",
+            "volume": 0.1,
+            "pitchVariation": 0.1
+          }
+        ]
+      }
+    },
+    {
+      "id": "cinderBolt",
+      "params": {
+        "damage": {
+          "name": "Damage",
+          "default": 20,
+          "min": 1,
+          "max": 200,
+          "at": ["effects.0.amount"]
+        },
+        "cooldown": {
+          "name": "Cooldown",
+          "default": 5,
+          "min": 0,
+          "max": 300,
+          "at": ["cooldown"]
+        },
+        "castTime": {
+          "name": "Cast time",
+          "default": 2.5,
+          "min": 0,
+          "max": 10,
+          "at": ["castTime"]
+        },
+        "range": {
+          "name": "Range",
+          "default": 120,
+          "min": 5,
+          "max": 150,
+          "at": ["range"]
+        }
+      },
+      "ability": {
+        "name": "Cinder Bolt",
+        "description": "Hurls a bolt of burning cinders.",
+        "target": "enemy",
+        "range": 120,
+        "school": "fire",
+        "gcd": 1,
+        "cooldown": 5,
+        "castTime": 2.5,
+        "speed": 120,
+        "effects": [
+          {
+            "type": "damage",
+            "affects": "target",
+            "amount": 20
+          }
+        ],
+        "animation": "cast",
+        "visuals": [
+          {
+            "effect": "glow",
+            "when": "cast",
+            "colors": ["#ff6a1a", "#ffd070"],
+            "on": "caster",
+            "scale": 0.6,
+            "opacity": 0.5,
+            "duration": "cast"
+          },
+          {
+            "effect": "bolt",
+            "when": "flight",
+            "colors": ["#ff6a1a", "#ffd070"],
+            "scale": 0.6
+          },
+          {
+            "effect": "sparks",
+            "when": "impact",
+            "colors": ["#ff6a1a", "#ffd070"],
+            "count": 10,
+            "scale": 0.4
+          }
+        ],
+        "sounds": [
+          {
+            "sound": "stock-audio:cast",
+            "when": "cast",
+            "volume": 0.15,
+            "pitchVariation": 0.1
+          },
+          {
+            "sound": "stock-audio:fire",
+            "when": "impact",
+            "volume": 0.2,
+            "pitchVariation": 0.1
+          }
+        ]
+      }
+    },
+    {
+      "id": "censerSwing",
+      "params": {
+        "damage": {
+          "name": "Damage",
+          "default": 12,
+          "min": 1,
+          "max": 200,
+          "at": ["effects.0.amount"]
+        },
+        "cooldown": {
+          "name": "Cooldown",
+          "default": 15,
+          "min": 0,
+          "max": 300,
+          "at": ["cooldown"]
+        },
+        "radius": {
+          "name": "Radius",
+          "default": 15,
+          "min": 3,
+          "max": 40,
+          "at": ["effects.0.radius"]
+        }
+      },
+      "ability": {
+        "name": "Censer Swing",
+        "description": "Swings its censer round, spilling a cone of fire in front of it.",
+        "target": "none",
+        "school": "fire",
+        "gcd": 1,
+        "cooldown": 15,
+        "castTime": 1,
+        "effects": [
+          {
+            "type": "damage",
+            "affects": "enemies",
+            "radius": 15,
+            "cone": 90,
+            "amount": 12
+          }
+        ],
+        "animation": "attack",
+        "visuals": [
+          {
+            "effect": "cone",
+            "when": "impact",
+            "colors": ["#ff6a1a", "#ffd070"],
+            "on": "caster",
+            "scale": 0.8,
+            "duration": 0.6,
+            "opacity": 0.6
+          },
+          {
+            "effect": "flames",
+            "when": "impact",
+            "colors": ["#ff6a1a", "#ffd070"],
+            "on": "caster",
+            "count": 20
+          }
+        ],
+        "sounds": [
+          {
+            "sound": "stock-audio:fire",
+            "when": "impact",
+            "volume": 0.25,
+            "pitchVariation": 0.1
+          }
+        ]
+      }
+    },
+    {
+      "id": "fireWard",
+      "params": {
+        "cooldown": {
+          "name": "Cooldown",
+          "default": 30,
+          "min": 0,
+          "max": 300,
+          "at": ["cooldown"]
+        }
+      },
+      "ability": {
+        "name": "Fire Ward",
+        "description": "Raises a ward of flame round the cultists near it: blows against them are softened, and those who strike them are burned.",
+        "target": "none",
+        "school": "fire",
+        "gcd": 1,
+        "cooldown": 30,
+        "castTime": 1.5,
+        "effects": [
+          {
+            "type": "status",
+            "affects": "allies",
+            "status": "ember/warded",
+            "radius": 30
+          }
+        ],
+        "animation": "castSelf",
+        "visuals": [
+          {
+            "effect": "shield",
+            "when": "cast",
+            "colors": ["#6b1008", "#ff8a20"],
+            "on": "caster",
+            "scale": 1,
+            "duration": "cast",
+            "opacity": 0.5
+          }
+        ],
+        "sounds": [
+          {
+            "sound": "stock-audio:cast",
+            "when": "cast",
+            "volume": 0.15,
+            "pitchVariation": 0.1
+          }
+        ]
+      }
+    },
+    {
+      "id": "kindle",
+      "params": {
+        "cooldown": {
+          "name": "Cooldown",
+          "default": 30,
+          "min": 0,
+          "max": 300,
+          "at": ["cooldown"]
+        }
+      },
+      "ability": {
+        "name": "Kindle",
+        "description": "Stokes the fire in the cultists near it: they strike harder.",
+        "target": "none",
+        "school": "fire",
+        "gcd": 1,
+        "cooldown": 30,
+        "castTime": 2,
+        "effects": [
+          {
+            "type": "status",
+            "affects": "allies",
+            "status": "ember/kindled",
+            "radius": 30
+          }
+        ],
+        "animation": "castBig",
+        "visuals": [
+          {
+            "effect": "motes",
+            "when": "cast",
+            "colors": ["#ff6a1a", "#ffd070"],
+            "on": "caster",
+            "duration": "cast"
+          },
+          {
+            "effect": "glow",
+            "when": "impact",
+            "colors": ["#ff6a1a", "#ffd070"],
+            "on": "caster",
+            "scale": 1.2,
+            "opacity": 0.5,
+            "duration": 0.8
+          }
+        ],
+        "sounds": [
+          {
+            "sound": "stock-audio:cast",
+            "when": "cast",
+            "volume": 0.15,
+            "pitchVariation": 0.1
+          },
+          {
+            "sound": "stock-audio:fire",
+            "when": "impact",
+            "volume": 0.2,
+            "pitchVariation": 0.1
+          }
+        ]
+      }
+    },
+    {
+      "id": "fireMend",
+      "params": {
+        "cooldown": {
+          "name": "Cooldown",
+          "default": 14,
+          "min": 0,
+          "max": 300,
+          "at": ["cooldown"]
+        },
+        "castTime": {
+          "name": "Cast time",
+          "default": 2,
+          "min": 0,
+          "max": 10,
+          "at": ["castTime"]
+        }
+      },
+      "ability": {
+        "name": "Fire Mend",
+        "description": "Sears its wounds closed with a gentle flame, healing over time.",
+        "target": "self",
+        "school": "fire",
+        "gcd": 1,
+        "cooldown": 14,
+        "castTime": 2,
+        "effects": [
+          {
+            "type": "status",
+            "affects": "target",
+            "status": "ember/mending"
+          }
+        ],
+        "animation": "cast",
+        "visuals": [
+          {
+            "effect": "motes",
+            "when": "cast",
+            "colors": ["#ff6a1a", "#ffd070"],
+            "on": "caster",
+            "duration": "cast"
+          },
+          {
+            "effect": "glow",
+            "when": "impact",
+            "colors": ["#ff6a1a", "#ffd070"],
+            "scale": 0.8,
+            "opacity": 0.4,
+            "duration": 0.8
+          }
+        ],
+        "sounds": [
+          {
+            "sound": "stock-audio:cast",
+            "when": "cast",
+            "volume": 0.15,
+            "pitchVariation": 0.1
+          }
+        ]
+      }
+    }
+  ],
+  "statuses": [
+    {
+      "id": "ember/burning",
+      "name": "Burning",
+      "kind": "debuff",
+      "dispel": "magic",
+      "description": "Set alight by a burning brand.",
+      "duration": 8,
+      "stacking": "replace",
+      "effects": [
+        {
+          "type": "periodic",
+          "every": 2,
+          "does": "damage",
+          "school": "fire",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "id": "ember/warded",
+      "name": "Fire Ward",
+      "kind": "buff",
+      "description": "Warded by flame: taking less damage.",
+      "duration": 12,
+      "stacking": "replace",
+      "effects": [
+        {
+          "type": "stat",
+          "stat": "damageTaken",
+          "multiply": 0.85
+        }
+      ]
+    },
+    {
+      "id": "ember/kindled",
+      "name": "Kindled",
+      "kind": "buff",
+      "description": "The fire in it stoked: dealing more damage.",
+      "duration": 12,
+      "stacking": "replace",
+      "effects": [
+        {
+          "type": "stat",
+          "stat": "damageDone",
+          "multiply": 1.15
+        }
+      ]
+    },
+    {
+      "id": "ember/mending",
+      "name": "Fire Mend",
+      "kind": "buff",
+      "description": "Wounds seared closed: healing over time.",
+      "duration": 10,
+      "stacking": "replace",
+      "effects": [
+        {
+          "type": "periodic",
+          "every": 2,
+          "does": "heal",
+          "amount": 3
+        }
+      ]
+    }
+  ]
+}
