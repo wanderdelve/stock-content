@@ -1,0 +1,28 @@
+{
+  "id": "ember-coal-walker",
+  "name": "Ember Coal-Walker",
+  "family": "ember-covenant",
+  "creatureType": "humanoid",
+  "look": {
+    "body": "ember-coal-walker"
+  },
+  "reaction": "hostile",
+  "levels": [13, 20],
+  "attack": {
+    "speed": 1.4,
+    "school": "fire"
+  },
+  "abilities": ["ember/coalStride", "ember/burningFists"],
+  "tactics": {
+    "type": "priority",
+    "abilities": ["ember/coalStride", "ember/burningFists"]
+  },
+  "health": 0.85,
+  "damage": 1.15,
+  "armor": 0.85,
+  "resists": {
+    "fire": 15
+  },
+  "notes": "Walks barefoot on coals to show the fire does not touch it.",
+  "tags": ["melee"]
+}

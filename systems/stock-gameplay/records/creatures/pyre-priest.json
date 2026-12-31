@@ -1,0 +1,30 @@
+{
+  "id": "pyre-priest",
+  "name": "Pyre Priest",
+  "family": "ember-covenant",
+  "creatureType": "humanoid",
+  "look": {
+    "body": "pyre-priest"
+  },
+  "classification": "elite",
+  "reaction": "hostile",
+  "levels": [25, 30],
+  "attack": {
+    "speed": 2.5,
+    "range": 90,
+    "school": "fire"
+  },
+  "abilities": ["ember/kindle", "ember/fireMend", "ember/cinderBolt"],
+  "tactics": {
+    "type": "priority",
+    "abilities": ["ember/kindle", "ember/fireMend", "ember/cinderBolt"]
+  },
+  "tags": ["caster", "healer"],
+  "health": 0.85,
+  "damage": 0.73,
+  "armor": 0.85,
+  "resists": {
+    "fire": 15
+  },
+  "notes": "Leads the Ember Covenant's rites, and tends its flames."
+}

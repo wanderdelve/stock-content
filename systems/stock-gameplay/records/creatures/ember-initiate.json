@@ -1,0 +1,23 @@
+{
+  "id": "ember-initiate",
+  "name": "Ember Initiate",
+  "family": "ember-covenant",
+  "creatureType": "humanoid",
+  "look": {
+    "body": "ember-initiate"
+  },
+  "reaction": "hostile",
+  "levels": [10, 15],
+  "attack": {
+    "speed": 1.6
+  },
+  "abilities": ["ember/brandStrike"],
+  "health": 0.7,
+  "damage": 1.1,
+  "armor": 0.6,
+  "resists": {
+    "fire": 15
+  },
+  "notes": "New to the Ember Covenant, and eager to prove it with a burning brand.",
+  "tags": ["melee"]
+}

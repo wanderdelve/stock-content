@@ -1,0 +1,27 @@
+{
+  "id": "cinder-warden",
+  "name": "Cinder Warden",
+  "family": "ember-covenant",
+  "creatureType": "humanoid",
+  "look": {
+    "body": "cinder-warden"
+  },
+  "reaction": "hostile",
+  "levels": [20, 28],
+  "attack": {
+    "speed": 2.2
+  },
+  "abilities": ["ember/censerSwing", "ember/fireWard"],
+  "tactics": {
+    "type": "priority",
+    "abilities": ["ember/fireWard", "ember/censerSwing"]
+  },
+  "health": 0.9,
+  "damage": 0.95,
+  "armor": 1.7,
+  "resists": {
+    "fire": 15
+  },
+  "notes": "Guards the covenant's fires behind a brass mask, swinging a censer of coals.",
+  "tags": ["melee"]
+}
