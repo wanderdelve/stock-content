@@ -1,0 +1,210 @@
+{
+  "palette": [
+    {
+      "color": "#4f7f8f",
+      "param": false
+    },
+    {
+      "color": "#eef3f2",
+      "param": false
+    },
+    {
+      "color": "#6f6a62",
+      "param": false
+    },
+    {
+      "color": "#6a7e34",
+      "param": true,
+      "name": "moss"
+    },
+    {
+      "color": "#55514b",
+      "param": false
+    }
+  ],
+  "pieces": [
+    {
+      "type": "flowingSurface",
+      "size": [8.6, 2.1, 4.8],
+      "at": [0.0, 1.0, -0.4],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "surface": "whitewater",
+      "over": {
+        "color": 0,
+        "sharp": 0.4,
+        "slow": 0.6,
+        "start": 0.8,
+        "surface": "water"
+      },
+      "quicken": 2.0,
+      "ripple": 0.12,
+      "speed": 6,
+      "strips": [
+        [
+          [0.0, 1.0499999999999998, -2.4, 8.6],
+          [0.0, 1.0, -0.6000000000000001, 8.6],
+          [0.0, 0.3999999999999999, -0.0500000000000001, 8.6],
+          [0.0, -0.5, 0.4999999999999999, 8.6],
+          [0.0, -0.96, 1.0, 8.6],
+          [0.0, -0.94, 1.4, 8.6],
+          [0.0, -0.94, 2.4, 8.6]
+        ]
+      ],
+      "repeat": "each"
+    },
+    {
+      "type": "flowingSurface",
+      "size": [8.0, 0.1, 5.0],
+      "at": [0.0, 0.08, 4.3],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "surface": "whitewater",
+      "over": {
+        "color": 0,
+        "cover": 0.3,
+        "end": 0.6,
+        "sharp": 0.4,
+        "surface": "water"
+      },
+      "ripple": 0.3,
+      "speed": 5,
+      "dissolve": {
+        "end": 1.0
+      },
+      "strips": [
+        [
+          [0.0, 0.0, -2.5, 8.0],
+          [0.0, 0.0, 0.0, 8.0],
+          [0.0, 0.0, 2.5, 8.0]
+        ]
+      ],
+      "repeat": "each"
+    },
+    {
+      "type": "cloud",
+      "size": [8.0, 2.0, 2.6],
+      "at": [0.0, 1.0, 1.4],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 1,
+      "count": 9,
+      "cycle": 2.2,
+      "motion": "spread",
+      "opacity": 0.25,
+      "puff": "soft",
+      "sizes": [0.6, 1.9],
+      "repeat": "each"
+    },
+    {
+      "type": "box",
+      "size": [8.0, 3.0, 2.2],
+      "at": [0.0, 0.1, -1.9],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 2,
+      "tile": {
+        "image": "birock00",
+        "every": 2.0,
+        "jitter": 0.12
+      },
+      "repeat": "each"
+    },
+    {
+      "type": "dodecahedron",
+      "size": [1.457, 1.042, 1.125],
+      "at": [-3.265, 2.178, -0.85],
+      "turn": [276.656, -3.841, 14.389],
+      "color": 2,
+      "tile": {
+        "image": "birock00",
+        "every": 2.0,
+        "jitter": 0.12
+      },
+      "repeat": "each"
+    },
+    {
+      "type": "sphere",
+      "size": [1.577, 0.25, 0.835],
+      "at": [-1.144, 2.527, -1.291],
+      "turn": [0.0, 0.0, 0.0],
+      "color": 3,
+      "repeat": "each"
+    },
+    {
+      "type": "sphere",
+      "size": [3.153, 1.289, 1.856],
+      "at": [-1.144, 2.011, -1.291],
+      "turn": [47.621, -10.315, -3.296],
+      "color": 2,
+      "tile": {
+        "image": "birock00",
+        "every": 2.0,
+        "jitter": 0.12
+      },
+      "repeat": "each"
+    },
+    {
+      "type": "dodecahedron",
+      "size": [1.775, 1.178, 1.323],
+      "at": [1.472, 2.078, -0.873],
+      "turn": [64.682, 16.29, -4.882],
+      "color": 2,
+      "tile": {
+        "image": "birock00",
+        "every": 2.0,
+        "jitter": 0.12
+      },
+      "repeat": "each"
+    },
+    {
+      "type": "pyramid",
+      "size": [2.503, 1.583, 2.279],
+      "at": [3.577, 1.867, -1.177],
+      "turn": [237.14, -5.752, -6.274],
+      "color": 2,
+      "tile": {
+        "image": "birock00",
+        "every": 2.0,
+        "jitter": 0.12
+      },
+      "repeat": "each"
+    },
+    {
+      "type": "dodecahedron",
+      "size": [1.824, 1.479, 2.311],
+      "at": [1.063, 0.3, 2.454],
+      "turn": [156.348, -0.629, 3.058],
+      "color": 4,
+      "tile": {
+        "image": "birock00",
+        "every": 2.0,
+        "jitter": 0.12
+      },
+      "repeat": "each"
+    },
+    {
+      "type": "dodecahedron",
+      "size": [2.592, 1.861, 2.536],
+      "at": [-1.607, 0.143, 2.712],
+      "turn": [307.703, -16.346, -10.25],
+      "color": 4,
+      "tile": {
+        "image": "birock00",
+        "every": 2.0,
+        "jitter": 0.12
+      },
+      "repeat": "each"
+    }
+  ],
+  "blocksSight": false,
+  "walkThrough": true,
+  "step": [8.0, 0.0, 0.0],
+  "footprint": {
+    "open": 1.0
+  },
+  "height": 2.9,
+  "solid": {
+    "pieces": [],
+    "walkThrough": true,
+    "blocksSight": false
+  }
+}
