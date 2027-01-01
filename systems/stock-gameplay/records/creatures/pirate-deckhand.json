@@ -1,0 +1,25 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "pirate-deckhand",
+    "height": [5.6, 6.2]
+  },
+  "reaction": "hostile",
+  "name": "Deckhand",
+  "family": "salty-dogs",
+  "levels": [11, 26],
+  "attack": {
+    "speed": 1.4
+  },
+  "health": 0.85,
+  "damage": 1.15,
+  "armor": 0.85,
+  "abilities": ["humanoid/strike"],
+  "tags": ["melee"],
+  "notes": "A Salty Dog with a cutlass and a bandana: the crew's rank and file.",
+  "id": "pirate-deckhand",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T17:37:13Z"
+  }
+}

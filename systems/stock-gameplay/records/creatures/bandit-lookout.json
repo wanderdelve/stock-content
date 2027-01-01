@@ -1,0 +1,30 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "bandit-lookout",
+    "height": [5.2, 5.7]
+  },
+  "reaction": "hostile",
+  "name": "Lookout",
+  "family": "grey-bandits",
+  "levels": [5, 19],
+  "attack": {
+    "speed": 2.2,
+    "range": 80
+  },
+  "health": 0.7,
+  "damage": 1.1,
+  "armor": 0.6,
+  "abilities": ["outlaw/hornBlast", "ranged/throw"],
+  "tags": ["archer"],
+  "notes": "A wiry young Grey Bandit with a sling and a horn, who blows it to bring the others on faster.",
+  "tactics": {
+    "type": "priority",
+    "abilities": ["outlaw/hornBlast", "ranged/throw"]
+  },
+  "id": "bandit-lookout",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T17:37:12Z"
+  }
+}

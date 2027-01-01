@@ -1,0 +1,25 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "thug",
+    "height": [5.6, 6.2]
+  },
+  "reaction": "hostile",
+  "name": "Thug",
+  "family": "thugs",
+  "levels": [1, 7],
+  "attack": {
+    "speed": 2.0
+  },
+  "health": 1.0,
+  "damage": 1.0,
+  "armor": 0.9,
+  "abilities": ["humanoid/strike"],
+  "tags": ["melee"],
+  "notes": "A plain hired tough or petty robber, for the first few levels.",
+  "id": "thug",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T17:37:11Z"
+  }
+}

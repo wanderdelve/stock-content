@@ -1,0 +1,30 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "pirate-powder-monkey",
+    "height": [5.0, 5.5]
+  },
+  "reaction": "hostile",
+  "name": "Powder Monkey",
+  "family": "salty-dogs",
+  "levels": [11, 26],
+  "attack": {
+    "speed": 2.2,
+    "range": 70
+  },
+  "health": 0.7,
+  "damage": 1.1,
+  "armor": 0.6,
+  "abilities": ["outlaw/clayGrenade", "ranged/throw"],
+  "tags": ["archer"],
+  "notes": "A wiry Salty Dog who carries the powder, and lobs clay grenades that burst where they land.",
+  "tactics": {
+    "type": "priority",
+    "abilities": ["outlaw/clayGrenade", "ranged/throw"]
+  },
+  "id": "pirate-powder-monkey",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T17:37:13Z"
+  }
+}
