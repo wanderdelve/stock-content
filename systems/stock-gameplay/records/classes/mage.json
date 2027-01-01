@@ -611,7 +611,7 @@
           "type": "move",
           "affects": "self",
           "kind": "blink",
-          "distance": 30
+          "distance": 60
         },
         {
           "type": "dispel",
@@ -634,7 +634,7 @@
         [50, 3.575],
         [60, 3.83]
       ],
-      "description": "A short hop forward, 30 ft. Works while you're rooted, and frees you.",
+      "description": "A hop forward, 60 ft. Works while you're rooted, and frees you.",
       "icon": "teleport",
       "animation": "none",
       "visuals": [
@@ -3769,7 +3769,7 @@
           ]
         }
       ],
-      "notes": "The chill lands as you go, which may be where you land rather than where you left; to test."
+      "notes": "Around self, which for a move is where the step left from."
     },
     {
       "id": "tmflammg",
@@ -4024,14 +4024,14 @@
             {
               "type": "status",
               "affects": "allies",
-              "around": "self",
+              "around": "landing",
               "radius": 15,
               "status": "spulsemg"
             }
           ]
         }
       ],
-      "notes": "Lands as you go; whether that's where you left or where you land is to test."
+      "notes": "Around landing, so the Pulse lands where the step ends."
     },
     {
       "id": "trflowmg",
