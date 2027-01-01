@@ -498,7 +498,7 @@
           "pitchVariation": 0.04
         }
       ],
-      "notes": "creatureTypes counts for nothing in the game yet. The newt itself is a control status: no newt body yet."
+      "notes": "creatureTypes counts for nothing in the game yet. Its status turns the target into unewtmag, a small banded lizard, for a newt."
     },
     {
       "id": "conjwmag",
@@ -3049,6 +3049,10 @@
         {
           "type": "control",
           "control": "incapacitate"
+        },
+        {
+          "type": "transform",
+          "into": "unewtmag"
         }
       ],
       "aura": {
@@ -4223,6 +4227,17 @@
       "autocast": ["dtauntmg"],
       "areaDamageTaken": 1,
       "notes": "Its look is a placeholder until there's a copy-the-caster look."
+    },
+    {
+      "id": "unewtmag",
+      "name": "Newt",
+      "description": "What Newt turns its target into.",
+      "creatureType": "beast",
+      "look": {
+        "body": "lizard",
+        "coloration": "banded",
+        "scale": 0.5
+      }
     }
   ],
   "specializations": [
