@@ -109,5 +109,102 @@
         ]
       }
     }
+  ],
+  "scatters": [
+    {
+      "objects": [
+        "stock-objects:volcanic/obsidian spikes"
+      ],
+      "spacing": 18,
+      "scale": [
+        0.7,
+        1.1
+      ],
+      "where": {
+        "lava": [
+          [
+            1,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "objects": [
+        "stock-objects:volcanic/ember chips",
+        "stock-objects:volcanic/ropy lava"
+      ],
+      "spacing": 5,
+      "stands": 16,
+      "where": {
+        "lava": [
+          [
+            0.5,
+            8
+          ]
+        ]
+      }
+    },
+    {
+      "objects": [
+        "stock-objects:volcanic/lava crack"
+      ],
+      "spacing": 12,
+      "where": {
+        "lava": [
+          [
+            2,
+            12
+          ]
+        ]
+      }
+    },
+    {
+      "objects": [
+        "stock-objects:volcanic/sulfur crust",
+        "stock-objects:volcanic/brimstone lumps"
+      ],
+      "spacing": 7,
+      "stands": 20,
+      "where": {
+        "wall": [
+          [
+            0,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "objects": [
+        "stock-objects:volcanic/steaming crack"
+      ],
+      "spacing": 18,
+      "where": {
+        "wall": [
+          [
+            1,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "objects": [
+        "stock-objects:volcanic/ceiling lava drip"
+      ],
+      "spacing": 16,
+      "where": {
+        "surface": [
+          "ceiling"
+        ],
+        "lava": [
+          [
+            0,
+            3
+          ]
+        ]
+      }
+    }
   ]
 }

@@ -83,5 +83,91 @@
         ]
       }
     }
+  ],
+  "scatters": [
+    {
+      "objects": [
+        "stock-objects:volcanic/basalt columns"
+      ],
+      "spacing": 30,
+      "stands": 40,
+      "where": {
+        "wall": [
+          [
+            0,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "objects": [
+        "stock-objects:volcanic/lava-veined boulder"
+      ],
+      "spacing": 40,
+      "scale": [
+        0.6,
+        1.0
+      ],
+      "where": {
+        "wall": [
+          [
+            0,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "objects": [
+        "stock-objects:volcanic/obsidian shards",
+        "stock-objects:volcanic/pumice scatter"
+      ],
+      "spacing": 6,
+      "stands": 18,
+      "scale": [
+        0.8,
+        1.2
+      ],
+      "where": {
+        "wall": [
+          [
+            0,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "objects": [
+        "stock-objects:volcanic/ember chips"
+      ],
+      "spacing": 5,
+      "where": {
+        "lava": [
+          [
+            0.5,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "objects": [
+        "stock-objects:volcanic/ceiling lava drip"
+      ],
+      "spacing": 24,
+      "where": {
+        "surface": [
+          "ceiling"
+        ],
+        "lava": [
+          [
+            0,
+            2
+          ]
+        ]
+      }
+    }
   ]
 }

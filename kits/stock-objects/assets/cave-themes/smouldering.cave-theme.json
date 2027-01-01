@@ -117,5 +117,69 @@
         ]
       }
     }
+  ],
+  "scatters": [
+    {
+      "objects": [
+        "stock-objects:volcanic/cinder heap"
+      ],
+      "spacing": 18,
+      "scale": [
+        0.7,
+        1.1
+      ],
+      "where": {
+        "wall": [
+          [
+            0,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "objects": [
+        "stock-objects:volcanic/ember chips",
+        "stock-objects:volcanic/pumice scatter"
+      ],
+      "spacing": 7,
+      "stands": 18,
+      "where": {
+        "wall": [
+          [
+            0,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "objects": [
+        "stock-objects:volcanic/steaming crack"
+      ],
+      "spacing": 20,
+      "where": {
+        "wall": [
+          [
+            1,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "objects": [
+        "stock-objects:volcanic/obsidian shards"
+      ],
+      "spacing": 10,
+      "where": {
+        "cliffFoot": [
+          [
+            0,
+            4
+          ]
+        ]
+      }
+    }
   ]
 }
